@@ -222,3 +222,11 @@ yaml_instance/
 tmp/
 
 /data/
+
+# slm_mas_pilot generated artifacts
+slm_mas_pilot/.test-tmp/
+slm_mas_pilot/.research/
+slm_mas_pilot/runs/
+slm_mas_pilot/build/
+slm_mas_pilot/data/
+slm_mas_pilot/data-pre-mapping-normalization/
