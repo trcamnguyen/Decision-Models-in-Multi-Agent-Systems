@@ -19,7 +19,9 @@ def main():
         raise RuntimeError("Missing evaluation tasks")
     Path("/tmp/subset.jsonl").write_text("\n".join(rows) + "\n")
     os.environ["MBPP_OVERRIDE_PATH"] = "/tmp/subset.jsonl"
-    os.environ["XDG_CACHE_HOME"] = "/tmp/cache"
+    # The adapter mounts /output on disk in a per-attempt temporary directory.
+    # EvalPlus's reference-output pickle can exceed the bounded /tmp tmpfs.
+    os.environ["XDG_CACHE_HOME"] = "/output/.evalplus-cache"
     shutil.copyfile("/input/samples.jsonl", "/tmp/samples.jsonl")
     from evalplus.evaluate import evaluate
     evaluate(dataset="mbpp", samples="/tmp/samples.jsonl", parallel=1, base_only=False,

@@ -2,7 +2,7 @@
 
 Triển khai đặc tả [SLM_MAS_PILOT_V0_LAYA_TD.md](docs/SLM_MAS_PILOT_V0_LAYA_TD.md): router chọn một action, worker thực hiện một generation, runtime lưu artifact mới và feedback public, rồi quay lại router. Final evaluation chạy bằng CLI riêng sau khi đóng băng candidate.
 
-**Trạng thái:** source và mock end-to-end đã chạy; dữ liệu MBPP+ v0.2.0 đã được kiểm tra 378 task, manifest 20 task cố định đã chuẩn bị. Chưa có kết quả inference Laya/Qwen thật hoặc kết quả EvalPlus thật. Docker, endpoint Qwen và xác nhận deployment vẫn là blocker. Xem bằng chứng, commands và giới hạn kiểm chứng trong [IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md).
+**Trạng thái:** pilot thật `20261122T081546-real-b765bb5a` đã chạy và chấm xong 20 task theo manifest MBPP+ v0.2.0. Có 11 task pass cả base và plus, 4 task có code nhưng không đạt cả hai bộ test và 5 task không có code. [Report của run trong workspace](runs/20261122T081546-real-b765bb5a/report.md). Xem [IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md) để đối chiếu bằng chứng từ lần triển khai ban đầu.
 
 Repository được tạo trong thư mục con vì workspace ban đầu chưa có Git/source. PDF và đặc tả gốc bên ngoài repository không bị sửa. Branch triển khai: `feat/laya-td-pilot-v0`.
 
@@ -75,6 +75,10 @@ Doctor kiểm tra dependency, commit pin, endpoint model, tokenizer/template, Do
 
 Evaluate đọc resolved config đã lưu trong run; có thể truyền `--config` để bổ sung image evaluator sau khi online run kết thúc. Candidate hash và dataset hash vẫn phải khớp; thay evaluator không được sửa online state. Kết quả chấm và effective image/limits nằm riêng trong `evaluation/`. Không overwrite evaluation đã có, không resume workflow đã nhìn final tests.
 
+EvalPlus ghi cache đáp án tham chiếu vào thư mục tạm trên đĩa (`/output/.evalplus-cache` trong container). Cache có thể vượt dung lượng `/tmp` 64 MiB và được dọn cùng thư mục tạm sau mỗi lô. Docker ghi nhận OOM khi đưa cả 15 bài có code vào cùng một tiến trình. Evaluator mặc định chia thành lô 3 bài (`evaluation.batch_size`), mỗi lô có container riêng với `evaluation.memory_mb: 4096`. Nếu container của một lô bị dừng với mã `137`, adapter thử từng bài của lô đó riêng lẻ trong ngân sách thời gian còn lại. Mỗi bài vẫn được chấm với đầy đủ base và plus, và kết quả của lô đã hoàn tất được giữ nếu lô khác gặp lỗi. Log theo lô nằm trong `evaluation/batches/`.
+
+Nếu lần chấm cũ báo `No space left on device`, build lại image evaluator, ghi image ID mới vào bản config local, lưu thư mục `evaluation/` lỗi dưới tên khác rồi đánh giá lại với `evaluate --config ... --run-dir ...`. Bước này dùng lại các file `final.py` đã đóng băng. Với mã thoát `137`, kiểm tra sự kiện OOM của Docker và RAM khả dụng trước khi điều chỉnh `evaluation.memory_mb`. Lượt chấm pilot ở trên hoàn tất với `memory_mb: 6144`, `batch_size: 3`; ở 4096 MiB, `Mbpp/255` vẫn gặp OOM khi chấm riêng.
+
 ## Kiến trúc và các lựa chọn triển khai
 
 Các lựa chọn dưới đây là engineering defaults để pilot dễ kiểm tra; chưa được chứng minh tối ưu về chất lượng model.
@@ -134,7 +138,7 @@ python -m slm_mas.cli mark-exposed --run-dir runs/<run_id> --task-id Mbpp/749 --
 
 Public container: network none, UID 65532, cap-drop ALL, no-new-privileges, root filesystem read-only, 1 CPU/512 MiB/64 PID, tmpfs 64 MiB. Chỉ bind mount thư mục tạm gồm candidate và assertions công khai read-only; harness nằm trong image. Không mount workspace, credentials, model cache hoặc evaluator data. Runtime không cài package theo model output; image public chỉ có Python standard library.
 
-Harness tạo process con riêng cho từng assertion, namespace mới để các test không vô tình sửa trạng thái lẫn nhau. Parent harness nhận kết quả riêng, không đọc dòng “all tests passed” trong stdout. SyntaxError được kiểm tra trước; `os._exit(0)` không có completion message không được tính pass. Output candidate giới hạn 8 KiB/stream, output Docker giữ tối đa 64 KiB và được drain để không tràn RAM. Quá hạn candidate tạo feedback; container startup/harness crash tạo system error. Startup grace mặc định 5 giây được tách với public suite budget 10 giây và ghi config. Offline evaluator được 2 GiB/128 PID vì EvalPlus cần nhiều process hơn; vẫn cùng no-network/non-root/readonly, chỉ riêng output mount được ghi.
+Harness tạo process con riêng cho từng assertion, namespace mới để các test không vô tình sửa trạng thái lẫn nhau. Parent harness nhận kết quả riêng, không đọc dòng “all tests passed” trong stdout. SyntaxError được kiểm tra trước; `os._exit(0)` không có completion message không được tính pass. Output candidate giới hạn 8 KiB/stream, output Docker giữ tối đa 64 KiB và được drain để không tràn RAM. Quá hạn candidate tạo feedback; container startup/harness crash tạo system error. Startup grace mặc định 5 giây được tách với public suite budget 10 giây và ghi config. Offline evaluator có mặc định 4 GiB/128 PID để chạy EvalPlus với đáp án tham chiếu trong bộ nhớ. Nó dùng cùng các giới hạn no-network, non-root và read-only, với một output mount riêng có quyền ghi.
 
 Container và Python harness **không phải sandbox tuyệt đối hoặc harness chống gian lận có chủ đích**. Candidate cùng Python interpreter có thể introspect và can thiệp môi trường thực thi trong container; IPC cũng không phải kênh attestation mật mã. Giới hạn này phù hợp pilot coding benign, chưa đủ cho benchmark code đối kháng. Không tuyên bố test integrity trước adversarial Python chỉ nhờ read-only mount. Nếu mở rộng sang tác nhân đối kháng, cần sandbox mạnh hơn và giao thức evaluator tách đặc quyền; đó là thay đổi protocol phải version riêng.
 

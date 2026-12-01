@@ -71,11 +71,11 @@ def test_freeze_hash_guard(tmp_path, config):
         frozen_candidates(root)
 
 
-@pytest.mark.parametrize("broken", [False, True])
-def test_offline_evaluation_preserves_online_tree_and_classifies_failure(tmp_path, config, monkeypatch, broken):
+@pytest.mark.parametrize("scenario", ["success", "timeout", "oom"])
+def test_offline_evaluation_preserves_online_tree_and_classifies_failure(tmp_path, config, monkeypatch, scenario):
     from slm_mas.evaluation.evalplus_adapter import evaluate_run
     config["run_root"] = str(tmp_path / "runs")
-    root, _ = execute(config, smoke=True, limit=1)
+    root, _ = execute(config, smoke=True, limit=3 if scenario == "oom" else 1)
     # The container is explicitly mocked here; this test is not a model/benchmark experiment.
     manifest = json.loads((root / "run_manifest.json").read_text())
     manifest["run_mode"] = "real"
@@ -87,17 +87,35 @@ def test_offline_evaluation_preserves_online_tree_and_classifies_failure(tmp_pat
     tasks["dataset_hash"] = hashlib.sha256(private.read_bytes()).hexdigest()
     write_json(root / "tasks.manifest.json", tasks)
     config["evaluation"].update(image_digest="sha256:" + "a" * 64, dataset_path=str(private))
+    if scenario == "timeout":
+        config["evaluation"].pop("memory_mb", None)  # Resolved configs from before the memory setting.
+    else:
+        config["evaluation"]["memory_mb"] = 3072
     samples, _ = frozen_candidates(root)
     before = {str(p): p.read_bytes() for p in (root / "episodes").rglob("*") if p.is_file()}
+    batch_ids = []
+
     def fake_container(image, mounts, settings, command, timeout):
-        if broken:
+        assert settings["memory_mb"] == (4096 if scenario == "timeout" else 3072)
+        inputs = next(Path(source) for source, target, _ in mounts if target == "/input")
+        batch = [json.loads(line) for line in (inputs / "samples.jsonl").read_text(encoding="utf-8").splitlines()]
+        batch_ids.append([sample["task_id"] for sample in batch])
+        if scenario == "timeout":
             return {"timeout": True, "returncode": -1}
+        if scenario == "oom" and (len(batch) > 1 or batch[0]["task_id"] == samples[1]["task_id"]):
+            return {"timeout": False, "returncode": 137}
         output = next(Path(source) for source, target, _ in mounts if target == "/output")
-        write_json(output / "results.json", {"eval": {s["task_id"]: [{**s, "base_status": "pass", "plus_status": "fail"}] for s in samples}})
+        write_json(output / "results.json", {"eval": {s["task_id"]: [{**s, "base_status": "pass", "plus_status": "fail"}] for s in batch}})
         return {"timeout": False, "returncode": 0}
     monkeypatch.setattr("slm_mas.evaluation.evalplus_adapter.run_container", fake_container)
     outcomes = evaluate_run(root, config)
     result = outcomes[samples[0]["task_id"]]
-    assert result["evaluation_status"] == ("evaluation_error" if broken else "evaluated")
-    assert result["base_pass"] is (None if broken else True)
+    assert result["evaluation_status"] == ("evaluation_error" if scenario == "timeout" else "evaluated")
+    assert result["base_pass"] is (None if scenario == "timeout" else True)
+    if scenario == "oom":
+        ids = [sample["task_id"] for sample in samples]
+        assert batch_ids == [ids, [ids[0]], [ids[1]], [ids[2]]]
+        assert outcomes[ids[1]]["error"] == "evaluation_container_killed"
+        assert outcomes[ids[2]]["evaluation_status"] == "evaluated"
+        assert json.loads((root / "evaluation/outcomes.json").read_text())["status"] == "completed_with_errors"
     assert {str(p): p.read_bytes() for p in (root / "episodes").rglob("*") if p.is_file()} == before

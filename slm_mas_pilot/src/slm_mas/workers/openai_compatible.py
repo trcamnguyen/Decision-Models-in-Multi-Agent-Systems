@@ -84,7 +84,7 @@ class EndpointWorker:
         if template_hash != self.config["chat_template_hash"]:
             raise PilotError("worker_chat_template_mismatch")
         def count(messages):
-            ids = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True)
+            ids = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True, return_dict=False)
             return len(ids), {"source": "pinned_qwen_tokenizer", "chat_template_hash": template_hash,
                               "rendered_input_hash": digest(ids), "revision": self.config["revision"]}
         return count

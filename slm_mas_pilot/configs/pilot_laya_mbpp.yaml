@@ -63,6 +63,8 @@ evaluation:
   image_digest: null
   dataset_path: data/private/mbpp_plus.jsonl
   package_version: 0.3.1
+  memory_mb: 4096
+  batch_size: 3
   timeout_seconds: 900
 logging:
   save_exact_model_payloads: true
