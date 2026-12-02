@@ -55,27 +55,57 @@ $baseUrl = $connection.base_url.TrimEnd('/')
 if (([uri]$baseUrl).Scheme -ne 'https') { throw 'The Modal endpoint must use HTTPS.' }
 
 function Wait-Worker([string]$Url, [string]$Key) {
+    # Modal answers a request that is still waiting for a cold GPU after ~150 s
+    # with HTTP 303 to a polling URL. An automatic redirect drops the
+    # Authorization header and then fails with 401, so follow 303 by hand,
+    # keeping the header, and only on the same origin (as run_modal_pilot.ps1).
     Add-Type -AssemblyName System.Net.Http
-    $client = [System.Net.Http.HttpClient]::new()
+    $handler = [System.Net.Http.HttpClientHandler]::new()
+    $handler.AllowAutoRedirect = $false
+    $client = [System.Net.Http.HttpClient]::new($handler)
     $client.DefaultRequestHeaders.Authorization = [System.Net.Http.Headers.AuthenticationHeaderValue]::new('Bearer', $Key)
     $client.Timeout = [TimeSpan]::FromSeconds(165)
+    $modelUri = [uri]"$Url/models"
+    $requestUri = $modelUri
     $clock = [System.Diagnostics.Stopwatch]::StartNew()
     Write-Host 'Waiting for the Modal Qwen worker (a cold GPU start can take several minutes)...'
     try {
         while ($clock.Elapsed -lt [TimeSpan]::FromMinutes(15)) {
+            $response = $null
             try {
-                $response = $client.GetAsync("$Url/models").GetAwaiter().GetResult()
-                if ($response.IsSuccessStatusCode) {
-                    Write-Host ("Worker ready after {0:N0}s." -f $clock.Elapsed.TotalSeconds)
-                    return
-                }
-                if ([int]$response.StatusCode -in 401, 403) { throw 'Modal rejected the stored key (401/403).' }
-            } catch [System.Net.Http.HttpRequestException] {
-            } catch [System.Threading.Tasks.TaskCanceledException] {
+                $response = $client.GetAsync($requestUri).GetAwaiter().GetResult()
+            } catch {
+                Write-Host 'Readiness request did not complete; rechecking...'
             }
-            Start-Sleep -Seconds 10
+            if ($response) {
+                try {
+                    $status = [int]$response.StatusCode
+                    if ($status -eq 200) {
+                        Write-Host ("Worker ready after {0:N0}s." -f $clock.Elapsed.TotalSeconds)
+                        return
+                    }
+                    if ($status -in 301, 302, 303, 307, 308) {
+                        $location = $response.Headers.Location
+                        if (-not $location) { throw "Modal returned HTTP $status without a polling URL." }
+                        $nextUri = [uri]::new($requestUri, $location)
+                        if ($nextUri.Scheme -ne $modelUri.Scheme -or $nextUri.Authority -ne $modelUri.Authority) {
+                            throw 'Modal returned a polling URL outside the configured origin.'
+                        }
+                        $requestUri = $nextUri
+                        Write-Host 'Modal is still starting the GPU; following its polling URL...'
+                        continue
+                    }
+                    if ($status -in 401, 403) {
+                        throw "Modal rejected the stored key (HTTP $status) at $($requestUri.AbsolutePath)."
+                    }
+                    Write-Host "Modal not ready yet (HTTP $status); rechecking..."
+                } finally {
+                    $response.Dispose()
+                }
+            }
+            Start-Sleep -Seconds 5
         }
-        throw 'Modal worker did not become ready within 15 minutes.'
+        throw 'Modal worker did not become ready within 15 minutes. Check: python -m modal app logs slm-qwen-pilot'
     } finally {
         $client.Dispose()
     }
