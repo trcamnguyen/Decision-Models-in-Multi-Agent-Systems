@@ -139,6 +139,8 @@ Config mới (config cũ không đổi), cùng expert Qwen2.5-Coder-7B qua HF ro
 | `configs/mbpp_e3_{jev,luna,gpt6_sol,heuristic}_hf_qwen25_coder_7b_v7.yaml` | các router khác, masked/short |
 | `configs/mbpp_e{1,2}_hf_qwen25_coder_7b_v7.yaml` | E1/E2: không router, cùng worker, ngân sách, evaluator |
 
+**Worker qua Modal (từ 2026-12-02).** Khi chạy thử, HF router trả lỗi 400 `model_not_supported`: provider `featherless-ai` không còn phục vụ `Qwen/Qwen2.5-Coder-7B-Instruct`, và API `inferenceProviderMapping` của HF cho thấy không còn provider nào cho các model Qwen2.5-Coder. Vì vậy có thêm các config `*_modal_qwen25_coder_7b_v7*.yaml` (Laya main/unmasked/fullcards, heuristic, E1, E2) dùng cùng model, tự host bằng `laya_td_mbpp_pilot/modal_qwen.py` (vLLM, bf16, GPU L4, revision `c03e6d35…`, `max-model-len` 8192, nên `context_limit: 8192`). Endpoint và khóa lấy từ biến môi trường `WORKER_BASE_URL` / `WORKER_API_KEY`; `scripts/run_v7_modal.ps1` đọc chúng từ file kết nối đã mã hóa của pilot, chờ GPU khởi động rồi chạy. **Cần xác nhận:** đổi nhà phục vụ (featherless sang vLLM tự host) có thể làm output của worker khác với các run v6 dù temperature = 0, nên so sánh v7 với v6 phải ghi rõ điểm này.
+
 v7 dùng `workflow.router: decision_model` cho Laya (router kiểu cũ `laya` bị từ chối) và bắt buộc `router_model.revision`. Executor dùng nguyên hợp đồng v6 (prompt `*_v6`, payload artifact v6).
 
 ```bash

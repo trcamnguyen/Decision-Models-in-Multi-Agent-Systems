@@ -1,0 +1,48 @@
+# Protocol v7, Modal-hosted worker (E1 single agent; no router, same worker/budget/evaluator). See docs/PROTOCOL_V7_VI.md.
+# Credentials come from environment variables only.
+run_name: mbpp_e1_single_agent_modal_qwen25_coder_7b_v7
+output_dir: runs
+prompt_version: v7-shared-router-view
+
+dataset:
+  name: mbpp
+  version: default
+  limit: 1
+  seed: 42
+
+expert_model:
+  # Same model as the HF configs, self-hosted: laya_td_mbpp_pilot/modal_qwen.py
+  # (vLLM, bf16, L4, revision c03e6d358207e414f1eca0bb1891e29f1db0e242,
+  # max-model-len 8192). Endpoint and key come from the environment; see
+  # scripts/run_v7_modal.ps1.
+  backend: openai_compatible
+  checkpoint: Qwen/Qwen2.5-Coder-7B-Instruct
+  base_url_env: WORKER_BASE_URL
+  api_key_env: WORKER_API_KEY
+  temperature: 0.0
+  top_p: 1.0
+  max_output_tokens: 1024
+  context_limit: 8192
+
+protocol:
+  version: v7
+  feedback_policy: sanitized_diagnostic_v2
+  framing_reserve_tokens: 256
+  router_code_preview_chars: 4000
+  recent_event_limit: 8
+  max_delivered_findings: 6
+  max_finding_chars: 400
+  action_mask: masked
+  router_option_style: short
+  stop_requires_candidate: true
+  router_view_budget: laya_shared
+  router_view_max_len: 1024
+  laya_head_max_len: 256
+
+budget:
+  max_steps: 7
+  max_base_executions: 20
+  max_wall_time_seconds: 900
+
+workflow:
+  method: e1

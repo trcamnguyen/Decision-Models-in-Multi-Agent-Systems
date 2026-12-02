@@ -257,8 +257,17 @@ class ConfigTests(unittest.TestCase):
                 self.assertEqual(config.budget.max_steps, 7)
                 self.assertEqual(config.budget.max_base_executions, 20)
                 self.assertEqual(config.budget.max_wall_time_seconds, 900)
-                self.assertEqual(config.expert_model.checkpoint, "Qwen/Qwen2.5-Coder-7B-Instruct:featherless")
+                self.assertIn(
+                    config.expert_model.checkpoint,
+                    {
+                        "Qwen/Qwen2.5-Coder-7B-Instruct:featherless",  # HF router
+                        "Qwen/Qwen2.5-Coder-7B-Instruct",  # Modal vLLM
+                    },
+                )
                 self.assertEqual(config.expert_model.temperature, 0.0)
+                if "_modal_" in path.name:
+                    self.assertEqual(config.expert_model.base_url_env, "WORKER_BASE_URL")
+                    self.assertEqual(config.expert_model.api_key_env, "WORKER_API_KEY")
 
     def test_v7_fields_are_rejected_on_old_protocols(self):
         from routerlab.config import validate_v7_protocol
