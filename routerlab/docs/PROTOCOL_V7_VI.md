@@ -157,6 +157,20 @@ routerlab run --config configs/mbpp_e3_laya_hf_qwen25_coder_7b_v7.yaml --limit 1
 
 Kết quả kiểm thử hiện tại (máy dev, Windows, Python 3.11, laya 0.4.37): 101 test, 100 pass, 1 lỗi môi trường có sẵn từ trước (`test_windows_evalplus.test_evalplus_evaluator_uses_windows_backend_end_to_end`: bản `evalplus` trong môi trường không có `evalplus.evaluate`; lỗi này xuất hiện cả trên mã chưa sửa).
 
+### 7.1. Split dev/test (thay cho dev60/test318 trong file nhiệm vụ)
+
+v5 và v6 chạy toàn bộ 378 task MBPP+ theo thứ tự `sorted(task_ids)` xáo trộn bằng `random.Random(42)` (`manifests/mbpp_plus_full.json` đúng là thứ tự này; `--limit N` không kèm manifest cũng lấy N task đầu của thứ tự này). Theo yêu cầu người dùng, tập pilot v7 là 100 task đầu của cùng thứ tự:
+
+| Manifest | Số task | Vai trò |
+|---|---|---|
+| `mbpp_plus_v7_dev100_s42.json` | 100 | dev/pilot: chỉnh render, mô tả, probe; chứa nguyên `pilot30` (40 task thuộc cohort A, 60 task thuộc cohort B của v6) |
+| `mbpp_plus_v7_dev20_s42.json` | 20 | 20 task đầu của dev100, để chạy nhanh |
+| `mbpp_plus_v7_test278_s42.json` | 278 | test giữ lại, `"locked": true` |
+
+Hai tập rời nhau và hợp lại đúng 378 task (`tests/test_v7_split.py`). **Chốt chặn:** với config v7, `routerlab run` từ chối mọi lựa chọn task chạm vào manifest có `"locked": true` (kể cả `--limit` lớn hơn 100), trước khi gọi model hay tạo thư mục run; chỉ mở bằng `--allow-locked-test` sau khi người dùng xác nhận protocol đã đóng băng. Lưu ý: cả 378 task đều đã được chạy ở v5/v6, nên "chưa thấy" chỉ đúng với các lần chỉnh sửa v7, không đúng với lịch sử dự án.
+
+Các lần chạy v7 cho tới nay chỉ dùng task trong dev100: smoke HF và smoke Modal (đều Mbpp/468).
+
 ## 8. Cần xác nhận (GVHD / nhóm)
 
 1. **STOP khi chưa có code bị loại khỏi tập hợp lệ** (`stop_requires_candidate: true`, khớp pilot A). Đổi được bằng config.
@@ -169,5 +183,4 @@ Kết quả kiểm thử hiện tại (máy dev, Windows, Python 3.11, laya 0.4.
 ## 9. Chưa làm trong bản này
 
 * Nhiệm vụ 3: log đầy đủ mục 5.1 (`prob_sum`, `argmax`, `confidence_top1`, `margin_top1_top2`, entropy, phân bố action theo vị trí bước, số episode có chuỗi action giống hệt nhau), bộ probe, `routerlab probe`, calibration, kiểm tra độ nhạy thứ tự/tên option, và kết luận về `parallel_layout` trong `laya/agent.py`.
-* Manifest `mbpp_plus_v7_dev60_s42.json` / `mbpp_plus_v7_test318_s42.json`.
 * Smoke run, chạy dev60 và `LAYA_V7_DEV_REPORT_VI.md`. Không chạy JEV, Luna, GPT-6 Sol hoặc tập test khi chưa có đồng ý.

@@ -1,6 +1,8 @@
 {
   "dataset": "mbpp+",
   "dataset_hash": "92743def42b30b354a30898e4fa33fb0",
+  "split": "dev",
+  "locked": false,
   "task_ids": [
     "Mbpp/468",
     "Mbpp/576",
@@ -23,5 +25,5 @@
     "Mbpp/277",
     "Mbpp/271"
   ],
-  "note": "First 20 tasks of mbpp_plus_v7_dev60_s42 for quick v7 dev runs."
+  "note": "First 20 tasks of mbpp_plus_v7_dev100_s42 for quick v7 dev runs."
 }

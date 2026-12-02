@@ -184,6 +184,44 @@ def build_v7_view_builder(config, router) -> RouterViewBuilder:
     )
 
 
+MANIFEST_DIR = Path(__file__).resolve().parents[2] / "manifests"
+
+
+def locked_test_task_ids(manifest_dir: Path = MANIFEST_DIR) -> dict[str, str]:
+    """Map task id -> locked manifest name for every manifest with ``"locked": true``."""
+
+    locked: dict[str, str] = {}
+    for path in sorted(manifest_dir.glob("*.json")):
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if isinstance(payload, dict) and payload.get("locked") is True:
+            for task_id in payload.get("task_ids", []):
+                locked[str(task_id)] = path.name
+    return locked
+
+
+def check_locked_test_tasks(
+    task_ids, *, allow: bool, manifest_dir: Path = MANIFEST_DIR
+) -> None:
+    """Refuse a v7 run that touches the held-out test split unless explicitly allowed.
+
+    This also catches ``--limit N`` without a manifest: with seed 42 it selects
+    the first N tasks of the same order, so N > 100 reaches the test split.
+    """
+
+    locked = locked_test_task_ids(manifest_dir)
+    hits = [task_id for task_id in task_ids if task_id in locked]
+    if hits and not allow:
+        sources = sorted({locked[task_id] for task_id in hits})
+        raise SystemExit(
+            f"Refusing to run: {len(hits)} selected task(s) belong to the locked test "
+            f"split ({', '.join(sources)}), e.g. {hits[:3]}. Use a dev manifest, or pass "
+            "--allow-locked-test only after the v7 protocol is frozen."
+        )
+
+
 def run_command(args: argparse.Namespace) -> int:
     config = load_config(args.config)
     if args.limit is not None:
@@ -194,6 +232,10 @@ def run_command(args: argparse.Namespace) -> int:
         )
     dataset = EvalPlusMBPPDataset(config.dataset)
     selection = dataset.select()
+    if config.protocol.is_v7:
+        check_locked_test_tasks(
+            selection.task_ids, allow=bool(getattr(args, "allow_locked_test", False))
+        )
     run_id = args.run_id or datetime.now().strftime("%Y%m%d-%H%M%S")
     run_dir = Path(config.output_dir) / config.run_name / run_id
     results = _prepare_run_directory(
@@ -378,6 +420,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--resume",
         action="store_true",
         help="append unfinished tasks to an existing run after validating config and manifest",
+    )
+    run.add_argument(
+        "--allow-locked-test",
+        action="store_true",
+        help="v7 only: allow tasks from a locked test manifest (only after the protocol is frozen)",
     )
     run.set_defaults(handler=run_command)
     manifest = subparsers.add_parser(
