@@ -1,0 +1,1048 @@
+{
+  "v5/heuristic": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": 0.0,
+        "mean_base_executions": 3,
+        "mean_executor_steps": 4,
+        "mean_model_calls": 9,
+        "mean_total_tokens": 8,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 1,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 1.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 1.0,
+        "final_plus_pass_rate": 1.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1,
+          "edge_case_analyst": 1,
+          "logic_reviewer": 1,
+          "repair_agent": 1
+        },
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": 2,
+        "mean_routing_steps_to_first_code": 1,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 5,
+        "semantic_progress_actions": 0,
+        "semantic_progress_rate": 0.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "edge_case_analyst",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "edge_case_analyst",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "repair_agent",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "repair_agent",
+        "budget_violation": null,
+        "code_version_after": 2,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 2,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "router_stop",
+    "total_base_executions": 3,
+    "total_model_calls": 9,
+    "total_steps": 4
+  },
+  "v5/invalid_choice_becomes_stop": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 2,
+        "mean_executor_steps": 1,
+        "mean_model_calls": 3,
+        "mean_total_tokens": 8,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 0.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1
+        },
+        "invalid_router_decisions": 1,
+        "invalid_router_rate": 0.5,
+        "mean_model_calls_to_first_code": 2,
+        "mean_routing_steps_to_first_code": 1,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 2,
+        "semantic_progress_actions": 0,
+        "semantic_progress_rate": 0.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": false
+      }
+    ],
+    "termination_reason": "router_stop",
+    "total_base_executions": 2,
+    "total_model_calls": 3,
+    "total_steps": 1
+  },
+  "v5/repair_before_code": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 2,
+        "mean_executor_steps": 2,
+        "mean_model_calls": 5,
+        "mean_total_tokens": 4,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 0.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1,
+          "repair_agent": 1
+        },
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": 4,
+        "mean_routing_steps_to_first_code": 2,
+        "no_op_action_rate": 0.5,
+        "no_op_actions": 1,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 3,
+        "semantic_progress_actions": 0,
+        "semantic_progress_rate": 0.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "repair_agent",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "repair_agent",
+        "budget_violation": null,
+        "code_version_after": 0,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "router_stop",
+    "total_base_executions": 2,
+    "total_model_calls": 5,
+    "total_steps": 2
+  },
+  "v5/stop_before_code": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 0,
+        "mean_executor_steps": 0,
+        "mean_model_calls": 1,
+        "mean_total_tokens": 0,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 0,
+        "base_recovery_rate": null,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {},
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": null,
+        "mean_routing_steps_to_first_code": null,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 1.0,
+        "premature_stop_rate": 1.0,
+        "router_decisions": 1,
+        "semantic_progress_actions": 0,
+        "semantic_progress_rate": 0.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop_no_submission": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "router_stop_no_submission",
+    "total_base_executions": 0,
+    "total_model_calls": 1,
+    "total_steps": 0
+  },
+  "v5/zero_step_violation": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 2,
+        "mean_executor_steps": 2,
+        "mean_model_calls": 5,
+        "mean_total_tokens": 4,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 0.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 1,
+        "budget_violation_rate": 0.3333333333333333,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1,
+          "logic_reviewer": 1
+        },
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": 2,
+        "mean_routing_steps_to_first_code": 1,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 3,
+        "semantic_progress_actions": 0,
+        "semantic_progress_rate": 0.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "executor_selected_with_zero_steps": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": null,
+        "valid": null
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": true,
+        "code_version_after": 1,
+        "executable": false,
+        "non_execution_reason": "no_remaining_steps",
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "executor_selected_with_zero_steps",
+    "total_base_executions": 2,
+    "total_model_calls": 5,
+    "total_steps": 2
+  },
+  "v6/heuristic": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": 0.0,
+        "mean_base_executions": 3,
+        "mean_executor_steps": 4,
+        "mean_model_calls": 9,
+        "mean_total_tokens": 8,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 1,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 1.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 1.0,
+        "final_plus_pass_rate": 1.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1,
+          "edge_case_analyst": 1,
+          "logic_reviewer": 1,
+          "repair_agent": 1
+        },
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": 2,
+        "mean_routing_steps_to_first_code": 1,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 5,
+        "semantic_progress_actions": 4,
+        "semantic_progress_rate": 1.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "edge_case_analyst",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "edge_case_analyst",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "repair_agent",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "repair_agent",
+        "budget_violation": null,
+        "code_version_after": 2,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 2,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "router_stop",
+    "total_base_executions": 3,
+    "total_model_calls": 9,
+    "total_steps": 4
+  },
+  "v6/invalid_choice_becomes_stop": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 2,
+        "mean_executor_steps": 1,
+        "mean_model_calls": 3,
+        "mean_total_tokens": 8,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 0.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1
+        },
+        "invalid_router_decisions": 1,
+        "invalid_router_rate": 0.5,
+        "mean_model_calls_to_first_code": 2,
+        "mean_routing_steps_to_first_code": 1,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 2,
+        "semantic_progress_actions": 1,
+        "semantic_progress_rate": 1.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": false
+      }
+    ],
+    "termination_reason": "router_stop",
+    "total_base_executions": 2,
+    "total_model_calls": 3,
+    "total_steps": 1
+  },
+  "v6/repair_before_code": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 2,
+        "mean_executor_steps": 2,
+        "mean_model_calls": 4,
+        "mean_total_tokens": 2,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 0.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.5,
+        "action_rejections": 1,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1,
+          "repair_agent": 1
+        },
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": 4,
+        "mean_routing_steps_to_first_code": 2,
+        "no_op_action_rate": 0.5,
+        "no_op_actions": 1,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 3,
+        "semantic_progress_actions": 1,
+        "semantic_progress_rate": 0.5
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "repair_agent",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": false,
+        "non_execution_reason": "candidate_required",
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "repair_agent",
+        "budget_violation": null,
+        "code_version_after": 0,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "action_rejected",
+        "valid": null
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "router_stop",
+    "total_base_executions": 2,
+    "total_model_calls": 4,
+    "total_steps": 2
+  },
+  "v6/stop_before_code": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 0,
+        "mean_executor_steps": 0,
+        "mean_model_calls": 1,
+        "mean_total_tokens": 0,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 0,
+        "base_recovery_rate": null,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 0,
+        "budget_violation_rate": 0.0,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {},
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": null,
+        "mean_routing_steps_to_first_code": null,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 1.0,
+        "premature_stop_rate": 1.0,
+        "router_decisions": 1,
+        "semantic_progress_actions": 0,
+        "semantic_progress_rate": 0.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "router_stop_no_submission": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "STOP",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "router_stop_no_submission",
+    "total_base_executions": 0,
+    "total_model_calls": 1,
+    "total_steps": 0
+  },
+  "v6/zero_step_violation": {
+    "metrics": {
+      "efficiency": {
+        "cost_per_solved_task_usd": null,
+        "mean_base_executions": 2,
+        "mean_executor_steps": 2,
+        "mean_model_calls": 5,
+        "mean_total_tokens": 4,
+        "total_cost_usd": 0.0
+      },
+      "quality": {
+        "absolute_plus_improvement": null,
+        "base_recoveries": 0,
+        "base_recovery_opportunities": 1,
+        "base_recovery_rate": 0.0,
+        "base_regressions": 0,
+        "final_base_pass_rate": 0.0,
+        "final_plus_pass_rate": 0.0,
+        "initial_base_pass_rate": 0.0,
+        "initial_plus_pass_rate": null,
+        "normalized_plus_improvement": null,
+        "repair_recovery_rate": null
+      },
+      "routing": {
+        "action_rejection_rate": 0.0,
+        "action_rejections": 0,
+        "budget_violation_decisions": 1,
+        "budget_violation_rate": 0.3333333333333333,
+        "context_budget_failures": 0,
+        "duplicate_candidate_rate": 0.0,
+        "duplicate_candidates": 0,
+        "executor_utilization": {
+          "coder": 1,
+          "logic_reviewer": 1
+        },
+        "invalid_router_decisions": 0,
+        "invalid_router_rate": 0.0,
+        "mean_model_calls_to_first_code": 2,
+        "mean_routing_steps_to_first_code": 1,
+        "no_op_action_rate": 0.0,
+        "no_op_actions": 0,
+        "no_submission_rate": 0.0,
+        "premature_stop_rate": 0.0,
+        "router_decisions": 3,
+        "semantic_progress_actions": 2,
+        "semantic_progress_rate": 1.0
+      },
+      "task_count": 1,
+      "termination_reasons": {
+        "suppressed_by_budget": 1
+      }
+    },
+    "steps": [
+      {
+        "action_id": "coder",
+        "budget_violation": false,
+        "code_version_after": 0,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": false,
+        "code_version_after": 1,
+        "executable": true,
+        "non_execution_reason": null,
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      },
+      {
+        "action_id": "logic_reviewer",
+        "budget_violation": null,
+        "code_version_after": 1,
+        "executable": null,
+        "non_execution_reason": null,
+        "router_decision": false,
+        "status": "ok_artifact",
+        "valid": null
+      },
+      {
+        "action_id": "coder",
+        "budget_violation": true,
+        "code_version_after": 1,
+        "executable": false,
+        "non_execution_reason": "no_remaining_steps",
+        "router_decision": true,
+        "status": null,
+        "valid": true
+      }
+    ],
+    "termination_reason": "suppressed_by_budget",
+    "total_base_executions": 2,
+    "total_model_calls": 5,
+    "total_steps": 2
+  }
+}
