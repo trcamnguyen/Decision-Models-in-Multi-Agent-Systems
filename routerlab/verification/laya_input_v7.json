@@ -1,0 +1,280 @@
+{
+  "checkpoint": "convaiinnovations/laya-typed-decisions",
+  "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+  "states_file": "verification/laya_input_states.json",
+  "protocol": "v7",
+  "max_len": 1024,
+  "head_max_len": 256,
+  "question": "capabilities.QUESTION_INSTRUCTIONS_SHORT",
+  "options": "capabilities.ROUTER_OPTION_DESCRIPTIONS_SHORT, masked",
+  "states": {
+    "no_code": {
+      "view_format": "router_view_v7",
+      "legal_actions": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst"
+      ],
+      "option_order": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst"
+      ],
+      "option_style": "short",
+      "router_view_budget": "laya_shared",
+      "router_view_max_len": 1024,
+      "router_view_hash": "2feb06a61a4ddd004984b341a3054fa1133bdb2f8daef2ae7e63b91f8ddb05d5",
+      "rendered_input_hash": "d6a4ec764e6b50c691bdeac98ae8eae164a4d2acb75edea5c70c95152211a106",
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "head_len": 77,
+      "state_len": 157,
+      "total_len": 235,
+      "options_distinct": 3,
+      "option_truncated": false,
+      "instruction_truncated": false,
+      "state_tokens_dropped": 0,
+      "field_tokens_before": {
+        "code": 0,
+        "findings": 0,
+        "events": 0
+      },
+      "field_tokens_after": {
+        "code": 0,
+        "findings": 0,
+        "events": 0
+      },
+      "dropped_tokens": {
+        "code": 0,
+        "findings": 0,
+        "events": 0
+      },
+      "excerpted": {
+        "code": false,
+        "findings": false,
+        "events": false
+      },
+      "option_tokens": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21
+      },
+      "option_tokens_kept": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21
+      },
+      "instruction_tokens": 17,
+      "instruction_tokens_kept": 17,
+      "tokens_per_option": null,
+      "rendered_len": 235,
+      "view_chars": 482
+    },
+    "code_base_fail": {
+      "view_format": "router_view_v7",
+      "legal_actions": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent",
+        "STOP"
+      ],
+      "option_order": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent",
+        "STOP"
+      ],
+      "option_style": "short",
+      "router_view_budget": "laya_shared",
+      "router_view_max_len": 1024,
+      "router_view_hash": "cc09217dd0858107ac16f8ffba8cb669f50f1ea99d314a3b04ecb1f27d6d007a",
+      "rendered_input_hash": "d6ffac4d9a390d30140658e00a58d5f1bc3d950e61703775b22301e899ca40a4",
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "head_len": 106,
+      "state_len": 451,
+      "total_len": 558,
+      "options_distinct": 5,
+      "option_truncated": false,
+      "instruction_truncated": false,
+      "state_tokens_dropped": 0,
+      "field_tokens_before": {
+        "code": 39,
+        "findings": 49,
+        "events": 115
+      },
+      "field_tokens_after": {
+        "code": 39,
+        "findings": 49,
+        "events": 115
+      },
+      "dropped_tokens": {
+        "code": 0,
+        "findings": 0,
+        "events": 0
+      },
+      "excerpted": {
+        "code": false,
+        "findings": false,
+        "events": false
+      },
+      "option_tokens": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21,
+        "repair_agent": 14,
+        "STOP": 13
+      },
+      "option_tokens_kept": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21,
+        "repair_agent": 14,
+        "STOP": 13
+      },
+      "instruction_tokens": 17,
+      "instruction_tokens_kept": 17,
+      "tokens_per_option": null,
+      "rendered_len": 558,
+      "view_chars": 1457
+    },
+    "code_base_pass": {
+      "view_format": "router_view_v7",
+      "legal_actions": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent",
+        "STOP"
+      ],
+      "option_order": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent",
+        "STOP"
+      ],
+      "option_style": "short",
+      "router_view_budget": "laya_shared",
+      "router_view_max_len": 1024,
+      "router_view_hash": "ad13b1daebb98c7e17b09617d78f642db8a7259d84dcdce2b360bb78dc85d99d",
+      "rendered_input_hash": "128336eea58d125239863fdf0c317253f826648003a7961fe84d59a46943517b",
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "head_len": 106,
+      "state_len": 300,
+      "total_len": 407,
+      "options_distinct": 5,
+      "option_truncated": false,
+      "instruction_truncated": false,
+      "state_tokens_dropped": 0,
+      "field_tokens_before": {
+        "code": 33,
+        "findings": 0,
+        "events": 67
+      },
+      "field_tokens_after": {
+        "code": 33,
+        "findings": 0,
+        "events": 67
+      },
+      "dropped_tokens": {
+        "code": 0,
+        "findings": 0,
+        "events": 0
+      },
+      "excerpted": {
+        "code": false,
+        "findings": false,
+        "events": false
+      },
+      "option_tokens": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21,
+        "repair_agent": 14,
+        "STOP": 13
+      },
+      "option_tokens_kept": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21,
+        "repair_agent": 14,
+        "STOP": 13
+      },
+      "instruction_tokens": 17,
+      "instruction_tokens_kept": 17,
+      "tokens_per_option": null,
+      "rendered_len": 407,
+      "view_chars": 930
+    },
+    "stress_long_code_synthetic": {
+      "view_format": "router_view_v7",
+      "legal_actions": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent",
+        "STOP"
+      ],
+      "option_order": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent",
+        "STOP"
+      ],
+      "option_style": "short",
+      "router_view_budget": "laya_shared",
+      "router_view_max_len": 1024,
+      "router_view_hash": "e542a7de5e70740aaac3b02b8708c2bb28a90ab2035506a5babe57f8e8491408",
+      "rendered_input_hash": "a1552f049ede14873b30e2bc689505adf7433007292f090438ef14919d4f835c",
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "head_len": 106,
+      "state_len": 915,
+      "total_len": 1022,
+      "options_distinct": 5,
+      "option_truncated": false,
+      "instruction_truncated": false,
+      "state_tokens_dropped": 0,
+      "field_tokens_before": {
+        "code": 1215,
+        "findings": 0,
+        "events": 67
+      },
+      "field_tokens_after": {
+        "code": 600,
+        "findings": 0,
+        "events": 67
+      },
+      "dropped_tokens": {
+        "code": 627,
+        "findings": 0,
+        "events": 0
+      },
+      "excerpted": {
+        "code": true,
+        "findings": false,
+        "events": false
+      },
+      "option_tokens": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21,
+        "repair_agent": 14,
+        "STOP": 13
+      },
+      "option_tokens_kept": {
+        "coder": 14,
+        "logic_reviewer": 19,
+        "edge_case_analyst": 21,
+        "repair_agent": 14,
+        "STOP": 13
+      },
+      "instruction_tokens": 17,
+      "instruction_tokens_kept": 17,
+      "tokens_per_option": null,
+      "rendered_len": 1022,
+      "view_chars": 2896
+    }
+  }
+}

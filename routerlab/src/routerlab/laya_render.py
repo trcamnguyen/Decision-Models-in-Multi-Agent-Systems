@@ -21,6 +21,10 @@ from .router_errors import LayaSDKVersionMismatch
 
 
 LAYA_SDK_VERSION = "0.4.37"
+# Shared token gauge for every v7 router (the same pinned checkpoint as the
+# Laya router configs); only its tokenizer is loaded for non-Laya routers.
+LAYA_GAUGE_CHECKPOINT = "convaiinnovations/laya-typed-decisions"
+LAYA_GAUGE_REVISION = "989e28febe5886389496fe13a8036c62b2a20ae0"
 QUESTION_TYPE = "choice"
 
 
@@ -119,15 +123,19 @@ class LayaRenderer:
             not markers or head[1 : markers[0] - 1] != expected_instruction
         )
         option_tokens: list[int] = []
+        option_tokens_kept: list[int] = []
         truncated_options: list[str] = []
         for index, (name, rendered) in enumerate(zip(options, render_options(q))):
             expected = self._ids(" " + rendered)
             option_tokens.append(len(expected))
             if index >= len(markers):
+                option_tokens_kept.append(0)
                 truncated_options.append(name)
                 continue
             end = markers[index + 1] if index + 1 < len(markers) else len(head) - 1
-            if head[markers[index] + 1 : end] != expected:
+            kept = head[markers[index] + 1 : end]
+            option_tokens_kept.append(len(kept))
+            if kept != expected:
                 truncated_options.append(name)
         ids, actual_markers, option_stats, truncation = build_sequence(
             tok,
@@ -156,8 +164,10 @@ class LayaRenderer:
             "max_len": self.max_len,
             "head_max_len": self.head_max_len,
             "instruction_tokens": len(expected_instruction),
+            "instruction_tokens_kept": max(0, markers[0] - 2) if markers else 0,
             "instruction_truncated": bool(instruction_truncated),
             "option_tokens": dict(zip(options, option_tokens)),
+            "option_tokens_kept": dict(zip(options, option_tokens_kept)),
             "options": option_stats.get("options", len(options)),
             "options_distinct": option_stats.get("options_distinct"),
             "tokens_per_option": option_stats.get("tokens_per_option"),
@@ -215,8 +225,10 @@ class WordCountRenderer:
             "max_len": self.max_len,
             "head_max_len": self.head_max_len,
             "instruction_tokens": instruction,
+            "instruction_tokens_kept": instruction,
             "instruction_truncated": instruction_truncated,
             "option_tokens": option_tokens,
+            "option_tokens_kept": option_tokens,
             "options": len(options),
             "options_distinct": len(set(options.values())),
             "tokens_per_option": None,

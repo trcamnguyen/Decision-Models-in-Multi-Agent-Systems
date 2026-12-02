@@ -1,0 +1,267 @@
+{
+  "checkpoint": "convaiinnovations/laya-typed-decisions",
+  "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+  "states_file": "verification/laya_input_states.json",
+  "protocol": "v6",
+  "max_len": 1024,
+  "head_max_len": 256,
+  "head_max_len_source": "LayaAdapter passes no head_max_len; Agent.predict uses the checkpoint config value (256); the SDK default without it is 192",
+  "question": "decision_models.QUESTION_INSTRUCTIONS",
+  "options": "capabilities.ROUTER_CAPABILITY_CARDS (5 actions, always)",
+  "states": {
+    "no_code": {
+      "head_len": 259,
+      "state_len": 684,
+      "total_len": 944,
+      "rendered_len": 944,
+      "max_len": 1024,
+      "head_max_len": 256,
+      "instruction_tokens": 93,
+      "instruction_tokens_kept": 19,
+      "instruction_truncated": true,
+      "option_tokens": {
+        "coder": 53,
+        "logic_reviewer": 62,
+        "edge_case_analyst": 65,
+        "repair_agent": 53,
+        "STOP": 40
+      },
+      "option_tokens_kept": {
+        "coder": 48,
+        "logic_reviewer": 48,
+        "edge_case_analyst": 48,
+        "repair_agent": 48,
+        "STOP": 40
+      },
+      "options": 5,
+      "options_distinct": 5,
+      "tokens_per_option": null,
+      "truncated_options": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent"
+      ],
+      "option_truncated": true,
+      "state_tokens": 684,
+      "state_tokens_used": 684,
+      "state_tokens_dropped": 0,
+      "input_truncated": true,
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "top_level_keys_complete": [
+        "protocol_version",
+        "task",
+        "current_state",
+        "agent_profiles",
+        "budget",
+        "constraints",
+        "task_id",
+        "task_prompt",
+        "entry_point",
+        "current_code",
+        "code_version",
+        "base_feedback",
+        "logic_review",
+        "edge_cases",
+        "action_history",
+        "action_space"
+      ],
+      "top_level_key_cut_midway": [],
+      "top_level_keys_dropped": [],
+      "kept_state_chars": 2458,
+      "full_state_chars": 2458
+    },
+    "code_base_fail": {
+      "head_len": 259,
+      "state_len": 2774,
+      "total_len": 3034,
+      "rendered_len": 1024,
+      "max_len": 1024,
+      "head_max_len": 256,
+      "instruction_tokens": 93,
+      "instruction_tokens_kept": 19,
+      "instruction_truncated": true,
+      "option_tokens": {
+        "coder": 53,
+        "logic_reviewer": 62,
+        "edge_case_analyst": 65,
+        "repair_agent": 53,
+        "STOP": 40
+      },
+      "option_tokens_kept": {
+        "coder": 48,
+        "logic_reviewer": 48,
+        "edge_case_analyst": 48,
+        "repair_agent": 48,
+        "STOP": 40
+      },
+      "options": 5,
+      "options_distinct": 5,
+      "tokens_per_option": null,
+      "truncated_options": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent"
+      ],
+      "option_truncated": true,
+      "state_tokens": 2774,
+      "state_tokens_used": 764,
+      "state_tokens_dropped": 2010,
+      "input_truncated": true,
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "top_level_keys_complete": [
+        "protocol_version",
+        "task",
+        "task_id",
+        "entry_point"
+      ],
+      "top_level_key_cut_midway": [
+        "current_state"
+      ],
+      "top_level_keys_dropped": [
+        "agent_profiles",
+        "budget",
+        "constraints",
+        "task_prompt",
+        "current_code",
+        "code_version",
+        "base_feedback",
+        "logic_review",
+        "edge_cases",
+        "action_history",
+        "action_space"
+      ],
+      "kept_state_chars": 1968,
+      "full_state_chars": 8254
+    },
+    "code_base_pass": {
+      "head_len": 259,
+      "state_len": 2012,
+      "total_len": 2272,
+      "rendered_len": 1024,
+      "max_len": 1024,
+      "head_max_len": 256,
+      "instruction_tokens": 93,
+      "instruction_tokens_kept": 19,
+      "instruction_truncated": true,
+      "option_tokens": {
+        "coder": 53,
+        "logic_reviewer": 62,
+        "edge_case_analyst": 65,
+        "repair_agent": 53,
+        "STOP": 40
+      },
+      "option_tokens_kept": {
+        "coder": 48,
+        "logic_reviewer": 48,
+        "edge_case_analyst": 48,
+        "repair_agent": 48,
+        "STOP": 40
+      },
+      "options": 5,
+      "options_distinct": 5,
+      "tokens_per_option": null,
+      "truncated_options": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent"
+      ],
+      "option_truncated": true,
+      "state_tokens": 2012,
+      "state_tokens_used": 764,
+      "state_tokens_dropped": 1248,
+      "input_truncated": true,
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "top_level_keys_complete": [
+        "protocol_version",
+        "task",
+        "task_id",
+        "entry_point"
+      ],
+      "top_level_key_cut_midway": [
+        "current_state"
+      ],
+      "top_level_keys_dropped": [
+        "agent_profiles",
+        "budget",
+        "constraints",
+        "task_prompt",
+        "current_code",
+        "code_version",
+        "base_feedback",
+        "logic_review",
+        "edge_cases",
+        "action_history",
+        "action_space"
+      ],
+      "kept_state_chars": 1971,
+      "full_state_chars": 5967
+    },
+    "stress_long_code_synthetic": {
+      "head_len": 259,
+      "state_len": 4571,
+      "total_len": 4831,
+      "rendered_len": 1024,
+      "max_len": 1024,
+      "head_max_len": 256,
+      "instruction_tokens": 93,
+      "instruction_tokens_kept": 19,
+      "instruction_truncated": true,
+      "option_tokens": {
+        "coder": 53,
+        "logic_reviewer": 62,
+        "edge_case_analyst": 65,
+        "repair_agent": 53,
+        "STOP": 40
+      },
+      "option_tokens_kept": {
+        "coder": 48,
+        "logic_reviewer": 48,
+        "edge_case_analyst": 48,
+        "repair_agent": 48,
+        "STOP": 40
+      },
+      "options": 5,
+      "options_distinct": 5,
+      "tokens_per_option": null,
+      "truncated_options": [
+        "coder",
+        "logic_reviewer",
+        "edge_case_analyst",
+        "repair_agent"
+      ],
+      "option_truncated": true,
+      "state_tokens": 4571,
+      "state_tokens_used": 764,
+      "state_tokens_dropped": 3807,
+      "input_truncated": true,
+      "token_count_method": "laya==0.4.37:build_sequence",
+      "top_level_keys_complete": [
+        "protocol_version",
+        "task",
+        "task_id",
+        "entry_point"
+      ],
+      "top_level_key_cut_midway": [
+        "current_state"
+      ],
+      "top_level_keys_dropped": [
+        "agent_profiles",
+        "budget",
+        "constraints",
+        "task_prompt",
+        "current_code",
+        "code_version",
+        "base_feedback",
+        "logic_review",
+        "edge_cases",
+        "action_history",
+        "action_space"
+      ],
+      "kept_state_chars": 2250,
+      "full_state_chars": 14147
+    }
+  }
+}

@@ -187,6 +187,13 @@ def load_config(path: str | Path) -> RunConfig:
         raise ValueError(f"{workflow.router} router requires router_model configuration")
     protocol = _construct(ProtocolConfig, data.get("protocol"))
     validate_v7_protocol(protocol)
+    if protocol.is_v7 and workflow.router == "laya":
+        raise ValueError(
+            "protocol v7 uses workflow.router=decision_model with router_model.name=laya"
+        )
+    if protocol.is_v7 and workflow.method == "e3" and isinstance(router_model, DecisionModelConfig):
+        if router_model.name.lower() == "laya" and not router_model.revision:
+            raise ValueError("protocol v7 requires router_model.revision for Laya")
     if protocol.feedback_policy not in {
         "counts_only_v1",
         "sanitized_diagnostic_v2",

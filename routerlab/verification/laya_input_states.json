@@ -1,0 +1,76 @@
+{
+  "_note": "Inputs for scripts/measure_laya_input.py. Task text, code and public check outcomes copied from laya_td_mbpp_pilot real run 20261122T081546-real-b765bb5a (public data only; no Plus tests). Findings for state 2 are two sentences quoted from that run's analysis-003 artifact. The stress state is synthetic.",
+  "states": [
+    {
+      "name": "no_code",
+      "task": {
+        "task_id": "Mbpp/18",
+        "prompt": "\"\"\"\nWrite a function to remove characters from the first string which are present in the second string.\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n\"\"\"\n",
+        "entry_point": "remove_dirty_chars",
+        "source": "data/public\\Mbpp_18-682c867e.json"
+      },
+      "steps_used": 0,
+      "base_used": 0,
+      "code": null
+    },
+    {
+      "name": "code_base_fail",
+      "task": {
+        "task_id": "Mbpp/749",
+        "prompt": "\"\"\"\nWrite a function to sort a given list of strings of numbers numerically. https://www.geeksforgeeks.org/python-sort-numeric-strings-in-a-list/\nassert sort_numeric_strings( ['4','12','45','7','0','100','200','-12','-500'])==[-500, -12, 0, 4, 7, 12, 45, 100, 200]\n\"\"\"\n",
+        "entry_point": "sort_numeric_strings",
+        "source": "data/public\\Mbpp_749-45dc29e1.json"
+      },
+      "steps_used": 3,
+      "base_used": 1,
+      "code": "import re\n\ndef sort_numeric_strings(lst):\n    return sorted(lst, key=lambda x: int(re.sub(r'\\s+', '', x)))\n",
+      "code_source": "runs/20261122T081546-real-b765bb5a/episodes/Mbpp_749-45dc29e1/artifacts\\code-004-482df836ef9e.py",
+      "check": {
+        "status": "fail",
+        "passed": 0,
+        "total": 3
+      },
+      "findings": {
+        "logic_reviewer": [
+          "The current implementation does not handle negative numbers correctly and fails the assertions.",
+          "The current implementation removes spaces, which might not be the intended behavior if leading spaces are significant."
+        ]
+      }
+    },
+    {
+      "name": "code_base_pass",
+      "task": {
+        "task_id": "Mbpp/18",
+        "prompt": "\"\"\"\nWrite a function to remove characters from the first string which are present in the second string.\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n\"\"\"\n",
+        "entry_point": "remove_dirty_chars",
+        "source": "data/public\\Mbpp_18-682c867e.json"
+      },
+      "steps_used": 1,
+      "base_used": 1,
+      "code": "def remove_dirty_chars(s1, s2):\n    return ''.join([char for char in s1 if char not in s2])\n",
+      "code_source": "runs/20261122T081546-real-b765bb5a/episodes/Mbpp_18-682c867e/artifacts\\code-001-e98cc69edf0a.py",
+      "check": {
+        "status": "pass",
+        "passed": 3,
+        "total": 3
+      }
+    },
+    {
+      "name": "stress_long_code_synthetic",
+      "task": {
+        "task_id": "Mbpp/749",
+        "prompt": "\"\"\"\nWrite a function to sort a given list of strings of numbers numerically. https://www.geeksforgeeks.org/python-sort-numeric-strings-in-a-list/\nassert sort_numeric_strings( ['4','12','45','7','0','100','200','-12','-500'])==[-500, -12, 0, 4, 7, 12, 45, 100, 200]\n\"\"\"\n",
+        "entry_point": "sort_numeric_strings",
+        "source": "data/public\\Mbpp_749-45dc29e1.json"
+      },
+      "steps_used": 2,
+      "base_used": 1,
+      "synthetic_code_chars": 4000,
+      "check": {
+        "status": "fail",
+        "passed": 1,
+        "total": 3
+      }
+    }
+  ]
+}

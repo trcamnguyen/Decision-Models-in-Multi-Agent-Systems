@@ -5,6 +5,7 @@ from statistics import mean
 from typing import Iterable
 
 from .contracts import EpisodeResult
+from .router_errors import INFRASTRUCTURE_ERROR_CATEGORIES, ROUTER_ERROR_CATEGORIES
 
 
 def _rate(values: list[bool]) -> float:
@@ -190,4 +191,51 @@ def aggregate_metrics(results: Iterable[EpisodeResult]) -> dict:
         "termination_reasons": dict(
             sorted(Counter(item.termination_reason for item in episodes).items())
         ),
+        **_v7_metrics(episodes, router_steps, final_plus),
+    }
+
+
+def _is_v7_episode(item: EpisodeResult) -> bool:
+    return item.protocol_data.get("protocol_version") == "v7"
+
+
+def _v7_metrics(
+    episodes: list[EpisodeResult], router_steps: list, final_plus: list[bool]
+) -> dict:
+    """Protocol v7 router-error accounting (added only when a v7 episode exists).
+
+    Infrastructure errors (``router_transport_error``) are reported but removed
+    from the valid-episode denominator, as in pilot A. Section 5.1 statistics
+    (entropy, margins, action-position profiles) are deferred to the next pass.
+    """
+
+    if not any(_is_v7_episode(item) for item in episodes):
+        return {}
+    errors = Counter(
+        item.termination_reason.split(":", 1)[1]
+        for item in episodes
+        if item.termination_reason.startswith("router_error:")
+    )
+    infrastructure = {
+        index
+        for index, item in enumerate(episodes)
+        if item.termination_reason.split(":", 1)[-1] in INFRASTRUCTURE_ERROR_CATEGORIES
+        and item.termination_reason.startswith("router_error:")
+    }
+    valid = [ok for index, ok in enumerate(final_plus) if index not in infrastructure]
+    forced = sum(bool(step.metadata.get("forced_action")) for step in router_steps)
+    return {
+        "router_errors": {
+            "episodes_ended_by_router_error": sum(errors.values()),
+            "router_error_episode_rate": sum(errors.values()) / len(episodes)
+            if episodes
+            else 0.0,
+            "by_category": {
+                category: errors.get(category, 0) for category in ROUTER_ERROR_CATEGORIES
+            },
+            "infrastructure_error_episodes": len(infrastructure),
+            "valid_episodes": len(valid),
+            "final_plus_pass_rate_valid_episodes": _rate(valid) if valid else None,
+        },
+        "forced_actions": forced,
     }

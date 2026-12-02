@@ -27,6 +27,8 @@ from .routers import (
     LayaDecisionRouter,
     ModelRouter,
 )
+from .laya_render import LAYA_GAUGE_CHECKPOINT, LAYA_GAUGE_REVISION, LayaRenderer
+from .router_view import RouterViewBuilder
 from .runlog import RunLogger
 from .workflows import WorkflowRunner
 
@@ -148,6 +150,40 @@ def _prepare_run_directory(run_dir: Path, config, selection, *, resume: bool) ->
     return _load_existing_results(run_dir)
 
 
+def build_v7_view_builder(config, router) -> RouterViewBuilder:
+    """One shared view for every router in a v7 run.
+
+    ``laya_shared`` (main condition): every router gets the view cut to the Laya
+    budget, measured with the Laya tokenizer. A Laya router reuses its own
+    renderer; other routers load only the pinned Laya tokenizer as the gauge.
+    ``model_native`` (ablation): same gauge, budget = the router's context limit.
+    """
+
+    protocol = config.protocol
+    head_max_len = protocol.effective_laya_head_max_len
+    if protocol.effective_router_view_budget == "model_native" and config.router_model:
+        max_len = int(getattr(config.router_model, "context_limit", 0) or 0)
+    else:
+        max_len = protocol.effective_router_view_max_len
+    renderer = None
+    adapter = getattr(router, "adapter", None)
+    own = getattr(adapter, "renderer", None)
+    if own is not None and own.max_len == max_len and own.head_max_len == head_max_len:
+        renderer = own
+    if renderer is None:
+        renderer = LayaRenderer.from_pretrained(
+            LAYA_GAUGE_CHECKPOINT,
+            revision=LAYA_GAUGE_REVISION,
+            max_len=max_len,
+            head_max_len=head_max_len,
+        )
+    return RouterViewBuilder(
+        renderer,
+        option_style=protocol.effective_option_style,
+        budget_mode=protocol.effective_router_view_budget,
+    )
+
+
 def run_command(args: argparse.Namespace) -> int:
     config = load_config(args.config)
     if args.limit is not None:
@@ -174,6 +210,7 @@ def run_command(args: argparse.Namespace) -> int:
     single_agent = SingleAgent(expert_client)
     router = None
     router_counts_model_call = False
+    view_builder = None
     if config.workflow.method == "e3":
         if config.workflow.router == "heuristic":
             router = HeuristicRouter()
@@ -181,11 +218,14 @@ def run_command(args: argparse.Namespace) -> int:
             router = LayaDecisionRouter(config.router_model)  # type: ignore[arg-type]
             router_counts_model_call = True
         elif config.workflow.router == "decision_model":
-            router = DecisionModelRouter(config.router_model)  # type: ignore[arg-type]
+            adapter_kwargs = {"protocol": config.protocol} if config.protocol.is_v7 else {}
+            router = DecisionModelRouter(config.router_model, **adapter_kwargs)  # type: ignore[arg-type]
             router_counts_model_call = True
         else:
             router = ModelRouter(build_model_client(config.router_model))  # type: ignore[arg-type]
             router_counts_model_call = True
+        if config.protocol.is_v7:
+            view_builder = build_v7_view_builder(config, router)
     runner = WorkflowRunner(
         config,
         evaluator,
@@ -193,6 +233,7 @@ def run_command(args: argparse.Namespace) -> int:
         single_agent,
         router,
         router_counts_model_call=router_counts_model_call,
+        view_builder=view_builder,
     )
     logger = RunLogger(run_dir)
     errors_path = run_dir / "errors.json"
@@ -297,8 +338,17 @@ def check_models_command(args: argparse.Namespace) -> int:
     elif config.workflow.router == "decision_model":
         assert config.router_model is not None
         print("Loading registered decision model router.", flush=True)
-        router = DecisionModelRouter(config.router_model)  # type: ignore[arg-type]
+        adapter_kwargs = {"protocol": config.protocol} if config.protocol.is_v7 else {}
+        router = DecisionModelRouter(config.router_model, **adapter_kwargs)  # type: ignore[arg-type]
         print("Decision model router loaded.", flush=True)
+        if config.protocol.is_v7:
+            builder = build_v7_view_builder(config, router)
+            print(
+                f"v7 view builder ready: {builder.renderer.token_count_method}, "
+                f"max_len={builder.renderer.max_len}, "
+                f"head_max_len={builder.renderer.head_max_len}",
+                flush=True,
+            )
         _ = (expert, router)
     else:
         print("This configuration does not use a local Laya router.", flush=True)
