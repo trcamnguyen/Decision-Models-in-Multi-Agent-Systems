@@ -183,4 +183,4 @@ Các lần chạy v7 cho tới nay chỉ dùng task trong dev100: smoke HF và s
 ## 9. Chưa làm trong bản này
 
 * Nhiệm vụ 3: log đầy đủ mục 5.1 (`prob_sum`, `argmax`, `confidence_top1`, `margin_top1_top2`, entropy, phân bố action theo vị trí bước, số episode có chuỗi action giống hệt nhau), bộ probe, `routerlab probe`, calibration, kiểm tra độ nhạy thứ tự/tên option, và kết luận về `parallel_layout` trong `laya/agent.py`.
-* Smoke run, chạy dev60 và `LAYA_V7_DEV_REPORT_VI.md`. Không chạy JEV, Luna, GPT-6 Sol hoặc tập test khi chưa có đồng ý.
+* Chạy dev100 (smoke Modal đã chạy) và `LAYA_V7_DEV_REPORT_VI.md`. Không chạy JEV, Luna, GPT-6 Sol hoặc tập test khi chưa có đồng ý.
