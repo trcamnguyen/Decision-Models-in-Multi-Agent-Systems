@@ -41,7 +41,7 @@ def download_weights():
     gpu="L4",
     volumes={"/models": weights},
     min_containers=0,
-    max_containers=1,
+    max_containers=3,  # v7 dev runs use up to 3 parallel shards; still 1 request per GPU
     scaledown_window=180,
 )
 @modal.web_server(8000, startup_timeout=300, requires_proxy_auth=True)

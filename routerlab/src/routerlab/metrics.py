@@ -196,7 +196,11 @@ def aggregate_metrics(results: Iterable[EpisodeResult]) -> dict:
 
 
 def _is_v7_episode(item: EpisodeResult) -> bool:
-    return item.protocol_data.get("protocol_version") == "v7"
+    # Episodes reloaded from logs (--resume, shard merge) carry no protocol_data,
+    # so also look at the per-step metadata every v6/v7 step records.
+    if item.protocol_data.get("protocol_version") == "v7":
+        return True
+    return any(step.metadata.get("protocol_version") == "v7" for step in item.steps)
 
 
 def _v7_metrics(
