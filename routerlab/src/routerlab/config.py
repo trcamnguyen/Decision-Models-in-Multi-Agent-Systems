@@ -81,6 +81,67 @@ class ProtocolConfig:
     recent_event_limit: int = 8
     max_delivered_findings: int = 6
     max_finding_chars: int = 400
+    # Protocol v7 fields. They default to None so configs and resumable run
+    # manifests from v5/v6 serialize exactly as before (None fields are ignored
+    # by the resume check). Use the ``effective_*`` properties to read them.
+    router_option_style: str | None = None
+    action_mask: str | None = None
+    stop_requires_candidate: bool | None = None
+    router_view_budget: str | None = None
+    router_view_max_len: int | None = None
+    laya_head_max_len: int | None = None
+
+    @property
+    def is_v7(self) -> bool:
+        return self.version == "v7"
+
+    @property
+    def uses_artifacts(self) -> bool:
+        """v7 keeps the v6 artifact ledger, executor payloads and episode logs."""
+
+        return self.version in {"v6", "v7"}
+
+    @property
+    def effective_option_style(self) -> str:
+        if not self.is_v7:
+            return "full"
+        return self.router_option_style or "short"
+
+    @property
+    def effective_action_mask(self) -> str:
+        if not self.is_v7:
+            return "unmasked"
+        return self.action_mask or "masked"
+
+    @property
+    def masked(self) -> bool:
+        return self.effective_action_mask == "masked"
+
+    @property
+    def effective_stop_requires_candidate(self) -> bool:
+        return True if self.stop_requires_candidate is None else self.stop_requires_candidate
+
+    @property
+    def effective_router_view_budget(self) -> str:
+        return self.router_view_budget or "laya_shared"
+
+    @property
+    def effective_router_view_max_len(self) -> int:
+        return self.router_view_max_len or 1024
+
+    @property
+    def effective_laya_head_max_len(self) -> int:
+        return self.laya_head_max_len or 256
+
+
+V7_ONLY_PROTOCOL_FIELDS = (
+    "router_option_style",
+    "action_mask",
+    "stop_requires_candidate",
+    "router_view_budget",
+    "router_view_max_len",
+    "laya_head_max_len",
+)
 
 
 @dataclass(frozen=True)
@@ -125,8 +186,7 @@ def load_config(path: str | Path) -> RunConfig:
     if workflow.router in {"model", "laya", "decision_model"} and router_model is None:
         raise ValueError(f"{workflow.router} router requires router_model configuration")
     protocol = _construct(ProtocolConfig, data.get("protocol"))
-    if protocol.version not in {"v5", "v6"}:
-        raise ValueError("protocol.version must be v5 or v6")
+    validate_v7_protocol(protocol)
     if protocol.feedback_policy not in {
         "counts_only_v1",
         "sanitized_diagnostic_v2",
@@ -160,3 +220,42 @@ def load_config(path: str | Path) -> RunConfig:
         prompt_version=str(data.get("prompt_version", "v1")),
         protocol=protocol,
     )
+
+
+def validate_v7_protocol(protocol: ProtocolConfig) -> None:
+    """Validate the protocol version and the v7-only fields.
+
+    v5/v6 configs must leave every v7 field unset, so an old config cannot
+    silently pick up v7 behaviour.
+    """
+
+    if protocol.version not in {"v5", "v6", "v7"}:
+        raise ValueError("protocol.version must be v5, v6 or v7")
+    if not protocol.is_v7:
+        configured = [
+            name
+            for name in V7_ONLY_PROTOCOL_FIELDS
+            if getattr(protocol, name) is not None
+        ]
+        if configured:
+            raise ValueError(
+                "protocol fields only valid with version v7: " + ", ".join(configured)
+            )
+        return
+    if protocol.router_option_style not in {None, "short", "full"}:
+        raise ValueError("protocol.router_option_style must be short or full")
+    if protocol.action_mask not in {None, "masked", "unmasked"}:
+        raise ValueError("protocol.action_mask must be masked or unmasked")
+    if protocol.stop_requires_candidate not in {None, True, False}:
+        raise ValueError("protocol.stop_requires_candidate must be a boolean")
+    if protocol.router_view_budget not in {None, "laya_shared", "model_native"}:
+        raise ValueError(
+            "protocol.router_view_budget must be laya_shared or model_native"
+        )
+    if protocol.effective_router_view_max_len < 256:
+        raise ValueError("protocol.router_view_max_len must be at least 256")
+    head = protocol.effective_laya_head_max_len
+    if not 32 <= head < protocol.effective_router_view_max_len:
+        raise ValueError(
+            "protocol.laya_head_max_len must be >= 32 and below router_view_max_len"
+        )

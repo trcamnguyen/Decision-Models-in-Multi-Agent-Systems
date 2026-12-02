@@ -417,6 +417,51 @@ class RoutingStateV6:
         }
 
 
+@dataclass(frozen=True)
+class RoutingStateV7(RoutingStateV6):
+    """v7 routing state: the v6 public state plus the shared, budgeted view.
+
+    ``action_space`` is the legal action set (a canonical-order subset of
+    ROUTER_ACTIONS when ``action_mask: masked``, the full set when unmasked).
+    ``view`` is None only for routers that do not read text (heuristic) when
+    no view builder is configured, or when the view could not be built.
+    """
+
+    view: Any = None
+    option_style: str = "short"
+    masked: bool = True
+
+    def __post_init__(self) -> None:
+        from .action_mask import is_canonical_subset
+
+        if not is_canonical_subset(tuple(self.action_space)):
+            raise ValueError(
+                "v7 action_space must be a non-empty canonical-order subset of ROUTER_ACTIONS"
+            )
+        if not self.masked and tuple(self.action_space) != ROUTER_ACTIONS:
+            raise ValueError("unmasked v7 routing must expose the full action set")
+
+    @property
+    def protocol_version(self) -> str:
+        return "v7"
+
+    def to_router_payload(self) -> dict[str, Any]:
+        """The exact payload v7 routers read: the rendered view and legal actions."""
+
+        return {
+            "protocol_version": "v7",
+            "router_view": self.view.text if self.view is not None else None,
+            "legal_actions": list(self.action_space),
+        }
+
+    def to_snapshot(self) -> dict[str, Any]:
+        value = self.to_router_payload()
+        if self.view is not None:
+            value["view"] = self.view.to_log()
+            value["mandatory"] = dict(self.view.mandatory)
+        return value
+
+
 class ContextBudgetExceeded(RuntimeError):
     pass
 

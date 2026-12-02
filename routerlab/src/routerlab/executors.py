@@ -41,7 +41,7 @@ def _messages_and_audit(
     payload: dict,
     protocol: ProtocolConfig | None,
 ) -> tuple[list[dict[str, str]], dict]:
-    if protocol is None or protocol.version != "v6":
+    if protocol is None or not protocol.uses_artifacts:
         return (
             [
                 {"role": "system", "content": prompt},
@@ -93,7 +93,7 @@ class ExecutorPool:
     ) -> ExecutorResult:
         if executor_id not in self.specs:
             raise ValueError(f"Unknown executor: {executor_id}")
-        use_v6 = bool(protocol_config and protocol_config.version == "v6")
+        use_v6 = bool(protocol_config and protocol_config.uses_artifacts)
         payload = protocol_context or {
             "task": asdict(task),
             "current_code": code.source if code else None,
@@ -169,7 +169,7 @@ class SingleAgent:
         protocol_context: dict | None = None,
         protocol_config: ProtocolConfig | None = None,
     ) -> ExecutorResult:
-        use_v6 = bool(protocol_config and protocol_config.version == "v6")
+        use_v6 = bool(protocol_config and protocol_config.uses_artifacts)
         payload = protocol_context or {
             "task": asdict(task),
             "current_code": code.source if code else None,

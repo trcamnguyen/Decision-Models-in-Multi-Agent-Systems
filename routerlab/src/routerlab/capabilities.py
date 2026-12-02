@@ -44,3 +44,47 @@ def router_capability_payload() -> dict[str, str]:
     """Return a copy safe to place in a provider request payload."""
 
     return dict(ROUTER_CAPABILITY_CARDS)
+
+
+# Protocol v7 short option descriptions, shared by every router in the main
+# condition. Each is at most 12 words and at most 24 Laya tokens (measured in
+# tests/test_laya_render.py and routerlab/verification/laya_input_v7.json), and
+# each opens with a different verb so the options differ from the first token.
+ROUTER_OPTION_DESCRIPTIONS_SHORT: dict[str, str] = {
+    "coder": "Write a new complete solution; Base tests run automatically.",
+    "logic_reviewer": "Find logic errors in the current code or plan; no code change.",
+    "edge_case_analyst": "List boundary inputs the solution may mishandle; no code change.",
+    "repair_agent": "Fix the current code using test feedback and findings.",
+    "STOP": "Submit the current code and end the episode.",
+}
+
+QUESTION_INSTRUCTIONS_SHORT = (
+    "Which action should run next to solve the task within the remaining budget?"
+)
+SHORT_DESCRIPTION_MAX_WORDS = 12
+SHORT_DESCRIPTION_MAX_LAYA_TOKENS = 24
+SHORT_QUESTION_MAX_LAYA_TOKENS = 40
+
+if tuple(ROUTER_OPTION_DESCRIPTIONS_SHORT) != ROUTER_ACTIONS:
+    raise RuntimeError("Short router descriptions must exactly match ROUTER_ACTIONS order")
+
+
+def router_option_descriptions(
+    style: str, actions: tuple[str, ...] | list[str] = ROUTER_ACTIONS
+) -> dict[str, str]:
+    """Return ``{action: description}`` for ``actions`` in the order given.
+
+    ``style`` is ``short`` (v7 default) or ``full`` (v6 capability cards, kept
+    as an ablation). Unknown actions raise instead of being silently dropped.
+    """
+
+    if style == "short":
+        source = ROUTER_OPTION_DESCRIPTIONS_SHORT
+    elif style == "full":
+        source = ROUTER_CAPABILITY_CARDS
+    else:
+        raise ValueError(f"Unknown router option style: {style!r}")
+    unknown = [action for action in actions if action not in source]
+    if unknown:
+        raise ValueError(f"Unknown router actions: {unknown}")
+    return {action: source[action] for action in actions}

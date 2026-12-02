@@ -14,6 +14,8 @@ EXECUTOR_IDS = (
     "repair_agent",
 )
 ROUTER_ACTIONS = EXECUTOR_IDS + (STOP_ACTION,)
+# Placeholder action of a v7 router error; never executed.
+NO_ACTION = "NO_ACTION"
 
 
 def _non_negative(value: int | float, name: str) -> None:
@@ -170,11 +172,38 @@ class RouterDecision:
     raw_output: str = ""
     valid: bool = True
     metadata: Mapping[str, Any] = field(default_factory=dict)
+    # Protocol v7 only: a classified, fail-closed router error. Such a decision
+    # carries ``action_id == NO_ACTION`` and ``valid == False``; the workflow
+    # ends the episode instead of executing or substituting an action.
+    error_category: str | None = None
 
     def __post_init__(self) -> None:
-        if self.action_id not in set(EXECUTOR_IDS) | {STOP_ACTION}:
+        if self.error_category is not None:
+            if self.valid or self.action_id != NO_ACTION:
+                raise ValueError("A router error must be invalid and carry no action")
+        elif self.action_id not in set(EXECUTOR_IDS) | {STOP_ACTION}:
             raise ValueError(f"Unknown router action: {self.action_id!r}")
         _non_negative(self.latency_ms, "latency_ms")
+
+    @classmethod
+    def error(
+        cls,
+        category: str,
+        *,
+        usage: ModelUsage | None = None,
+        latency_ms: float = 0.0,
+        raw_output: str = "",
+        metadata: Mapping[str, Any] | None = None,
+    ) -> "RouterDecision":
+        return cls(
+            action_id=NO_ACTION,
+            usage=usage or ModelUsage(),
+            latency_ms=latency_ms,
+            raw_output=raw_output,
+            valid=False,
+            metadata=dict(metadata or {}),
+            error_category=category,
+        )
 
 
 @dataclass(frozen=True)

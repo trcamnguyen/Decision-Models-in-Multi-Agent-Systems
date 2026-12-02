@@ -3,8 +3,9 @@ from __future__ import annotations
 import copy
 import hashlib
 from dataclasses import dataclass, field
-from typing import Any, Protocol
+from typing import Any, Mapping, Protocol
 
+from .action_mask import MaskView, legal_actions
 from .budget import BudgetTracker
 from .config import ProtocolConfig, RunConfig
 from .contracts import (
@@ -23,9 +24,12 @@ from .contracts import (
 )
 from .evaluator import CodeEvaluator
 from .executors import ExecutorPool, SingleAgent
+from .router_errors import RouterError
+from .router_view import RouterViewBuilder, RouterViewSource
 from .protocol_v6 import (
     ArtifactLedger,
     RoutingStateV6,
+    RoutingStateV7,
     base_feedback_artifact,
     bound_artifact_for_context,
     build_executor_payload,
@@ -73,7 +77,13 @@ class _Session:
 
     @property
     def is_v6(self) -> bool:
-        return self.protocol.version == "v6"
+        """True for every protocol that uses the v6 artifact state (v6 and v7)."""
+
+        return self.protocol.uses_artifacts
+
+    @property
+    def is_v7(self) -> bool:
+        return self.protocol.is_v7
 
     def _event(self, event: str, **payload: Any) -> int:
         value = {
@@ -452,7 +462,7 @@ class _Session:
                 latency_ms=result.latency_ms,
                 base_test_ran=changed,
                 metadata={
-                    "protocol_version": "v6",
+                    "protocol_version": self.protocol.version,
                     "status": status,
                     "source_changed": changed,
                     "code_changed": changed,
@@ -513,7 +523,7 @@ class _Session:
                 code_version_after=before,
                 model_usage=ModelUsage(),
                 metadata={
-                    "protocol_version": "v6",
+                    "protocol_version": self.protocol.version,
                     "status": "action_rejected",
                     "action_rejected": True,
                     "reason": reason,
@@ -540,6 +550,102 @@ class _Session:
                 budget=self.budget.snapshot(),
                 action_space=ROUTER_ACTIONS,
             )
+        state = RoutingStateV6(**self._artifact_state_fields(), action_space=ROUTER_ACTIONS)
+        self.state_snapshots.append(state.to_router_payload())
+        return state
+
+    def routing_state_v7(
+        self,
+        legal_actions: tuple[str, ...],
+        view_builder: RouterViewBuilder | None,
+    ) -> RoutingStateV7:
+        """Build the v7 state; raises a classified RouterError if the view cannot fit."""
+
+        view = None
+        if view_builder is not None:
+            view = view_builder.build(self.router_view_source(), legal_actions)
+        state = RoutingStateV7(
+            **self._artifact_state_fields(),
+            action_space=tuple(legal_actions),
+            view=view,
+            option_style=self.protocol.effective_option_style,
+            masked=self.protocol.masked,
+        )
+        self.state_snapshots.append(state.to_snapshot())
+        return state
+
+    def router_view_source(self) -> RouterViewSource:
+        """Public facts for the v7 view; Plus-test data and hashes are never included."""
+
+        base = None
+        if self.base_feedback is not None:
+            record = self.ledger.fresh("base_execution", self.code)
+            content = dict(record.content) if record else {}
+            base = {
+                "status": self.base_feedback.status,
+                "passed": self.base_feedback.passed,
+                "passed_tests": self.base_feedback.passed_tests,
+                "total_tests": self.base_feedback.total_tests,
+                "failure_kind": content.get("failure_kind"),
+                "summary": self.base_feedback.summary,
+                "code_version": self.base_feedback.code_version,
+            }
+        failure = None
+        candidate = self.ledger.latest.get("candidate")
+        candidate_event = candidate.created_at_event if candidate else -1
+        failures = [
+            self.ledger.latest[kind]
+            for kind in ("generation_failure", "rejected_candidate")
+            if kind in self.ledger.latest
+        ]
+        failures = [item for item in failures if item.created_at_event > candidate_event]
+        if failures:
+            latest = max(failures, key=lambda item: item.created_at_event)
+            content = latest.content if isinstance(latest.content, dict) else {}
+            failure = {
+                "role": latest.producer_action,
+                "reason": content.get("reason") or content.get("failure_origin"),
+                "message": content.get("message"),
+            }
+        findings: list[dict[str, Any]] = []
+        latest_finding = None
+        for kind, label in (
+            ("logic_review", "logic_reviewer"),
+            ("edge_case_analysis", "edge_case_analyst"),
+        ):
+            record = self.ledger.latest.get(kind)
+            if record is None:
+                continue
+            if latest_finding is None or record.created_at_event > latest_finding.created_at_event:
+                latest_finding = record
+            if not record.is_fresh(self.code) or not isinstance(record.content, list):
+                continue
+            bounded = bound_artifact_for_context(record.public(self.code), self.protocol)
+            for item in bounded.get("content", []):
+                if isinstance(item, dict) and str(item.get("claim", "")).strip():
+                    findings.append({"source": label, "claim": str(item["claim"]).strip()})
+        based_on = None
+        if latest_finding is not None:
+            based_on = latest_finding.input_versions.get("candidate")
+        return RouterViewSource(
+            task_prompt=self.task.prompt,
+            entry_point=self.task.entry_point,
+            remaining_steps=self.budget.remaining_steps,
+            max_steps=self.budget.config.max_steps,
+            remaining_base_executions=max(
+                0, self.budget.config.max_base_executions - self.budget.base_executions
+            ),
+            max_base_executions=self.budget.config.max_base_executions,
+            code=self.code.source if self.code else None,
+            code_version=self.code.version if self.code else 0,
+            base_feedback=base,
+            latest_generation_failure=failure,
+            findings=tuple(findings),
+            findings_based_on_code_version=based_on,
+            events=tuple(copy.deepcopy(self.events[-self.protocol.recent_event_limit :])),
+        )
+
+    def _artifact_state_fields(self) -> dict[str, Any]:
         fingerprint = method = None
         if self.code is not None:
             fingerprint, method = python_presentation_fingerprint(self.code.source)
@@ -557,7 +663,7 @@ class _Session:
                 if isinstance(item, dict) and str(item.get("claim", "")).strip()
             )
 
-        state = RoutingStateV6(
+        return dict(
             task=self.task,
             current_code=self.code.source if self.code else None,
             code_version=self.code.version if self.code else 0,
@@ -578,10 +684,7 @@ class _Session:
             ),
             budget=self.budget.snapshot(),
             code_preview_chars=self.protocol.router_code_preview_chars,
-            action_space=ROUTER_ACTIONS,
         )
-        self.state_snapshots.append(state.to_router_payload())
-        return state
 
     def record_router(
         self,
@@ -591,6 +694,7 @@ class _Session:
         executable: bool,
         budget_violation: bool = False,
         non_execution_reason: str | None = None,
+        extra_metadata: Mapping[str, Any] | None = None,
     ) -> None:
         if counts_model_call:
             self.budget.record_model(decision.usage)
@@ -611,8 +715,11 @@ class _Session:
             "remaining_steps_before_action": self.budget.remaining_steps,
             "counts_model_call": counts_model_call,
             "protocol_version": self.protocol.version,
+            **dict(extra_metadata or {}),
             **dict(decision.metadata),
         }
+        if decision.error_category is not None:
+            decision_metadata["error_category"] = decision.error_category
         if decision.raw_output:
             decision_metadata["router_raw_output"] = decision.raw_output
         self.steps.append(
@@ -632,7 +739,7 @@ class _Session:
         if not self.is_v6:
             return {}
         return {
-            "protocol_version": "v6",
+            "protocol_version": self.protocol.version,
             "artifacts": self.ledger.export(self.code),
             "role_progress": copy.deepcopy(self.role_progress),
             "events": copy.deepcopy(self.events),
@@ -689,6 +796,7 @@ class WorkflowRunner:
         router: Router | None = None,
         *,
         router_counts_model_call: bool = False,
+        view_builder: RouterViewBuilder | None = None,
     ) -> None:
         self.config = config
         self.evaluator = evaluator
@@ -696,6 +804,7 @@ class WorkflowRunner:
         self.single_agent = single_agent
         self.router = router
         self.router_counts_model_call = router_counts_model_call
+        self.view_builder = view_builder
         if config.budget.max_base_executions < 2:
             raise ValueError("At least two Base Test executions are required")
 
@@ -802,9 +911,139 @@ class WorkflowRunner:
                     return "base_passed"
         return "fixed_rounds_complete"
 
+    def _run_e3_v7(self, session: _Session) -> str:
+        """Protocol v7 E3 loop.
+
+        masked (main condition): the controller - not the router - ends the episode
+        when steps or wall time run out; the router only sees legal actions; a
+        single legal action is executed as ``forced_action`` without a router call.
+        unmasked (ablation): v6 visibility and v6 budget-violation semantics.
+        In both, an invalid router decision ends the episode with
+        ``router_error:<category>`` and the current code (if any) is submitted;
+        there is no retry and no substitute action.
+        """
+
+        budget = session.budget
+        protocol = self.config.protocol
+        masked = protocol.masked
+        if self.view_builder is None and getattr(self.router, "requires_view", False):
+            raise ValueError("protocol v7 needs a RouterViewBuilder for this router")
+        while True:
+            if masked:
+                if not budget.within_wall_time():
+                    return (
+                        "wall_time_exhausted"
+                        if session.code is not None
+                        else "wall_time_exhausted_no_submission"
+                    )
+                if budget.remaining_steps <= 0:
+                    return (
+                        "step_budget_exhausted"
+                        if session.code is not None
+                        else "step_budget_exhausted_no_submission"
+                    )
+                legal = legal_actions(
+                    MaskView(
+                        code_exists=session.code is not None,
+                        remaining_steps=budget.remaining_steps,
+                        within_wall_time=budget.within_wall_time(),
+                        can_run_base=budget.can_run_base(reserve_final=True),
+                    ),
+                    stop_requires_candidate=protocol.effective_stop_requires_candidate,
+                )
+            else:
+                if not budget.can_route():
+                    return (
+                        "wall_time_exhausted"
+                        if session.code is not None
+                        else "wall_time_exhausted_no_submission"
+                    )
+                legal = ROUTER_ACTIONS
+            base_metadata: dict[str, Any] = {
+                "legal_actions": list(legal),
+                "action_mask": protocol.effective_action_mask,
+                "option_style": protocol.effective_option_style,
+                "forced_action": False,
+            }
+            counts_model_call = self.router_counts_model_call
+            if masked and len(legal) == 1:
+                decision = RouterDecision(
+                    action_id=legal[0], metadata={"router_type": "forced"}
+                )
+                base_metadata["forced_action"] = True
+                counts_model_call = False
+            else:
+                try:
+                    state = session.routing_state_v7(legal, self.view_builder)
+                except RouterError as exc:
+                    decision = RouterDecision.error(
+                        exc.category,
+                        metadata={"error_message": str(exc), **exc.details},
+                    )
+                    counts_model_call = False
+                else:
+                    if state.view is not None:
+                        base_metadata.update(state.view.to_log())
+                    decision = self.router.select(state)
+            if decision.error_category is None and (
+                not decision.valid or decision.action_id not in legal
+            ):
+                decision = RouterDecision.error(
+                    "router_invalid_choice",
+                    usage=decision.usage,
+                    latency_ms=decision.latency_ms,
+                    raw_output=decision.raw_output,
+                    metadata={**dict(decision.metadata), "invalid_choice": decision.action_id},
+                )
+            if decision.error_category is not None:
+                reason = f"router_error:{decision.error_category}"
+                session.record_router(
+                    decision,
+                    counts_model_call=counts_model_call,
+                    executable=False,
+                    non_execution_reason=reason,
+                    extra_metadata=base_metadata,
+                )
+                return reason
+            action = decision.action_id
+            budget_violation = action != STOP_ACTION and budget.remaining_steps == 0
+            wall_time_exhausted = action != STOP_ACTION and not budget.within_wall_time()
+            precondition_rejected = action == "repair_agent" and session.code is None
+            executable = action == STOP_ACTION or not (
+                budget_violation or wall_time_exhausted or precondition_rejected
+            )
+            non_execution_reason = None
+            if budget_violation:
+                non_execution_reason = "no_remaining_steps"
+            elif wall_time_exhausted:
+                non_execution_reason = "wall_time_exhausted_after_router"
+            elif precondition_rejected:
+                non_execution_reason = "candidate_required"
+            session.record_router(
+                decision,
+                counts_model_call=counts_model_call,
+                executable=executable,
+                budget_violation=budget_violation,
+                non_execution_reason=non_execution_reason,
+                extra_metadata=base_metadata,
+            )
+            if action == STOP_ACTION:
+                return "router_stop" if session.code is not None else "router_stop_no_submission"
+            if budget_violation:
+                return "suppressed_by_budget"
+            if wall_time_exhausted:
+                return "wall_time_exhausted_after_router"
+            if precondition_rejected:
+                session.record_action_rejection(action, "candidate_required")
+                continue
+            result = self._run_executor(session, action)
+            session.apply_executor(result)
+
     def _run_e3(self, session: _Session) -> str:
         if self.router is None:
             raise ValueError("E3 requires a router")
+        if session.is_v7:
+            return self._run_e3_v7(session)
         while True:
             if not session.budget.can_route():
                 return (

@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import os
 import time
+import warnings
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
@@ -189,14 +190,45 @@ def _probabilities(value: Any) -> dict[str, float] | None:
     return None
 
 
-def _systemone_question() -> dict[str, Any]:
+def _systemone_question(
+    instructions: str = QUESTION_INSTRUCTIONS,
+    criteria: Mapping[str, str] | None = None,
+) -> dict[str, Any]:
+    """v5/v6 call this without arguments (unchanged); v7 passes the masked options."""
+
     return {
         QUESTION_NAME: {
             "type": "choice",
-            "instructions": QUESTION_INSTRUCTIONS,
-            "criteria": dict(ACTION_DESCRIPTIONS),
+            "instructions": instructions,
+            "criteria": dict(ACTION_DESCRIPTIONS if criteria is None else criteria),
         }
     }
+
+
+@dataclass(frozen=True)
+class DecisionRequestV7:
+    """What every v7 decision adapter receives: one shared view, masked options."""
+
+    view: str
+    legal_actions: tuple[str, ...]
+    question: str
+    options: Mapping[str, str]
+    expected_input_hash: str | None = None
+    hash_method: str | None = None
+
+    @classmethod
+    def from_view(cls, view) -> "DecisionRequestV7":
+        return cls(
+            view=view.text,
+            legal_actions=tuple(view.legal_actions),
+            question=view.question,
+            options=dict(view.options),
+            expected_input_hash=view.rendered_input_hash,
+            hash_method=view.token_count_method,
+        )
+
+    def question_payload(self) -> dict[str, Any]:
+        return _systemone_question(self.question, self.options)
 
 
 def _answer_from_systemone(result: Mapping[str, Any]) -> AdapterDecision:
@@ -248,11 +280,132 @@ class LayaAdapter:
         return _answer_from_systemone(result)
 
 
+GPU_OOM_WARNING = "Warning: GPU memory exceeded during inference.*"
+
+
+class LayaAdapterV7:
+    """Protocol v7 Laya adapter: explicit budgets, fail-closed on any truncation.
+
+    * ``max_len`` and ``head_max_len`` are passed explicitly to ``predict``.
+    * Before ``predict`` the request is re-rendered with the SDK's own sequence
+      builder; a cut instruction/option, dropped state tokens, or a rendered
+      hash that differs from the one the view was built with raises
+      ``RouterInputTruncated`` and the model is not called.
+    * ``usage.truncated`` after ``predict`` also raises.
+    * Loading pins ``revision``, uses the eager backend without fast/compile,
+      disables autocast, and turns the SDK's silent GPU-OOM CPU retry into an
+      error so no hidden second inference enters the trace.
+    * No ``predict_long``, no automatic checkpoint selection, no teacher.
+    """
+
+    def __init__(
+        self,
+        model: "ResolvedDecisionModel",
+        agent=None,
+        *,
+        renderer=None,
+        max_len: int = 1024,
+        head_max_len: int = 256,
+    ) -> None:
+        from .laya_render import LayaRenderer, require_laya_sdk
+
+        self.model = model
+        self.max_len = int(max_len)
+        self.head_max_len = int(head_max_len)
+        self.load_metadata: dict[str, Any] = {}
+        if agent is None:
+            require_laya_sdk()
+            if not model.revision:
+                raise ValueError("protocol v7 requires a pinned Laya revision")
+            device = None if model.device == "auto" else model.device
+            agent = _load_laya(
+                model.checkpoint,
+                device=device,
+                revision=model.revision,
+                backend="eager",
+                fast=False,
+                compile=False,
+            )
+            warnings.filterwarnings("error", message=GPU_OOM_WARNING, category=RuntimeWarning)
+            if hasattr(agent, "amp_enabled"):
+                agent.amp_enabled = False
+            loaded_revision = getattr(agent, "revision", None)
+            if loaded_revision is not None and loaded_revision != model.revision:
+                raise ValueError(
+                    f"Laya revision mismatch: requested {model.revision}, loaded {loaded_revision}"
+                )
+            self.load_metadata = {
+                "laya_revision": loaded_revision,
+                "laya_device": str(getattr(agent, "device", None)),
+                "laya_dtype": str(getattr(agent, "dtype", None)),
+                "laya_backend": "eager",
+                "laya_amp_enabled": getattr(agent, "amp_enabled", None),
+            }
+        self.agent = agent
+        self.renderer = renderer or LayaRenderer.from_agent(
+            agent, max_len=self.max_len, head_max_len=self.head_max_len
+        )
+
+    def decide(self, state: Mapping[str, Any]) -> AdapterDecision:
+        raise RuntimeError("LayaAdapterV7 only accepts protocol v7 requests (decide_v7)")
+
+    def decide_v7(self, request: DecisionRequestV7) -> AdapterDecision:
+        from .laya_render import public_measurement
+        from .router_errors import RouterInputTruncated
+
+        measured = self.renderer.measure(request.view, request.question, request.options)
+        public = public_measurement(measured)
+        if measured["instruction_truncated"] or measured["option_truncated"]:
+            raise RouterInputTruncated("Laya head cuts the question or an option", measurement=public)
+        if measured["state_tokens_dropped"]:
+            raise RouterInputTruncated("Laya would drop state tokens", measurement=public)
+        if (
+            request.expected_input_hash is not None
+            and request.hash_method == self.renderer.token_count_method
+            and measured["rendered_input_hash"] != request.expected_input_hash
+        ):
+            raise RouterInputTruncated("rendered input hash mismatch", measurement=public)
+        fallbacks_before = getattr(self.agent, "cpu_fallback_count", 0) or 0
+        result = self.agent.predict(
+            request.view,
+            request.question_payload(),
+            max_len=self.max_len,
+            head_max_len=self.head_max_len,
+        )
+        usage = result.get("usage", {}) if isinstance(result, Mapping) else {}
+        if isinstance(usage, Mapping) and usage.get("truncated"):
+            raise RouterInputTruncated("Laya reported usage.truncated", measurement=public)
+        fallbacks_after = getattr(self.agent, "cpu_fallback_count", 0) or 0
+        if fallbacks_after != fallbacks_before:
+            from .router_errors import RouterTransportError
+
+            raise RouterTransportError("Laya fell back to a hidden CPU inference")
+        decision = _answer_from_systemone(result)
+        metadata = dict(decision.metadata)
+        metadata.update(
+            {
+                "laya_render": public,
+                "laya_max_len": self.max_len,
+                "laya_head_max_len": self.head_max_len,
+                **self.load_metadata,
+            }
+        )
+        return AdapterDecision(
+            choice=decision.choice,
+            probabilities=decision.probabilities,
+            confidence=decision.confidence,
+            usage=decision.usage,
+            raw=decision.raw,
+            metadata=metadata,
+        )
+
+
 def _load_laya(
     checkpoint: str,
     *,
     device: str | None,
     revision: str | None = None,
+    **load_kwargs: Any,
 ):
     """Load Laya with a scoped ModernBERT workaround on Windows.
 
@@ -266,7 +419,7 @@ def _load_laya(
     if os.name != "nt":
         import laya
 
-        return laya.load(checkpoint, device=device, revision=revision)
+        return laya.load(checkpoint, device=device, revision=revision, **load_kwargs)
 
     import transformers.modeling_utils as modeling_utils
 
@@ -279,7 +432,7 @@ def _load_laya(
     try:
         import laya
 
-        return laya.load(checkpoint, device=device, revision=revision)
+        return laya.load(checkpoint, device=device, revision=revision, **load_kwargs)
     finally:
         modeling_utils.PreTrainedModel.initialize_weights = original
 
@@ -312,6 +465,12 @@ class HuggingFaceDecisionAdapter:
     def decide(self, state: Mapping[str, Any]) -> AdapterDecision:
         result = self.pipeline(
             {"state": dict(state), "questions": _systemone_question()}
+        )
+        return _answer_from_systemone(result)
+
+    def decide_v7(self, request: DecisionRequestV7) -> AdapterDecision:
+        result = self.pipeline(
+            {"state": request.view, "questions": request.question_payload()}
         )
         return _answer_from_systemone(result)
 
@@ -383,6 +542,22 @@ class SystemOneHTTPAdapter:
         )
         return _answer_from_systemone(result)
 
+    def decide_v7(self, request: DecisionRequestV7) -> AdapterDecision:
+        headers: dict[str, str] = {}
+        if self.api_key:
+            headers["Authorization"] = f"Bearer {self.api_key}"
+        result = self.transport(
+            self.model.base_url or "",
+            {
+                "model": self.model.checkpoint,
+                "state": request.view,
+                "questions": request.question_payload(),
+            },
+            headers,
+            self.model.timeout_seconds,
+        )
+        return _answer_from_systemone(result)
+
 
 class OpenAIDecisionsAdapter:
     def __init__(
@@ -396,6 +571,18 @@ class OpenAIDecisionsAdapter:
         self.transport = transport
 
     def decide(self, state: Mapping[str, Any]) -> AdapterDecision:
+        return self._decide(
+            json.dumps(state, ensure_ascii=False),
+            QUESTION_INSTRUCTIONS,
+            ACTION_DESCRIPTIONS,
+        )
+
+    def decide_v7(self, request: DecisionRequestV7) -> AdapterDecision:
+        return self._decide(request.view, request.question, request.options)
+
+    def _decide(
+        self, input_text: str, instructions: str, options: Mapping[str, str]
+    ) -> AdapterDecision:
         api_key_env = self.model.api_key_env or "OPENAI_API_KEY"
         api_key = os.getenv(api_key_env, "")
         if not api_key:
@@ -404,15 +591,15 @@ class OpenAIDecisionsAdapter:
             self.model.base_url or "",
             {
                 "model": self.model.checkpoint,
-                "input": json.dumps(state, ensure_ascii=False),
+                "input": input_text,
                 "questions": [
                     {
                         "type": "choice",
                         "name": QUESTION_NAME,
-                        "instructions": QUESTION_INSTRUCTIONS,
+                        "instructions": instructions,
                         "choices": [
                             {"value": action, "description": description}
-                            for action, description in ACTION_DESCRIPTIONS.items()
+                            for action, description in options.items()
                         ],
                     }
                 ],
@@ -451,10 +638,26 @@ def build_decision_adapter(
     agent=None,
     decision_pipeline=None,
     transport: Transport = post_json,
+    protocol=None,
+    laya_renderer=None,
 ) -> tuple[ResolvedDecisionModel, DecisionAdapter]:
     model = resolve_decision_model(config)
-    if model.adapter == "laya":
-        adapter: DecisionAdapter = LayaAdapter(model, agent=agent)
+    is_v7 = bool(protocol is not None and getattr(protocol, "is_v7", False))
+    if model.adapter == "laya" and is_v7:
+        max_len = protocol.effective_router_view_max_len
+        if model.context_limit < max_len:
+            raise ValueError(
+                f"Laya context_limit {model.context_limit} is below router_view_max_len {max_len}"
+            )
+        adapter: DecisionAdapter = LayaAdapterV7(
+            model,
+            agent=agent,
+            renderer=laya_renderer,
+            max_len=max_len,
+            head_max_len=protocol.effective_laya_head_max_len,
+        )
+    elif model.adapter == "laya":
+        adapter = LayaAdapter(model, agent=agent)
     elif model.adapter == "hf_decision":
         adapter = HuggingFaceDecisionAdapter(
             model, decision_pipeline=decision_pipeline
