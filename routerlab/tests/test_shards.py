@@ -4,7 +4,7 @@ import json
 import sys
 import tempfile
 import unittest
-from dataclasses import asdict
+from dataclasses import asdict, replace
 from pathlib import Path
 
 from routerlab.cli import _load_existing_results
@@ -26,8 +26,9 @@ import shards  # noqa: E402
 TASKS = [f"Mbpp/{n}" for n in (11, 12, 13, 14, 15)]
 
 
-def make_run(run_dir: Path, task_ids: list[str]) -> list:
+def make_run(run_dir: Path, task_ids: list[str], manifest: str | None = None) -> list:
     config = v7_config()
+    config = replace(config, dataset=replace(config.dataset, manifest=manifest, limit=None))
     run_dir.mkdir(parents=True)
     (run_dir / "config.json").write_text(json.dumps(asdict(config)), encoding="utf-8")
     logger = RunLogger(run_dir)
@@ -72,7 +73,7 @@ class ShardTests(unittest.TestCase):
             single = make_run(root / "single", TASKS)
             parts = shards.shard_manifests({"dataset_hash": "h", "task_ids": TASKS}, 2)
             for index, part in enumerate(parts, start=1):
-                make_run(root / f"shard{index}", part["task_ids"])
+                make_run(root / f"shard{index}", part["task_ids"], manifest=f"shard{index}.json")
             code = shards.main([
                 "merge", "--manifest", str(manifest_path), "--out", str(root / "merged"),
                 str(root / "shard1"), str(root / "shard2"),

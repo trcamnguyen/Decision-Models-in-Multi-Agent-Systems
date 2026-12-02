@@ -75,10 +75,19 @@ def merge(args: argparse.Namespace) -> int:
     out.mkdir(parents=True, exist_ok=True)
 
     configs = [json.loads((d / "config.json").read_text(encoding="utf-8")) for d in shard_dirs]
-    base = _without_null_fields(configs[0])
+
+    def comparable(config: dict) -> dict:
+        # Each shard records its own shard manifest path; everything else must match.
+        value = json.loads(json.dumps(config))
+        value.get("dataset", {}).pop("manifest", None)
+        return _without_null_fields(value)
+
+    base = comparable(configs[0])
     for directory, config in zip(shard_dirs, configs):
-        if _without_null_fields(config) != base:
+        if comparable(config) != base:
             raise SystemExit(f"config.json of {directory} differs from the first shard")
+    merged_config = json.loads(json.dumps(configs[0]))
+    merged_config.setdefault("dataset", {})["manifest"] = str(args.manifest)
 
     rows: dict[str, dict[str, dict]] = {name: {} for name in LOGS}
     results = {}
@@ -107,7 +116,7 @@ def merge(args: argparse.Namespace) -> int:
     missing = [task_id for task_id in order if task_id not in results]
     ordered = [results[task_id] for task_id in order if task_id in results]
 
-    (out / "config.json").write_text(json.dumps(configs[0], indent=2, ensure_ascii=False), encoding="utf-8")
+    (out / "config.json").write_text(json.dumps(merged_config, indent=2, ensure_ascii=False), encoding="utf-8")
     (out / "manifest.json").write_text(
         json.dumps(
             {"dataset": "mbpp+", "dataset_hash": manifest["dataset_hash"], "task_ids": order},
