@@ -229,6 +229,16 @@ class DecisionRouterV7Tests(unittest.TestCase):
         self.assertEqual(metrics["infrastructure_error_episodes"], 1)
         self.assertEqual(metrics["valid_episodes"], 1)
 
+    def test_primary_metric_excludes_task_with_zero_plus_tests(self):
+        from dataclasses import replace
+
+        ok = run(v7_config(), self.router([answer("coder"), answer("STOP")]))
+        skipped = replace(ok, task_id="Mbpp/793")
+        metrics = aggregate_metrics([ok, skipped])["primary_metric"]
+        self.assertEqual(metrics["scored_episodes"], 1)
+        self.assertEqual(metrics["excluded_tasks"], ["Mbpp/793"])
+        self.assertEqual(metrics["plus_passed"], int(ok.final_success))
+
     def test_generative_router_parses_strictly(self):
         client = ReplayModelClient(['{"action": "repair_agent"}'])
         result = run(v7_config(), ModelRouter(client))

@@ -8,6 +8,12 @@ from .contracts import EpisodeResult
 from .router_errors import INFRASTRUCTURE_ERROR_CATEGORIES, ROUTER_ERROR_CATEGORIES
 
 
+# Frozen v7 protocol (decided 2026-12-09): the primary metric is the MBPP+ Plus
+# pass rate over 377 tasks. Mbpp/793 has zero Plus tests in MBPP+ v0.2.0, so a
+# Plus check on it passes any code; it is run but left out of the primary metric.
+PRIMARY_METRIC_EXCLUDED_TASKS = {"Mbpp/793": "zero_plus_tests"}
+
+
 def _rate(values: list[bool]) -> float:
     return sum(values) / len(values) if values else 0.0
 
@@ -227,8 +233,24 @@ def _v7_metrics(
         and item.termination_reason.startswith("router_error:")
     }
     valid = [ok for index, ok in enumerate(final_plus) if index not in infrastructure]
+    scored = [
+        ok
+        for item, ok in zip(episodes, final_plus)
+        if item.task_id not in PRIMARY_METRIC_EXCLUDED_TASKS
+    ]
+    excluded = sorted(
+        item.task_id for item in episodes if item.task_id in PRIMARY_METRIC_EXCLUDED_TASKS
+    )
     forced = sum(bool(step.metadata.get("forced_action")) for step in router_steps)
     return {
+        "primary_metric": {
+            "name": "final_plus_pass_rate",
+            "definition": "final code passes all MBPP+ Plus tests; tasks with zero Plus tests excluded",
+            "scored_episodes": len(scored),
+            "plus_passed": sum(scored),
+            "rate": _rate(scored) if scored else None,
+            "excluded_tasks": excluded,
+        },
         "router_errors": {
             "episodes_ended_by_router_error": sum(errors.values()),
             "router_error_episode_rate": sum(errors.values()) / len(episodes)

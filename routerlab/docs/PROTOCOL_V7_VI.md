@@ -2,6 +2,13 @@
 
 Ngày: 2026-12-02. Phạm vi bản này: mục 0, nhiệm vụ 1 (render input cho Laya) và nhiệm vụ 2 (action mask) trong `CLAUDE_CODE_TASK_router_v7.md`. Nhiệm vụ 3 (log xác suất đầy đủ, calibration, probe, độ nhạy), manifest dev/test và các lần chạy model thật **chưa làm** (xem mục 9).
 
+## 0. Giao thức đã chốt (2026-12-09, không đổi nữa)
+
+* **Phản hồi trong episode:** test Base ẩn, chế độ `feedback_policy: sanitized_diagnostic_v2` (trạng thái, số test pass/tổng, loại lỗi, mã nhận dạng lỗi; không có input, expected, traceback). Agent và router nhận cùng phản hồi này.
+* **Chỉ số chính:** tỉ lệ code cuối pass toàn bộ test Plus của MBPP+ v0.2.0, tính trên **377 task** (dev100 + test277). Mbpp/793 bị loại khỏi chỉ số chính vì có 0 test Plus (pass với mọi code); task này vẫn chạy và vẫn có trong log. Trong `metrics.json` của run v7: khóa `primary_metric` (`PRIMARY_METRIC_EXCLUDED_TASKS` trong `metrics.py`).
+* Không chuyển sang phương án "chỉ assert công khai" và không thêm TestGen.
+* Cách tính `final_success` (chỉ Plus) giữ nguyên.
+
 ## 1. Nguồn mã và branch
 
 | Mục | Giá trị |
