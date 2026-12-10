@@ -69,3 +69,45 @@ def extract_last_python_block(text):
     if not matches:
         return None
     return matches[-1].strip("\n") + "\n"
+
+
+ROUNDTRIP_SAMPLE = "```python\ndef f(x):\n    return x + 1  # ok\n```\n"
+
+
+def tokenizer_source(config, model, work_dir):
+    """Đường dẫn/ID tokenizer để nạp cho `model`.
+
+    Mặc định là chính repo model. Nếu backbone khai báo `tokenizer_class` (vd. DeepSeek-Coder:
+    transformers 5 nạp nhầm thành LlamaTokenizer, làm hỏng cả mã hóa lẫn giải mã), chép các file
+    tokenizer gốc của đúng revision vào `work_dir` và chỉ đổi `tokenizer_class`, để tokenizer được
+    dựng từ chính tokenizer.json gốc. Không đổi vocab, chat template hay token đặc biệt.
+    """
+    import json
+    import shutil
+    from huggingface_hub import snapshot_download
+    backbone = config["backbones"][model]
+    override = backbone.get("tokenizer_class")
+    if not override:
+        return model
+    try:  # đã có trong cache (Volume trên Modal, chạy offline)
+        src = Path(snapshot_download(model, revision=backbone["revision"], local_files_only=True))
+    except Exception:  # noqa: BLE001 - máy local chưa có cache: tải riêng các file tokenizer
+        src = Path(snapshot_download(model, revision=backbone["revision"],
+                                     allow_patterns=["tokenizer*.json", "special_tokens_map.json"]))
+    dst = Path(work_dir) / model.replace("/", "__")
+    dst.mkdir(parents=True, exist_ok=True)
+    for name in ["tokenizer.json", "tokenizer_config.json", "special_tokens_map.json"]:
+        if (src / name).exists():
+            shutil.copyfile(src / name, dst / name)
+    tok_config = json.loads((dst / "tokenizer_config.json").read_text(encoding="utf-8"))
+    tok_config["tokenizer_class"] = override
+    (dst / "tokenizer_config.json").write_text(json.dumps(tok_config, ensure_ascii=False, indent=1), encoding="utf-8")
+    return str(dst)
+
+
+def check_tokenizer_roundtrip(tokenizer):
+    """Lỗi nếu tokenizer không mã hóa/giải mã lại đúng một đoạn code (khoảng trắng, xuống dòng)."""
+    ids = tokenizer.encode(ROUNDTRIP_SAMPLE, add_special_tokens=False)
+    decoded = tokenizer.decode(ids)
+    if decoded != ROUNDTRIP_SAMPLE:
+        raise RuntimeError(f"tokenizer roundtrip failed ({type(tokenizer).__name__}): {decoded!r}")

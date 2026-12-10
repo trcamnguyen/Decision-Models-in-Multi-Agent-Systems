@@ -205,7 +205,55 @@
    "seconds": 133.69963817299998,
    "usd_estimate": 0.0023450916535544195,
    "timestamp": "2026-12-10T04:10:39.918806+00:00"
+  },
+  {
+   "stage": 1,
+   "kind": "cpu_prompt_check",
+   "worker": "W_F",
+   "seconds": 2.0034218360000002,
+   "usd_estimate": 3.514001900344e-05,
+   "timestamp": "2026-12-10T04:18:59.005081+00:00"
+  },
+  {
+   "stage": 2,
+   "kind": "gpu_generate",
+   "tag": "smoke",
+   "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+   "seconds": 248.65447902679443,
+   "load_s": 228.3835175037384,
+   "gen_s": 20.21156930923462,
+   "jobs": [
+    {
+     "log_name": "W_E",
+     "generated": 5,
+     "gen_s": 20.21156930923462
+    }
+   ],
+   "infra_retries": 0,
+   "interrupted": false,
+   "vllm_version": "0.21.0",
+   "gpu_name": "NVIDIA L4",
+   "usd_estimate": 0.05122282267951965,
+   "timestamp": "2026-12-10T04:25:10.445688+00:00"
+  },
+  {
+   "stage": 2,
+   "kind": "cpu_score",
+   "tag": "smoke",
+   "samples": 5,
+   "seconds": 23.404920947999997,
+   "usd_estimate": 0.00041052231342791993,
+   "timestamp": "2026-12-10T04:26:08.689265+00:00"
+  },
+  {
+   "stage": 2,
+   "kind": "gpu_failed_startup",
+   "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+   "note": "3 GPU attempts failed before model load (HF offline tokenizer lookup); not timed, estimated 3 x 40 s",
+   "seconds": 120,
+   "usd_estimate": 0.02472,
+   "timestamp": "2026-12-10T04:26:20.410979+00:00"
   }
  ],
- "total_usd_estimate": 0.337867
+ "total_usd_estimate": 0.414255
 }

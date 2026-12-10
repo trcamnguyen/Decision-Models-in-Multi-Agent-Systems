@@ -71,11 +71,14 @@ def prompt_lengths(worker_id: str):
     os.environ["HF_HUB_OFFLINE"] = "1"
     sys.path.insert(0, "/root")
     from transformers import AutoTokenizer
-    from slm_mas.workers.pool import build_messages, chat_token_ids, load_pool_config, load_template, worker_spec
+    from slm_mas.workers.pool import (build_messages, chat_token_ids, check_tokenizer_roundtrip, load_pool_config,
+                                      load_template, tokenizer_source, worker_spec)
     start = time.monotonic()
     config = load_pool_config("/root/configs/pool_workers.yaml")
     spec = worker_spec(config, worker_id)
-    tok = AutoTokenizer.from_pretrained(spec["model"], revision=spec["revision"])
+    source = tokenizer_source(config, spec["model"], "/tmp/tokenizers")
+    tok = AutoTokenizer.from_pretrained(source, **({} if source != spec["model"] else {"revision": spec["revision"]}))
+    check_tokenizer_roundtrip(tok)
     template = load_template(config, spec["prompt_id"])
     rows = [json.loads(l) for l in Path("/data/mbpp_plus.jsonl").read_text().splitlines() if l.strip()]
     lengths = {r["task_id"]: len(chat_token_ids(tok, build_messages(config, spec["prompt_id"], r["prompt"], template)))
@@ -231,7 +234,8 @@ def generate_backbone(model: str, jobs: list, tag: str, batch_size: int = 100, s
     from vllm import LLM, SamplingParams
     from vllm.inputs import TokensPrompt
     sys.path.insert(0, "/root")
-    from slm_mas.workers.pool import build_messages, chat_token_ids, extract_last_python_block, load_pool_config, load_template, worker_spec
+    from slm_mas.workers.pool import (build_messages, chat_token_ids, check_tokenizer_roundtrip, extract_last_python_block,
+                                      load_pool_config, load_template, tokenizer_source, worker_spec)
 
     root = Path(RUNS_MOUNT) / tag
     (root / "raw").mkdir(parents=True, exist_ok=True)
@@ -254,13 +258,15 @@ def generate_backbone(model: str, jobs: list, tag: str, batch_size: int = 100, s
     revision = config["backbones"][model]["revision"]
 
     t_load = time.time()
-    llm = LLM(model=model, revision=revision, dtype=gen["dtype"], quantization=None, max_model_len=gen["max_model_len"],
+    tokenizer_path = tokenizer_source(config, model, "/tmp/tokenizers")
+    llm = LLM(model=model, revision=revision, tokenizer=tokenizer_path, dtype=gen["dtype"], quantization=None, max_model_len=gen["max_model_len"],
               seed=gen["seed"], generation_config="vllm", gpu_memory_utilization=0.90)
     tokenizer = llm.get_tokenizer()
+    check_tokenizer_roundtrip(tokenizer)
     t_loaded = time.time()
     gpu_name = torch.cuda.get_device_name(0)
     timing = {"model": model, "container_start_to_loaded_s": t_loaded - _CONTAINER_T0, "llm_init_s": t_loaded - t_load,
-              "jobs": [], "gpu": gpu_name, "vllm_version": vllm.__version__, "infra_retries": infra_retries}
+              "jobs": [], "gpu": gpu_name, "tokenizer": type(tokenizer).__name__, "vllm_version": vllm.__version__, "infra_retries": infra_retries}
     batches_done = 0
     for job in jobs:
         spec = worker_spec(config, job["worker_id"])

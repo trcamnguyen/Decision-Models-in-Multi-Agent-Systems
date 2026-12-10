@@ -25,7 +25,8 @@ backbones:
   Qwen/Qwen2.5-Coder-1.5B-Instruct: {revision: 2e1fd397ee46e1388853d2af2c993145b0f1098a, size_b: 1.5, gated: false}
   Qwen/Qwen2.5-Coder-7B-Instruct: {revision: c03e6d358207e414f1eca0bb1891e29f1db0e242, size_b: 7, gated: false}
   Qwen/Qwen2.5-7B-Instruct: {revision: a09a35458c702b33eeacc393d103063234e8bc28, size_b: 7, gated: false}
-  deepseek-ai/deepseek-coder-6.7b-instruct: {revision: e5d64addd26a6a1db0f9b863abf6ee3141936807, size_b: 6.7, gated: false}
+  # transformers 5 nạp tokenizer DeepSeek thành LlamaTokenizer (sai pre-tokenizer byte-level): dựng từ tokenizer.json gốc.
+  deepseek-ai/deepseek-coder-6.7b-instruct: {revision: e5d64addd26a6a1db0f9b863abf6ee3141936807, size_b: 6.7, gated: false, tokenizer_class: PreTrainedTokenizerFast}
   meta-llama/Llama-3.1-8B-Instruct: {revision: 0e9e39f249a16976918f6564b8830bc894c89659, size_b: 8, gated: true}
 
 workers:

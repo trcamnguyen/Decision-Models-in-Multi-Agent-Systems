@@ -8,10 +8,12 @@ import argparse
 import json
 from pathlib import Path
 import sys
+import tempfile
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1] / "src"))
-from slm_mas.workers.pool import build_messages, chat_token_ids, load_pool_config, load_template, worker_spec  # noqa: E402
+from slm_mas.workers.pool import (build_messages, chat_token_ids, check_tokenizer_roundtrip, load_pool_config,  # noqa: E402
+                                  load_template, tokenizer_source, worker_spec)
 
 
 def main():
@@ -24,14 +26,18 @@ def main():
     no_assert = [r["task_id"] for r in rows if "assert" not in r["prompt"]]
     limit = config["generation"]["max_model_len"]
     from transformers import AutoTokenizer
-    report, bad = {"n_tasks": len(rows), "tasks_without_assert": no_assert, "max_model_len": limit, "workers": {}}, []
+    old = HERE / "prompt_check.json"
+    previous = json.loads(old.read_text(encoding="utf-8"))["workers"] if old.exists() else {}
+    report, bad = {"n_tasks": len(rows), "tasks_without_assert": no_assert, "max_model_len": limit, "workers": previous}, []
     for wid in args.workers or [w["id"] for w in config["workers"]]:
         spec = worker_spec(config, wid)
         try:
-            tok = AutoTokenizer.from_pretrained(spec["model"], revision=spec["revision"])
+            source = tokenizer_source(config, spec["model"], tempfile.mkdtemp())
+            tok = AutoTokenizer.from_pretrained(source, **({} if source != spec["model"] else {"revision": spec["revision"]}))
         except Exception as error:  # noqa: BLE001 - gated model without token
             report["workers"][wid] = {"status": "tokenizer_unavailable", "error": type(error).__name__}
             continue
+        check_tokenizer_roundtrip(tok)
         template = load_template(config, spec["prompt_id"])
         lengths = {r["task_id"]: len(chat_token_ids(tok, build_messages(config, spec["prompt_id"], r["prompt"], template)))
                    for r in rows}
