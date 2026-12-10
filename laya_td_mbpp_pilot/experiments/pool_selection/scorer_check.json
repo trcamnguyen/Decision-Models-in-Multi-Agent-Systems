@@ -1,0 +1,51 @@
+{
+ "task_ids": [
+  "Mbpp/3",
+  "Mbpp/8",
+  "Mbpp/18",
+  "Mbpp/67",
+  "Mbpp/86"
+ ],
+ "results": {
+  "Mbpp/3": {
+   "evaluation_status": "evaluated",
+   "base_pass": true,
+   "plus_pass": true,
+   "final_code_hash": "ad5ce53de189a0f10c36880a137bee86e45caac2e0e38fb5c961bf00aa96b3e5"
+  },
+  "Mbpp/8": {
+   "evaluation_status": "evaluated",
+   "base_pass": true,
+   "plus_pass": true,
+   "final_code_hash": "8fdc627c00ee7af2a38a7c5c670de1c005baf9c16a4417cf59e575fe79cb4f1d"
+  },
+  "Mbpp/18": {
+   "evaluation_status": "evaluated",
+   "base_pass": true,
+   "plus_pass": true,
+   "final_code_hash": "3fcf1eda45f79aa4d46ee3060da6deebec7f9a280328d55c5d0d6e53859c5ad8"
+  },
+  "Mbpp/67": {
+   "evaluation_status": "evaluated",
+   "base_pass": true,
+   "plus_pass": true,
+   "final_code_hash": "7ebcb33d22cb9fa943f745dface92f21a3825f00aed086ec924caf051662d9dd"
+  },
+  "Mbpp/86": {
+   "evaluation_status": "evaluated",
+   "base_pass": true,
+   "plus_pass": true,
+   "final_code_hash": "ac979a2eff094e816619a6690bba52aad1da3000ab1cbbd3069e27d070affc1f"
+  }
+ },
+ "all_pass": true,
+ "evalplus_version": "0.3.1",
+ "evalplus_defaults": {
+  "min_time_limit": 1.0,
+  "gt_time_limit_factor": 4.0,
+  "mini": false,
+  "noextreme": false
+ },
+ "cpu": 1.0,
+ "memory_mb": 2048
+}

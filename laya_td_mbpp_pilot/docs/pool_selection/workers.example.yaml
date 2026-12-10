@@ -1,0 +1,9 @@
+# VÍ DỤ config worker thật mà framework nạp. Thay bằng config của repo
+# (hoặc sửa load_workers() trong check_cards.py cho khớp định dạng của repo).
+workers:
+  - {id: W_A, model: Qwen/Qwen2.5-Coder-1.5B-Instruct, prompt_id: mbpp_direct_v1}
+  - {id: W_B, model: Qwen/Qwen2.5-Coder-7B-Instruct, prompt_id: mbpp_direct_v1}
+  - {id: W_C, model: Qwen/Qwen2.5-Coder-7B-Instruct, prompt_id: mbpp_plan_v1}
+  - {id: W_D, model: Qwen/Qwen2.5-7B-Instruct, prompt_id: mbpp_plan_v1}
+  - {id: W_E, model: deepseek-ai/deepseek-coder-6.7b-instruct, prompt_id: mbpp_direct_v1}
+  - {id: W_F, model: meta-llama/Llama-3.1-8B-Instruct, prompt_id: mbpp_direct_v1}

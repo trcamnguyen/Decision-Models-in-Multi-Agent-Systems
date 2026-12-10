@@ -1,0 +1,67 @@
+# Agent card – trục MBPP+ (routing một bước)
+# Nguồn duy nhất cho mọi orchestrator (Jev, Laya, LLM-baseline).
+# KHÔNG thêm trường ngoài schema; KHÔNG ghi thông tin lấy từ kết quả chạy (C6).
+# Trường `role` là nhãn thiết kế nội bộ, KHÔNG được render cho orchestrator.
+
+version: v0.1
+template_version: t1
+cost_formula: size_b / min(size_b)   # xấp xỉ FLOPs mỗi token, chuẩn hóa theo worker nhỏ nhất
+
+strategies:
+  direct: mbpp_direct_v1
+  plan_then_code: mbpp_plan_v1
+
+cards:
+  - id: W_A
+    role: cheap_tier
+    model: Qwen/Qwen2.5-Coder-1.5B-Instruct
+    family: Qwen2.5-Coder
+    size_b: 1.5
+    specialization: code
+    strategy: direct
+    relative_cost: 1.0
+
+  - id: W_B
+    role: reference_coder
+    model: Qwen/Qwen2.5-Coder-7B-Instruct
+    family: Qwen2.5-Coder
+    size_b: 7
+    specialization: code
+    strategy: direct
+    relative_cost: 4.7
+
+  - id: W_C
+    role: strategy_control
+    model: Qwen/Qwen2.5-Coder-7B-Instruct
+    family: Qwen2.5-Coder
+    size_b: 7
+    specialization: code
+    strategy: plan_then_code
+    relative_cost: 4.7
+
+  - id: W_D
+    role: general_reasoner
+    model: Qwen/Qwen2.5-7B-Instruct
+    family: Qwen2.5
+    size_b: 7
+    specialization: general
+    strategy: plan_then_code
+    relative_cost: 4.7
+
+  - id: W_E
+    role: other_family_coder
+    model: deepseek-ai/deepseek-coder-6.7b-instruct
+    family: DeepSeek-Coder
+    size_b: 6.7
+    specialization: code
+    strategy: direct
+    relative_cost: 4.5
+
+  - id: W_F
+    role: other_family_general
+    model: meta-llama/Llama-3.1-8B-Instruct
+    family: Llama-3.1
+    size_b: 8
+    specialization: general
+    strategy: direct
+    relative_cost: 5.3

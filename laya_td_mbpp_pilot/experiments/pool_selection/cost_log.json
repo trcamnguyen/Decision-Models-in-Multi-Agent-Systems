@@ -1,0 +1,44 @@
+{
+ "entries": [
+  {
+   "stage": 1,
+   "kind": "cpu_score_canonical",
+   "seconds": 7.27258333,
+   "usd_estimate": 0.00012756111160819997,
+   "timestamp": "2026-12-10T03:30:25.964157+00:00"
+  },
+  {
+   "stage": 1,
+   "kind": "cpu_download",
+   "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+   "seconds": 24.353004143,
+   "usd_estimate": 0.00042715169266821995,
+   "timestamp": "2026-12-10T03:31:14.949943+00:00"
+  },
+  {
+   "stage": 1,
+   "kind": "cpu_download",
+   "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "seconds": 78.134347853,
+   "usd_estimate": 0.0013704764613416197,
+   "timestamp": "2026-12-10T03:32:09.277394+00:00"
+  },
+  {
+   "stage": 1,
+   "kind": "cpu_download",
+   "model": "Qwen/Qwen2.5-7B-Instruct",
+   "seconds": 78.888204512,
+   "usd_estimate": 0.0013836991071404798,
+   "timestamp": "2026-12-10T03:32:10.410761+00:00"
+  },
+  {
+   "stage": 1,
+   "kind": "cpu_download",
+   "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+   "seconds": 76.165831036,
+   "usd_estimate": 0.0013359486763714398,
+   "timestamp": "2026-12-10T03:32:10.448250+00:00"
+  }
+ ],
+ "total_usd_estimate": 0.004645
+}

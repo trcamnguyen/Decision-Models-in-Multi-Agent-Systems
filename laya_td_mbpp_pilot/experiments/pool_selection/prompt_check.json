@@ -1,0 +1,46 @@
+{
+ "n_tasks": 378,
+ "tasks_without_assert": [],
+ "max_model_len": 4096,
+ "workers": {
+  "W_A": {
+   "status": "ok",
+   "max_prompt_tokens": 219,
+   "worst_task": "Mbpp/578",
+   "max_new_tokens": 512,
+   "over_limit": []
+  },
+  "W_B": {
+   "status": "ok",
+   "max_prompt_tokens": 219,
+   "worst_task": "Mbpp/578",
+   "max_new_tokens": 512,
+   "over_limit": []
+  },
+  "W_C": {
+   "status": "ok",
+   "max_prompt_tokens": 233,
+   "worst_task": "Mbpp/578",
+   "max_new_tokens": 1024,
+   "over_limit": []
+  },
+  "W_D": {
+   "status": "ok",
+   "max_prompt_tokens": 233,
+   "worst_task": "Mbpp/578",
+   "max_new_tokens": 1024,
+   "over_limit": []
+  },
+  "W_E": {
+   "status": "ok",
+   "max_prompt_tokens": 200,
+   "worst_task": "Mbpp/578",
+   "max_new_tokens": 512,
+   "over_limit": []
+  },
+  "W_F": {
+   "status": "tokenizer_unavailable",
+   "error": "OSError"
+  }
+ }
+}

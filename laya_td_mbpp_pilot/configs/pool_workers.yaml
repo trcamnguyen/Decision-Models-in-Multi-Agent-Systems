@@ -1,0 +1,46 @@
+# Worker config THẬT cho thí nghiệm chọn pool (trục MBPP+).
+# Nguồn duy nhất cho ánh xạ worker id -> backbone + prompt; được nạp bởi slm_mas.workers.pool
+# và được check_cards.py dùng để kiểm tra P1. Không ghi thông tin rút từ kết quả chạy.
+version: pool_v1
+system_prompt: "You are a Python programmer."
+
+generation:
+  temperature: 0
+  top_p: 1
+  seed: 2026
+  dtype: bfloat16
+  quantization: null
+  max_model_len: 4096
+  vllm_version: "0.21.0"
+  transformers_version: "5.8.1"
+  gpu: L4
+  batch_size: 100
+
+prompts:
+  mbpp_direct_v1: {file: prompts/mbpp_direct_v1.txt, max_new_tokens: 512}
+  mbpp_plan_v1: {file: prompts/mbpp_plan_v1.txt, max_new_tokens: 1024}
+
+# Revision ghim theo commit SHA trên Hugging Face (resolve ngày 2026-12-10).
+backbones:
+  Qwen/Qwen2.5-Coder-1.5B-Instruct: {revision: 2e1fd397ee46e1388853d2af2c993145b0f1098a, size_b: 1.5, gated: false}
+  Qwen/Qwen2.5-Coder-7B-Instruct: {revision: c03e6d358207e414f1eca0bb1891e29f1db0e242, size_b: 7, gated: false}
+  Qwen/Qwen2.5-7B-Instruct: {revision: a09a35458c702b33eeacc393d103063234e8bc28, size_b: 7, gated: false}
+  deepseek-ai/deepseek-coder-6.7b-instruct: {revision: e5d64addd26a6a1db0f9b863abf6ee3141936807, size_b: 6.7, gated: false}
+  meta-llama/Llama-3.1-8B-Instruct: {revision: 0e9e39f249a16976918f6564b8830bc894c89659, size_b: 8, gated: true}
+
+workers:
+  - {id: W_A, model: Qwen/Qwen2.5-Coder-1.5B-Instruct, prompt_id: mbpp_direct_v1}
+  - {id: W_B, model: Qwen/Qwen2.5-Coder-7B-Instruct, prompt_id: mbpp_direct_v1}
+  - {id: W_C, model: Qwen/Qwen2.5-Coder-7B-Instruct, prompt_id: mbpp_plan_v1}
+  - {id: W_D, model: Qwen/Qwen2.5-7B-Instruct, prompt_id: mbpp_plan_v1}
+  - {id: W_E, model: deepseek-ai/deepseek-coder-6.7b-instruct, prompt_id: mbpp_direct_v1}
+  - {id: W_F, model: meta-llama/Llama-3.1-8B-Instruct, prompt_id: mbpp_direct_v1}
+
+# Đơn giá Modal (đối chiếu https://modal.com/pricing ngày 2026-12-10).
+pricing:
+  l4_usd_per_second: 0.000206
+  cpu_usd_per_core_second: 0.0000131
+  memory_usd_per_gib_second: 0.00000222
+budget:
+  ceiling_usd: 10
+  stop_fraction: 0.8
