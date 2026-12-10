@@ -20,7 +20,7 @@ from slm_mas.workers.pool import load_pool_config, worker_spec  # noqa: E402
 SEED = 2026
 N_BOOT = 10_000
 GAP_MIN = 0.05            # C1
-P_MIN = 0.50              # C2(ii) – đề xuất, có độ nhạy
+P_MIN = 0.50              # C2(ii) – đã chốt (2026-12-09), vẫn báo cáo độ nhạy
 GAP_GRID = (0.03, 0.05, 0.07)
 P_GRID = (0.30, 0.50, 0.70)
 KNN_K = 5

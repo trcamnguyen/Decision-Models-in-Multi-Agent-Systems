@@ -1,6 +1,6 @@
 # Tiêu chí chọn agent pool – Trục MBPP+ (routing một bước)
 
-> **Trạng thái:** Bản nháp · **Ngày chốt:** ____ · **Phiên bản:** v0.5
+> **Trạng thái:** Đã chốt · **Ngày chốt:** 2026-12-09 · **Phiên bản:** v0.6
 > Tiêu chí được chốt **trước** khi chạy ma trận ứng viên và áp dụng **sau** khi có kết quả trên tập dev. Mọi thay đổi sau ngày chốt phải ghi vào mục *Lịch sử thay đổi*.
 
 ## 1. Mục tiêu
@@ -27,7 +27,7 @@ Pool phải thỏa các điều kiện cần để phép đo phân biệt đư�
 | # | Tiêu chí | Ngưỡng | Lý do |
 |---|---|---|---|
 | **C1** | Đủ khoảng trống | Gap ≥ 5 điểm **và** cận dưới CI 95% (bootstrap trên dev) > `ε/n` | Gap là phần cải thiện tối đa so với luôn chọn BSW. 5 điểm ≈ 14 bài test; dưới mức này, chênh lệch giữa các orchestrator khó đạt ý nghĩa thống kê (McNemar) |
-| **C2** | Không có worker thừa | Loại `A` nếu ∃ `B`: `S_A ⊆ S_B` và `c_A ≥ c_B`. Worker được giữ phải thỏa (i) có số bài "chỉ mình nó giải được" > `ε`, **hoặc** (ii) là worker rẻ nhất trong tổ hợp và `p ≥ 50%` *(đề xuất; độ nhạy 30/50/70%)* | Oracle không bao giờ chọn worker bị trội; nó chỉ thêm một phương án sai. (ii) giữ worker rẻ vì vai trò chi phí: với `c_rẻ/c_BSW ≈ 0,21`, `p = 50%` ứng với tiềm năng tiết kiệm tối đa ≈ 39% so với luôn dùng BSW. Ngưỡng này mang tính quy ước nên bắt buộc báo cáo độ nhạy |
+| **C2** | Không có worker thừa | Loại `A` nếu ∃ `B`: `S_A ⊆ S_B` và `c_A ≥ c_B`. Worker được giữ phải thỏa (i) có số bài "chỉ mình nó giải được" > `ε`, **hoặc** (ii) là worker rẻ nhất trong tổ hợp và `p ≥ 50%` *(đã chốt; vẫn báo cáo độ nhạy 30/50/70%)* | Oracle không bao giờ chọn worker bị trội; nó chỉ thêm một phương án sai. (ii) giữ worker rẻ vì vai trò chi phí: với `c_rẻ/c_BSW ≈ 0,21`, `p = 50%` ứng với tiềm năng tiết kiệm tối đa ≈ 39% so với luôn dùng BSW. Ngưỡng này mang tính quy ước nên bắt buộc báo cáo độ nhạy |
 | **C3** | Có ≥ 2 tầng chi phí | Ít nhất 1 worker ≤ 3B và 1 worker ≥ 7B | Cần để đo vế chi phí; là phương án dự phòng khi C1 không thỏa |
 | **C4** | Kích thước pool | 3–4 worker | 2 worker thì routing suy biến thành nhị phân; trên 4 làm tăng chi phí và không gian nhãn, gây bất lợi không đều cho các decision model có đầu ra cấu trúc |
 | **C5** | Đoán được từ đề *(báo cáo, không loại)* | Router kNN trên embedding của đề, leave-one-out trên dev, so với BSW và random | Gap đo khả năng khi đã biết đáp án. kNN thắng là điều kiện đủ để có tín hiệu; kNN thua thì chưa kết luận được |
@@ -65,7 +65,9 @@ Mọi metric dưới đây tính **chỉ trên dev** (n = 100), trừ khi ghi kh
 - [ ] Chốt danh sách ứng viên (mục 5), prompt (mục 6), agent card (mục 7)
 - [ ] `check_cards.py` đạt P1–P4 với config worker thật (mục 8)
 - [ ] Chốt tham số sinh, tiêu chí pass, file chia dev/test
-- [ ] Teammate và GVHD duyệt; điền **Ngày chốt**
+- [x] Điền **Ngày chốt**: 2026-12-09
+- [x] Người dùng duyệt pool {W_A, W_D, W_E, W_F} (2026-12-10)
+- [ ] GVHD duyệt
 
 **Sau khi chạy ma trận ứng viên (sinh đủ 378 bài, metric tính trên 377 bài không gồm `Mbpp/793`; chỉ bước chọn pool nhìn dev)**
 1. Ứng viên có tỉ lệ trích xuất code thất bại > 10% → sửa prompt hoặc hạ tầng rồi chạy lại, không loại.
@@ -215,3 +217,4 @@ Nếu config worker trong repo có định dạng khác `workers.example.yaml`, 
 | 2026-12-10 | v0.3 | Chốt mục tiêu (a) và seed 2026; định lượng C2(ii) bằng `p ≥ 50%` kèm độ nhạy; bỏ ứng viên 14B; cùng GPU L4 | Quyết định của người dùng; tối ưu chi phí Modal mà không đổi phép đo |
 | 2026-12-10 | v0.4 | Thêm mục 3.1 – định nghĩa 14 metric chọn pool; chi phí tổ hợp để phá hòa = M9 | Để chọn pool tái lập được và không mơ hồ khi cài đặt |
 | 2026-12-10 | v0.5 | Bỏ `Mbpp/793` trước khi chia; dev/test = 100 / 277 trên 377 bài (vẫn sinh đủ 378 bài) | `Mbpp/793` có 0 test Plus nên `pass_plus` đúng với mọi code; thống nhất với protocol v7 |
+| 2026-12-10 | v0.6 | Điền Ngày chốt 2026-12-09; chốt ngưỡng C2(ii) `p ≥ 50%`; người dùng duyệt pool {W_A, W_D, W_E, W_F} | Quyết định của người dùng sau khi xem báo cáo dev; ngưỡng p không làm đổi pool (cả 9 tổ hợp ngưỡng chọn cùng pool) |

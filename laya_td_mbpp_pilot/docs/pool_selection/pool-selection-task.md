@@ -1,6 +1,6 @@
 # Nhiệm vụ cho Claude Code: Chạy ma trận ứng viên và chọn agent pool (trục MBPP+)
 
-> **Phiên bản:** v1.1 · **Tài liệu gốc (bắt buộc đọc trước):** `pool-selection-criteria.md` (v0.5, metric ở mục 3.1).
+> **Phiên bản:** v1.2 · **Tài liệu gốc (bắt buộc đọc trước):** `pool-selection-criteria.md` (v0.6, metric ở mục 3.1).
 > Khi tài liệu này và tài liệu gốc mâu thuẫn → **dừng lại và hỏi**, không tự chọn.
 > **Nhánh làm việc:** `pool_selection` (tạo từ `laya_td_mbpp_pilot` @ `520b166`). **Không** sửa nhánh `mbpp_dynamic_routing`.
 
@@ -45,7 +45,7 @@ Bối cảnh: điều kiện chính của thí nghiệm là **mục tiêu (a)** 
 | Đo nhiễu `ε` | Chạy W_B thêm 1 lần trên 100 bài dev (cách làm ở mục 3.3); `ε` = số bài dev có `pass_plus` khác nhau giữa 2 lần |
 | Bootstrap | 10.000 lần lấy mẫu lại trên dev, seed 2026; tính lại cả Oracle lẫn BSW trong mỗi lần |
 | Ngưỡng C1 | Gap ≥ 0,05 **và** cận dưới CI 95% của gap > `ε / 100` |
-| Ngưỡng C2(ii) | worker rẻ nhất trong tổ hợp phủ ≥ **50%** `S_BSW` *(đề xuất, chờ xác nhận; vẫn chạy được, xem mục 8)* |
+| Ngưỡng C2(ii) | worker rẻ nhất trong tổ hợp phủ ≥ **50%** `S_BSW` *(đã chốt 2026-12-09)* |
 | Hòa ở bước 4 | `|gap_1 − gap_2| ≤ ε / 100` → phá hòa bằng chi phí oracle-rẻ-nhất (M9), rồi số worker |
 | C5 – kNN | embedding `BAAI/bge-small-en-v1.5` trên trường `prompt`, **chạy trên CPU**; cosine; **k = 5 cố định, không tinh chỉnh**; leave-one-out trên dev |
 | GPU | **L4 24GB** cho cả 6 ứng viên |
@@ -211,8 +211,9 @@ Nhiệm vụ coi như xong khi đạt đủ các điều kiện sau:
 - [x] Mục tiêu (a) là điều kiện chính
 - [x] Seed 2026
 - [x] Trần ngân sách: $10 (mặc định, người dùng có thể đổi trước khi chạy)
-- [ ] Ngưỡng `p ≥ 50%` cho C2(ii) – **không chặn việc chạy**: Giai đoạn 0–3 không phụ thuộc ngưỡng này; Giai đoạn 4 báo cáo cả 30/50/70%. Người dùng chốt trước khi duyệt pool ở Giai đoạn 5.
-- [ ] Ngày chốt trong `pool-selection-criteria.md` – người dùng điền trước Giai đoạn 3
+- [x] Ngưỡng `p ≥ 50%` cho C2(ii) – người dùng chốt; vẫn báo cáo độ nhạy 30/50/70%
+- [x] Ngày chốt trong `pool-selection-criteria.md`: 2026-12-09
+- [x] Người dùng duyệt pool {W_A, W_D, W_E, W_F} (2026-12-10) → Giai đoạn 6
 - [x] Nhánh làm việc `pool_selection`, tạo từ `laya_td_mbpp_pilot`
 - [x] Bỏ `Mbpp/793` trước khi chia: dev/test = 100 / 277 trên 377 bài (cách A); vẫn sinh đủ 378 bài
 - [x] Phá hòa ở bước 4 bằng M9 (theo `pool-selection-criteria.md` v0.4 trở đi)
@@ -227,3 +228,4 @@ Nhiệm vụ coi như xong khi đạt đủ các điều kiện sau:
 |---|---|---|
 | 2026-12-10 | v1.0 | Bản đầu tiên |
 | 2026-12-10 | v1.1 | Nhánh `pool_selection`; dev/test 100/277 (bỏ `Mbpp/793`); chấm điểm trên Modal CPU; hàm `extract_last_python_block`; vLLM 0.21.0 + ghim revision; đơn giá L4 0.000206 $/giây; tài liệu gốc v0.5 |
+| 2026-12-10 | v1.2 | Chốt ngưỡng C2(ii) `p ≥ 50%`; Ngày chốt 2026-12-09; duyệt pool {W_A, W_D, W_E, W_F}; tài liệu gốc v0.6 |

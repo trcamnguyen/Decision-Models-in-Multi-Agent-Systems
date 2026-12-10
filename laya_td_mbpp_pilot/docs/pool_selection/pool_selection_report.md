@@ -1,7 +1,18 @@
-# Báo cáo chọn agent pool – trục MBPP+ (chỉ dev)
+# Báo cáo chọn agent pool – trục MBPP+
 
-> Theo `pool-selection-criteria.md` v0.5 và `pool-selection-task.md` v1.1 · nhánh `pool_selection` · ngày 2026-12-10.
-> Mọi số liệu dưới đây tính trên **100 bài dev** (n = 100). **Không có số liệu test.** Trạng thái: **chờ duyệt, chưa đóng băng.**
+> Theo `pool-selection-criteria.md` v0.6 (Ngày chốt 2026-12-09) và `pool-selection-task.md` v1.2 · nhánh `pool_selection` · ngày 2026-12-10.
+> Mục 1–7 tính trên **100 bài dev** (n = 100) và được viết **trước khi** tính bất kỳ số liệu test nào. Số liệu test chỉ có ở mục 9.
+> Trạng thái: **pool đã được duyệt và đóng băng** – {W_A, W_D, W_E, W_F} (`experiments/pool_selection/pool_frozen.yaml`).
+
+## 0. Quyết định đã chốt (2026-12-10)
+
+| Quyết định | Giá trị | Ghi chú |
+|---|---|---|
+| Ngày chốt tiêu chí | **2026-12-09** | Các thay đổi v0.3–v0.6 sau ngày này đều đã ghi trong lịch sử thay đổi của tài liệu gốc |
+| Ngưỡng C2(ii) | **`p ≥ 50%`** | Không làm đổi pool: cả 9 tổ hợp ngưỡng chọn cùng pool (mục 4) |
+| Pool | **{W_A, W_D, W_E, W_F}** | Người dùng duyệt theo đúng kết quả bước 4; chấp nhận các lưu ý ở mục 5 |
+| Người duyệt | Tran Ngoc Cam Nguyen | GVHD chưa duyệt |
+| Đóng băng | `pool_frozen.yaml`, commit chọn pool `e3e376c` | Sau thời điểm này không đổi pool dựa trên số liệu test |
 
 ## 1. Thiết lập
 
@@ -74,7 +85,7 @@ Tiềm năng tiết kiệm của oracle-rẻ-nhất so với luôn dùng BSW là
 
 Hai trục tạo bù trừ hai chiều mạnh nhất là **họ model** (B↔E: 11 so với 7) và **kích thước** (17 so với 6). Trục chiến lược tạo bù trừ ít nhất (6 so với 4).
 
-## 5. Điểm cần người duyệt lưu ý
+## 5. Điểm người duyệt đã lưu ý khi duyệt
 
 1. **Pool đề xuất thắng sát nút.** Pool A+D+E+F hơn các tổ hợp đứng sau đúng **1 bài** (gap 0,12 so với 0,11). Pool này không chứa W_B, worker tốt nhất trên dev. A+B+D+E có gap 0,11, nhưng BSW (0,71) và Oracle (0,82) đều cao hơn. Vì ε = 0, luật hòa "chênh lệch gap ≤ ε/n" không gom được hai tổ hợp này vào một nhóm hòa. Do winner's curse, gap trên test dự kiến sẽ thấp hơn trên dev.
 2. **ε = 0 làm C2(i) lỏng:** chỉ cần 1 bài chỉ-mình-nó-giải là đạt, như W_F với 1 bài. Tôi vẫn áp dụng đúng tiêu chí đã chốt.
@@ -111,5 +122,37 @@ Hai trục tạo bù trừ hai chiều mạnh nhất là **họ model** (B↔E: 
   - EvalPlus nạp nhầm toàn bộ dataset vì import trước khi đặt biến môi trường.
   - Thiếu revision của tokenizer khi chạy offline (2 lần, mỗi lần 3 lần thử).
 - Smoke test dùng lô 2 bài để kiểm tra việc ghi theo lô; ma trận chính dùng lô 100 bài.
-- **Chưa điền "Ngày chốt"** trong `pool-selection-criteria.md`. File nhiệm vụ yêu cầu điền trước Giai đoạn 3; người dùng cần bổ sung.
-- Ngưỡng `p ≥ 50%` của C2(ii) vẫn đang chờ chốt. Ngưỡng này không ảnh hưởng tới pool được chọn: cả 4 worker đều thỏa C2 theo nhánh (i), và cả 9 tổ hợp ngưỡng đều chọn cùng một pool.
+- **Ngày chốt** được người dùng điền là 2026-12-09, sau khi đã chạy ma trận. Các thay đổi tiêu chí từ v0.3 đến v0.6 (đều ngày 2026-12-10) có ghi trong lịch sử thay đổi; không thay đổi nào dựa trên kết quả dev.
+- Ngưỡng `p ≥ 50%` của C2(ii) được chốt ở bước duyệt. Ngưỡng này không ảnh hưởng tới pool được chọn: cả 4 worker đều thỏa C2 theo nhánh (i), và cả 9 tổ hợp ngưỡng đều chọn cùng một pool.
+
+## 8. Đóng băng (Giai đoạn 6)
+
+- `experiments/pool_selection/pool_frozen.yaml`: danh sách worker, `agent_cards.yaml` v0.1 (template t1), tiêu chí v0.6, ngưỡng, commit `e3e376c`, thời điểm, người duyệt.
+- `experiments/pool_selection/evaluate_pool_on_test.py` **từ chối chạy** khi chưa có `pool_frozen.yaml`, và dừng nếu pool trong đó khác `results/selection.json` hoặc gap dev tính lại khác. Script dùng lại đúng hàm M2/M3 và bootstrap (10 000 lần, seed 2026) của `select_pool.py`, đọc `matrix.csv` đã có, **không sinh lại, không dùng GPU**. Kết quả: `results/test_eval.json`.
+
+## 9. Kết quả trên test (n = 277)
+
+| | Dev (n = 100) | Test (n = 277) |
+|---|---|---|
+| BSW của pool | W_E 0.670 | **W_D 0.718** |
+| Oracle của pool | 0.790 | **0.834** |
+| **Gap** | **0.120** | **0.116** |
+| CI 95% của gap | [0.06, 0.17] | **[0.079, 0.155]** |
+| Random (trung bình acc trong pool) | 0.625 | 0.654 |
+| Oracle − acc của W_E (BSW chọn trên dev) | 0.120 | 0.191 |
+| Bài chỉ-mình-nó-giải trong pool (A / D / E / F) | 2 / 5 / 5 / 1 | 3 / 17 / 7 / 2 |
+
+**C1 trên test vẫn đạt:** gap 0,116 ≥ 0,05 và cận dưới CI 0,079 > 0. Mọi worker trong pool vẫn có bài chỉ-mình-nó-giải (C2(i)).
+
+**Winner's curse:** gap chỉ giảm **0,004** từ dev sang test (0,120 → 0,116), nằm gọn trong CI dev. Mức co nhỏ hơn dự kiến ở mục 5.1. Tuy vậy, BSW đổi từ W_E sang W_D: trên dev W_E hơn W_D 3 bài, trên test W_D hơn W_E 21 bài (0,718 so với 0,643). Nghĩa là thứ hạng từng worker trên dev 100 bài không ổn định, dù gap của tổ hợp thì ổn định.
+
+**Độ chính xác từng worker trên test** (để tham khảo, không dùng để chọn lại pool):
+
+| W_A | W_B | W_C | W_D | W_E | W_F |
+|---|---|---|---|---|---|
+| 0.614 | **0.747** | 0.729 | 0.718 | 0.643 | 0.643 |
+
+**Lưu ý khi viết luận văn:**
+- W_B, không nằm trong pool, là worker đơn lẻ tốt nhất trên test (0,747), cao hơn BSW của pool (0,718). Oracle của pool (0,834) vẫn cao hơn W_B 0,087, nhưng một orchestrator chỉ thực sự hơn "luôn gọi W_B" nếu đạt trên 0,747, không chỉ trên 0,718. Nên báo cáo cả hai mốc.
+- Oracle của cả 6 worker trên test là 0,870.
+- Không so sánh các tổ hợp khác trên test và không đổi pool theo số liệu này: làm vậy sẽ là chọn lại pool trên test.
