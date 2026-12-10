@@ -253,7 +253,145 @@
    "seconds": 120,
    "usd_estimate": 0.02472,
    "timestamp": "2026-12-10T04:26:20.410979+00:00"
+  },
+  {
+   "stage": 3,
+   "kind": "gpu_failed_startup",
+   "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+   "note": "3 GPU attempts failed before model load (tokenizer revision not passed); not timed, estimated 3 x 40 s",
+   "seconds": 120,
+   "usd_estimate": 0.02472,
+   "timestamp": "2026-12-10T04:28:03.431224+00:00"
+  },
+  {
+   "stage": 3,
+   "kind": "gpu_generate",
+   "tag": "main",
+   "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+   "seconds": 250.06400895118713,
+   "load_s": 221.01606583595276,
+   "gen_s": 29.00193762779236,
+   "jobs": [
+    {
+     "log_name": "W_A",
+     "generated": 378,
+     "gen_s": 29.00193762779236
+    }
+   ],
+   "infra_retries": 0,
+   "interrupted": false,
+   "vllm_version": "0.21.0",
+   "gpu_name": "NVIDIA L4",
+   "usd_estimate": 0.05151318584394455,
+   "timestamp": "2026-12-10T04:32:39.727382+00:00"
+  },
+  {
+   "stage": 3,
+   "kind": "gpu_generate",
+   "tag": "main",
+   "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "seconds": 567.4848246574402,
+   "load_s": 360.30012369155884,
+   "gen_s": 207.18071961402893,
+   "jobs": [
+    {
+     "log_name": "W_B",
+     "generated": 378,
+     "gen_s": 67.77189421653748
+    },
+    {
+     "log_name": "W_B_rerun",
+     "generated": 100,
+     "gen_s": 17.840306758880615
+    },
+    {
+     "log_name": "W_C",
+     "generated": 378,
+     "gen_s": 121.56851863861084
+    }
+   ],
+   "infra_retries": 0,
+   "interrupted": false,
+   "vllm_version": "0.21.0",
+   "gpu_name": "NVIDIA L4",
+   "usd_estimate": 0.11690187387943267,
+   "timestamp": "2026-12-10T04:37:59.492172+00:00"
+  },
+  {
+   "stage": 3,
+   "kind": "gpu_generate",
+   "tag": "main",
+   "model": "Qwen/Qwen2.5-7B-Instruct",
+   "seconds": 354.05497455596924,
+   "load_s": 255.54903602600098,
+   "gen_s": 98.45449709892273,
+   "jobs": [
+    {
+     "log_name": "W_D",
+     "generated": 378,
+     "gen_s": 98.45449709892273
+    }
+   ],
+   "infra_retries": 0,
+   "interrupted": false,
+   "vllm_version": "0.21.0",
+   "gpu_name": "NVIDIA L4",
+   "usd_estimate": 0.07293532475852967,
+   "timestamp": "2026-12-10T04:43:57.184893+00:00"
+  },
+  {
+   "stage": 3,
+   "kind": "gpu_generate",
+   "tag": "main",
+   "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+   "seconds": 543.4719183444977,
+   "load_s": 473.15491557121277,
+   "gen_s": 70.31506204605103,
+   "jobs": [
+    {
+     "log_name": "W_E",
+     "generated": 378,
+     "gen_s": 70.31506204605103
+    }
+   ],
+   "infra_retries": 0,
+   "interrupted": false,
+   "vllm_version": "0.21.0",
+   "gpu_name": "NVIDIA L4",
+   "usd_estimate": 0.11195521517896652,
+   "timestamp": "2026-12-10T04:47:09.542803+00:00"
+  },
+  {
+   "stage": 3,
+   "kind": "gpu_generate",
+   "tag": "main",
+   "model": "meta-llama/Llama-3.1-8B-Instruct",
+   "seconds": 718.1444575786591,
+   "load_s": 663.6234967708588,
+   "gen_s": 54.51985740661621,
+   "jobs": [
+    {
+     "log_name": "W_F",
+     "generated": 378,
+     "gen_s": 54.51985740661621
+    }
+   ],
+   "infra_retries": 0,
+   "interrupted": false,
+   "vllm_version": "0.21.0",
+   "gpu_name": "NVIDIA L4",
+   "usd_estimate": 0.14793775826120376,
+   "timestamp": "2026-12-10T04:50:04.255059+00:00"
+  },
+  {
+   "stage": 3,
+   "kind": "cpu_score",
+   "tag": "main",
+   "samples": 2367,
+   "seconds": 2692.590757438,
+   "usd_estimate": 0.047228041885462514,
+   "timestamp": "2026-12-10T04:57:07.443726+00:00"
   }
  ],
- "total_usd_estimate": 0.414255
+ "total_usd_estimate": 0.987447
 }

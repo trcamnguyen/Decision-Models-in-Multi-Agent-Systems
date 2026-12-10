@@ -259,7 +259,8 @@ def generate_backbone(model: str, jobs: list, tag: str, batch_size: int = 100, s
 
     t_load = time.time()
     tokenizer_path = tokenizer_source(config, model, "/tmp/tokenizers")
-    llm = LLM(model=model, revision=revision, tokenizer=tokenizer_path, dtype=gen["dtype"], quantization=None, max_model_len=gen["max_model_len"],
+    llm = LLM(model=model, revision=revision, tokenizer=tokenizer_path,
+              tokenizer_revision=revision if tokenizer_path == model else None, dtype=gen["dtype"], quantization=None, max_model_len=gen["max_model_len"],
               seed=gen["seed"], generation_config="vllm", gpu_memory_utilization=0.90)
     tokenizer = llm.get_tokenizer()
     check_tokenizer_roundtrip(tokenizer)

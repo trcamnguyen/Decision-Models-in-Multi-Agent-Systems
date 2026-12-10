@@ -1,0 +1,69 @@
+{
+ "workers": {
+  "W_A": {
+   "n": 378,
+   "extraction_failed_rate": 0.0026455026455026454,
+   "length_truncated_rate": 0.0026455026455026454,
+   "infra_retries_max": 0,
+   "dev_acc_plus": 0.6,
+   "dev_acc_base": 0.69
+  },
+  "W_B": {
+   "n": 378,
+   "extraction_failed_rate": 0.0,
+   "length_truncated_rate": 0.0,
+   "infra_retries_max": 0,
+   "dev_acc_plus": 0.71,
+   "dev_acc_base": 0.85
+  },
+  "W_C": {
+   "n": 378,
+   "extraction_failed_rate": 0.0,
+   "length_truncated_rate": 0.0,
+   "infra_retries_max": 0,
+   "dev_acc_plus": 0.69,
+   "dev_acc_base": 0.83
+  },
+  "W_D": {
+   "n": 378,
+   "extraction_failed_rate": 0.0,
+   "length_truncated_rate": 0.0,
+   "infra_retries_max": 0,
+   "dev_acc_plus": 0.64,
+   "dev_acc_base": 0.81
+  },
+  "W_E": {
+   "n": 378,
+   "extraction_failed_rate": 0.0,
+   "length_truncated_rate": 0.0,
+   "infra_retries_max": 0,
+   "dev_acc_plus": 0.67,
+   "dev_acc_base": 0.75
+  },
+  "W_F": {
+   "n": 378,
+   "extraction_failed_rate": 0.0,
+   "length_truncated_rate": 0.0,
+   "infra_retries_max": 0,
+   "dev_acc_plus": 0.59,
+   "dev_acc_base": 0.69
+  },
+  "W_B_rerun": {
+   "n": 100,
+   "extraction_failed_rate": 0.0,
+   "length_truncated_rate": 0.0,
+   "infra_retries_max": 0,
+   "dev_acc_plus": 0.71,
+   "dev_acc_base": 0.85
+  }
+ },
+ "flags": {
+  "W_A": [],
+  "W_B": [],
+  "W_C": [],
+  "W_D": [],
+  "W_E": [],
+  "W_F": [],
+  "W_B_rerun": []
+ }
+}
