@@ -39,8 +39,12 @@
    "over_limit": []
   },
   "W_F": {
-   "status": "tokenizer_unavailable",
-   "error": "OSError"
+   "status": "ok",
+   "max_prompt_tokens": 201,
+   "worst_task": "Mbpp/722",
+   "max_new_tokens": 512,
+   "over_limit": [],
+   "source": "modal_cpu_volume_tokenizer"
   }
  }
 }

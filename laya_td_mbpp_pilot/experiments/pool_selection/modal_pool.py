@@ -30,6 +30,8 @@ app = modal.App("kltn-pool-selection")
 hf_volume = modal.Volume.from_name("kltn-pool-selection-hf", create_if_missing=True)
 HF_MOUNT = "/vol"
 HF_HOME = f"{HF_MOUNT}/hf"
+# HF_TOKEN cho model gated (Llama-3.1); tạo bằng `modal secret create huggingface HF_TOKEN=...`.
+hf_secret = modal.Secret.from_name("huggingface")
 
 download_image = (modal.Image.debian_slim(python_version="3.12")
                   .uv_pip_install("huggingface-hub==0.36.0", "hf_transfer==0.1.9")
@@ -43,7 +45,7 @@ score_image = (modal.Image.debian_slim(python_version="3.11")
 
 
 # ---------------------------------------------------------------- download (CPU only)
-@app.function(image=download_image, volumes={HF_MOUNT: hf_volume}, cpu=DOWNLOAD_CPU,
+@app.function(image=download_image, volumes={HF_MOUNT: hf_volume}, secrets=[hf_secret], cpu=DOWNLOAD_CPU,
               memory=DOWNLOAD_MEMORY_MB, timeout=3600)
 def download_weights(model: str, revision: str):
     from huggingface_hub import HfApi, snapshot_download
@@ -55,6 +57,34 @@ def download_weights(model: str, revision: str):
     hf_volume.commit()
     size = sum(p.stat().st_size for p in Path(path).rglob("*") if p.is_file())
     return {"model": model, "revision": revision, "path": path, "bytes": size, "wall_seconds": time.monotonic() - start}
+
+
+@app.function(image=download_image.uv_pip_install("transformers==5.8.1", "jinja2", "PyYAML==6.0.3")
+              .add_local_file(str(DATASET_LOCAL), "/data/mbpp_plus.jsonl")
+              .add_local_dir(str(PROJECT / "src/slm_mas"), "/root/slm_mas")
+              .add_local_dir(str(PROJECT / "prompts"), "/root/prompts")
+              .add_local_file(str(PROJECT / "configs/pool_workers.yaml"), "/root/configs/pool_workers.yaml"),
+              volumes={HF_MOUNT: hf_volume}, cpu=DOWNLOAD_CPU, memory=DOWNLOAD_MEMORY_MB, timeout=1800)
+def prompt_lengths(worker_id: str):
+    """Giống check_prompts.py nhưng chạy trên Modal CPU, dùng tokenizer đã có trong Volume (model gated)."""
+    import os
+    os.environ["HF_HUB_OFFLINE"] = "1"
+    sys.path.insert(0, "/root")
+    from transformers import AutoTokenizer
+    from slm_mas.workers.pool import build_messages, chat_token_ids, load_pool_config, load_template, worker_spec
+    start = time.monotonic()
+    config = load_pool_config("/root/configs/pool_workers.yaml")
+    spec = worker_spec(config, worker_id)
+    tok = AutoTokenizer.from_pretrained(spec["model"], revision=spec["revision"])
+    template = load_template(config, spec["prompt_id"])
+    rows = [json.loads(l) for l in Path("/data/mbpp_plus.jsonl").read_text().splitlines() if l.strip()]
+    lengths = {r["task_id"]: len(chat_token_ids(tok, build_messages(config, spec["prompt_id"], r["prompt"], template)))
+               for r in rows}
+    worst = max(lengths, key=lengths.get)
+    limit = config["generation"]["max_model_len"]
+    return {"status": "ok", "max_prompt_tokens": lengths[worst], "worst_task": worst, "max_new_tokens": spec["max_new_tokens"],
+            "over_limit": [t for t, n in lengths.items() if n + spec["max_new_tokens"] > limit],
+            "source": "modal_cpu_volume_tokenizer", "wall_seconds": time.monotonic() - start}
 
 
 # ---------------------------------------------------------------- scoring (CPU only)
@@ -144,4 +174,19 @@ def score_canonical(n: int = 5):
               "usd_estimate": cpu_cost(seconds, SCORE_CPU, SCORE_MEMORY_MB)})
     print("ALL PASS" if ok else "SCORER CHECK FAILED")
     if not ok:
+        raise SystemExit(1)
+
+
+@app.local_entrypoint()
+def check_prompt_lengths(workers: str = "W_F"):
+    path = HERE / "prompt_check.json"
+    report = json.loads(path.read_text(encoding="utf-8"))
+    for wid, result in zip(workers.split(","), prompt_lengths.map(workers.split(","))):
+        seconds = result.pop("wall_seconds")
+        report["workers"][wid] = result
+        print(wid, result)
+        log_cost({"stage": 1, "kind": "cpu_prompt_check", "worker": wid, "seconds": seconds,
+                  "usd_estimate": cpu_cost(seconds, DOWNLOAD_CPU, DOWNLOAD_MEMORY_MB)})
+    path.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8", newline="\n")
+    if any(report["workers"][w]["over_limit"] for w in workers.split(",")):
         raise SystemExit(1)
