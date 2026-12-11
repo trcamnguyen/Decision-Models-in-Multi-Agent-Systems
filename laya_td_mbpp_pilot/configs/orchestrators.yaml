@@ -1,0 +1,121 @@
+# Orchestrator evaluation on MBPP+ (task spec: mbpp-orchestrator-eval-task.md v1.0).
+# Pins every router. Independent variable = router only: same state, question and options for all.
+# Edit only on dev (Stage 3) and log the change in experiments/orchestrator_eval/CHANGELOG.md.
+version: orch_v1
+pool_version: pool_v1
+seed: 2026
+
+question:
+  name: worker
+  text: "Which worker is most likely to solve this task correctly?"
+  options: [W_A, W_D, W_E, W_F]          # fixed order; Stage 3 adds the 4 cyclic rotations
+
+token_budget:                             # shared by all routers, measured with the Laya tokenizer
+  tokenizer: convaiinnovations/laya-typed-decisions@989e28febe5886389496fe13a8036c62b2a20ae0
+  max_len: 1024
+  head_max_len: 256                       # option budget for the card-placement rule (decided 2026-12-11)
+
+# Set by measure_inputs.py (Stage 2): W_A/W_D/W_E cards render to 51/51/49 Laya tokens, over the SDK's
+# fixed 48-token per-option cap, so `criteria` would cut 3 cards on all 377 tasks -> cards go in the state.
+# With cards in the state: max input 378/1024 Laya tokens, nothing truncated (results/input_measure.json).
+card_placement: state
+
+transport_retry: {max_retries: 3, backoff_s: [2, 8, 30], on: [429, 500, 502, 503, 504, network_timeout]}
+
+routers:
+  A1:
+    name: Laya typed-decisions
+    priority: P1
+    adapter: laya
+    model: convaiinnovations/laya-typed-decisions
+    revision: 989e28febe5886389496fe13a8036c62b2a20ae0
+    sdk_version: 0.4.37
+    device: cpu
+    method: choice_argmax
+    size_b: 0.421
+
+  A2:
+    name: Drex v1.5
+    priority: P1
+    adapter: systemone
+    provider: TBD_stage2                  # hosted drex.nace.ai or self-hosted on Modal L4 (user decision, spec 9)
+    base_url: TBD_stage2
+    model: TBD_stage2
+    api_key_env: DREX_API_KEY
+    method: choice_argmax
+    size_b: TBD_stage2                    # from the Drex v1.5 model card
+
+  A3:
+    name: PPLX decider v1.1 27B
+    priority: P1
+    adapter: systemone
+    provider: openrouter
+    base_url: https://openrouter.ai/api/alpha/decisions
+    model: perplexity/pplx-decider-v1.1-27b
+    api_key_env: OPENROUTER_API_KEY
+    method: choice_argmax
+    size_b: 27
+
+  A4:
+    name: Jev 1.14
+    priority: P1
+    adapter: systemone
+    provider: openrouter
+    base_url: https://openrouter.ai/api/alpha/decisions
+    model: typesafe/jev-1.14
+    api_key_env: OPENROUTER_API_KEY
+    method: choice_argmax
+    size_b: null                          # not published
+
+  A5:
+    name: GPT-6 Luna (OpenAI Decisions)
+    priority: P2
+    adapter: openai_decisions
+    provider: openai
+    base_url: https://api.openai.com/v1/decisions
+    model: gpt-6-luna                     # no dated snapshot exists (GET /v1/models, 2026-12-11); base id, not an alias
+    model_created: 1789406102             # pins the version together with the id
+    api_key_env: OPENAI_API_KEY
+    method: choice_argmax
+    size_b: null                          # not published
+
+  A6:
+    name: Qwen2.5-7B-Instruct, constrained
+    priority: P1
+    adapter: vllm_modal
+    mode: constrained                     # normalised log-prob over the 4 option ids
+    model: Qwen/Qwen2.5-7B-Instruct
+    revision: a09a35458c702b33eeacc393d103063234e8bc28
+    vllm_version: "0.21.0"
+    gpu: L4
+    temperature: 0
+    method: logprob_4ids
+    size_b: 7
+
+  A7:
+    name: Qwen3.8-27B, reasoning off, constrained
+    priority: P1
+    adapter: openrouter_chat
+    provider: openrouter
+    base_url: https://openrouter.ai/api/v1/chat/completions
+    model: qwen/qwen3.8-27b               # OpenRouter endpoints resolve to qwen/qwen3.8-27b-20260814
+    pinned_provider: cerebras/fp16        # one provider, allow_fallbacks false; fp16 = only provider stating full precision (2026-12-11)
+    reasoning: {enabled: false}
+    temperature: 0
+    method: logprob_4ids                  # falls back to json_schema_enum if the provider has no logprobs
+    api_key_env: OPENROUTER_API_KEY
+    size_b: 27
+
+  A8:
+    name: Qwen2.5-7B-Instruct, free-form
+    priority: P1
+    adapter: vllm_modal
+    mode: freeform                        # generate, then parse a worker id; unparseable = wrong
+    model: Qwen/Qwen2.5-7B-Instruct
+    revision: a09a35458c702b33eeacc393d103063234e8bc28
+    vllm_version: "0.21.0"
+    gpu: L4
+    temperature: 0
+    max_new_tokens: 16
+    method: freeform_parse
+    size_b: 7

@@ -1,0 +1,43 @@
+# Cost measure (c) = running cost under the actual deployment (redefined 2026-12-11, approved by the user):
+#   - API models (A4 Jev, A5 Luna, A7 Qwen3.8-27B): API price, USD per 1M tokens below (pinned by lookup date).
+#   - Self-hosted models (A2 Drex, A3 PPLX, A6/A8 Qwen2.5-7B, workers W_A..W_F): GPU-seconds of a single
+#     request x Modal unit price (`modal:` below). Assumption: upper bound relative to batched serving.
+#   - A1 Laya: CPU-seconds x Modal CPU unit price.
+# The per-token prices of open models listed further down are kept for reference only.
+# Source snapshots are saved in experiments/orchestrator_eval/fixtures/pricing/.
+deployment_cost:
+  A1: {basis: cpu_seconds, unit: cpu_usd_per_core_second}
+  A2: {basis: gpu_seconds, gpu: L4, unit: l4_usd_per_second}
+  A3: {basis: gpu_seconds, gpu: A100-80GB, unit: a100_80gb_usd_per_second}
+  A4: {basis: api_tokens}
+  A5: {basis: api_tokens}
+  A6: {basis: gpu_seconds, gpu: L4, unit: l4_usd_per_second}
+  A7: {basis: api_tokens}
+  A8: {basis: gpu_seconds, gpu: L4, unit: l4_usd_per_second}
+  workers: {basis: gpu_seconds, gpu: L4, unit: l4_usd_per_second, seconds: "estimated single-request latency (worker_speed.json)"}
+looked_up: "2026-12-11"
+sources:
+  openrouter_models: https://openrouter.ai/api/v1/models                         # fixtures/pricing/openrouter_models_2026-12-11.json
+  openrouter_qwen3.8-27b: https://openrouter.ai/api/v1/models/qwen/qwen3.8-27b/endpoints
+
+routers:
+  A1: {in: null, out: null, note: "Laya runs locally; no market price (reported separately)"}
+  A2: {in: TBD, out: TBD, note: "Drex v1.5: hosted price or Modal self-host, after the A2 decision"}
+  A3: {in: TBD, out: TBD, note: "perplexity/pplx-decider-v1.1-27b: not in the public /models list; read from the decisions API with a key"}
+  A4: {in: 0.042, out: 0.0, note: "typesafe/jev-1.14, provider TypeSafe (fixtures/pricing/openrouter_typesafe_jev-1.14_endpoints_2026-12-11.json)"}
+  A5: {in: 0.10, out: 0.50, note: "openai/gpt-6-luna as listed on OpenRouter 2026-12-11 (OpenAI API does not return cost); to confirm against OpenAI's price page"}
+  A6: {in: TBD, out: TBD, note: "Qwen/Qwen2.5-7B-Instruct: no public OpenRouter price"}
+  A7: {in: 0.99, out: 1.49, note: "qwen/qwen3.8-27b, pinned provider cerebras/fp16 (endpoints snapshot)"}
+  A8: {in: TBD, out: TBD, note: "same model as A6"}
+
+workers:
+  W_A: {model: Qwen/Qwen2.5-Coder-1.5B-Instruct, in: TBD, out: TBD, note: "no public OpenRouter price"}
+  W_B: {model: Qwen/Qwen2.5-Coder-7B-Instruct, in: TBD, out: TBD, note: "no public OpenRouter price (B3 only)"}
+  W_D: {model: Qwen/Qwen2.5-7B-Instruct, in: TBD, out: TBD, note: "no public OpenRouter price"}
+  W_E: {model: deepseek-ai/deepseek-coder-6.7b-instruct, in: TBD, out: TBD, note: "no public OpenRouter price"}
+  W_F: {model: meta-llama/Llama-3.1-8B-Instruct, in: 0.05, out: 0.08, note: "meta-llama/llama-3.1-8b-instruct on OpenRouter"}
+
+modal:                                 # spend ledger only (not a metric)
+  l4_usd_per_second: 0.000206
+  cpu_usd_per_core_second: 0.0000131
+  memory_usd_per_gib_second: 0.00000222

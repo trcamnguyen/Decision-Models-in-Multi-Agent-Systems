@@ -1,0 +1,673 @@
+{
+ "measured_at": "2026-12-11T06:50:20.586494+00:00",
+ "tasks": [
+  "Mbpp/111",
+  "Mbpp/127",
+  "Mbpp/305",
+  "Mbpp/459",
+  "Mbpp/579",
+  "Mbpp/587",
+  "Mbpp/607",
+  "Mbpp/614",
+  "Mbpp/618",
+  "Mbpp/624",
+  "Mbpp/631",
+  "Mbpp/633",
+  "Mbpp/639",
+  "Mbpp/641",
+  "Mbpp/737",
+  "Mbpp/752",
+  "Mbpp/796",
+  "Mbpp/803",
+  "Mbpp/805",
+  "Mbpp/806"
+ ],
+ "gpu": "L4",
+ "method": "Each request is sent alone after warm-up, with the original vLLM settings (prefix caching off so the\nfull request does not reuse the prefill-only one). Speeds are medians over 20 dev tasks (seed 2026):\n  prefill_tps = prompt_tokens / prefill_s          (prefill_s = time of a max_tokens=1 request)\n  decode_tps  = (completion_tokens - 1) / (total_s - prefill_s)\nWorker latency estimate used later:  in / prefill_tps + out / decode_tps  (validated in Stage 5).",
+ "workers": {
+  "W_A": {
+   "prefill_tps": 2978.9798789923652,
+   "decode_tps": 76.86669646287356,
+   "in_sample_median_rel_error": 0.040890558019156906,
+   "prompt_tokens_match_raw": 20,
+   "completion_tokens_match_raw": 20,
+   "n": 20,
+   "meta": {
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "vllm_version": "0.21.0",
+    "gpu_name": "NVIDIA L4",
+    "llm_init_s": 200.7644362449646,
+    "prefix_caching": false,
+    "worker_id": "W_A",
+    "total_s": 235.14008808135986,
+    "usd_estimate": 0.04843885814476013
+   },
+   "rows": [
+    {
+     "task_id": "Mbpp/111",
+     "prompt_tokens": 141,
+     "completion_tokens": 25,
+     "prefill_s": 0.031061166999990064,
+     "total_s": 0.3429270889999998
+    },
+    {
+     "task_id": "Mbpp/127",
+     "prompt_tokens": 70,
+     "completion_tokens": 18,
+     "prefill_s": 0.02978851699998586,
+     "total_s": 0.24800387399997703
+    },
+    {
+     "task_id": "Mbpp/305",
+     "prompt_tokens": 90,
+     "completion_tokens": 25,
+     "prefill_s": 0.03053352899999595,
+     "total_s": 0.33975875699999847
+    },
+    {
+     "task_id": "Mbpp/459",
+     "prompt_tokens": 90,
+     "completion_tokens": 25,
+     "prefill_s": 0.029896554000004016,
+     "total_s": 0.34163288499999567
+    },
+    {
+     "task_id": "Mbpp/579",
+     "prompt_tokens": 107,
+     "completion_tokens": 31,
+     "prefill_s": 0.03079085599998166,
+     "total_s": 0.421779024999978
+    },
+    {
+     "task_id": "Mbpp/587",
+     "prompt_tokens": 102,
+     "completion_tokens": 15,
+     "prefill_s": 0.029978231000001188,
+     "total_s": 0.20749187199999142
+    },
+    {
+     "task_id": "Mbpp/607",
+     "prompt_tokens": 106,
+     "completion_tokens": 46,
+     "prefill_s": 0.03025705700000003,
+     "total_s": 0.6219496569999876
+    },
+    {
+     "task_id": "Mbpp/614",
+     "prompt_tokens": 100,
+     "completion_tokens": 27,
+     "prefill_s": 0.030069926999999552,
+     "total_s": 0.3675324840000087
+    },
+    {
+     "task_id": "Mbpp/618",
+     "prompt_tokens": 89,
+     "completion_tokens": 32,
+     "prefill_s": 0.030408657999998923,
+     "total_s": 0.4343886359999942
+    },
+    {
+     "task_id": "Mbpp/624",
+     "prompt_tokens": 69,
+     "completion_tokens": 15,
+     "prefill_s": 0.029400205000001733,
+     "total_s": 0.20605192200000033
+    },
+    {
+     "task_id": "Mbpp/631",
+     "prompt_tokens": 86,
+     "completion_tokens": 22,
+     "prefill_s": 0.0298699509999949,
+     "total_s": 0.30066940399999
+    },
+    {
+     "task_id": "Mbpp/633",
+     "prompt_tokens": 89,
+     "completion_tokens": 31,
+     "prefill_s": 0.030510421999991877,
+     "total_s": 0.42129650599997603
+    },
+    {
+     "task_id": "Mbpp/639",
+     "prompt_tokens": 107,
+     "completion_tokens": 29,
+     "prefill_s": 0.030833254999976134,
+     "total_s": 0.39552464199999804
+    },
+    {
+     "task_id": "Mbpp/641",
+     "prompt_tokens": 73,
+     "completion_tokens": 35,
+     "prefill_s": 0.03017003599998702,
+     "total_s": 0.47356387599998584
+    },
+    {
+     "task_id": "Mbpp/737",
+     "prompt_tokens": 73,
+     "completion_tokens": 29,
+     "prefill_s": 0.02951840399998673,
+     "total_s": 0.3930815040000084
+    },
+    {
+     "task_id": "Mbpp/752",
+     "prompt_tokens": 135,
+     "completion_tokens": 63,
+     "prefill_s": 0.031033435000011877,
+     "total_s": 0.8519551649999926
+    },
+    {
+     "task_id": "Mbpp/796",
+     "prompt_tokens": 93,
+     "completion_tokens": 16,
+     "prefill_s": 0.023242664000008517,
+     "total_s": 0.22056607400000416
+    },
+    {
+     "task_id": "Mbpp/803",
+     "prompt_tokens": 75,
+     "completion_tokens": 28,
+     "prefill_s": 0.028719368999986727,
+     "total_s": 0.38082789300000286
+    },
+    {
+     "task_id": "Mbpp/805",
+     "prompt_tokens": 116,
+     "completion_tokens": 19,
+     "prefill_s": 0.029563722999995434,
+     "total_s": 0.260990339999978
+    },
+    {
+     "task_id": "Mbpp/806",
+     "prompt_tokens": 83,
+     "completion_tokens": 71,
+     "prefill_s": 0.02956014299999765,
+     "total_s": 0.9555200609999872
+    }
+   ]
+  },
+  "W_D": {
+   "prefill_tps": 844.4652788809735,
+   "decode_tps": 17.808383836844573,
+   "in_sample_median_rel_error": 0.006831300643044903,
+   "prompt_tokens_match_raw": 20,
+   "completion_tokens_match_raw": 14,
+   "n": 20,
+   "meta": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "vllm_version": "0.21.0",
+    "gpu_name": "NVIDIA L4",
+    "llm_init_s": 212.80761170387268,
+    "prefix_caching": false,
+    "worker_id": "W_D",
+    "total_s": 412.6252164840698,
+    "usd_estimate": 0.08500079459571838
+   },
+   "rows": [
+    {
+     "task_id": "Mbpp/111",
+     "prompt_tokens": 155,
+     "completion_tokens": 140,
+     "prefill_s": 0.13014281499999925,
+     "total_s": 7.934936262999997
+    },
+    {
+     "task_id": "Mbpp/127",
+     "prompt_tokens": 84,
+     "completion_tokens": 96,
+     "prefill_s": 0.12331675500001893,
+     "total_s": 5.434921382000027
+    },
+    {
+     "task_id": "Mbpp/305",
+     "prompt_tokens": 104,
+     "completion_tokens": 146,
+     "prefill_s": 0.12331230699999196,
+     "total_s": 8.259277843999996
+    },
+    {
+     "task_id": "Mbpp/459",
+     "prompt_tokens": 104,
+     "completion_tokens": 107,
+     "prefill_s": 0.12299780699999019,
+     "total_s": 6.058236836000049
+    },
+    {
+     "task_id": "Mbpp/579",
+     "prompt_tokens": 121,
+     "completion_tokens": 136,
+     "prefill_s": 0.12399470100001508,
+     "total_s": 7.6961719030000495
+    },
+    {
+     "task_id": "Mbpp/587",
+     "prompt_tokens": 116,
+     "completion_tokens": 149,
+     "prefill_s": 0.12390610500000321,
+     "total_s": 8.432598600000006
+    },
+    {
+     "task_id": "Mbpp/607",
+     "prompt_tokens": 120,
+     "completion_tokens": 132,
+     "prefill_s": 0.12365460699999176,
+     "total_s": 7.472207933999982
+    },
+    {
+     "task_id": "Mbpp/614",
+     "prompt_tokens": 114,
+     "completion_tokens": 113,
+     "prefill_s": 0.12374422700003151,
+     "total_s": 6.400393880999957
+    },
+    {
+     "task_id": "Mbpp/618",
+     "prompt_tokens": 103,
+     "completion_tokens": 183,
+     "prefill_s": 0.12300336399999878,
+     "total_s": 10.360881178
+    },
+    {
+     "task_id": "Mbpp/624",
+     "prompt_tokens": 83,
+     "completion_tokens": 138,
+     "prefill_s": 0.12323907100000042,
+     "total_s": 7.816756461000011
+    },
+    {
+     "task_id": "Mbpp/631",
+     "prompt_tokens": 100,
+     "completion_tokens": 147,
+     "prefill_s": 0.12525786899999503,
+     "total_s": 8.328869746999999
+    },
+    {
+     "task_id": "Mbpp/633",
+     "prompt_tokens": 103,
+     "completion_tokens": 137,
+     "prefill_s": 0.12337364999996225,
+     "total_s": 7.764533174999997
+    },
+    {
+     "task_id": "Mbpp/639",
+     "prompt_tokens": 121,
+     "completion_tokens": 106,
+     "prefill_s": 0.12423974200004295,
+     "total_s": 6.0130506049999894
+    },
+    {
+     "task_id": "Mbpp/641",
+     "prompt_tokens": 87,
+     "completion_tokens": 135,
+     "prefill_s": 0.12278216900000416,
+     "total_s": 7.650141673999997
+    },
+    {
+     "task_id": "Mbpp/737",
+     "prompt_tokens": 87,
+     "completion_tokens": 141,
+     "prefill_s": 0.1228248059999828,
+     "total_s": 7.990239621000001
+    },
+    {
+     "task_id": "Mbpp/752",
+     "prompt_tokens": 149,
+     "completion_tokens": 210,
+     "prefill_s": 0.13263811499996336,
+     "total_s": 11.918976423999993
+    },
+    {
+     "task_id": "Mbpp/796",
+     "prompt_tokens": 107,
+     "completion_tokens": 138,
+     "prefill_s": 0.12408530200002588,
+     "total_s": 7.820839834000026
+    },
+    {
+     "task_id": "Mbpp/803",
+     "prompt_tokens": 89,
+     "completion_tokens": 116,
+     "prefill_s": 0.12301799499999788,
+     "total_s": 6.575603534000038
+    },
+    {
+     "task_id": "Mbpp/805",
+     "prompt_tokens": 130,
+     "completion_tokens": 162,
+     "prefill_s": 0.13083350499999824,
+     "total_s": 9.19894161000002
+    },
+    {
+     "task_id": "Mbpp/806",
+     "prompt_tokens": 97,
+     "completion_tokens": 187,
+     "prefill_s": 0.12362422300003573,
+     "total_s": 10.591668094999989
+    }
+   ]
+  },
+  "W_E": {
+   "prefill_tps": 868.5407597060281,
+   "decode_tps": 19.737242955805076,
+   "in_sample_median_rel_error": 0.03284451951108407,
+   "prompt_tokens_match_raw": 20,
+   "completion_tokens_match_raw": 18,
+   "n": 20,
+   "meta": {
+    "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+    "revision": "e5d64addd26a6a1db0f9b863abf6ee3141936807",
+    "vllm_version": "0.21.0",
+    "gpu_name": "NVIDIA L4",
+    "llm_init_s": 218.67544865608215,
+    "prefix_caching": false,
+    "worker_id": "W_E",
+    "total_s": 293.15172696113586,
+    "usd_estimate": 0.06038925575399399
+   },
+   "rows": [
+    {
+     "task_id": "Mbpp/111",
+     "prompt_tokens": 155,
+     "completion_tokens": 40,
+     "prefill_s": 0.11436098699999775,
+     "total_s": 2.1174737819999905
+    },
+    {
+     "task_id": "Mbpp/127",
+     "prompt_tokens": 80,
+     "completion_tokens": 23,
+     "prefill_s": 0.11498302300000773,
+     "total_s": 1.2092119850000245
+    },
+    {
+     "task_id": "Mbpp/305",
+     "prompt_tokens": 100,
+     "completion_tokens": 63,
+     "prefill_s": 0.1147540489999983,
+     "total_s": 3.2927523200000053
+    },
+    {
+     "task_id": "Mbpp/459",
+     "prompt_tokens": 103,
+     "completion_tokens": 35,
+     "prefill_s": 0.11440487300001223,
+     "total_s": 1.8345128209999757
+    },
+    {
+     "task_id": "Mbpp/579",
+     "prompt_tokens": 118,
+     "completion_tokens": 37,
+     "prefill_s": 0.11519723099996781,
+     "total_s": 1.9428243600000314
+    },
+    {
+     "task_id": "Mbpp/587",
+     "prompt_tokens": 112,
+     "completion_tokens": 24,
+     "prefill_s": 0.11527518100001544,
+     "total_s": 1.265082006
+    },
+    {
+     "task_id": "Mbpp/607",
+     "prompt_tokens": 120,
+     "completion_tokens": 57,
+     "prefill_s": 0.11632688100002042,
+     "total_s": 2.9846540120000213
+    },
+    {
+     "task_id": "Mbpp/614",
+     "prompt_tokens": 109,
+     "completion_tokens": 34,
+     "prefill_s": 0.115849624999953,
+     "total_s": 1.7851651159999733
+    },
+    {
+     "task_id": "Mbpp/618",
+     "prompt_tokens": 99,
+     "completion_tokens": 38,
+     "prefill_s": 0.11539888999999448,
+     "total_s": 1.9927819689999637
+    },
+    {
+     "task_id": "Mbpp/624",
+     "prompt_tokens": 80,
+     "completion_tokens": 21,
+     "prefill_s": 0.11464708599999085,
+     "total_s": 1.1095376189999797
+    },
+    {
+     "task_id": "Mbpp/631",
+     "prompt_tokens": 99,
+     "completion_tokens": 25,
+     "prefill_s": 0.11512284200000522,
+     "total_s": 1.316114323000022
+    },
+    {
+     "task_id": "Mbpp/633",
+     "prompt_tokens": 97,
+     "completion_tokens": 69,
+     "prefill_s": 0.11468307799998456,
+     "total_s": 3.6092890070000294
+    },
+    {
+     "task_id": "Mbpp/639",
+     "prompt_tokens": 116,
+     "completion_tokens": 36,
+     "prefill_s": 0.11588116300004003,
+     "total_s": 1.8923951589999888
+    },
+    {
+     "task_id": "Mbpp/641",
+     "prompt_tokens": 80,
+     "completion_tokens": 32,
+     "prefill_s": 0.11507449399999814,
+     "total_s": 1.678054727000017
+    },
+    {
+     "task_id": "Mbpp/737",
+     "prompt_tokens": 83,
+     "completion_tokens": 42,
+     "prefill_s": 0.11478754099999833,
+     "total_s": 2.1982892540000307
+    },
+    {
+     "task_id": "Mbpp/752",
+     "prompt_tokens": 141,
+     "completion_tokens": 76,
+     "prefill_s": 0.1273388629999772,
+     "total_s": 4.005164917999991
+    },
+    {
+     "task_id": "Mbpp/796",
+     "prompt_tokens": 100,
+     "completion_tokens": 23,
+     "prefill_s": 0.11551978599999302,
+     "total_s": 1.2127108340000063
+    },
+    {
+     "task_id": "Mbpp/803",
+     "prompt_tokens": 83,
+     "completion_tokens": 34,
+     "prefill_s": 0.11486493000001019,
+     "total_s": 1.7814015459999837
+    },
+    {
+     "task_id": "Mbpp/805",
+     "prompt_tokens": 127,
+     "completion_tokens": 29,
+     "prefill_s": 0.11839328799999294,
+     "total_s": 1.5293224010000017
+    },
+    {
+     "task_id": "Mbpp/806",
+     "prompt_tokens": 91,
+     "completion_tokens": 80,
+     "prefill_s": 0.1153354059999856,
+     "total_s": 4.181410093000011
+    }
+   ]
+  },
+  "W_F": {
+   "prefill_tps": 849.0949650661678,
+   "decode_tps": 17.460503871355378,
+   "in_sample_median_rel_error": 0.03190919382809143,
+   "prompt_tokens_match_raw": 20,
+   "completion_tokens_match_raw": 17,
+   "n": 20,
+   "meta": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "vllm_version": "0.21.0",
+    "gpu_name": "NVIDIA L4",
+    "llm_init_s": 220.53225564956665,
+    "prefix_caching": false,
+    "worker_id": "W_F",
+    "total_s": 292.3825316429138,
+    "usd_estimate": 0.06023080151844024
+   },
+   "rows": [
+    {
+     "task_id": "Mbpp/111",
+     "prompt_tokens": 148,
+     "completion_tokens": 54,
+     "prefill_s": 0.14573538900000926,
+     "total_s": 3.2372879119999993
+    },
+    {
+     "task_id": "Mbpp/127",
+     "prompt_tokens": 88,
+     "completion_tokens": 18,
+     "prefill_s": 0.12981674899998552,
+     "total_s": 1.0812074780000103
+    },
+    {
+     "task_id": "Mbpp/305",
+     "prompt_tokens": 112,
+     "completion_tokens": 33,
+     "prefill_s": 0.3236631050000085,
+     "total_s": 1.9716171560000078
+    },
+    {
+     "task_id": "Mbpp/459",
+     "prompt_tokens": 112,
+     "completion_tokens": 26,
+     "prefill_s": 0.13205108800002563,
+     "total_s": 1.5579140099999904
+    },
+    {
+     "task_id": "Mbpp/579",
+     "prompt_tokens": 127,
+     "completion_tokens": 31,
+     "prefill_s": 0.13132661800000278,
+     "total_s": 1.8546887900000115
+    },
+    {
+     "task_id": "Mbpp/587",
+     "prompt_tokens": 120,
+     "completion_tokens": 15,
+     "prefill_s": 0.1313146229999802,
+     "total_s": 0.9064753590000123
+    },
+    {
+     "task_id": "Mbpp/607",
+     "prompt_tokens": 126,
+     "completion_tokens": 46,
+     "prefill_s": 0.1307479859999603,
+     "total_s": 2.745114338999997
+    },
+    {
+     "task_id": "Mbpp/614",
+     "prompt_tokens": 121,
+     "completion_tokens": 27,
+     "prefill_s": 0.12992468999999573,
+     "total_s": 1.6182610719999957
+    },
+    {
+     "task_id": "Mbpp/618",
+     "prompt_tokens": 111,
+     "completion_tokens": 32,
+     "prefill_s": 0.13016143900000543,
+     "total_s": 1.9138569630000006
+    },
+    {
+     "task_id": "Mbpp/624",
+     "prompt_tokens": 91,
+     "completion_tokens": 15,
+     "prefill_s": 0.13031983899998067,
+     "total_s": 0.9057337649999795
+    },
+    {
+     "task_id": "Mbpp/631",
+     "prompt_tokens": 108,
+     "completion_tokens": 22,
+     "prefill_s": 0.13055480900004568,
+     "total_s": 1.3220167129999822
+    },
+    {
+     "task_id": "Mbpp/633",
+     "prompt_tokens": 110,
+     "completion_tokens": 48,
+     "prefill_s": 0.13050354900002503,
+     "total_s": 2.86253455100001
+    },
+    {
+     "task_id": "Mbpp/639",
+     "prompt_tokens": 128,
+     "completion_tokens": 29,
+     "prefill_s": 0.13044187700000975,
+     "total_s": 1.736717653000028
+    },
+    {
+     "task_id": "Mbpp/641",
+     "prompt_tokens": 92,
+     "completion_tokens": 27,
+     "prefill_s": 0.13020313900000247,
+     "total_s": 1.6176140439999926
+    },
+    {
+     "task_id": "Mbpp/737",
+     "prompt_tokens": 95,
+     "completion_tokens": 28,
+     "prefill_s": 0.12960920399996212,
+     "total_s": 1.6767241309999577
+    },
+    {
+     "task_id": "Mbpp/752",
+     "prompt_tokens": 142,
+     "completion_tokens": 82,
+     "prefill_s": 0.14845377099999268,
+     "total_s": 4.911957330000007
+    },
+    {
+     "task_id": "Mbpp/796",
+     "prompt_tokens": 107,
+     "completion_tokens": 16,
+     "prefill_s": 0.12587741499999083,
+     "total_s": 0.9669559879999952
+    },
+    {
+     "task_id": "Mbpp/803",
+     "prompt_tokens": 96,
+     "completion_tokens": 40,
+     "prefill_s": 0.13036414900000182,
+     "total_s": 2.389672472999962
+    },
+    {
+     "task_id": "Mbpp/805",
+     "prompt_tokens": 132,
+     "completion_tokens": 21,
+     "prefill_s": 0.14686565200003088,
+     "total_s": 1.2879744900000105
+    },
+    {
+     "task_id": "Mbpp/806",
+     "prompt_tokens": 105,
+     "completion_tokens": 71,
+     "prefill_s": 0.1302558499999691,
+     "total_s": 4.228092531000016
+    }
+   ]
+  }
+ }
+}

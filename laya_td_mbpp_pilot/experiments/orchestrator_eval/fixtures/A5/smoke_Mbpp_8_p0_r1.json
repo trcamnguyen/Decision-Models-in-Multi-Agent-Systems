@@ -1,0 +1,123 @@
+{
+ "request": {
+  "model": "gpt-6-luna",
+  "input": "\"\"\"\nWrite a function to find squares of individual elements in a list.\nassert square_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 1.0.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function; uses more output tokens. Relative cost per token: 4.7.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 4.5.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 5.3.\n",
+  "questions": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "choices": [
+     {
+      "value": "W_A"
+     },
+     {
+      "value": "W_D"
+     },
+     {
+      "value": "W_E"
+     },
+     {
+      "value": "W_F"
+     }
+    ]
+   }
+  ]
+ },
+ "response": {
+  "model": "gpt-6-luna",
+  "answers": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "choice": "W_A",
+    "probabilities": [
+     {
+      "value": "W_A",
+      "probability": 0.98
+     },
+     {
+      "value": "W_D",
+      "probability": 0.01
+     },
+     {
+      "value": "W_E",
+      "probability": 0.01
+     },
+     {
+      "value": "W_F",
+      "probability": 0.0
+     }
+    ],
+    "confidence": 0.97
+   }
+  ],
+  "usage": {
+   "input_tokens": 393,
+   "input_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "output_tokens": 0,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 393
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "smoke/A5/Mbpp/8/p0/r1",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/8",
+  "split": "dev",
+  "router": "A5",
+  "tag": "smoke",
+  "perm": 0,
+  "repeat": 1,
+  "placement": "state",
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.98,
+     "W_D": 0.01,
+     "W_E": 0.01,
+     "W_F": 0.0
+    },
+    "confidence": 0.97,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 393,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": 0,
+    "router_in_tokens_laya": 307,
+    "usd": null,
+    "latency_s": 0.4589599999890197,
+    "input_hash": "3067cac8885591b5190ba05e0f7b30b84e8f3d9e41169074c11e6c3f6459b2a1",
+    "model": "gpt-6-luna",
+    "model_version": "gpt-6-luna",
+    "provider": "openai",
+    "called_at": "2026-12-11T06:52:27.338620+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 133,
+   "worker_out": 21
+  }
+ }
+}

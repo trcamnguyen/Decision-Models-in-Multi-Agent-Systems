@@ -1,0 +1,723 @@
+{
+ "request": {
+  "model": "qwen/qwen3.8-27b",
+  "messages": [
+   {
+    "role": "user",
+    "content": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 1.0.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function; uses more output tokens. Relative cost per token: 4.7.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 4.5.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 5.3.\n\nQuestion: Which worker is most likely to solve this task correctly?\nOptions:\nW_A\nW_D\nW_E\nW_F\n\nAnswer with only the ID of one worker: W_A, W_D, W_E, W_F."
+   }
+  ],
+  "temperature": 0,
+  "seed": 2026,
+  "max_tokens": 8,
+  "reasoning": {
+   "enabled": false
+  },
+  "include_reasoning": false,
+  "usage": {
+   "include": true
+  },
+  "provider": {
+   "order": [
+    "cerebras/fp16"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  },
+  "logprobs": true,
+  "top_logprobs": 20
+ },
+ "response": {
+  "id": "gen-1796971940-GRoP0JwV1DnhGvJvEyRm",
+  "object": "chat.completion",
+  "created": 1796971940,
+  "model": "qwen/qwen3.8-27b",
+  "provider": "Cerebras",
+  "system_fingerprint": "fp_ff5ec369fa997e38c79b",
+  "service_tier": null,
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": {
+     "content": [
+      {
+       "token": "W",
+       "bytes": [
+        87
+       ],
+       "logprob": -0.013241803273558617,
+       "top_logprobs": [
+        {
+         "token": "W",
+         "bytes": [
+          87
+         ],
+         "logprob": -0.013241803273558617
+        },
+        {
+         "token": "The",
+         "bytes": [
+          84,
+          104,
+          101
+         ],
+         "logprob": -5.731991767883301
+        },
+        {
+         "token": "A",
+         "bytes": [
+          65
+         ],
+         "logprob": -6.013241767883301
+        },
+        {
+         "token": "<|im_end|>",
+         "bytes": [
+          60,
+          124,
+          105,
+          109,
+          95,
+          101,
+          110,
+          100,
+          124,
+          62
+         ],
+         "logprob": -6.841366767883301
+        },
+        {
+         "token": "To",
+         "bytes": [
+          84,
+          111
+         ],
+         "logprob": -7.341366767883301
+        },
+        {
+         "token": "This",
+         "bytes": [
+          84,
+          104,
+          105,
+          115
+         ],
+         "logprob": -7.364804267883301
+        },
+        {
+         "token": "Let",
+         "bytes": [
+          76,
+          101,
+          116
+         ],
+         "logprob": -7.372616767883301
+        },
+        {
+         "token": "**",
+         "bytes": [
+          42,
+          42
+         ],
+         "logprob": -7.427304267883301
+        },
+        {
+         "token": "B",
+         "bytes": [
+          66
+         ],
+         "logprob": -7.919491767883301
+        },
+        {
+         "token": "Answer",
+         "bytes": [
+          65,
+          110,
+          115,
+          119,
+          101,
+          114
+         ],
+         "logprob": -8.0210542678833
+        },
+        {
+         "token": "D",
+         "bytes": [
+          68
+         ],
+         "logprob": -8.2476167678833
+        },
+        {
+         "token": "Based",
+         "bytes": [
+          66,
+          97,
+          115,
+          101,
+          100
+         ],
+         "logprob": -8.2944917678833
+        },
+        {
+         "token": "F",
+         "bytes": [
+          70
+         ],
+         "logprob": -8.3491792678833
+        },
+        {
+         "token": " W",
+         "bytes": [
+          32,
+          87
+         ],
+         "logprob": -8.4741792678833
+        },
+        {
+         "token": "We",
+         "bytes": [
+          87,
+          101
+         ],
+         "logprob": -8.6538667678833
+        },
+        {
+         "token": "Think",
+         "bytes": [
+          84,
+          104,
+          105,
+          110,
+          107
+         ],
+         "logprob": -8.6929292678833
+        },
+        {
+         "token": "I",
+         "bytes": [
+          73
+         ],
+         "logprob": -8.7866792678833
+        },
+        {
+         "token": "First",
+         "bytes": [
+          70,
+          105,
+          114,
+          115,
+          116
+         ],
+         "logprob": -9.2476167678833
+        },
+        {
+         "token": "Analysis",
+         "bytes": [
+          65,
+          110,
+          97,
+          108,
+          121,
+          115,
+          105,
+          115
+         ],
+         "logprob": -9.3257417678833
+        },
+        {
+         "token": "C",
+         "bytes": [
+          67
+         ],
+         "logprob": -9.3726167678833
+        }
+       ]
+      },
+      {
+       "token": "_A",
+       "bytes": [
+        95,
+        65
+       ],
+       "logprob": -0.02733669988811016,
+       "top_logprobs": [
+        {
+         "token": "_A",
+         "bytes": [
+          95,
+          65
+         ],
+         "logprob": -0.02733669988811016
+        },
+        {
+         "token": "_D",
+         "bytes": [
+          95,
+          68
+         ],
+         "logprob": -3.777336597442627
+        },
+        {
+         "token": "_E",
+         "bytes": [
+          95,
+          69
+         ],
+         "logprob": -6.480461597442627
+        },
+        {
+         "token": "_F",
+         "bytes": [
+          95,
+          70
+         ],
+         "logprob": -6.871086597442627
+        },
+        {
+         "token": "_B",
+         "bytes": [
+          95,
+          66
+         ],
+         "logprob": -7.027336597442627
+        },
+        {
+         "token": "<|im_end|>",
+         "bytes": [
+          60,
+          124,
+          105,
+          109,
+          95,
+          101,
+          110,
+          100,
+          124,
+          62
+         ],
+         "logprob": -8.019524574279785
+        },
+        {
+         "token": "_C",
+         "bytes": [
+          95,
+          67
+         ],
+         "logprob": -8.949212074279785
+        },
+        {
+         "token": "-A",
+         "bytes": [
+          45,
+          65
+         ],
+         "logprob": -10.511712074279785
+        },
+        {
+         "token": ".A",
+         "bytes": [
+          46,
+          65
+         ],
+         "logprob": -11.136712074279785
+        },
+        {
+         "token": "_G",
+         "bytes": [
+          95,
+          71
+         ],
+         "logprob": -11.308587074279785
+        },
+        {
+         "token": " A",
+         "bytes": [
+          32,
+          65
+         ],
+         "logprob": -11.480462074279785
+        },
+        {
+         "token": "_a",
+         "bytes": [
+          95,
+          97
+         ],
+         "logprob": -11.605462074279785
+        },
+        {
+         "token": "_",
+         "bytes": [
+          95
+         ],
+         "logprob": -11.769524574279785
+        },
+        {
+         "token": "_Q",
+         "bytes": [
+          95,
+          81
+         ],
+         "logprob": -11.886712074279785
+        },
+        {
+         "token": "_AI",
+         "bytes": [
+          95,
+          65,
+          73
+         ],
+         "logprob": -11.964837074279785
+        },
+        {
+         "token": "_d",
+         "bytes": [
+          95,
+          100
+         ],
+         "logprob": -12.308587074279785
+        },
+        {
+         "token": "_W",
+         "bytes": [
+          95,
+          87
+         ],
+         "logprob": -12.339837074279785
+        },
+        {
+         "token": "_{",
+         "bytes": [
+          95,
+          123
+         ],
+         "logprob": -12.363274574279785
+        },
+        {
+         "token": "_K",
+         "bytes": [
+          95,
+          75
+         ],
+         "logprob": -12.480462074279785
+        },
+        {
+         "token": "_H",
+         "bytes": [
+          95,
+          72
+         ],
+         "logprob": -12.582024574279785
+        }
+       ]
+      },
+      {
+       "token": "<|im_end|>",
+       "bytes": [
+        60,
+        124,
+        105,
+        109,
+        95,
+        101,
+        110,
+        100,
+        124,
+        62
+       ],
+       "logprob": -0.0006952252588234842,
+       "top_logprobs": [
+        {
+         "token": "<|im_end|>",
+         "bytes": [
+          60,
+          124,
+          105,
+          109,
+          95,
+          101,
+          110,
+          100,
+          124,
+          62
+         ],
+         "logprob": -0.0006952252588234842
+        },
+        {
+         "token": ".",
+         "bytes": [
+          46
+         ],
+         "logprob": -8.25069522857666
+        },
+        {
+         "token": " is",
+         "bytes": [
+          32,
+          105,
+          115
+         ],
+         "logprob": -8.75069522857666
+        },
+        {
+         "token": "\n\n",
+         "bytes": [
+          10,
+          10
+         ],
+         "logprob": -9.14132022857666
+        },
+        {
+         "token": ":",
+         "bytes": [
+          58
+         ],
+         "logprob": -9.43819522857666
+        },
+        {
+         "token": ",",
+         "bytes": [
+          44
+         ],
+         "logprob": -9.96163272857666
+        },
+        {
+         "token": "\n",
+         "bytes": [
+          10
+         ],
+         "logprob": -11.64132022857666
+        },
+        {
+         "token": " and",
+         "bytes": [
+          32,
+          97,
+          110,
+          100
+         ],
+         "logprob": -11.92257022857666
+        },
+        {
+         "token": " (",
+         "bytes": [
+          32,
+          40
+         ],
+         "logprob": -12.90694522857666
+        },
+        {
+         "token": ";",
+         "bytes": [
+          59
+         ],
+         "logprob": -13.07100772857666
+        },
+        {
+         "token": " should",
+         "bytes": [
+          32,
+          115,
+          104,
+          111,
+          117,
+          108,
+          100
+         ],
+         "logprob": -13.23507022857666
+        },
+        {
+         "token": " will",
+         "bytes": [
+          32,
+          119,
+          105,
+          108,
+          108
+         ],
+         "logprob": -13.25069522857666
+        },
+        {
+         "token": " has",
+         "bytes": [
+          32,
+          104,
+          97,
+          115
+         ],
+         "logprob": -13.67257022857666
+        },
+        {
+         "token": " =",
+         "bytes": [
+          32,
+          61
+         ],
+         "logprob": -13.89913272857666
+        },
+        {
+         "token": "<|endoftext|>",
+         "bytes": [
+          60,
+          124,
+          101,
+          110,
+          100,
+          111,
+          102,
+          116,
+          101,
+          120,
+          116,
+          124,
+          62
+         ],
+         "logprob": -13.93819522857666
+        },
+        {
+         "token": " +",
+         "bytes": [
+          32,
+          43
+         ],
+         "logprob": -13.98507022857666
+        },
+        {
+         "token": "'s",
+         "bytes": [
+          39,
+          115
+         ],
+         "logprob": -14.04757022857666
+        },
+        {
+         "token": " with",
+         "bytes": [
+          32,
+          119,
+          105,
+          116,
+          104
+         ],
+         "logprob": -14.18038272857666
+        },
+        {
+         "token": " can",
+         "bytes": [
+          32,
+          99,
+          97,
+          110
+         ],
+         "logprob": -14.20382022857666
+        },
+        {
+         "token": " or",
+         "bytes": [
+          32,
+          111,
+          114
+         ],
+         "logprob": -14.21163272857666
+        }
+       ]
+      }
+     ],
+     "refusal": null
+    },
+    "finish_reason": "stop",
+    "native_finish_reason": "stop",
+    "message": {
+     "role": "assistant",
+     "content": "W_A",
+     "refusal": null
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 279,
+   "completion_tokens": 3,
+   "total_tokens": 282,
+   "cost": 0.00028068,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.00028068,
+    "upstream_inference_prompt_cost": 0.00027621,
+    "upstream_inference_completions_cost": 4.47e-06
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 0,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "smoke/A7/Mbpp/3/p0/r1",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A7",
+  "tag": "smoke",
+  "perm": 0,
+  "repeat": 1,
+  "placement": "state",
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.9745075963585029,
+     "W_D": 0.022918074438626534,
+     "W_E": 0.0015354152659889492,
+     "W_F": 0.0010389139368815368
+    },
+    "confidence": null,
+    "error_type": null,
+    "retries": 0,
+    "method": "logprob_4ids",
+    "router_in_tokens": 279,
+    "router_out_tokens": 3,
+    "router_reasoning_tokens": 0,
+    "router_in_tokens_laya": 294,
+    "usd": 0.00028068,
+    "latency_s": 0.6539320999872871,
+    "input_hash": "ee1ba70c37577a701eaaba22e3f550b53084382bbc97d831ffd715a53671708a",
+    "model": "qwen/qwen3.8-27b",
+    "model_version": "qwen/qwen3.8-27b",
+    "provider": "openrouter",
+    "called_at": "2026-12-11T06:52:18.861122+00:00",
+    "extra": {
+     "provider": "Cerebras",
+     "text": "W_A",
+     "provider_mismatch": true,
+     "logprob_position": {
+      "position": 1,
+      "prefix": "W"
+     },
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 69,
+   "worker_out": 58
+  }
+ }
+}

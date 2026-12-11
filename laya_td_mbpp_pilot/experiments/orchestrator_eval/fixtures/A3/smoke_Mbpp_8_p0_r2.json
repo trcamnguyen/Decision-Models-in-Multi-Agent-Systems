@@ -1,0 +1,72 @@
+{
+ "request": {
+  "model": "perplexity/pplx-decider-v1.1-27b",
+  "state": "\"\"\"\nWrite a function to find squares of individual elements in a list.\nassert square_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 1.0.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function; uses more output tokens. Relative cost per token: 4.7.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 4.5.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 5.3.\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_A": "",
+     "W_D": "",
+     "W_E": "",
+     "W_F": ""
+    }
+   }
+  }
+ },
+ "response": {
+  "_http_error": 404,
+  "body": "{\"error\":{\"message\":\"No endpoints found for perplexity/pplx-decider-v1.1-27b.\",\"code\":404},\"user_id\":\"user_REDACTED\"}"
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "smoke/A3/Mbpp/8/p0/r2",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/8",
+  "split": "dev",
+  "router": "A3",
+  "tag": "smoke",
+  "perm": 0,
+  "repeat": 2,
+  "placement": "state",
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": null,
+    "probs": null,
+    "confidence": null,
+    "error_type": "parse",
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": null,
+    "router_out_tokens": null,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 307,
+    "usd": null,
+    "latency_s": 0.28082260000519454,
+    "input_hash": "3067cac8885591b5190ba05e0f7b30b84e8f3d9e41169074c11e6c3f6459b2a1",
+    "model": "perplexity/pplx-decider-v1.1-27b",
+    "model_version": null,
+    "provider": "openrouter",
+    "called_at": "2026-12-11T06:51:19.451069+00:00",
+    "extra": {
+     "http_error": 404
+    }
+   }
+  ],
+  "outcome": {
+   "worker": null,
+   "invalid": true,
+   "pass": 0,
+   "worker_in": 0,
+   "worker_out": 0
+  }
+ }
+}

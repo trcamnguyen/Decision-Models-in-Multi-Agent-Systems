@@ -1,0 +1,84 @@
+{
+ "n_tasks": 377,
+ "budget": {
+  "tokenizer": "convaiinnovations/laya-typed-decisions@989e28febe5886389496fe13a8036c62b2a20ae0",
+  "max_len": 1024,
+  "head_max_len": 256
+ },
+ "option_token_cap_sdk": 48,
+ "by_placement": {
+  "criteria": {
+   "state_tokens": {
+    "min": 25,
+    "median": 45,
+    "p90": 76,
+    "max": 138,
+    "mean": 50.3
+   },
+   "total_len": {
+    "min": 237,
+    "median": 257,
+    "p90": 288,
+    "max": 350,
+    "mean": 262.3
+   },
+   "head_len": {
+    "min": 211,
+    "median": 211,
+    "p90": 211,
+    "max": 211,
+    "mean": 211.0
+   },
+   "max_option_len": 51,
+   "generative_prompt_tokens": {
+    "min": 270,
+    "median": 290,
+    "p90": 321,
+    "max": 383,
+    "mean": 295.3
+   },
+   "n_instruction_cut": 0,
+   "n_option_cut": 377,
+   "n_state_dropped": 0,
+   "n_over_max_len": 0
+  },
+  "state": {
+   "state_tokens": {
+    "min": 231,
+    "median": 251,
+    "p90": 282,
+    "max": 344,
+    "mean": 256.3
+   },
+   "total_len": {
+    "min": 265,
+    "median": 285,
+    "p90": 316,
+    "max": 378,
+    "mean": 290.3
+   },
+   "head_len": {
+    "min": 33,
+    "median": 33,
+    "p90": 33,
+    "max": 33,
+    "mean": 33.0
+   },
+   "max_option_len": 3,
+   "generative_prompt_tokens": {
+    "min": 291,
+    "median": 311,
+    "p90": 342,
+    "max": 404,
+    "mean": 316.3
+   },
+   "n_instruction_cut": 0,
+   "n_option_cut": 0,
+   "n_state_dropped": 0,
+   "n_over_max_len": 0
+  }
+ },
+ "rule": "criteria if no card/instruction is cut on any task, else state",
+ "placement": "state",
+ "chosen_has_any_truncation": false
+}
