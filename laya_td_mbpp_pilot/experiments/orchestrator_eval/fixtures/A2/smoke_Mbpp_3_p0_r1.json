@@ -1,0 +1,99 @@
+{
+ "request": {
+  "model": "nace-ai/drex-v1.5",
+  "state": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 1.0.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function; uses more output tokens. Relative cost per token: 4.7.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 4.5.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan; uses fewer output tokens. Relative cost per token: 5.3.\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_A": "",
+     "W_D": "",
+     "W_E": "",
+     "W_F": ""
+    }
+   }
+  }
+ },
+ "response": {
+  "key": 1,
+  "result": {
+   "answers": {
+    "worker": {
+     "type": "choice",
+     "choice": "W_A",
+     "confidence": 0.566,
+     "probabilities": {
+      "W_A": 0.6745,
+      "W_D": 0.0559,
+      "W_E": 0.1218,
+      "W_F": 0.1479
+     }
+    }
+   },
+   "usage": {
+    "input_tokens": 247,
+    "output_tokens": 78
+   },
+   "latency_ms": 135.2
+  },
+  "error": null,
+  "latency_s": 0.13724467299999787
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "smoke/A2/Mbpp/3/p0/r1",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A2",
+  "tag": "smoke",
+  "perm": 0,
+  "repeat": 1,
+  "placement": "state",
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.6745,
+     "W_D": 0.0559,
+     "W_E": 0.1218,
+     "W_F": 0.1479
+    },
+    "confidence": 0.566,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 247,
+    "router_out_tokens": 78,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 268,
+    "usd": null,
+    "latency_s": 0.13724467299999787,
+    "input_hash": "ee1ba70c37577a701eaaba22e3f550b53084382bbc97d831ffd715a53671708a",
+    "model": "nace-ai/drex-v1.5",
+    "model_version": "nace-ai/drex-v1.5@652a34c1ba24f0f6882e0ecb291e05d92b8897f1",
+    "provider": "modal",
+    "called_at": "2026-12-11T08:54:41.967877+00:00",
+    "extra": {
+     "server_latency_ms": 135.2,
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 69,
+   "worker_out": 58
+  }
+ }
+}

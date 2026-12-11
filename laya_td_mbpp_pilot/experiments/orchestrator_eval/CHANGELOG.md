@@ -3,6 +3,18 @@
 Every change to prompts, adapters, config or card placement. Changes are only allowed on dev (Stage 2–3);
 nothing changes after the freeze tag.
 
+## 2026-12-11 — A2/A3 self-hosting (before any A2/A3 decision was logged)
+- A2 runs the Drex repo's `inference.py` (`load`, `decide`) on Modal L4 with the same System One payload as the
+  hosted adapter. Drex renders an option with an empty description as its bare name, like Laya.
+- A3 runs `autojev.model.DecisionModel.predict` (batch size 1, saved calibration temperature) on Modal A100-80GB.
+- **Interface fix, A3 only:** PPLX's prompt shows options as letter codes + descriptions and never shows the option
+  names. With the cards in the state every description is empty, so PPLX would see `A: `, `B: `, … with no link to
+  the workers. The A3 adapter passes the worker id as the description when it is empty (`A: W_A`), which is the
+  information Laya and Drex render for an empty description. Cards and question unchanged.
+- A3 sessions (approved): Stage 3 = smoke + 100 dev + permutations in one container; Stage 5 = 277 test +
+  30-task determinism rerun in one container (`run.py --session stage3|stage5`).
+- size_b: Drex 8.95 (model card), PPLX 27 (fixed by the spec; actual 26.09B).
+
 ## 2026-12-11 — Deviations from the spec approved after Stage 2
 - **A2 access:** the hosted Drex API retired `drex-v1.5` on 2026-11-08 and silently serves `drex-max-v1.2`
   for that name (`GET /v1/models`). A2 is self-hosted instead: `nace-ai/drex-v1.5@652a34c1ba24f0f6882e0ecb291e05d92b8897f1`

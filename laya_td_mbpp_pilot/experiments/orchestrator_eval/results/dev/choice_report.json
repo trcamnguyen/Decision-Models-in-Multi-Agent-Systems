@@ -1,0 +1,239 @@
+{
+ "A1": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 0.18,
+   "W_D": 0.82,
+   "W_E": 0.0,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": 0.6800770457282799,
+  "entropy_max_bits": 2.0,
+  "degenerate": false,
+  "top_worker": "W_D",
+  "top_share": 0.82,
+  "errors": {},
+  "prob_ties": 0,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.16666666666666666,
+   "tasks_with_any_change": 0.4,
+   "share_by_displayed_position": {
+    "1": 0.3,
+    "2": 0.275,
+    "3": 0.2125,
+    "4": 0.2125
+   }
+  },
+  "smoke_identical_repeats": 1.0
+ },
+ "A2": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 1.0,
+   "W_D": 0.0,
+   "W_E": 0.0,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": -0.0,
+  "entropy_max_bits": 2.0,
+  "degenerate": true,
+  "top_worker": "W_A",
+  "top_share": 1.0,
+  "errors": {},
+  "prob_ties": 0,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.85,
+   "tasks_with_any_change": 1.0,
+   "share_by_displayed_position": {
+    "1": 0.8625,
+    "2": 0.1125,
+    "4": 0.025
+   }
+  },
+  "smoke_identical_repeats": 1.0
+ },
+ "A3": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 0.12,
+   "W_D": 0.39,
+   "W_E": 0.49,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": 1.401146000715457,
+  "entropy_max_bits": 2.0,
+  "degenerate": false,
+  "top_worker": "W_E",
+  "top_share": 0.49,
+  "errors": {},
+  "prob_ties": 6,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.36666666666666664,
+   "tasks_with_any_change": 0.5,
+   "share_by_displayed_position": {
+    "1": 0.3125,
+    "2": 0.325,
+    "3": 0.15,
+    "4": 0.2125
+   }
+  },
+  "smoke_identical_repeats": 1.0
+ },
+ "A4": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 1.0,
+   "W_D": 0.0,
+   "W_E": 0.0,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": -0.0,
+  "entropy_max_bits": 2.0,
+  "degenerate": true,
+  "top_worker": "W_A",
+  "top_share": 1.0,
+  "errors": {},
+  "prob_ties": 0,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.4166666666666667,
+   "tasks_with_any_change": 0.65,
+   "share_by_displayed_position": {
+    "1": 0.3875,
+    "2": 0.375,
+    "3": 0.1125,
+    "4": 0.125
+   }
+  },
+  "smoke_identical_repeats": 0.0
+ },
+ "A5": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 0.99,
+   "W_D": 0.0,
+   "W_E": 0.01,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": 0.08079313589591118,
+  "entropy_max_bits": 2.0,
+  "degenerate": true,
+  "top_worker": "W_A",
+  "top_share": 0.99,
+  "errors": {},
+  "prob_ties": 0,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.2833333333333333,
+   "tasks_with_any_change": 0.85,
+   "share_by_displayed_position": {
+    "1": 0.25,
+    "2": 0.4625,
+    "3": 0.25,
+    "4": 0.0375
+   }
+  },
+  "smoke_identical_repeats": 1.0
+ },
+ "A6": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 1.0,
+   "W_D": 0.0,
+   "W_E": 0.0,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": -0.0,
+  "entropy_max_bits": 2.0,
+  "degenerate": true,
+  "top_worker": "W_A",
+  "top_share": 1.0,
+  "errors": {},
+  "prob_ties": 0,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.3333333333333333,
+   "tasks_with_any_change": 1.0,
+   "share_by_displayed_position": {
+    "1": 0.475,
+    "2": 0.275,
+    "3": 0.25
+   }
+  },
+  "smoke_identical_repeats": 0.5
+ },
+ "A7": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 1.0,
+   "W_D": 0.0,
+   "W_E": 0.0,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": -0.0,
+  "entropy_max_bits": 2.0,
+  "degenerate": true,
+  "top_worker": "W_A",
+  "top_share": 1.0,
+  "errors": {},
+  "prob_ties": 0,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.55,
+   "tasks_with_any_change": 0.9,
+   "share_by_displayed_position": {
+    "1": 0.475,
+    "2": 0.4375,
+    "3": 0.025,
+    "4": 0.0625
+   }
+  },
+  "smoke_identical_repeats": 1.0
+ },
+ "A8": {
+  "n_dev": 100,
+  "choice_share": {
+   "W_A": 1.0,
+   "W_D": 0.0,
+   "W_E": 0.0,
+   "W_F": 0.0,
+   "invalid": 0.0
+  },
+  "entropy_bits": -0.0,
+  "entropy_max_bits": 2.0,
+  "degenerate": true,
+  "top_worker": "W_A",
+  "top_share": 1.0,
+  "errors": {},
+  "prob_ties": 0,
+  "perm": {
+   "n_tasks": 20,
+   "n_rotated_decisions": 60,
+   "flip_rate": 0.3333333333333333,
+   "tasks_with_any_change": 1.0,
+   "share_by_displayed_position": {
+    "1": 0.475,
+    "2": 0.275,
+    "3": 0.25
+   }
+  },
+  "smoke_identical_repeats": 1.0
+ }
+}

@@ -17,6 +17,12 @@ def build(router_id: str, config: dict):
     if adapter == "openrouter_chat":
         from .openrouter_chat import OpenRouterChatRouter
         return OpenRouterChatRouter(router_id, spec)
+    if adapter == "drex_modal":
+        from .selfhosted import DrexModalRouter
+        return DrexModalRouter(router_id, spec)
+    if adapter == "pplx_modal":
+        from .selfhosted import PPLXModalRouter
+        return PPLXModalRouter(router_id, spec)
     if adapter == "vllm_modal":
         from .vllm_modal import VLLMModalRouter
         return VLLMModalRouter(router_id, spec)

@@ -47,22 +47,27 @@ class SystemOneRouter:
             d.error_type = "parse"
             d.extra["http_error"] = body["_http_error"]
             return d
-        usage = body.get("usage") or {}
-        d.in_tokens = usage.get("input_tokens", usage.get("prompt_tokens"))
-        d.out_tokens = usage.get("output_tokens", usage.get("completion_tokens"))
-        d.reasoning_tokens = (usage.get("completion_tokens_details") or {}).get("reasoning_tokens")
-        d.usd = _num(usage.get("cost", usage.get("cost_usd")))
-        d.model_version = body.get("model")
-        answer = (body.get("answers") or {}).get(QUESTION_NAME)
-        if not isinstance(answer, dict):
-            d.error_type = "parse"
-            return d
-        if answer.get("type") == "refusal":
-            d.error_type = "refusal"
-            return d
-        d.choice = str(answer["choice"]).strip() if answer.get("choice") is not None else None
-        d.probs = parse_probabilities(answer.get("probabilities"))
-        d.confidence = _num(answer.get("answer_confidence", answer.get("confidence")))
-        if d.choice is None and d.probs is None:
-            d.error_type = "parse"
+        return parse_body(d, body)
+
+
+def parse_body(d: Decision, body: dict) -> Decision:
+    """Fill a Decision from a System One response body (hosted APIs and the self-hosted Drex server code)."""
+    usage = body.get("usage") or {}
+    d.in_tokens = usage.get("input_tokens", usage.get("prompt_tokens"))
+    d.out_tokens = usage.get("output_tokens", usage.get("completion_tokens"))
+    d.reasoning_tokens = (usage.get("completion_tokens_details") or {}).get("reasoning_tokens")
+    d.usd = _num(usage.get("cost", usage.get("cost_usd")))
+    d.model_version = body.get("model")
+    answer = (body.get("answers") or {}).get(QUESTION_NAME)
+    if not isinstance(answer, dict):
+        d.error_type = "parse"
         return d
+    if answer.get("type") == "refusal":
+        d.error_type = "refusal"
+        return d
+    d.choice = str(answer["choice"]).strip() if answer.get("choice") is not None else None
+    d.probs = parse_probabilities(answer.get("probabilities"))
+    d.confidence = _num(answer.get("answer_confidence", answer.get("confidence")))
+    if d.choice is None and d.probs is None:
+        d.error_type = "parse"
+    return d

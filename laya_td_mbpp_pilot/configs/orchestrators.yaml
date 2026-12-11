@@ -37,24 +37,26 @@ routers:
   A2:
     name: Drex v1.5
     priority: P1
-    adapter: systemone
-    provider: TBD_stage2                  # hosted drex.nace.ai or self-hosted on Modal L4 (user decision, spec 9)
-    base_url: TBD_stage2
-    model: TBD_stage2
-    api_key_env: DREX_API_KEY
+    # Hosted drex-v1.5 retired 2026-11-08 and silently served as drex-max-v1.2 -> self-hosted (approved 2026-12-11)
+    adapter: drex_modal
+    provider: modal
+    model: nace-ai/drex-v1.5
+    revision: 652a34c1ba24f0f6882e0ecb291e05d92b8897f1
+    runtime: "Modal L4; repo inference.py (kev); torch 2.8.0, transformers 5.17.0"
     method: choice_argmax
-    size_b: TBD_stage2                    # from the Drex v1.5 model card
+    size_b: 8.95                          # model card: about 9B (8.95B)
 
   A3:
     name: PPLX decider v1.1 27B
     priority: P1
-    adapter: systemone
-    provider: openrouter
-    base_url: https://openrouter.ai/api/alpha/decisions
-    model: perplexity/pplx-decider-v1.1-27b
-    api_key_env: OPENROUTER_API_KEY
+    # No OpenRouter endpoint serves it (2026-12-11) -> self-hosted (approved 2026-12-11)
+    adapter: pplx_modal
+    provider: modal
+    model: perplexity-ai/pplx-decider-v1.1-27b
+    revision: 61eca6f0005b60e4b5f673c51fa2fd0035071314
+    runtime: "Modal A100-80GB; repo source/src/autojev DecisionModel.predict; requirements.txt pins"
     method: choice_argmax
-    size_b: 27
+    size_b: 27                            # as fixed by the spec (6A); safetensors total is 26.09B (base Qwen3.8-27B)
 
   A4:
     name: Jev 1.14
