@@ -20,6 +20,14 @@ token_budget:                             # shared by all routers, measured with
 # With cards in the state: max input 378/1024 Laya tokens, nothing truncated (results/input_measure.json).
 card_placement: state
 
+# Main condition after Stage 3 (approved 2026-12-11, one round only; see CHANGELOG). Initial design (t1 cards,
+# empty option descriptions, fixed order W_A,W_D,W_E,W_F) is kept in logs/{smoke,dev,perm} as a sensitivity finding.
+design:
+  version: v2
+  card_variant: t1-nocost                 # objective (a): no cost signal; t1 (with cost) kept for objective (b)
+  option_description: id                  # every router: option description = worker id
+  option_order: balanced_rotation         # per task, seed 2026: each worker first on 1/4 of tasks; Workers block follows
+
 transport_retry: {max_retries: 3, backoff_s: [2, 8, 30], on: [429, 500, 502, 503, 504, network_timeout]}
 
 routers:

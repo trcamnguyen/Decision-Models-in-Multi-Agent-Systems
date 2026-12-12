@@ -14,7 +14,6 @@ Re-running skips episodes already in the log (resume). Transport retries only (r
 from __future__ import annotations
 
 import argparse
-import csv
 import json
 import random
 import subprocess
@@ -50,11 +49,6 @@ def require_frozen() -> None:
         raise SystemExit(f"config/adapters differ from {FREEZE_TAG}; test runs must use the frozen code")
 
 
-def laya_input_tokens() -> dict[tuple[str, str], dict]:
-    """Router input length in the common (Laya) tokenizer, from measure_inputs.py."""
-    with (data.RESULTS / "input_lengths.csv").open(encoding="utf-8") as f:
-        return {(r["task_id"], r["placement"]): r for r in csv.DictReader(f)}
-
 
 def perm_subset(n: int) -> list[str]:
     return sorted(random.Random(data.SEED).sample(list(data.split_ids()["dev"]), n), key=lambda t: int(t.split("/")[1]))
@@ -71,14 +65,14 @@ def episode(tag, router_id, spec, inp, perm, rep, d, laya_len, called_at) -> dic
         "step": 0, "option_order": list(inp.order), "choice": d.choice, "probs": d.probs, "confidence": d.confidence,
         "error_type": d.error_type, "retries": d.retries, "method": d.method,
         "router_in_tokens": d.in_tokens, "router_out_tokens": d.out_tokens, "router_reasoning_tokens": d.reasoning_tokens,
-        "router_in_tokens_laya": int(laya_len["generative_prompt_tokens" if generative else "total_len"]),
+        "router_in_tokens_laya": laya_len["generative" if generative else "decision"],
         "usd": d.usd, "latency_s": d.latency_s, "input_hash": inp.input_hash,
         "model": spec.get("model"), "model_version": d.model_version, "provider": spec.get("provider"),
         "called_at": called_at, "extra": d.extra,
     }
     return {"schema": "episode_v1", "episode_id": f"{tag}/{router_id}/{inp.task_id}/p{perm}/r{rep}", "dataset": "mbpp_plus",
             "task_id": inp.task_id, "split": inp.split, "router": router_id, "tag": tag, "perm": perm, "repeat": rep,
-            "placement": inp.placement, "steps": [step], "outcome": outcome}
+            "placement": inp.placement, "design": inp.design, "steps": [step], "outcome": outcome}
 
 
 def save_fixture(router_id, ep, d) -> None:
@@ -102,25 +96,49 @@ def verify_subset(n: int = 30) -> list[str]:
 
 @dataclass(frozen=True)
 class Group:
-    """One log (logs/<tag>/<router>.jsonl): tasks x option rotations x repeats."""
+    """One log (logs/<tag>/<router>.jsonl): tasks x option rotations x repeats, under one input design.
+
+    order = "rotation": every rotation in `perms`; order = "balanced": the task's own rotation
+    (router_input.balanced_rotations). cards_fixed: Workers block stays in canonical order (diagnostic D3).
+    """
     tag: str
     split: str
     task_ids: tuple[str, ...]
     perms: tuple[int, ...] = (0,)
     repeats: int = 1
     fixtures: bool = False
+    card_variant: str = "t1"
+    option_description: str = "empty"
+    order: str = "rotation"
+    cards_fixed: bool = False
+
+    def rotations(self, task_id: str) -> tuple[int, ...]:
+        if self.order == "balanced":
+            return (router_input.balanced_rotations(self.split)[task_id],)
+        return self.perms
+
+
+# Main condition after Stage 3 (approved 2026-12-11): no-cost cards, description = worker id, balanced order.
+MAIN = {"card_variant": "t1-nocost", "option_description": "id", "order": "balanced"}
 
 
 def session_groups(name: str) -> list[Group]:
     """Every call a router makes in one stage, so a self-hosted model is loaded once per stage."""
     dev = data.split_ids()["dev"]
-    if name == "stage3":
+    sub = tuple(perm_subset(20))
+    if name == "stage3":                     # initial design (t1 cards, empty descriptions, fixed order); kept as logged
         return [Group("smoke", "dev", dev[:2], repeats=3, fixtures=True),
                 Group("dev", "dev", dev),
-                Group("perm", "dev", tuple(perm_subset(20)), perms=(1, 2, 3))]   # rotation 0 = the dev log
-    if name == "stage5":
-        return [Group("test", "test", data.split_ids()["test"]),
-                Group("determinism", "test", tuple(verify_subset()))]
+                Group("perm", "dev", sub, perms=(1, 2, 3))]   # rotation 0 = the dev log
+    if name == "stage3_v2":                  # main condition on dev + diagnostics D1, D3 (report only)
+        fix = {"option_description": "id"}
+        return [Group("v2_dev", "dev", dev, fixtures=False, **MAIN),
+                Group("v2_d1_nocost", "dev", sub, perms=(0, 1, 2, 3), card_variant="t1-nocost", **fix),
+                Group("v2_d1_cost", "dev", sub, perms=(0, 1, 2, 3), card_variant="t1", **fix),
+                Group("v2_d3", "dev", sub, perms=(1, 2, 3), card_variant="t1-nocost", cards_fixed=True, **fix)]
+    if name == "stage5":                     # main condition on test + 30-task determinism rerun
+        return [Group("test", "test", data.split_ids()["test"], **MAIN),
+                Group("determinism", "test", tuple(verify_subset()), **MAIN)]
     raise SystemExit(f"unknown session {name}")
 
 
@@ -131,20 +149,26 @@ def done_episodes(tag: str, router_id: str) -> set[str]:
     return {json.loads(l)["episode_id"] for l in path.read_text(encoding="utf-8").splitlines() if l.strip()}
 
 
+def build_input(g: Group, task: data.Task, k: int, placement: str) -> router_input.RouterInput:
+    return router_input.build(task, placement, router_input.rotation(k), card_variant=g.card_variant,
+                              option_description=g.option_description,
+                              card_order=router_input.rotation(0) if g.cards_fixed else None)
+
+
 def run_router(router_id: str, config: dict, groups: list[Group], stage: int) -> None:
     spec = config["routers"][router_id]
     placement = config["card_placement"]
     tasks = {t.task_id: t for split in data.SPLITS for t in data.tasks(split)}
-    jobs = []                                                  # (group, task, perm, repeat)
+    jobs = []                                                  # (group, task, rotation, repeat)
     for g in groups:
         done = done_episodes(g.tag, router_id)
-        jobs += [(g, tasks[t], p, r) for t in g.task_ids for p in g.perms for r in range(g.repeats)
+        jobs += [(g, tasks[t], p, r) for t in g.task_ids for p in g.rotations(t) for r in range(g.repeats)
                  if f"{g.tag}/{router_id}/{t}/p{p}/r{r}" not in done]
     if not jobs:
         print(f"{router_id}: nothing to do (all episodes already logged)")
         return
-    inputs = [router_input.build(t, placement, router_input.rotation(p)) for _, t, p, _ in jobs]
-    lengths = laya_input_tokens()
+    inputs = [build_input(g, t, p, placement) for g, t, p, _ in jobs]
+    lengths = [router_input.laya_lengths(inp) for inp in inputs]
     router = routers.build(router_id, config)
     if hasattr(router, "decide_batch"):                        # self-hosted on Modal: one container per session
         decisions = router.decide_batch(inputs)
@@ -162,11 +186,11 @@ def run_router(router_id: str, config: dict, groups: list[Group], stage: int) ->
         path = data.LOGS / g.tag / f"{router_id}.jsonl"
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open("a", encoding="utf-8") as f:
-            for (jg, task, perm, rep), inp, d, stamp in zip(jobs, inputs, decisions, stamps):
+            for (jg, task, perm, rep), inp, d, stamp, length in zip(jobs, inputs, decisions, stamps, lengths):
                 if jg is not g:
                     continue
                 d = finalize(d, inp)
-                ep = episode(g.tag, router_id, spec, inp, perm, rep, d, lengths[(task.task_id, placement)], stamp)
+                ep = episode(g.tag, router_id, spec, inp, perm, rep, d, length, stamp)
                 f.write(json.dumps(ep, ensure_ascii=False) + "\n")
                 usd += d.usd or 0.0
                 if g.fixtures:
@@ -182,7 +206,7 @@ def run_router(router_id: str, config: dict, groups: list[Group], stage: int) ->
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--router", nargs="+", required=True)
-    ap.add_argument("--session", choices=["stage3", "stage5"], help="predefined groups of one stage (one model load)")
+    ap.add_argument("--session", choices=["stage3", "stage3_v2", "stage5"], help="predefined groups of one stage (one model load)")
     ap.add_argument("--split", choices=data.SPLITS)
     ap.add_argument("--tag", help="smoke | dev | perm | test | determinism ...")
     ap.add_argument("--stage", type=int, default=2)
@@ -195,7 +219,7 @@ def main() -> None:
     args = ap.parse_args()
     if args.session:
         groups = session_groups(args.session)
-        args.stage = {"stage3": 3, "stage5": 5}[args.session]
+        args.stage = {"stage3": 3, "stage3_v2": 3, "stage5": 5}[args.session]
     else:
         if not (args.split and args.tag):
             ap.error("--split and --tag are required without --session")

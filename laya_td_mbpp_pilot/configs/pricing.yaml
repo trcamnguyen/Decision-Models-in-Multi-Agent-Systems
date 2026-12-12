@@ -37,7 +37,8 @@ workers:
   W_E: {model: deepseek-ai/deepseek-coder-6.7b-instruct, in: TBD, out: TBD, note: "no public OpenRouter price"}
   W_F: {model: meta-llama/Llama-3.1-8B-Instruct, in: 0.05, out: 0.08, note: "meta-llama/llama-3.1-8b-instruct on OpenRouter"}
 
-modal:                                 # spend ledger only (not a metric)
+modal:                                 # modal.com/pricing, looked up 2026-12-11 (measure (c) and spend ledger)
   l4_usd_per_second: 0.000206
+  a100_80gb_usd_per_second: 0.000747
   cpu_usd_per_core_second: 0.0000131
   memory_usd_per_gib_second: 0.00000222

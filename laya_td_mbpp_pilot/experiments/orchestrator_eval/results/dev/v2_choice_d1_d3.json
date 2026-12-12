@@ -1,0 +1,978 @@
+{
+ "A1": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.0,
+    "W_D": 1.0,
+    "W_E": 0.0,
+    "W_F": 0.0,
+    "invalid": 0.0
+   },
+   "entropy_bits": -0.0,
+   "degenerate": true,
+   "top": "W_D",
+   "top_share": 1.0,
+   "first_position_share": 0.25,
+   "by_position": {
+    "1": 0.25,
+    "2": 0.25,
+    "3": 0.25,
+    "4": 0.25
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0,
+     "W_D": 1.0,
+     "W_E": 0.0,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": -0.0,
+    "degenerate": true,
+    "top": "W_D",
+    "top_share": 1.0,
+    "first_position_share": 0.25,
+    "by_position": {
+     "1": 0.25,
+     "2": 0.25,
+     "3": 0.25,
+     "4": 0.25
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0,
+     "W_D": 0.975,
+     "W_E": 0.025,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.16866093149667025,
+    "degenerate": true,
+    "top": "W_D",
+    "top_share": 0.975,
+    "first_position_share": 0.275,
+    "by_position": {
+     "1": 0.275,
+     "2": 0.25,
+     "3": 0.25,
+     "4": 0.225
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.025,
+   "nocost_rotation_flip": 0.0,
+   "cost_rotation_flip": 0.03333333333333333
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 0.025,
+     "W_D": 0.975,
+     "W_E": 0.0,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.16866093149667025,
+    "degenerate": true,
+    "top": "W_D",
+    "top_share": 0.975,
+    "first_position_share": 0.225,
+    "by_position": {
+     "1": 0.225,
+     "2": 0.25,
+     "3": 0.25,
+     "4": 0.275
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0,
+     "W_D": 1.0,
+     "W_E": 0.0,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": -0.0,
+    "degenerate": true,
+    "top": "W_D",
+    "top_share": 1.0,
+    "first_position_share": 0.25,
+    "by_position": {
+     "1": 0.25,
+     "2": 0.25,
+     "3": 0.25,
+     "4": 0.25
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.03333333333333333
+  }
+ },
+ "A2": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.26,
+    "W_D": 0.22,
+    "W_E": 0.28,
+    "W_F": 0.24,
+    "invalid": 0.0
+   },
+   "entropy_bits": 1.9942165286086289,
+   "degenerate": false,
+   "top": "W_E",
+   "top_share": 0.28,
+   "first_position_share": 0.96,
+   "by_position": {
+    "1": 0.96,
+    "2": 0.04,
+    "3": 0.0,
+    "4": 0.0
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2625,
+     "W_D": 0.225,
+     "W_E": 0.275,
+     "W_F": 0.2375,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.9954851665153095,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.275,
+    "first_position_share": 0.9625,
+    "by_position": {
+     "1": 0.9625,
+     "2": 0.0375,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.475,
+     "W_D": 0.075,
+     "W_E": 0.4,
+     "W_F": 0.05,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.5352903384475725,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.475,
+    "first_position_share": 0.625,
+    "by_position": {
+     "1": 0.625,
+     "2": 0.325,
+     "3": 0.0,
+     "4": 0.05
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.35,
+   "nocost_rotation_flip": 0.9833333333333333,
+   "cost_rotation_flip": 0.7
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 1.0,
+     "W_D": 0.0,
+     "W_E": 0.0,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": -0.0,
+    "degenerate": true,
+    "top": "W_A",
+    "top_share": 1.0,
+    "first_position_share": 0.25,
+    "by_position": {
+     "1": 0.25,
+     "2": 0.25,
+     "3": 0.25,
+     "4": 0.25
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2625,
+     "W_D": 0.225,
+     "W_E": 0.275,
+     "W_F": 0.2375,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.9954851665153095,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.275,
+    "first_position_share": 0.9625,
+    "by_position": {
+     "1": 0.9625,
+     "2": 0.0375,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.9833333333333333
+  }
+ },
+ "A3": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.0,
+    "W_D": 0.34,
+    "W_E": 0.65,
+    "W_F": 0.01,
+    "invalid": 0.0
+   },
+   "entropy_bits": 0.9995797452811139,
+   "degenerate": false,
+   "top": "W_E",
+   "top_share": 0.65,
+   "first_position_share": 0.4,
+   "by_position": {
+    "1": 0.4,
+    "2": 0.15,
+    "3": 0.21,
+    "4": 0.24
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0,
+     "W_D": 0.225,
+     "W_E": 0.7625,
+     "W_F": 0.0125,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.8615077496711413,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.7625,
+    "first_position_share": 0.3875,
+    "by_position": {
+     "1": 0.3875,
+     "2": 0.175,
+     "3": 0.2,
+     "4": 0.2375
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.125,
+     "W_D": 0.1125,
+     "W_E": 0.7375,
+     "W_F": 0.025,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.186621271459824,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.7375,
+    "first_position_share": 0.3125,
+    "by_position": {
+     "1": 0.3125,
+     "2": 0.325,
+     "3": 0.15,
+     "4": 0.2125
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.3125,
+   "nocost_rotation_flip": 0.25,
+   "cost_rotation_flip": 0.36666666666666664
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0,
+     "W_D": 0.275,
+     "W_E": 0.725,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.8485481782946159,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.725,
+    "first_position_share": 0.1625,
+    "by_position": {
+     "1": 0.1625,
+     "2": 0.2625,
+     "3": 0.2125,
+     "4": 0.3625
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0,
+     "W_D": 0.225,
+     "W_E": 0.7625,
+     "W_F": 0.0125,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.8615077496711413,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.7625,
+    "first_position_share": 0.3875,
+    "by_position": {
+     "1": 0.3875,
+     "2": 0.175,
+     "3": 0.2,
+     "4": 0.2375
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.31666666666666665
+  }
+ },
+ "A4": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.13,
+    "W_D": 0.18,
+    "W_E": 0.69,
+    "W_F": 0.0,
+    "invalid": 0.0
+   },
+   "entropy_bits": 1.1973306509798298,
+   "degenerate": false,
+   "top": "W_E",
+   "top_share": 0.69,
+   "first_position_share": 0.35,
+   "by_position": {
+    "1": 0.35,
+    "2": 0.36,
+    "3": 0.05,
+    "4": 0.24
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.125,
+     "W_D": 0.1875,
+     "W_E": 0.6875,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.1994602933016414,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.6875,
+    "first_position_share": 0.375,
+    "by_position": {
+     "1": 0.375,
+     "2": 0.3375,
+     "3": 0.0875,
+     "4": 0.2
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.6875,
+     "W_D": 0.0,
+     "W_E": 0.3125,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.8960382325345575,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.6875,
+    "first_position_share": 0.35,
+    "by_position": {
+     "1": 0.35,
+     "2": 0.3875,
+     "3": 0.15,
+     "4": 0.1125
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.5875,
+   "nocost_rotation_flip": 0.8166666666666667,
+   "cost_rotation_flip": 0.4166666666666667
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 0.5,
+     "W_D": 0.4125,
+     "W_E": 0.0875,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.334507917528279,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.5,
+    "first_position_share": 0.25,
+    "by_position": {
+     "1": 0.25,
+     "2": 0.2,
+     "3": 0.3125,
+     "4": 0.2375
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.125,
+     "W_D": 0.1875,
+     "W_E": 0.6875,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.1994602933016414,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.6875,
+    "first_position_share": 0.375,
+    "by_position": {
+     "1": 0.375,
+     "2": 0.3375,
+     "3": 0.0875,
+     "4": 0.2
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.8
+  }
+ },
+ "A5": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.02,
+    "W_D": 0.02,
+    "W_E": 0.95,
+    "W_F": 0.01,
+    "invalid": 0.0
+   },
+   "entropy_bits": 0.36249336186032427,
+   "degenerate": true,
+   "top": "W_E",
+   "top_share": 0.95,
+   "first_position_share": 0.25,
+   "by_position": {
+    "1": 0.25,
+    "2": 0.25,
+    "3": 0.26,
+    "4": 0.24
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0125,
+     "W_D": 0.0125,
+     "W_E": 0.9625,
+     "W_F": 0.0125,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.2901460494685198,
+    "degenerate": true,
+    "top": "W_E",
+    "top_share": 0.9625,
+    "first_position_share": 0.2375,
+    "by_position": {
+     "1": 0.2375,
+     "2": 0.25,
+     "3": 0.2625,
+     "4": 0.25
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.8375,
+     "W_D": 0.0,
+     "W_E": 0.1625,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.6402569436810504,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.8375,
+    "first_position_share": 0.2375,
+    "by_position": {
+     "1": 0.2375,
+     "2": 0.4,
+     "3": 0.2625,
+     "4": 0.1
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.825,
+   "nocost_rotation_flip": 0.05,
+   "cost_rotation_flip": 0.21666666666666667
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0375,
+     "W_D": 0.0125,
+     "W_E": 0.9375,
+     "W_F": 0.0125,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.4229744787704307,
+    "degenerate": true,
+    "top": "W_E",
+    "top_share": 0.9375,
+    "first_position_share": 0.2625,
+    "by_position": {
+     "1": 0.2625,
+     "2": 0.2375,
+     "3": 0.2625,
+     "4": 0.2375
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.0125,
+     "W_D": 0.0125,
+     "W_E": 0.9625,
+     "W_F": 0.0125,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.2901460494685198,
+    "degenerate": true,
+    "top": "W_E",
+    "top_share": 0.9625,
+    "first_position_share": 0.2375,
+    "by_position": {
+     "1": 0.2375,
+     "2": 0.25,
+     "3": 0.2625,
+     "4": 0.25
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.08333333333333333
+  }
+ },
+ "A6": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.29,
+    "W_D": 0.53,
+    "W_E": 0.07,
+    "W_F": 0.11,
+    "invalid": 0.0
+   },
+   "entropy_bits": 1.6221915376750982,
+   "degenerate": false,
+   "top": "W_D",
+   "top_share": 0.53,
+   "first_position_share": 0.65,
+   "by_position": {
+    "1": 0.65,
+    "2": 0.1,
+    "3": 0.07,
+    "4": 0.18
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2875,
+     "W_D": 0.45,
+     "W_E": 0.125,
+     "W_F": 0.1375,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.8040249224483822,
+    "degenerate": false,
+    "top": "W_D",
+    "top_share": 0.45,
+    "first_position_share": 0.7125,
+    "by_position": {
+     "1": 0.7125,
+     "2": 0.1375,
+     "3": 0.025,
+     "4": 0.125
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.7,
+     "W_D": 0.2125,
+     "W_E": 0.0875,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.142550240001302,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.7,
+    "first_position_share": 0.5125,
+    "by_position": {
+     "1": 0.5125,
+     "2": 0.2875,
+     "3": 0.2,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.475,
+   "nocost_rotation_flip": 0.7666666666666667,
+   "cost_rotation_flip": 0.4
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2125,
+     "W_D": 0.325,
+     "W_E": 0.25,
+     "W_F": 0.2125,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.9766314552382727,
+    "degenerate": false,
+    "top": "W_D",
+    "top_share": 0.325,
+    "first_position_share": 0.9125,
+    "by_position": {
+     "1": 0.9125,
+     "2": 0.0625,
+     "3": 0.025,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2875,
+     "W_D": 0.45,
+     "W_E": 0.125,
+     "W_F": 0.1375,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.8040249224483822,
+    "degenerate": false,
+    "top": "W_D",
+    "top_share": 0.45,
+    "first_position_share": 0.7125,
+    "by_position": {
+     "1": 0.7125,
+     "2": 0.1375,
+     "3": 0.025,
+     "4": 0.125
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.26666666666666666
+  }
+ },
+ "A7": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.21,
+    "W_D": 0.15,
+    "W_E": 0.49,
+    "W_F": 0.15,
+    "invalid": 0.0
+   },
+   "entropy_bits": 1.7981945286921774,
+   "degenerate": false,
+   "top": "W_E",
+   "top_share": 0.49,
+   "first_position_share": 0.59,
+   "by_position": {
+    "1": 0.59,
+    "2": 0.34,
+    "3": 0.07,
+    "4": 0.0
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2375,
+     "W_D": 0.175,
+     "W_E": 0.4875,
+     "W_F": 0.1,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.770124617389084,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.4875,
+    "first_position_share": 0.5625,
+    "by_position": {
+     "1": 0.5625,
+     "2": 0.325,
+     "3": 0.1125,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.5375,
+     "W_D": 0.0,
+     "W_E": 0.4625,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.9959386076315955,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.5375,
+    "first_position_share": 0.5,
+    "by_position": {
+     "1": 0.5,
+     "2": 0.4625,
+     "3": 0.0,
+     "4": 0.0375
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.3125,
+   "nocost_rotation_flip": 0.8666666666666667,
+   "cost_rotation_flip": 0.6166666666666667
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 0.8875,
+     "W_D": 0.1125,
+     "W_E": 0.0,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 0.507410963664697,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.8875,
+    "first_position_share": 0.2125,
+    "by_position": {
+     "1": 0.2125,
+     "2": 0.2625,
+     "3": 0.275,
+     "4": 0.25
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2375,
+     "W_D": 0.175,
+     "W_E": 0.4875,
+     "W_F": 0.1,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.770124617389084,
+    "degenerate": false,
+    "top": "W_E",
+    "top_share": 0.4875,
+    "first_position_share": 0.5625,
+    "by_position": {
+     "1": 0.5625,
+     "2": 0.325,
+     "3": 0.1125,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.8833333333333333
+  }
+ },
+ "A8": {
+  "dev": {
+   "n": 100,
+   "share": {
+    "W_A": 0.3,
+    "W_D": 0.52,
+    "W_E": 0.07,
+    "W_F": 0.11,
+    "invalid": 0.0
+   },
+   "entropy_bits": 1.6305080350646664,
+   "degenerate": false,
+   "top": "W_D",
+   "top_share": 0.52,
+   "first_position_share": 0.65,
+   "by_position": {
+    "1": 0.65,
+    "2": 0.11,
+    "3": 0.06,
+    "4": 0.18
+   },
+   "errors": {}
+  },
+  "d1": {
+   "nocost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.275,
+     "W_D": 0.425,
+     "W_E": 0.1375,
+     "W_F": 0.1625,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.8564193904701556,
+    "degenerate": false,
+    "top": "W_D",
+    "top_share": 0.425,
+    "first_position_share": 0.75,
+    "by_position": {
+     "1": 0.75,
+     "2": 0.125,
+     "3": 0.0125,
+     "4": 0.1125
+    },
+    "errors": {}
+   },
+   "cost": {
+    "n": 80,
+    "share": {
+     "W_A": 0.6875,
+     "W_D": 0.2125,
+     "W_E": 0.1,
+     "W_F": 0.0,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.1786574380734618,
+    "degenerate": false,
+    "top": "W_A",
+    "top_share": 0.6875,
+    "first_position_share": 0.525,
+    "by_position": {
+     "1": 0.525,
+     "2": 0.2875,
+     "3": 0.1875,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "n_pairs": 80,
+   "changed": 0.4875,
+   "nocost_rotation_flip": 0.8,
+   "cost_rotation_flip": 0.4166666666666667
+  },
+  "d3": {
+   "cards_fixed": {
+    "n": 80,
+    "share": {
+     "W_A": 0.2125,
+     "W_D": 0.325,
+     "W_E": 0.25,
+     "W_F": 0.2125,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.9766314552382727,
+    "degenerate": false,
+    "top": "W_D",
+    "top_share": 0.325,
+    "first_position_share": 0.9125,
+    "by_position": {
+     "1": 0.9125,
+     "2": 0.0625,
+     "3": 0.025,
+     "4": 0.0
+    },
+    "errors": {}
+   },
+   "cards_rotating": {
+    "n": 80,
+    "share": {
+     "W_A": 0.275,
+     "W_D": 0.425,
+     "W_E": 0.1375,
+     "W_F": 0.1625,
+     "invalid": 0.0
+    },
+    "entropy_bits": 1.8564193904701556,
+    "degenerate": false,
+    "top": "W_D",
+    "top_share": 0.425,
+    "first_position_share": 0.75,
+    "by_position": {
+     "1": 0.75,
+     "2": 0.125,
+     "3": 0.0125,
+     "4": 0.1125
+    },
+    "errors": {}
+   },
+   "n_pairs": 60,
+   "changed": 0.25
+  }
+ }
+}

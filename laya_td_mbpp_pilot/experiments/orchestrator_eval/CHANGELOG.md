@@ -3,6 +3,27 @@
 Every change to prompts, adapters, config or card placement. Changes are only allowed on dev (Stage 2–3);
 nothing changes after the freeze tag.
 
+## 2026-12-11 — Main condition v2 after Stage 3 (approved; one round only, rules fixed before running)
+Trigger: in the initial design 6/8 routers chose W_A on ≥ 99% of dev tasks (`results/dev/choice_report.json`,
+`degeneracy_check.json`). The initial-design logs (`logs/smoke`, `logs/dev`, `logs/perm`) are kept unchanged and
+will be reported as a sensitivity finding.
+1. **Interface fix (all routers):** option description = worker id for every router (as the A3 adapter already did),
+   so all routers get the same option descriptions.
+2. **Design change for the main condition (objective a):** cards without any cost signal (`t1-nocost`, `cards.py`):
+   no "Relative cost per token" line and no "uses fewer/more output tokens" clause; size, specialization, family and
+   plan/direct strategy kept. Reason, independent of accuracy: objective (a) does not consider cost. The `t1` card with
+   cost is kept for objective (b). `check_cards.py` P1–P4 on the new cards: pass (word-length max/min 1.15;
+   `results/check_cards_nocost.txt`).
+3. **Option order (main condition):** balanced rotation per task: dev/test tasks shuffled with seed 2026 and assigned
+   rotation k = i mod 4, fixed per task id, so each worker is shown first on 1/4 of the tasks (dev 25/25/25/25,
+   test 70/69/69/69). The Workers block in the state follows the same order. Reason: the fixed order tied W_A to
+   position 1, a systematic bias.
+- Diagnostics (reported only, never used to choose), 20 dev tasks × 4 rotations, all 8 routers:
+  D1 = cards with vs without cost signal (both after fix 1); D3 = Workers block fixed in canonical order, only the
+  option list rotates (rotation 0 shared with D1 no-cost).
+- Then all 100 dev tasks for the 8 routers under v2. If a router still collapses, that is recorded as a result.
+- Router input length in the common tokenizer is now computed per input (`router_input.laya_lengths`).
+
 ## 2026-12-11 — A2/A3 self-hosting (before any A2/A3 decision was logged)
 - A2 runs the Drex repo's `inference.py` (`load`, `decide`) on Modal L4 with the same System One payload as the
   hosted adapter. Drex renders an option with an empty description as its bare name, like Laya.
