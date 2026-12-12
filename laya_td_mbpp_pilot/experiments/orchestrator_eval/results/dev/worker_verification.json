@@ -1,0 +1,132 @@
+{
+ "split": "dev",
+ "tasks": [
+  "Mbpp/119",
+  "Mbpp/237",
+  "Mbpp/404",
+  "Mbpp/470",
+  "Mbpp/596",
+  "Mbpp/635",
+  "Mbpp/733",
+  "Mbpp/748",
+  "Mbpp/771",
+  "Mbpp/772"
+ ],
+ "original_batches": false,
+ "matrix_check_ok": true,
+ "latency_check_ok": true,
+ "workers": {
+  "W_A": {
+   "n": 10,
+   "batch_sizes": [
+    16,
+    21,
+    39,
+    24
+   ],
+   "batch_match_matrix": 10,
+   "batch_mismatch_tasks": [],
+   "batch_text_identical": 9,
+   "single_text_identical": 10,
+   "single_flips": {
+    "pass_to_fail": [],
+    "fail_to_pass": []
+   },
+   "eps_single_request": 0.0,
+   "latency_median_rel_error": 0.024869722701081374,
+   "latency_estimate_accepted": true,
+   "latency_s": {
+    "Mbpp/119": {
+     "measured": 1.0029042700000161,
+     "estimated": 1.0032413478579936
+    },
+    "Mbpp/237": {
+     "measured": 0.35397672499999544,
+     "estimated": 0.38557955637813823
+    },
+    "Mbpp/404": {
+     "measured": 0.285277136000019,
+     "estimated": 0.29703390317329087
+    },
+    "Mbpp/470": {
+     "measured": 0.4324898719999908,
+     "estimated": 0.45020935279975577
+    },
+    "Mbpp/596": {
+     "measured": 0.29947866599999884,
+     "estimated": 0.32179242684577797
+    },
+    "Mbpp/635": {
+     "measured": 2.599764749000002,
+     "estimated": 2.577141626786143
+    },
+    "Mbpp/733": {
+     "measured": 1.5228013470000121,
+     "estimated": 1.520012414745035
+    },
+    "Mbpp/748": {
+     "measured": 0.4465351519999956,
+     "estimated": 0.4548267535250497
+    },
+    "Mbpp/771": {
+     "measured": 0.9769394079999927,
+     "estimated": 0.974536794225119
+    },
+    "Mbpp/772": {
+     "measured": 0.43139161199999876,
+     "estimated": 0.44483838668050424
+    }
+   }
+  }
+ },
+ "routers": {
+  "A1": {
+   "n": 0,
+   "match": 0,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A2": {
+   "n": 2,
+   "match": 2,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A3": {
+   "n": 0,
+   "match": 0,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A4": {
+   "n": 1,
+   "match": 1,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A5": {
+   "n": 1,
+   "match": 1,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A6": {
+   "n": 1,
+   "match": 1,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A7": {
+   "n": 1,
+   "match": 1,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A8": {
+   "n": 1,
+   "match": 1,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  }
+ }
+}

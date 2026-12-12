@@ -1,0 +1,64 @@
+{
+ "a": "v2_dev",
+ "b": "v2_d1_nocost",
+ "routers": {
+  "A1": {
+   "n": 20,
+   "changed": [],
+   "n_probs": 20,
+   "max_abs_prob_diff": 0.0,
+   "n_probs_identical": 20
+  },
+  "A2": {
+   "n": 20,
+   "changed": [],
+   "n_probs": 20,
+   "max_abs_prob_diff": 0.0,
+   "n_probs_identical": 20
+  },
+  "A3": {
+   "n": 20,
+   "changed": [],
+   "n_probs": 20,
+   "max_abs_prob_diff": 0.0,
+   "n_probs_identical": 20
+  },
+  "A4": {
+   "n": 20,
+   "changed": [
+    "Mbpp/305"
+   ],
+   "n_probs": 20,
+   "max_abs_prob_diff": 0.08999999999999997,
+   "n_probs_identical": 0
+  },
+  "A5": {
+   "n": 20,
+   "changed": [],
+   "n_probs": 20,
+   "max_abs_prob_diff": 0.0,
+   "n_probs_identical": 20
+  },
+  "A6": {
+   "n": 20,
+   "changed": [],
+   "n_probs": 20,
+   "max_abs_prob_diff": 0.0012784655263919174,
+   "n_probs_identical": 17
+  },
+  "A7": {
+   "n": 20,
+   "changed": [],
+   "n_probs": 20,
+   "max_abs_prob_diff": 0.0,
+   "n_probs_identical": 20
+  },
+  "A8": {
+   "n": 20,
+   "changed": [],
+   "n_probs": 0,
+   "max_abs_prob_diff": null,
+   "n_probs_identical": 0
+  }
+ }
+}

@@ -17,6 +17,12 @@ Run everything from this folder with the pilot environment: `..\..\.venv\Scripts
 | `modal_eval.py` | Modal GPU jobs: Qwen router (A6/A8), worker speed calibration |
 | `calibrate.py` | Stage 2: prefill/decode speed of the 4 workers |
 | `run.py` | Run routers on a split; writes `logs/<tag>/<router>.jsonl` |
+| `cards.py` | Card variants: `t1` (frozen, with cost) and `t1-nocost` (main condition) |
+| `modal_decision.py` | Modal GPU jobs: self-hosted Drex (A2) and PPLX decider (A3) |
+| `choice_report.py`, `degeneracy_check.py`, `report_v2.py` | Stage 3: choice distributions, permutation checks, diagnostics D1/D3 |
+| `metrics.py` | Accuracy, efficiency and paired statistics of one log tag |
+| `verify_workers.py` | Stage 5: 30-task matrix check, worker latency check, single-request pass/fail flips |
+| `determinism.py` | Stage 5: decisions that change when the same input is sent twice |
 | `CHANGELOG.md` | Every change to adapters, prompts or config made on dev |
 
 Configs: `../../configs/orchestrators.yaml` (pinned routers, card placement), `../../configs/pricing.yaml`.

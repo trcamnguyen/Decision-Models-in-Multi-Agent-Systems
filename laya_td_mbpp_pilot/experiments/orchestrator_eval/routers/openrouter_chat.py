@@ -88,7 +88,8 @@ class OpenRouterChatRouter:
         if d.reasoning_tokens or message.get("reasoning"):
             d.error_type = "reasoning_present"
             return d
-        if body.get("provider") and body["provider"] != self.spec["pinned_provider"]:
+        # The API names only the provider ("Cerebras"), not the pinned variant ("cerebras/fp16").
+        if body.get("provider") and body["provider"].lower() != self.spec["pinned_provider"].split("/")[0].lower():
             d.extra["provider_mismatch"] = True
         if method == "logprob_4ids":
             content = ((body["choices"][0].get("logprobs") or {}).get("content")) or []

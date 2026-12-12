@@ -3,6 +3,19 @@
 Every change to prompts, adapters, config or card placement. Changes are only allowed on dev (Stage 2–3);
 nothing changes after the freeze tag.
 
+## 2026-12-12 — Last changes before the freeze (no change to any router input or decision)
+- `verify_workers.py` (Stage 5): reruns the original generation batches that contain the 30 test tasks and checks
+  Plus pass against `matrix.csv`; sends the same tasks as single requests to validate the latency estimate and to
+  count pass/fail flips per worker. All 4 workers run on all 30 tasks, a superset of the pairs the routers choose.
+  Rehearsed on dev only, with batches cut down to dev tasks, so no test task was generated before the freeze.
+- `determinism.py` (Stage 5): decisions that change when the same input is sent twice. On dev (20 inputs shared by
+  `v2_dev` and `v2_d1_nocost`): A4 changed 1/20 decisions (max probability difference 0.09); every other router 0/20.
+  This corrects the Stage 2 note below: Jev's choice, not only its probabilities, can vary between calls.
+- A7 log flag `provider_mismatch` compared "Cerebras" (API) with "cerebras/fp16" (config) and was therefore always
+  true in the Stage 3 logs; it now compares the provider name only. Logged flags are unchanged and should be ignored.
+  The API response does not confirm the fp16 variant; that rests on the pinned request (`allow_fallbacks` false).
+- Checked: no option mask and no STOP in v2. All 4 workers are offered on every decision (800/800 dev records).
+
 ## 2026-12-11 — Main condition v2 after Stage 3 (approved; one round only, rules fixed before running)
 Trigger: in the initial design 6/8 routers chose W_A on ≥ 99% of dev tasks (`results/dev/choice_report.json`,
 `degeneracy_check.json`). The initial-design logs (`logs/smoke`, `logs/dev`, `logs/perm`) are kept unchanged and
