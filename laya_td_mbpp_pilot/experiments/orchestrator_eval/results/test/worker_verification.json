@@ -1,0 +1,658 @@
+{
+ "split": "test",
+ "tasks": [
+  "Mbpp/4",
+  "Mbpp/11",
+  "Mbpp/96",
+  "Mbpp/116",
+  "Mbpp/120",
+  "Mbpp/126",
+  "Mbpp/131",
+  "Mbpp/235",
+  "Mbpp/239",
+  "Mbpp/250",
+  "Mbpp/267",
+  "Mbpp/277",
+  "Mbpp/285",
+  "Mbpp/299",
+  "Mbpp/309",
+  "Mbpp/413",
+  "Mbpp/435",
+  "Mbpp/439",
+  "Mbpp/565",
+  "Mbpp/591",
+  "Mbpp/597",
+  "Mbpp/611",
+  "Mbpp/644",
+  "Mbpp/725",
+  "Mbpp/735",
+  "Mbpp/757",
+  "Mbpp/758",
+  "Mbpp/766",
+  "Mbpp/780",
+  "Mbpp/791"
+ ],
+ "original_batches": true,
+ "matrix_check_ok": true,
+ "latency_check_ok": true,
+ "workers": {
+  "W_A": {
+   "n": 30,
+   "batch_sizes": [
+    100,
+    100,
+    100,
+    78
+   ],
+   "batch_match_matrix": 30,
+   "batch_mismatch_tasks": [],
+   "batch_text_identical": 30,
+   "single_text_identical": 29,
+   "single_flips": {
+    "pass_to_fail": [],
+    "fail_to_pass": []
+   },
+   "eps_single_request": 0.0,
+   "latency_median_rel_error": 0.0439906824960456,
+   "latency_estimate_accepted": true,
+   "latency_s": {
+    "Mbpp/4": {
+     "measured": 0.4058783029999802,
+     "estimated": 0.43224673140538433
+    },
+    "Mbpp/11": {
+     "measured": 0.40618407200000206,
+     "estimated": 0.4171408891949894
+    },
+    "Mbpp/96": {
+     "measured": 0.6305415299999879,
+     "estimated": 0.6362888767728848
+    },
+    "Mbpp/116": {
+     "measured": 0.31274767299998985,
+     "estimated": 0.3257384568061654
+    },
+    "Mbpp/120": {
+     "measured": 0.7791945749999911,
+     "estimated": 0.78845727025199
+    },
+    "Mbpp/126": {
+     "measured": 0.7901836890000027,
+     "estimated": 0.7937460417421903
+    },
+    "Mbpp/131": {
+     "measured": 1.5241576900000098,
+     "estimated": 1.5102775386538916
+    },
+    "Mbpp/235": {
+     "measured": 0.29824307800001293,
+     "estimated": 0.3117218653721814
+    },
+    "Mbpp/239": {
+     "measured": 0.8864304060000165,
+     "estimated": 0.896897462516877
+    },
+    "Mbpp/250": {
+     "measured": 0.26048410699999636,
+     "estimated": 0.28847047248760954
+    },
+    "Mbpp/267": {
+     "measured": 0.4187135049999995,
+     "estimated": 0.4318288513938799
+    },
+    "Mbpp/277": {
+     "measured": 0.42254606000000194,
+     "estimated": 0.456333884312965
+    },
+    "Mbpp/285": {
+     "measured": 0.4316396919999761,
+     "estimated": 0.4441670159155978
+    },
+    "Mbpp/299": {
+     "measured": 0.4734173809999902,
+     "estimated": 0.49494461016133373
+    },
+    "Mbpp/309": {
+     "measured": 0.24578252300000258,
+     "estimated": 0.2586766680783241
+    },
+    "Mbpp/413": {
+     "measured": 0.36828157799999417,
+     "estimated": 0.3995961478121223
+    },
+    "Mbpp/435": {
+     "measured": 0.25870021599999404,
+     "estimated": 0.272357574129855
+    },
+    "Mbpp/439": {
+     "measured": 0.2992265930000144,
+     "estimated": 0.3150787191967136
+    },
+    "Mbpp/565": {
+     "measured": 0.19266737600000283,
+     "estimated": 0.20831695384409268
+    },
+    "Mbpp/591": {
+     "measured": 0.43456232399998385,
+     "estimated": 0.45155209432956867
+    },
+    "Mbpp/597": {
+     "measured": 1.2736912860000018,
+     "estimated": 1.270145761239546
+    },
+    "Mbpp/611": {
+     "measured": 0.3267878739999901,
+     "estimated": 0.3494899243312929
+    },
+    "Mbpp/644": {
+     "measured": 0.4333460299999956,
+     "estimated": 0.4518877797120219
+    },
+    "Mbpp/725": {
+     "measured": 0.3666752229999872,
+     "estimated": 0.3841546202192742
+    },
+    "Mbpp/735": {
+     "measured": 0.4459349100000054,
+     "estimated": 0.45583380967240933
+    },
+    "Mbpp/757": {
+     "measured": 0.512618443000008,
+     "estimated": 0.5252453960774232
+    },
+    "Mbpp/758": {
+     "measured": 0.38169789200000537,
+     "estimated": 0.42603309839687553
+    },
+    "Mbpp/766": {
+     "measured": 0.4218943950000096,
+     "estimated": 0.4465990082218216
+    },
+    "Mbpp/780": {
+     "measured": 1.035604128999978,
+     "estimated": 1.0483944852310758
+    },
+    "Mbpp/791": {
+     "measured": 0.3530831859999921,
+     "estimated": 0.3701380287852901
+    }
+   }
+  },
+  "W_D": {
+   "n": 30,
+   "batch_sizes": [
+    100,
+    100,
+    100,
+    78
+   ],
+   "batch_match_matrix": 30,
+   "batch_mismatch_tasks": [],
+   "batch_text_identical": 25,
+   "single_text_identical": 21,
+   "single_flips": {
+    "pass_to_fail": [],
+    "fail_to_pass": []
+   },
+   "eps_single_request": 0.0,
+   "latency_median_rel_error": 0.0043842886372286,
+   "latency_estimate_accepted": true,
+   "latency_s": {
+    "Mbpp/4": {
+     "measured": 7.885991037999986,
+     "estimated": 7.969913647784574
+    },
+    "Mbpp/11": {
+     "measured": 10.582913085999962,
+     "estimated": 10.611985182333287
+    },
+    "Mbpp/96": {
+     "measured": 10.245906889000025,
+     "estimated": 10.26796013278863
+    },
+    "Mbpp/116": {
+     "measured": 5.273001749999992,
+     "estimated": 5.332388267942196
+    },
+    "Mbpp/120": {
+     "measured": 8.725468714999977,
+     "estimated": 8.783793200565214
+    },
+    "Mbpp/126": {
+     "measured": 9.937639296000043,
+     "estimated": 9.935776896341665
+    },
+    "Mbpp/131": {
+     "measured": 11.771191628999986,
+     "estimated": 11.73623590259653
+    },
+    "Mbpp/235": {
+     "measured": 7.216013938000003,
+     "estimated": 7.238048840233793
+    },
+    "Mbpp/239": {
+     "measured": 15.55162122300004,
+     "estimated": 15.537586791313052
+    },
+    "Mbpp/250": {
+     "measured": 9.292827644999988,
+     "estimated": 9.315225131909202
+    },
+    "Mbpp/267": {
+     "measured": 7.899393723999992,
+     "estimated": 7.9225463953938
+    },
+    "Mbpp/277": {
+     "measured": 7.923851506000005,
+     "estimated": 8.008991631006962
+    },
+    "Mbpp/285": {
+     "measured": 9.873061517999986,
+     "estimated": 9.885544475942838
+    },
+    "Mbpp/299": {
+     "measured": 11.988981116000048,
+     "estimated": 12.00466391884869
+    },
+    "Mbpp/309": {
+     "measured": 6.188026188000038,
+     "estimated": 6.2237364112463585
+    },
+    "Mbpp/413": {
+     "measured": 7.1181270130000485,
+     "estimated": 7.20626651540276
+    },
+    "Mbpp/435": {
+     "measured": 9.984790617999977,
+     "estimated": 9.988377679360031
+    },
+    "Mbpp/439": {
+     "measured": 5.170808854000029,
+     "estimated": 5.228370883215234
+    },
+    "Mbpp/565": {
+     "measured": 4.946754237999983,
+     "estimated": 4.994284124946385
+    },
+    "Mbpp/591": {
+     "measured": 8.118696821000015,
+     "estimated": 8.170843329379881
+    },
+    "Mbpp/597": {
+     "measured": 16.784497408999982,
+     "estimated": 16.758749808444637
+    },
+    "Mbpp/611": {
+     "measured": 12.819589908000012,
+     "estimated": 12.83867455389541
+    },
+    "Mbpp/644": {
+     "measured": 5.964283748000014,
+     "estimated": 6.038201086678052
+    },
+    "Mbpp/725": {
+     "measured": 7.379212343000006,
+     "estimated": 7.432560809891738
+    },
+    "Mbpp/735": {
+     "measured": 10.321227280000016,
+     "estimated": 10.33003436628515
+    },
+    "Mbpp/757": {
+     "measured": 9.811963276000029,
+     "estimated": 9.84004878078309
+    },
+    "Mbpp/758": {
+     "measured": 7.1878091110000355,
+     "estimated": 7.309787094741208
+    },
+    "Mbpp/766": {
+     "measured": 7.175784775000011,
+     "estimated": 7.244657122703893
+    },
+    "Mbpp/780": {
+     "measured": 9.727804577000029,
+     "estimated": 9.783398648446902
+    },
+    "Mbpp/791": {
+     "measured": 6.47363924900003,
+     "estimated": 6.530555034799653
+    }
+   }
+  },
+  "W_E": {
+   "n": 30,
+   "batch_sizes": [
+    100,
+    100,
+    100,
+    78
+   ],
+   "batch_match_matrix": 30,
+   "batch_mismatch_tasks": [],
+   "batch_text_identical": 27,
+   "single_text_identical": 28,
+   "single_flips": {
+    "pass_to_fail": [],
+    "fail_to_pass": []
+   },
+   "eps_single_request": 0.0,
+   "latency_median_rel_error": 0.02975232848465634,
+   "latency_estimate_accepted": true,
+   "latency_s": {
+    "Mbpp/4": {
+     "measured": 2.1078941250000014,
+     "estimated": 2.1832099826830764
+    },
+    "Mbpp/11": {
+     "measured": 5.625250299000015,
+     "estimated": 5.57205687781752
+    },
+    "Mbpp/96": {
+     "measured": 2.5561139739999987,
+     "estimated": 2.575876117235973
+    },
+    "Mbpp/116": {
+     "measured": 1.5718572350000102,
+     "estimated": 1.6212884968054013
+    },
+    "Mbpp/120": {
+     "measured": 1.7835695720000047,
+     "estimated": 1.8527349585279038
+    },
+    "Mbpp/126": {
+     "measured": 4.220336602000003,
+     "estimated": 4.200630591675961
+    },
+    "Mbpp/131": {
+     "measured": 4.326087418999975,
+     "estimated": 4.310021362098785
+    },
+    "Mbpp/235": {
+     "measured": 3.96067849100001,
+     "estimated": 3.947302403377533
+    },
+    "Mbpp/239": {
+     "measured": 9.240719520000027,
+     "estimated": 9.110586064739785
+    },
+    "Mbpp/250": {
+     "measured": 1.4322707709999918,
+     "estimated": 1.516497198003712
+    },
+    "Mbpp/267": {
+     "measured": 1.9344371379999643,
+     "estimated": 1.9782506733099008
+    },
+    "Mbpp/277": {
+     "measured": 1.9567063680000274,
+     "estimated": 2.072661901664635
+    },
+    "Mbpp/285": {
+     "measured": 2.924252803999991,
+     "estimated": 2.945503214617327
+    },
+    "Mbpp/299": {
+     "measured": 4.089061041999969,
+     "estimated": 4.113109639524527
+    },
+    "Mbpp/309": {
+     "measured": 1.2075014349999833,
+     "estimated": 1.2551154687540989
+    },
+    "Mbpp/413": {
+     "measured": 1.8004166390000478,
+     "estimated": 1.9264217709023304
+    },
+    "Mbpp/435": {
+     "measured": 1.2104168850000292,
+     "estimated": 1.25856953808415
+    },
+    "Mbpp/439": {
+     "measured": 1.6759882569999718,
+     "estimated": 1.7306792672282254
+    },
+    "Mbpp/565": {
+     "measured": 0.9998111449999669,
+     "estimated": 1.0605124132188097
+    },
+    "Mbpp/591": {
+     "measured": 2.252244932999986,
+     "estimated": 2.308725697465073
+    },
+    "Mbpp/597": {
+     "measured": 9.236563745000012,
+     "estimated": 9.092164361646178
+    },
+    "Mbpp/611": {
+     "measured": 1.7337014500000123,
+     "estimated": 1.8112801724150216
+    },
+    "Mbpp/644": {
+     "measured": 2.096775990000026,
+     "estimated": 2.161334210259419
+    },
+    "Mbpp/725": {
+     "measured": 1.9384173930000088,
+     "estimated": 1.9989750892902083
+    },
+    "Mbpp/735": {
+     "measured": 3.2348575260000416,
+     "estimated": 3.240286189028637
+    },
+    "Mbpp/757": {
+     "measured": 4.227782807999972,
+     "estimated": 4.224809076986319
+    },
+    "Mbpp/758": {
+     "measured": 2.3226167140000484,
+     "estimated": 2.450348494149442
+    },
+    "Mbpp/766": {
+     "measured": 2.320392929000036,
+     "estimated": 2.3870238897651688
+    },
+    "Mbpp/780": {
+     "measured": 3.1548835199999985,
+     "estimated": 3.216095795413743
+    },
+    "Mbpp/791": {
+     "measured": 1.8864869550000094,
+     "estimated": 1.946006738743822
+    }
+   }
+  },
+  "W_F": {
+   "n": 30,
+   "batch_sizes": [
+    100,
+    100,
+    100,
+    78
+   ],
+   "batch_match_matrix": 30,
+   "batch_mismatch_tasks": [],
+   "batch_text_identical": 27,
+   "single_text_identical": 27,
+   "single_flips": {
+    "pass_to_fail": [],
+    "fail_to_pass": []
+   },
+   "eps_single_request": 0.0,
+   "latency_median_rel_error": 0.044030121553438065,
+   "latency_estimate_accepted": true,
+   "latency_s": {
+    "Mbpp/4": {
+     "measured": 1.6286850600000093,
+     "estimated": 1.705339943679624
+    },
+    "Mbpp/11": {
+     "measured": 1.7872458239999958,
+     "estimated": 1.8382913804322343
+    },
+    "Mbpp/96": {
+     "measured": 2.7916001739999956,
+     "estimated": 2.8036732774079143
+    },
+    "Mbpp/116": {
+     "measured": 1.3148333700000023,
+     "estimated": 1.3765812801695836
+    },
+    "Mbpp/120": {
+     "measured": 1.5521365500000002,
+     "estimated": 1.6327574084895244
+    },
+    "Mbpp/126": {
+     "measured": 4.799899129000011,
+     "estimated": 4.754458388996783
+    },
+    "Mbpp/131": {
+     "measured": 6.749665080999989,
+     "estimated": 6.650326833899239
+    },
+    "Mbpp/235": {
+     "measured": 1.1374959999999987,
+     "estimated": 1.2012317590081292
+    },
+    "Mbpp/239": {
+     "measured": 4.053693512999985,
+     "estimated": 4.053496692309431
+    },
+    "Mbpp/250": {
+     "measured": 1.1624427329999776,
+     "estimated": 1.2542293645191844
+    },
+    "Mbpp/267": {
+     "measured": 1.8472988439999654,
+     "estimated": 1.9002743945201228
+    },
+    "Mbpp/277": {
+     "measured": 1.8716120219999652,
+     "estimated": 1.9685824194010384
+    },
+    "Mbpp/285": {
+     "measured": 1.9067720749999921,
+     "estimated": 1.9563687857734497
+    },
+    "Mbpp/299": {
+     "measured": 3.644226088000039,
+     "estimated": 3.650236432433932
+    },
+    "Mbpp/309": {
+     "measured": 1.0791377539999871,
+     "estimated": 1.1404264694871529
+    },
+    "Mbpp/413": {
+     "measured": 1.6392378529999974,
+     "estimated": 1.7324276087186077
+    },
+    "Mbpp/435": {
+     "measured": 1.0808080589999918,
+     "estimated": 1.1427819186209776
+    },
+    "Mbpp/439": {
+     "measured": 1.3162171559999933,
+     "estimated": 1.3789367293034083
+    },
+    "Mbpp/565": {
+     "measured": 0.842676087999962,
+     "estimated": 0.9195820781745826
+    },
+    "Mbpp/591": {
+     "measured": 2.440394674999993,
+     "estimated": 2.4883059720923755
+    },
+    "Mbpp/597": {
+     "measured": 6.994942135000031,
+     "estimated": 6.902969788518442
+    },
+    "Mbpp/611": {
+     "measured": 1.4549961089999783,
+     "estimated": 1.528812697951257
+    },
+    "Mbpp/644": {
+     "measured": 1.6723393729999998,
+     "estimated": 1.7543679875314768
+    },
+    "Mbpp/725": {
+     "measured": 1.8497511040000063,
+     "estimated": 1.914407089323071
+    },
+    "Mbpp/735": {
+     "measured": 2.4404841359999523,
+     "estimated": 2.4659292053210407
+    },
+    "Mbpp/757": {
+     "measured": 4.156234057000006,
+     "estimated": 4.143308708044749
+    },
+    "Mbpp/758": {
+     "measured": 1.7041662940000037,
+     "estimated": 1.8368087072153405
+    },
+    "Mbpp/766": {
+     "measured": 1.8761658850000345,
+     "estimated": 1.953272000031178
+    },
+    "Mbpp/780": {
+     "measured": 3.4181833430000097,
+     "estimated": 3.444702460491222
+    },
+    "Mbpp/791": {
+     "measured": 1.494179674999998,
+     "estimated": 1.5672412207008988
+    }
+   }
+  }
+ },
+ "routers": {
+  "A1": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A2": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A3": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A4": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A5": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A6": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A7": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  },
+  "A8": {
+   "n": 30,
+   "match": 30,
+   "single_request_flips": 0,
+   "invalid_decisions": 0
+  }
+ }
+}
