@@ -376,6 +376,8 @@ Như vậy lựa chọn của router phụ thuộc mạnh vào cách trình bày
 - **Chi phí (c)** dựa trên request riêng lẻ và đơn giá Modal ngày 2026-12-11. Chi phí của Laya giả định dùng 1 lõi CPU.
 - **Mục 4.2** là phân tích thêm sau khi thấy kết quả.
 
+**Phân tích bổ sung H1 (khám phá, trên toàn bộ 377 bài, tách khỏi các kết luận xác nhận ở trên).** Để xem đề bài có đủ thông tin chọn worker hay không, một bộ phân loại nhỏ được học từ nhãn thật và đánh giá bằng CV lồng nhau. Nó cũng không vượt single-best: Δ = −0,003 [−0,022; 0,017], p hoán vị = 0,758. Vì vậy, không thể quy kết quả của A2–A8 chỉ cho router. H1 cũng không chứng minh khoảng oracle là nhiễu, vì phép thử dễ bỏ sót mức tăng nhỏ (khoảng 0,03). Chi tiết: [h1_learnability_report.md](h1_learnability_report.md).
+
 ## 12. Sai khác so với đề bài
 
 | Nội dung | Đề bài | Thực tế | Lý do |
