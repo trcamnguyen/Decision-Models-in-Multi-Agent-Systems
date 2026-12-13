@@ -1,0 +1,144 @@
+{
+ "request": {
+  "model": "gpt-6-luna",
+  "input": "\"\"\"\nWrite a function to find the number of ways to partition a set of Bell numbers.\nassert bell_number(2)==2\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan.\n\nSimilar dev tasks:\n- Write a python function to find the minimum of two numbers. -> solved by W_A, W_D, W_E, W_F\n- Write a function to compute the n-th power of each number in a list. -> solved by W_A, W_D, W_E, W_F\n- Write a function to perform index wise multiplication of tuple elements in the given two tuples. -> solved by W_D\n- Write a python function which takes a list of lists, where each sublist has two elements, and returns a list of two... -> solved by W_D, W_E\n- Write a function to find squares of individual elements in a list. -> solved by W_A, W_D, W_E, W_F\n",
+  "questions": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "choices": [
+     {
+      "value": "W_A",
+      "description": "W_A"
+     },
+     {
+      "value": "W_D",
+      "description": "W_D"
+     },
+     {
+      "value": "W_E",
+      "description": "W_E"
+     },
+     {
+      "value": "W_F",
+      "description": "W_F"
+     }
+    ]
+   }
+  ]
+ },
+ "response": {
+  "model": "gpt-6-luna",
+  "answers": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "choice": "W_D",
+    "probabilities": [
+     {
+      "value": "W_A",
+      "probability": 0.13
+     },
+     {
+      "value": "W_D",
+      "probability": 0.77
+     },
+     {
+      "value": "W_E",
+      "probability": 0.08
+     },
+     {
+      "value": "W_F",
+      "probability": 0.02
+     }
+    ],
+    "confidence": 0.69
+   }
+  ],
+  "usage": {
+   "input_tokens": 446,
+   "input_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "output_tokens": 0,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 446
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devknn/A5/Mbpp/67/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/67",
+  "split": "dev",
+  "router": "A5",
+  "tag": "cap_smoke_devknn",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devknn",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_D",
+    "probs": {
+     "W_A": 0.13,
+     "W_D": 0.77,
+     "W_E": 0.08,
+     "W_F": 0.02
+    },
+    "confidence": 0.69,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 446,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": 0,
+    "router_in_tokens_laya": 404,
+    "usd": null,
+    "latency_s": 0.4760002000257373,
+    "input_hash": "8a8fe863f7b5147884136343ba63a935985d70a6f9f64b3fe6b5d3a27875cd15",
+    "model": "gpt-6-luna",
+    "model_version": "gpt-6-luna",
+    "provider": "openai",
+    "called_at": "2026-12-13T08:43:50.978676+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 0,
+   "worker_in": 87,
+   "worker_out": 238
+  }
+ }
+}

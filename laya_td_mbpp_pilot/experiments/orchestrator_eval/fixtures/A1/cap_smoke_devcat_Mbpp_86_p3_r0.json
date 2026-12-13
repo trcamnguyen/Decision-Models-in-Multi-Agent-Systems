@@ -1,0 +1,135 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to find nth centered hexagonal number.\nassert centered_hexagonal_number(10) == 271\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 15/23.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 13/23.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 2): solved 15/23.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 14/23.\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_F": "W_F",
+     "W_A": "W_A",
+     "W_D": "W_D",
+     "W_E": "W_E"
+    }
+   }
+  },
+  "max_len": 1024,
+  "head_max_len": 256
+ },
+ "response": {
+  "model": "laya-rl-agent",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_D",
+    "probabilities": {
+     "W_F": 0.1625,
+     "W_A": 0.2503,
+     "W_D": 0.3521,
+     "W_E": 0.2351
+    },
+    "confidence": 0.0263,
+    "answer_confidence": 0.3521,
+    "action": {
+     "act_probability": 1.0
+    }
+   }
+  },
+  "usage": {
+   "input_tokens": 290,
+   "output_tokens": 0,
+   "state_tokens": 240,
+   "state_tokens_dropped": 0,
+   "truncated": false,
+   "truncated_questions": []
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A1/Mbpp/86/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/86",
+  "split": "dev",
+  "router": "A1",
+  "tag": "cap_smoke_devcat",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_D",
+    "probs": {
+     "W_F": 0.1625,
+     "W_A": 0.2503,
+     "W_D": 0.3521,
+     "W_E": 0.2351
+    },
+    "confidence": 0.3521,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 290,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 290,
+    "usd": null,
+    "latency_s": 1.8732746999594383,
+    "input_hash": "090e1a098f088d26d3f57cd7b31a8733e42fbb6caacb6700879b572a1512affb",
+    "model": "convaiinnovations/laya-typed-decisions",
+    "model_version": "989e28febe5886389496fe13a8036c62b2a20ae0",
+    "provider": null,
+    "called_at": "2026-12-13T08:44:22.607120+00:00",
+    "extra": {
+     "laya_measure": {
+      "head_len": 49,
+      "option_lens": [
+       7,
+       7,
+       7,
+       7
+      ],
+      "options_text_len": 28,
+      "instruction_cut": false,
+      "any_option_cut": false,
+      "state_tokens": 240,
+      "state_tokens_dropped": 0,
+      "total_len": 290,
+      "rendered_len": 290
+     },
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 88,
+   "worker_out": 136
+  }
+ }
+}

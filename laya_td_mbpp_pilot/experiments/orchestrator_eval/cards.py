@@ -6,6 +6,10 @@
               signal - no "Relative cost per token" line and no "uses fewer/more output tokens" clause.
               Size, specialization, family and plan/direct strategy are kept. t1 is kept for objective (b).
 
+  t1-devstats, t1-devcat, t1-devknn
+              capability conditions C1-C3: the t1-nocost card plus results on DEV tasks (capability.py, fixed
+              templates in configs/capability_cards.yaml). devcat and devknn change from task to task.
+
 Check the no-cost cards with the pool-selection checks P1-P4:  python cards.py --check
 """
 from __future__ import annotations
@@ -13,10 +17,12 @@ from __future__ import annotations
 import argparse
 import sys
 
+import capability
 import data
 import render_cards                      # frozen t1 template (pool_selection), imported via data's sys.path
 
-VARIANTS = ("t1", "t1-nocost")
+CAPABILITY_VARIANTS = ("t1-devstats", "t1-devcat", "t1-devknn")
+VARIANTS = ("t1", "t1-nocost", *CAPABILITY_VARIANTS)
 STRATEGY_NOCOST = {
     "direct": "Writes the Python function directly, without a plan.",
     "plan_then_code": "Writes a short step-by-step plan first, then the Python function.",
@@ -45,6 +51,13 @@ def pool_cards(variant: str) -> dict[str, str]:
     return {c["id"]: describe(c, variant) for c in spec["cards"] if c["id"] in data.pool()}
 
 
+def pool_cards_for_task(variant: str, task_id: str) -> dict[str, str]:
+    """worker id -> card shown for this task; identical to pool_cards for the static variants t1 and t1-nocost."""
+    if variant not in CAPABILITY_VARIANTS:
+        return pool_cards(variant)
+    return {w: text + capability.card_suffix(variant, task_id, w) for w, text in pool_cards("t1-nocost").items()}
+
+
 def check_nocost() -> None:
     """Run pool_selection/check_cards.py (P1-P4) on the no-cost rendering, unchanged otherwise.
     P4 (distinguishable) uses only the fields still visible: relative_cost is no longer shown."""
@@ -59,9 +72,12 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--show", choices=VARIANTS)
+    ap.add_argument("--task", help="task id, for the capability variants")
     args = ap.parse_args()
     if args.show:
-        for w, text in pool_cards(args.show).items():
+        if args.show in CAPABILITY_VARIANTS and not args.task:
+            ap.error("--task is required for the capability variants")
+        for w, text in pool_cards_for_task(args.show, args.task).items():
             print(f"{w}: {text}")
     if args.check:
         check_nocost()

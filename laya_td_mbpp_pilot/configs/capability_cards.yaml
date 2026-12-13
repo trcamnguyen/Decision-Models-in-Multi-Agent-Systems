@@ -1,0 +1,46 @@
+# Capability-card conditions C1-C3 for the orchestrator evaluation (stage 6 session of run.py).
+# Frozen with tag `capcards-frozen` BEFORE the first test episode. Nothing here may change after test results are
+# seen; a forced change goes to CHANGELOG.md and makes the affected results exploratory.
+# Relaxes rule C6 (cards carry no run results) on purpose, with DEV labels only. C0 (t1-nocost) is not rerun.
+version: capcards_v1
+pool_version: pool_v1
+seed: 2026
+label_split: dev                          # the only split whose labels may enter a card, a cluster table or a neighbour line
+variants: [t1-devstats, t1-devcat, t1-devknn]
+
+embedding_model: BAAI/bge-small-en-v1.5   # same model, revision and input text as H1 (experiments/learnability_probe)
+embedding_revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
+embedding_text: MBPP+ prompt (statement + shown assert) without the enclosing triple quotes, L2-normalised
+
+templates:                                # fixed templates; the only generated text
+  devstats: " Solved {solved}/{total} dev tasks."
+  devcat: " On dev tasks of this type ({category}): solved {solved}/{total}."
+  devknn_header: "Similar dev tasks:"
+  devknn_line: "- {prompt} -> solved by {workers}"   # most similar first; workers listed in the task's card order
+  devknn_none: none
+
+knn_k: 5                                  # cosine; equal similarity -> dev split order; a dev task never retrieves itself
+knn_prompt_max_chars: 120                 # first description line, no assert; cut at a word boundary, "..." included
+
+category_method:
+  algorithm: kmeans                       # sklearn KMeans on the embeddings, fitted on the 100 dev tasks only
+  n_clusters: 5
+  n_init: 10
+  seed: 2026
+  names: "type 1..5"                      # cluster label + 1, no semantic names
+
+rule_routers:                             # offline, same information as the card
+  R1: {variant: t1-devstats, rule: "worker with most dev tasks solved; tie -> pool order"}
+  R2: {variant: t1-devcat, rule: "worker with most dev tasks of the category solved; tie -> R1 ranking among the tied"}
+  R3: {variant: t1-devknn, rule: "worker that solved most of the k neighbours; tie -> R1 ranking among the tied"}
+
+routers: [A1, A2, A3, A4, A5, A6, A7, A8]
+hypothesis:
+  text: "Ở t1-devknn, pass@1 của router vượt phép phân ngẫu nhiên cùng tỉ lệ chọn (permutation, 10.000 lần); hiệu chỉnh Holm trên số router."
+  variant: t1-devknn
+  family: [A1, A2, A3, A4, A5, A6, A7, A8]
+  n_permutations: 10000
+  alternative: greater                    # p = (1 + #{permuted >= observed}) / 10001
+  alpha: 0.05
+  ci: "95% paired bootstrap over tasks, 10,000 resamples; the share-matched expectation is recomputed in each resample"
+  everything_else: exploratory            # devstats, devcat, comparisons with B1/B2, C0 and R1-R3

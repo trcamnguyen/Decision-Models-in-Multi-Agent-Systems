@@ -1,0 +1,119 @@
+{
+ "request": {
+  "model": "typesafe/jev-1.14",
+  "state": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_E": "W_E",
+     "W_F": "W_F",
+     "W_A": "W_A",
+     "W_D": "W_D"
+    }
+   }
+  }
+ },
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_E",
+    "probabilities": {
+     "W_E": 0.92,
+     "W_F": 0,
+     "W_A": 0.02,
+     "W_D": 0.06
+    },
+    "confidence": 0.89
+   }
+  },
+  "usage": {
+   "input_tokens": 552,
+   "output_tokens": 50,
+   "cost": 2.3184e-05,
+   "is_byok": false,
+   "cost_details": {
+    "upstream_inference_cost": 2.3184e-05,
+    "upstream_inference_prompt_cost": 2.3184e-05,
+    "upstream_inference_completions_cost": 0
+   }
+  },
+  "id": "gen-dec-1797151428-JqOveNOE3GH7ZfQ2heXz",
+  "provider": "TypeSafe"
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A4/Mbpp/3/p2/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A4",
+  "tag": "cap_smoke_devstats",
+  "perm": 2,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "card_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_E",
+     "W_F",
+     "W_A",
+     "W_D"
+    ],
+    "choice": "W_E",
+    "probs": {
+     "W_E": 0.92,
+     "W_F": 0.0,
+     "W_A": 0.02,
+     "W_D": 0.06
+    },
+    "confidence": 0.89,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 552,
+    "router_out_tokens": 50,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 260,
+    "usd": 2.3184e-05,
+    "latency_s": 0.6111032000044361,
+    "input_hash": "22f0def70dc6d72f22ae6fd85d4baf8ecb70ebb5e9e1a84b43ba4eb0db202b8c",
+    "model": "typesafe/jev-1.14",
+    "model_version": "typesafe/jev-1.14-20261014",
+    "provider": "openrouter",
+    "called_at": "2026-12-13T08:43:46.210427+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_E",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 77,
+   "worker_out": 105
+  }
+ }
+}

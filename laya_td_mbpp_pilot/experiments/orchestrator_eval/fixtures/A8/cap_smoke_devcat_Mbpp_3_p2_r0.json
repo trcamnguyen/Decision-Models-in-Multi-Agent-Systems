@@ -1,0 +1,84 @@
+{
+ "request": {
+  "prompt_text": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 14/23.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 15/23.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 13/23.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 2): solved 15/23.\n\nQuestion: Which worker is most likely to solve this task correctly?\nOptions:\nW_E: W_E\nW_F: W_F\nW_A: W_A\nW_D: W_D\n\nAnswer with only the ID of one worker: W_E, W_F, W_A, W_D.",
+  "mode": "freeform"
+ },
+ "response": {
+  "key": 10,
+  "prompt_tokens": 314,
+  "freeform": {
+   "text": "W_D",
+   "out_tokens": 3,
+   "finish_reason": "stop",
+   "latency_s": 0.2907337749999783
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A8/Mbpp/3/p2/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A8",
+  "tag": "cap_smoke_devcat",
+  "perm": 2,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "card_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_E",
+     "W_F",
+     "W_A",
+     "W_D"
+    ],
+    "choice": "W_D",
+    "probs": null,
+    "confidence": null,
+    "error_type": null,
+    "retries": 0,
+    "method": "freeform_parse",
+    "router_in_tokens": 314,
+    "router_out_tokens": 3,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 314,
+    "usd": null,
+    "latency_s": 0.2907337749999783,
+    "input_hash": "d56781096d7be1ffc9e6ea8f193bd38ae864c360046703e54e61b923322ed1bf",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_version": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+    "provider": null,
+    "called_at": "2026-12-13T08:48:01.724573+00:00",
+    "extra": {
+     "text": "W_D",
+     "finish_reason": "stop"
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 83,
+   "worker_out": 170
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "request": {
+  "model": "typesafe/jev-1.14",
+  "state": "\"\"\"\nWrite a function to find nth centered hexagonal number.\nassert centered_hexagonal_number(10) == 271\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 15/23.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 13/23.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 2): solved 15/23.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 14/23.\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_F": "W_F",
+     "W_A": "W_A",
+     "W_D": "W_D",
+     "W_E": "W_E"
+    }
+   }
+  }
+ },
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_F",
+    "probabilities": {
+     "W_F": 0.61,
+     "W_A": 0.01,
+     "W_D": 0.36,
+     "W_E": 0.02
+    },
+    "confidence": 0.48
+   }
+  },
+  "usage": {
+   "input_tokens": 587,
+   "output_tokens": 50,
+   "cost": 2.4654e-05,
+   "is_byok": false,
+   "cost_details": {
+    "upstream_inference_cost": 2.4654e-05,
+    "upstream_inference_prompt_cost": 2.4654e-05,
+    "upstream_inference_completions_cost": 0
+   }
+  },
+  "id": "gen-dec-1797151435-GK93IYvH3vIzMuMsNxbq",
+  "provider": "TypeSafe"
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A4/Mbpp/86/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/86",
+  "split": "dev",
+  "router": "A4",
+  "tag": "cap_smoke_devcat",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_F",
+    "probs": {
+     "W_F": 0.61,
+     "W_A": 0.01,
+     "W_D": 0.36,
+     "W_E": 0.02
+    },
+    "confidence": 0.48,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 587,
+    "router_out_tokens": 50,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 290,
+    "usd": 2.4654e-05,
+    "latency_s": 0.516297800000757,
+    "input_hash": "090e1a098f088d26d3f57cd7b31a8733e42fbb6caacb6700879b572a1512affb",
+    "model": "typesafe/jev-1.14",
+    "model_version": "typesafe/jev-1.14-20261014",
+    "provider": "openrouter",
+    "called_at": "2026-12-13T08:43:53.742237+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_F",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 93,
+   "worker_out": 29
+  }
+ }
+}

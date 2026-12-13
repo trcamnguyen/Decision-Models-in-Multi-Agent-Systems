@@ -1,0 +1,119 @@
+{
+ "request": {
+  "model": "typesafe/jev-1.14",
+  "state": "\"\"\"\nWrite a function to find squares of individual elements in a list.\nassert square_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan.\n\nSimilar dev tasks:\n- Write a function to find cubes of individual elements in a list. -> solved by W_F, W_A, W_D, W_E\n- Write a function to find perfect squares between two given numbers. -> solved by none\n- Write a function to find all possible combinations of the elements of a given list. -> solved by none\n- Write a function to compute the n-th power of each number in a list. -> solved by W_F, W_A, W_D, W_E\n- Write a function to divide two lists element wise. -> solved by W_F, W_A, W_D, W_E\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_F": "W_F",
+     "W_A": "W_A",
+     "W_D": "W_D",
+     "W_E": "W_E"
+    }
+   }
+  }
+ },
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_A",
+    "probabilities": {
+     "W_F": 0.25,
+     "W_A": 0.33,
+     "W_D": 0.22,
+     "W_E": 0.2
+    },
+    "confidence": 0.11
+   }
+  },
+  "usage": {
+   "input_tokens": 701,
+   "output_tokens": 50,
+   "cost": 2.9442e-05,
+   "is_byok": false,
+   "cost_details": {
+    "upstream_inference_cost": 2.9442e-05,
+    "upstream_inference_prompt_cost": 2.9442e-05,
+    "upstream_inference_completions_cost": 0
+   }
+  },
+  "id": "gen-dec-1797151431-zyLXsNtscDM2C6uuBqQJ",
+  "provider": "TypeSafe"
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devknn/A4/Mbpp/8/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/8",
+  "split": "dev",
+  "router": "A4",
+  "tag": "cap_smoke_devknn",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devknn",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_F": 0.25,
+     "W_A": 0.33,
+     "W_D": 0.22,
+     "W_E": 0.2
+    },
+    "confidence": 0.11,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 701,
+    "router_out_tokens": 50,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 413,
+    "usd": 2.9442e-05,
+    "latency_s": 0.559069000009913,
+    "input_hash": "3039e27528ed03230f65cbf5d960a1ff0e5c8c08821d1a2178d4db98e754adcf",
+    "model": "typesafe/jev-1.14",
+    "model_version": "typesafe/jev-1.14-20261014",
+    "provider": "openrouter",
+    "called_at": "2026-12-13T08:43:49.271906+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 133,
+   "worker_out": 21
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "request": {
+  "prompt_text": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 14/23.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 15/23.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 13/23.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 2): solved 15/23.\n\nQuestion: Which worker is most likely to solve this task correctly?\nOptions:\nW_E: W_E\nW_F: W_F\nW_A: W_A\nW_D: W_D\n\nAnswer with only the ID of one worker: W_E, W_F, W_A, W_D.",
+  "mode": "constrained"
+ },
+ "response": {
+  "key": 10,
+  "prompt_tokens": 314,
+  "constrained": {
+   "probs": {
+    "W_A": 1.737393443777498e-06,
+    "W_D": 0.9883171735676872,
+    "W_E": 0.010979211528139092,
+    "W_F": 0.0007018775107299596
+   },
+   "seq_logprobs": {
+    "W_A": -13.263143777816367,
+    "W_D": -0.011770795979828108,
+    "W_E": -4.511770844408602,
+    "W_F": -7.261770844408602
+   },
+   "latency_s": 0.45756598500000223
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A6/Mbpp/3/p2/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A6",
+  "tag": "cap_smoke_devcat",
+  "perm": 2,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "card_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_E",
+     "W_F",
+     "W_A",
+     "W_D"
+    ],
+    "choice": "W_D",
+    "probs": {
+     "W_A": 1.737393443777498e-06,
+     "W_D": 0.9883171735676872,
+     "W_E": 0.010979211528139092,
+     "W_F": 0.0007018775107299596
+    },
+    "confidence": null,
+    "error_type": null,
+    "retries": 0,
+    "method": "logprob_4ids",
+    "router_in_tokens": 314,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 314,
+    "usd": null,
+    "latency_s": 0.45756598500000223,
+    "input_hash": "d56781096d7be1ffc9e6ea8f193bd38ae864c360046703e54e61b923322ed1bf",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_version": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+    "provider": null,
+    "called_at": "2026-12-13T08:48:06.057588+00:00",
+    "extra": {
+     "seq_logprobs": {
+      "W_A": -13.263143777816367,
+      "W_D": -0.011770795979828108,
+      "W_E": -4.511770844408602,
+      "W_F": -7.261770844408602
+     },
+     "scored_id_tokens": 8,
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 83,
+   "worker_out": 170
+  }
+ }
+}

@@ -31,23 +31,40 @@ from routers.base import finalize
 
 FREEZE_TAG = "orchestrator-eval-frozen"
 FROZEN_PATHS = ["configs/orchestrators.yaml", "configs/pricing.yaml", "experiments/orchestrator_eval"]
+# Capability conditions C1-C3 (stage 6): their own tag; the cached embeddings and clusters are frozen with the code.
+CAP_FREEZE_TAG = "capcards-frozen"
+CAP_FROZEN_PATHS = FROZEN_PATHS + ["configs/capability_cards.yaml"]
 
 
 def load_config() -> dict:
     return yaml.safe_load(data.ORCH_CONFIG.read_text(encoding="utf-8"))
 
 
-def require_frozen() -> None:
-    """Spec rule 3: test is only touched after the freeze tag, with code/config identical to it."""
+def require_frozen(tag: str = FREEZE_TAG, paths: list[str] = FROZEN_PATHS, strict: tuple[str, ...] = ()) -> None:
+    """Spec rule 3: test is only touched after the freeze tag, with code/config identical to it.
+    `strict`: paths under the excluded results folder that must be identical as well."""
     def git(*args):
         return subprocess.run(["git", *args], cwd=data.PROJECT, capture_output=True, text=True)
-    if git("rev-parse", "-q", "--verify", f"refs/tags/{FREEZE_TAG}").returncode != 0:
-        raise SystemExit(f"tag {FREEZE_TAG} does not exist: freeze (Stage 4) before running on test")
-    diff = git("diff", "--quiet", FREEZE_TAG, "--", *FROZEN_PATHS, ":(exclude)experiments/orchestrator_eval/logs",
+    if git("rev-parse", "-q", "--verify", f"refs/tags/{tag}").returncode != 0:
+        raise SystemExit(f"tag {tag} does not exist: freeze before running on test")
+    diff = git("diff", "--quiet", tag, "--", *paths, ":(exclude)experiments/orchestrator_eval/logs",
                ":(exclude)experiments/orchestrator_eval/results", ":(exclude)experiments/orchestrator_eval/fixtures")
-    if diff.returncode != 0:
-        raise SystemExit(f"config/adapters differ from {FREEZE_TAG}; test runs must use the frozen code")
+    if diff.returncode != 0 or (strict and git("diff", "--quiet", tag, "--", *strict).returncode != 0):
+        raise SystemExit(f"config/adapters differ from {tag}; test runs must use the frozen code")
 
+
+def require_capcards_frozen() -> None:
+    require_frozen(CAP_FREEZE_TAG, CAP_FROZEN_PATHS, ("experiments/orchestrator_eval/results/capability",))
+
+
+def check_budget(inputs: list[router_input.RouterInput], config: dict) -> list[dict]:
+    """Laya lengths (before any cut) of every input; stops the run if one is over the shared budget."""
+    limit = config["token_budget"]["max_len"]
+    lengths = [router_input.laya_lengths(i) for i in inputs]
+    over = [(i.task_id, i.card_variant, n) for i, n in zip(inputs, lengths) if max(n.values()) > limit]
+    if over:
+        raise SystemExit(f"{len(over)} inputs over {limit} Laya tokens, e.g. {over[:3]}: stop and report")
+    return lengths
 
 
 def perm_subset(n: int) -> list[str]:
@@ -120,6 +137,8 @@ class Group:
 
 # Main condition after Stage 3 (approved 2026-12-11): no-cost cards, description = worker id, balanced order.
 MAIN = {"card_variant": "t1-nocost", "option_description": "id", "order": "balanced"}
+# Capability conditions C1-C3: MAIN with another card variant. In order of priority.
+CAP_VARIANTS = {"cap_devstats": "t1-devstats", "cap_devknn": "t1-devknn", "cap_devcat": "t1-devcat"}
 
 
 def session_groups(name: str) -> list[Group]:
@@ -139,6 +158,11 @@ def session_groups(name: str) -> list[Group]:
     if name == "stage5":                     # main condition on test + 30-task determinism rerun
         return [Group("test", "test", data.split_ids()["test"], **MAIN),
                 Group("determinism", "test", tuple(verify_subset()), **MAIN)]
+    if name == "stage6_smoke":               # capability cards on 5 dev tasks; one tag per variant (episode ids must differ)
+        return [Group(f"cap_smoke_{tag[4:]}", "dev", dev[:5], fixtures=True, **{**MAIN, "card_variant": v})
+                for tag, v in CAP_VARIANTS.items()]
+    if name == "stage6":                     # capability cards on test; C0 = the stage5 logs, not rerun
+        return [Group(tag, "test", data.split_ids()["test"], **{**MAIN, "card_variant": v}) for tag, v in CAP_VARIANTS.items()]
     raise SystemExit(f"unknown session {name}")
 
 
@@ -168,7 +192,7 @@ def run_router(router_id: str, config: dict, groups: list[Group], stage: int) ->
         print(f"{router_id}: nothing to do (all episodes already logged)")
         return
     inputs = [build_input(g, t, p, placement) for g, t, p, _ in jobs]
-    lengths = [router_input.laya_lengths(inp) for inp in inputs]
+    lengths = check_budget(inputs, config)
     router = routers.build(router_id, config)
     if hasattr(router, "decide_batch"):                        # self-hosted on Modal: one container per session
         decisions = router.decide_batch(inputs)
@@ -203,10 +227,13 @@ def run_router(router_id: str, config: dict, groups: list[Group], stage: int) ->
     print(f"{router_id}: {len(jobs)} episodes in {[g.tag for g in groups]} (errors: {n_err})")
 
 
+SESSIONS = {"stage3": 3, "stage3_v2": 3, "stage5": 5, "stage6_smoke": 6, "stage6": 6}     # session -> stage in spend_log
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--router", nargs="+", required=True)
-    ap.add_argument("--session", choices=["stage3", "stage3_v2", "stage5"], help="predefined groups of one stage (one model load)")
+    ap.add_argument("--session", choices=list(SESSIONS), help="predefined groups of one stage (one model load)")
     ap.add_argument("--split", choices=data.SPLITS)
     ap.add_argument("--tag", help="smoke | dev | perm | test | determinism ...")
     ap.add_argument("--stage", type=int, default=2)
@@ -219,7 +246,7 @@ def main() -> None:
     args = ap.parse_args()
     if args.session:
         groups = session_groups(args.session)
-        args.stage = {"stage3": 3, "stage3_v2": 3, "stage5": 5}[args.session]
+        args.stage = SESSIONS[args.session]
     else:
         if not (args.split and args.tag):
             ap.error("--split and --tag are required without --session")
@@ -228,7 +255,7 @@ def main() -> None:
         ids = ids[:args.limit] if args.limit else ids
         groups = [Group(args.tag, args.split, tuple(ids), tuple(args.perms), args.repeats, args.fixtures)]
     if any(g.split == "test" for g in groups):
-        require_frozen()
+        require_capcards_frozen() if args.session == "stage6" else require_frozen()
     config = load_config()
     if config["card_placement"] not in router_input.PLACEMENTS:
         raise SystemExit("card_placement not set: run measure_inputs.py first")

@@ -1,0 +1,144 @@
+{
+ "request": {
+  "model": "gpt-6-luna",
+  "input": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\n",
+  "questions": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "choices": [
+     {
+      "value": "W_E",
+      "description": "W_E"
+     },
+     {
+      "value": "W_F",
+      "description": "W_F"
+     },
+     {
+      "value": "W_A",
+      "description": "W_A"
+     },
+     {
+      "value": "W_D",
+      "description": "W_D"
+     }
+    ]
+   }
+  ]
+ },
+ "response": {
+  "model": "gpt-6-luna",
+  "answers": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "choice": "W_E",
+    "probabilities": [
+     {
+      "value": "W_E",
+      "probability": 0.97
+     },
+     {
+      "value": "W_F",
+      "probability": 0.01
+     },
+     {
+      "value": "W_A",
+      "probability": 0.0
+     },
+     {
+      "value": "W_D",
+      "probability": 0.02
+     }
+    ],
+    "confidence": 0.96
+   }
+  ],
+  "usage": {
+   "input_tokens": 325,
+   "input_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "output_tokens": 0,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 325
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A5/Mbpp/3/p2/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A5",
+  "tag": "cap_smoke_devstats",
+  "perm": 2,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "card_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_E",
+     "W_F",
+     "W_A",
+     "W_D"
+    ],
+    "choice": "W_E",
+    "probs": {
+     "W_E": 0.97,
+     "W_F": 0.01,
+     "W_A": 0.0,
+     "W_D": 0.02
+    },
+    "confidence": 0.96,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 325,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": 0,
+    "router_in_tokens_laya": 260,
+    "usd": null,
+    "latency_s": 0.4947614999837242,
+    "input_hash": "22f0def70dc6d72f22ae6fd85d4baf8ecb70ebb5e9e1a84b43ba4eb0db202b8c",
+    "model": "gpt-6-luna",
+    "model_version": "gpt-6-luna",
+    "provider": "openai",
+    "called_at": "2026-12-13T08:43:47.300917+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_E",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 77,
+   "worker_out": 105
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "request": {
+  "model": "nace-ai/drex-v1.5",
+  "state": "\"\"\"\nWrite a function to find nth centered hexagonal number.\nassert centered_hexagonal_number(10) == 271\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_F": "W_F",
+     "W_A": "W_A",
+     "W_D": "W_D",
+     "W_E": "W_E"
+    }
+   }
+  }
+ },
+ "response": {
+  "key": 4,
+  "result": {
+   "answers": {
+    "worker": {
+     "type": "choice",
+     "choice": "W_E",
+     "confidence": 0.2865,
+     "probabilities": {
+      "W_F": 0.2336,
+      "W_A": 0.0876,
+      "W_D": 0.2139,
+      "W_E": 0.4649
+     }
+    }
+   },
+   "usage": {
+    "input_tokens": 252,
+    "output_tokens": 79
+   },
+   "latency_ms": 146.3
+  },
+  "error": null,
+  "latency_s": 0.1481366770000001
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A2/Mbpp/86/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/86",
+  "split": "dev",
+  "router": "A2",
+  "tag": "cap_smoke_devstats",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_E",
+    "probs": {
+     "W_F": 0.2336,
+     "W_A": 0.0876,
+     "W_D": 0.2139,
+     "W_E": 0.4649
+    },
+    "confidence": 0.2865,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 252,
+    "router_out_tokens": 79,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 262,
+    "usd": null,
+    "latency_s": 0.1481366770000001,
+    "input_hash": "4e7ae8a98f1282a16aa11b9c47585f96ff6765ff47603d2c9a4409b9d7cab235",
+    "model": "nace-ai/drex-v1.5",
+    "model_version": "nace-ai/drex-v1.5@652a34c1ba24f0f6882e0ecb291e05d92b8897f1",
+    "provider": "modal",
+    "called_at": "2026-12-13T08:44:34.005778+00:00",
+    "extra": {
+     "server_latency_ms": 146.3,
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_E",
+   "invalid": false,
+   "pass": 0,
+   "worker_in": 82,
+   "worker_out": 33
+  }
+ }
+}

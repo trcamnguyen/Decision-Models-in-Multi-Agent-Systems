@@ -1,0 +1,144 @@
+{
+ "request": {
+  "model": "gpt-6-luna",
+  "input": "\"\"\"\nWrite a function to remove characters from the first string which are present in the second string.\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan.\n\nSimilar dev tasks:\n- Write a function to remove uppercase substrings from a given string. -> solved by W_A, W_F\n- Write a function to replace characters in a string. -> solved by W_A, W_D, W_E, W_F\n- Write a function to replace whitespaces with an underscore and vice versa in a given string. -> solved by W_E\n- Write a function to remove all the words with k length in the given string. -> solved by W_A, W_D, W_E, W_F\n- Write a function to toggle the case of all characters in a string. -> solved by W_A, W_D, W_E\n",
+  "questions": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "choices": [
+     {
+      "value": "W_A",
+      "description": "W_A"
+     },
+     {
+      "value": "W_D",
+      "description": "W_D"
+     },
+     {
+      "value": "W_E",
+      "description": "W_E"
+     },
+     {
+      "value": "W_F",
+      "description": "W_F"
+     }
+    ]
+   }
+  ]
+ },
+ "response": {
+  "model": "gpt-6-luna",
+  "answers": [
+   {
+    "type": "choice",
+    "name": "worker",
+    "choice": "W_A",
+    "probabilities": [
+     {
+      "value": "W_A",
+      "probability": 0.57
+     },
+     {
+      "value": "W_D",
+      "probability": 0.07
+     },
+     {
+      "value": "W_E",
+      "probability": 0.34
+     },
+     {
+      "value": "W_F",
+      "probability": 0.02
+     }
+    ],
+    "confidence": 0.43
+   }
+  ],
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0
+   },
+   "output_tokens": 0,
+   "output_tokens_details": {
+    "reasoning_tokens": 0
+   },
+   "total_tokens": 440
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devknn/A5/Mbpp/18/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/18",
+  "split": "dev",
+  "router": "A5",
+  "tag": "cap_smoke_devknn",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devknn",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.57,
+     "W_D": 0.07,
+     "W_E": 0.34,
+     "W_F": 0.02
+    },
+    "confidence": 0.43,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 440,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": 0,
+    "router_in_tokens_laya": 400,
+    "usd": null,
+    "latency_s": 0.47954319999553263,
+    "input_hash": "16ecde03d7ae65a3b7d008c6e334131bcff5f0dcd834ca606cdab5579e7e4134",
+    "model": "gpt-6-luna",
+    "model_version": "gpt-6-luna",
+    "provider": "openai",
+    "called_at": "2026-12-13T08:43:50.499598+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 84,
+   "worker_out": 33
+  }
+ }
+}

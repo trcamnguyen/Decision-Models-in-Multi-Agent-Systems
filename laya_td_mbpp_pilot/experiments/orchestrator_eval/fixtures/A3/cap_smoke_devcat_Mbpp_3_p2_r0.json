@@ -1,0 +1,112 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 14/23.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 15/23.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 13/23.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 2): solved 15/23.\n",
+  "question": {
+   "type": "choice",
+   "instructions": "Which worker is most likely to solve this task correctly?",
+   "criteria": {
+    "W_E": "W_E",
+    "W_F": "W_F",
+    "W_A": "W_A",
+    "W_D": "W_D"
+   }
+  }
+ },
+ "response": {
+  "key": 10,
+  "result": {
+   "answer": {
+    "type": "choice",
+    "probabilities": {
+     "W_E": 0.003913621160272887,
+     "W_F": 0.7126326939277943,
+     "W_A": 0.0021061865799619213,
+     "W_D": 0.2813474983319709
+    },
+    "choice": "W_F",
+    "confidence": 0.6168435919037257
+   },
+   "input_tokens": 342,
+   "raw_probabilities": [
+    0.003913620952516794,
+    0.7126326560974121,
+    0.002106186468154192,
+    0.28134748339653015
+   ]
+  },
+  "error": null,
+  "latency_s": 0.13435309400000506
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A3/Mbpp/3/p2/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A3",
+  "tag": "cap_smoke_devcat",
+  "perm": 2,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "card_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_E",
+     "W_F",
+     "W_A",
+     "W_D"
+    ],
+    "choice": "W_F",
+    "probs": {
+     "W_E": 0.003913621160272887,
+     "W_F": 0.7126326939277943,
+     "W_A": 0.0021061865799619213,
+     "W_D": 0.2813474983319709
+    },
+    "confidence": 0.6168435919037257,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 342,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 288,
+    "usd": null,
+    "latency_s": 0.13435309400000506,
+    "input_hash": "d56781096d7be1ffc9e6ea8f193bd38ae864c360046703e54e61b923322ed1bf",
+    "model": "perplexity-ai/pplx-decider-v1.1-27b",
+    "model_version": "perplexity-ai/pplx-decider-v1.1-27b@61eca6f0005b60e4b5f673c51fa2fd0035071314",
+    "provider": "modal",
+    "called_at": "2026-12-13T08:45:15.652522+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_F",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 91,
+   "worker_out": 58
+  }
+ }
+}

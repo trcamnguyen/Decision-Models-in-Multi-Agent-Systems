@@ -1,0 +1,112 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to find the number of ways to partition a set of Bell numbers.\nassert bell_number(2)==2\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\n",
+  "question": {
+   "type": "choice",
+   "instructions": "Which worker is most likely to solve this task correctly?",
+   "criteria": {
+    "W_A": "W_A",
+    "W_D": "W_D",
+    "W_E": "W_E",
+    "W_F": "W_F"
+   }
+  }
+ },
+ "response": {
+  "key": 3,
+  "result": {
+   "answer": {
+    "type": "choice",
+    "probabilities": {
+     "W_A": 0.012275066657891342,
+     "W_D": 0.045091623465755466,
+     "W_E": 0.9388509010200138,
+     "W_F": 0.003782408856339392
+    },
+    "choice": "W_E",
+    "confidence": 0.918467868026685
+   },
+   "input_tokens": 318,
+   "raw_probabilities": [
+    0.012275067158043385,
+    0.045091625303030014,
+    0.9388509392738342,
+    0.0037824090104550123
+   ]
+  },
+  "error": null,
+  "latency_s": 0.13282288400000652
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A3/Mbpp/67/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/67",
+  "split": "dev",
+  "router": "A3",
+  "tag": "cap_smoke_devstats",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_E",
+    "probs": {
+     "W_A": 0.012275066657891342,
+     "W_D": 0.045091623465755466,
+     "W_E": 0.9388509010200138,
+     "W_F": 0.003782408856339392
+    },
+    "confidence": 0.918467868026685,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 318,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 264,
+    "usd": null,
+    "latency_s": 0.13282288400000652,
+    "input_hash": "f9f02222baa7fbb35d784742d52d1b880166db812d0fce4b03df6f6dae775f70",
+    "model": "perplexity-ai/pplx-decider-v1.1-27b",
+    "model_version": "perplexity-ai/pplx-decider-v1.1-27b@61eca6f0005b60e4b5f673c51fa2fd0035071314",
+    "provider": "modal",
+    "called_at": "2026-12-13T08:45:15.652522+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_E",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 81,
+   "worker_out": 141
+  }
+ }
+}

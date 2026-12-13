@@ -1,0 +1,104 @@
+{
+ "request": {
+  "prompt_text": "\"\"\"\nWrite a function to remove characters from the first string which are present in the second string.\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 4): solved 11/16.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 4): solved 8/16.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 4): solved 9/16.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 4): solved 9/16.\n\nQuestion: Which worker is most likely to solve this task correctly?\nOptions:\nW_A: W_A\nW_D: W_D\nW_E: W_E\nW_F: W_F\n\nAnswer with only the ID of one worker: W_A, W_D, W_E, W_F.",
+  "mode": "constrained"
+ },
+ "response": {
+  "key": 12,
+  "prompt_tokens": 326,
+  "constrained": {
+   "probs": {
+    "W_A": 0.9947762192608829,
+    "W_D": 0.0052237352350947034,
+    "W_E": 2.832440337324126e-08,
+    "W_F": 1.7179619063938762e-08
+   },
+   "seq_logprobs": {
+    "W_A": -0.005929143168032169,
+    "W_D": -5.255234241485596,
+    "W_E": -17.380233764648438,
+    "W_F": -17.880233764648438
+   },
+   "latency_s": 0.4655972330000111
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A6/Mbpp/18/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/18",
+  "split": "dev",
+  "router": "A6",
+  "tag": "cap_smoke_devcat",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.9947762192608829,
+     "W_D": 0.0052237352350947034,
+     "W_E": 2.832440337324126e-08,
+     "W_F": 1.7179619063938762e-08
+    },
+    "confidence": null,
+    "error_type": null,
+    "retries": 0,
+    "method": "logprob_4ids",
+    "router_in_tokens": 326,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 331,
+    "usd": null,
+    "latency_s": 0.4655972330000111,
+    "input_hash": "8cc15c9444ecfa0ab56860602c023332126de08cc3bd5c98d7fee1cdc6a8388d",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_version": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+    "provider": null,
+    "called_at": "2026-12-13T08:48:06.057588+00:00",
+    "extra": {
+     "seq_logprobs": {
+      "W_A": -0.005929143168032169,
+      "W_D": -5.255234241485596,
+      "W_E": -17.380233764648438,
+      "W_F": -17.880233764648438
+     },
+     "scored_id_tokens": 8,
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 84,
+   "worker_out": 33
+  }
+ }
+}

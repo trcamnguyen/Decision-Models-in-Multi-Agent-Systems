@@ -1,0 +1,104 @@
+{
+ "request": {
+  "prompt_text": "\"\"\"\nWrite a function to find squares of individual elements in a list.\nassert square_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\n\nQuestion: Which worker is most likely to solve this task correctly?\nOptions:\nW_F: W_F\nW_A: W_A\nW_D: W_D\nW_E: W_E\n\nAnswer with only the ID of one worker: W_F, W_A, W_D, W_E.",
+  "mode": "constrained"
+ },
+ "response": {
+  "key": 1,
+  "prompt_tokens": 350,
+  "constrained": {
+   "probs": {
+    "W_A": 0.005136563052152397,
+    "W_D": 0.00960206642594022,
+    "W_E": 0.9794374228379772,
+    "W_F": 0.00582394768393005
+   },
+   "seq_logprobs": {
+    "W_A": -5.271376609802246,
+    "W_D": -4.645782470703125,
+    "W_E": -0.02078245021402836,
+    "W_F": -5.145782470703125
+   },
+   "latency_s": 0.5000401430000068
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A6/Mbpp/8/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/8",
+  "split": "dev",
+  "router": "A6",
+  "tag": "cap_smoke_devstats",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_E",
+    "probs": {
+     "W_A": 0.005136563052152397,
+     "W_D": 0.00960206642594022,
+     "W_E": 0.9794374228379772,
+     "W_F": 0.00582394768393005
+    },
+    "confidence": null,
+    "error_type": null,
+    "retries": 0,
+    "method": "logprob_4ids",
+    "router_in_tokens": 350,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 325,
+    "usd": null,
+    "latency_s": 0.5000401430000068,
+    "input_hash": "161fa6a18a4873a9533b8632fcf9cf4dc9dc1351953208b95187748d2bdba40e",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_version": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+    "provider": null,
+    "called_at": "2026-12-13T08:48:06.057588+00:00",
+    "extra": {
+     "seq_logprobs": {
+      "W_A": -5.271376609802246,
+      "W_D": -4.645782470703125,
+      "W_E": -0.02078245021402836,
+      "W_F": -5.145782470703125
+     },
+     "scored_id_tokens": 8,
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_E",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 143,
+   "worker_out": 30
+  }
+ }
+}

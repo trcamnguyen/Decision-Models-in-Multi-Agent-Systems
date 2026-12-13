@@ -1,0 +1,119 @@
+{
+ "request": {
+  "model": "typesafe/jev-1.14",
+  "state": "\"\"\"\nWrite a python function to identify non-prime numbers.\nassert is_not_prime(2) == False\n\"\"\"\n\nWorkers:\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function.\n\nSimilar dev tasks:\n- Write a function to find the nth nonagonal number. -> solved by W_D\n- Write a function to check whether the given number is a perfect square or not. -> solved by W_F\n- Write a python function to find the minimum of two numbers. -> solved by W_E, W_F, W_A, W_D\n- Write a function to check whether the given number is armstrong or not. -> solved by W_E, W_F, W_D\n- Write a function to check whether the given number is undulating or not. -> solved by none\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_E": "W_E",
+     "W_F": "W_F",
+     "W_A": "W_A",
+     "W_D": "W_D"
+    }
+   }
+  }
+ },
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_E",
+    "probabilities": {
+     "W_E": 0.58,
+     "W_F": 0.11,
+     "W_A": 0.04,
+     "W_D": 0.27
+    },
+    "confidence": 0.44
+   }
+  },
+  "usage": {
+   "input_tokens": 630,
+   "output_tokens": 50,
+   "cost": 2.646e-05,
+   "is_byok": false,
+   "cost_details": {
+    "upstream_inference_cost": 2.646e-05,
+    "upstream_inference_prompt_cost": 2.646e-05,
+    "upstream_inference_completions_cost": 0
+   }
+  },
+  "id": "gen-dec-1797151430-K4q31U3L9tDMrVgxo8hx",
+  "provider": "TypeSafe"
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devknn/A4/Mbpp/3/p2/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/3",
+  "split": "dev",
+  "router": "A4",
+  "tag": "cap_smoke_devknn",
+  "perm": 2,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devknn",
+   "option_description": "id",
+   "option_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "card_order": [
+    "W_E",
+    "W_F",
+    "W_A",
+    "W_D"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_E",
+     "W_F",
+     "W_A",
+     "W_D"
+    ],
+    "choice": "W_E",
+    "probs": {
+     "W_E": 0.58,
+     "W_F": 0.11,
+     "W_A": 0.04,
+     "W_D": 0.27
+    },
+    "confidence": 0.44,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 630,
+    "router_out_tokens": 50,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 362,
+    "usd": 2.646e-05,
+    "latency_s": 0.4669788000173867,
+    "input_hash": "bfab82572f8a575a6e6e1e7f9d2066cdcc4bd8d10554f8b147a3bb9cb7c0c5d0",
+    "model": "typesafe/jev-1.14",
+    "model_version": "typesafe/jev-1.14-20261014",
+    "provider": "openrouter",
+    "called_at": "2026-12-13T08:43:48.803415+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_E",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 77,
+   "worker_out": 105
+  }
+ }
+}

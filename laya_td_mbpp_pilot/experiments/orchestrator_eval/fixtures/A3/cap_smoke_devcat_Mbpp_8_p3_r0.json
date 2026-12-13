@@ -1,0 +1,112 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to find squares of individual elements in a list.\nassert square_nums([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])==[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 5): solved 15/28.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 5): solved 16/28.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 5): solved 20/28.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 5): solved 19/28.\n",
+  "question": {
+   "type": "choice",
+   "instructions": "Which worker is most likely to solve this task correctly?",
+   "criteria": {
+    "W_F": "W_F",
+    "W_A": "W_A",
+    "W_D": "W_D",
+    "W_E": "W_E"
+   }
+  }
+ },
+ "response": {
+  "key": 11,
+  "result": {
+   "answer": {
+    "type": "choice",
+    "probabilities": {
+     "W_F": 0.00013212322794306866,
+     "W_A": 0.0006615941011878433,
+     "W_D": 0.9902786709493018,
+     "W_E": 0.008927611721567266
+    },
+    "choice": "W_D",
+    "confidence": 0.9870382279324024
+   },
+   "input_tokens": 407,
+   "raw_probabilities": [
+    0.0001321232266491279,
+    0.0006615940947085619,
+    0.9902786612510681,
+    0.008927611634135246
+   ]
+  },
+  "error": null,
+  "latency_s": 0.16101645700000233
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A3/Mbpp/8/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/8",
+  "split": "dev",
+  "router": "A3",
+  "tag": "cap_smoke_devcat",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_D",
+    "probs": {
+     "W_F": 0.00013212322794306866,
+     "W_A": 0.0006615941011878433,
+     "W_D": 0.9902786709493018,
+     "W_E": 0.008927611721567266
+    },
+    "confidence": 0.9870382279324024,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 407,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 327,
+    "usd": null,
+    "latency_s": 0.16101645700000233,
+    "input_hash": "f241e67dc2c2e8e71e4ec4cac7cf3481a86a2d9ca8ad59b379ef154d0abdb960",
+    "model": "perplexity-ai/pplx-decider-v1.1-27b",
+    "model_version": "perplexity-ai/pplx-decider-v1.1-27b@61eca6f0005b60e4b5f673c51fa2fd0035071314",
+    "provider": "modal",
+    "called_at": "2026-12-13T08:45:15.652522+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 147,
+   "worker_out": 107
+  }
+ }
+}

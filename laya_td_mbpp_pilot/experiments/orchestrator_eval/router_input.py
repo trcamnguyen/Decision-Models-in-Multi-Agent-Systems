@@ -3,7 +3,8 @@
 Every router receives the same state, the same `choice` question and the same options in the same
 order; adapters only change the wire format. What varies between designs is recorded on the input:
 
-  card_variant        t1 (frozen, with cost signals) | t1-nocost (main condition, objective a)
+  card_variant        t1 (frozen, with cost signals) | t1-nocost (main condition C0, objective a) |
+                      t1-devstats, t1-devcat, t1-devknn (C1-C3: t1-nocost + dev results, capability.py)
   option_description  "empty" (initial design) | "id" (every router: description = worker id)
   order               option order shown; main condition = balanced rotation per task (seed 2026)
   card_order          order of the Workers block in the state; equals `order` except in diagnostic D3
@@ -17,6 +18,7 @@ import random
 from dataclasses import dataclass
 from functools import lru_cache
 
+import capability
 import cards
 import data
 
@@ -79,9 +81,12 @@ def balanced_rotations(split: str) -> dict[str, int]:
     return {t: i % len(data.pool()) for i, t in enumerate(ids)}
 
 
-def cards_block(variant: str, order: tuple[str, ...]) -> str:
-    text = cards.pool_cards(variant)
-    return "Workers:\n" + "\n".join(f"{w}: {text[w]}" for w in order)
+def cards_block(variant: str, order: tuple[str, ...], task_id: str) -> str:
+    text = cards.pool_cards_for_task(variant, task_id)
+    block = "Workers:\n" + "\n".join(f"{w}: {text[w]}" for w in order)
+    if variant == "t1-devknn":
+        block += "\n\n" + capability.neighbors_block(task_id, order)
+    return block
 
 
 def build(task: data.Task, placement: str, order: tuple[str, ...] | None = None, *, card_variant: str = "t1",
@@ -91,10 +96,12 @@ def build(task: data.Task, placement: str, order: tuple[str, ...] | None = None,
     order = tuple(order or rotation(0))
     card_order = tuple(card_order or order)
     if placement == "criteria":
-        text = cards.pool_cards(card_variant)
+        if card_variant == "t1-devknn":
+            raise ValueError("t1-devknn needs the cards in the state")
+        text = cards.pool_cards_for_task(card_variant, task.task_id)
         state, options = task.prompt, {w: text[w] for w in order}
     else:
-        state = task.prompt.rstrip("\n") + "\n\n" + cards_block(card_variant, card_order) + "\n"
+        state = task.prompt.rstrip("\n") + "\n\n" + cards_block(card_variant, card_order, task.task_id) + "\n"
         options = {w: (w if option_description == "id" else "") for w in order}
     return RouterInput(task.task_id, task.split, placement, order, state, QUESTION, options,
                        card_variant, option_description, card_order)

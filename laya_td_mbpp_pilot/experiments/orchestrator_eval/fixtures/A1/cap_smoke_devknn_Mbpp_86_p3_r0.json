@@ -1,0 +1,135 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to find nth centered hexagonal number.\nassert centered_hexagonal_number(10) == 271\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan.\n\nSimilar dev tasks:\n- Write a function to find the nth nonagonal number. -> solved by W_D\n- Write a function to find the nth jacobsthal number.  0, 1, 1, 3, 5, 11, 21, 43, 85, 171, 341, 683, 1365, 2731, ... -> solved by none\n- Write a function to check whether the given number is a perfect square or not. -> solved by W_F\n- Write a function to find perfect squares between two given numbers. -> solved by none\n- Write a python function to find quotient of two numbers (rounded down to the nearest integer). -> solved by W_F, W_A, W_D, W_E\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_F": "W_F",
+     "W_A": "W_A",
+     "W_D": "W_D",
+     "W_E": "W_E"
+    }
+   }
+  },
+  "max_len": 1024,
+  "head_max_len": 256
+ },
+ "response": {
+  "model": "laya-rl-agent",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_D",
+    "probabilities": {
+     "W_F": 0.2395,
+     "W_A": 0.2202,
+     "W_D": 0.3381,
+     "W_E": 0.2022
+    },
+    "confidence": 0.0151,
+    "answer_confidence": 0.3381,
+    "action": {
+     "act_probability": 1.0
+    }
+   }
+  },
+  "usage": {
+   "input_tokens": 390,
+   "output_tokens": 0,
+   "state_tokens": 340,
+   "state_tokens_dropped": 0,
+   "truncated": false,
+   "truncated_questions": []
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devknn/A1/Mbpp/86/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/86",
+  "split": "dev",
+  "router": "A1",
+  "tag": "cap_smoke_devknn",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devknn",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_D",
+    "probs": {
+     "W_F": 0.2395,
+     "W_A": 0.2202,
+     "W_D": 0.3381,
+     "W_E": 0.2022
+    },
+    "confidence": 0.3381,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 390,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 390,
+    "usd": null,
+    "latency_s": 2.507683100004215,
+    "input_hash": "f7b08d2634faa161b57db3f00654ea28cd56c8d9a8ef77e8eb09445084458052",
+    "model": "convaiinnovations/laya-typed-decisions",
+    "model_version": "989e28febe5886389496fe13a8036c62b2a20ae0",
+    "provider": null,
+    "called_at": "2026-12-13T08:44:12.406687+00:00",
+    "extra": {
+     "laya_measure": {
+      "head_len": 49,
+      "option_lens": [
+       7,
+       7,
+       7,
+       7
+      ],
+      "options_text_len": 28,
+      "instruction_cut": false,
+      "any_option_cut": false,
+      "state_tokens": 340,
+      "state_tokens_dropped": 0,
+      "total_len": 390,
+      "rendered_len": 390
+     },
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 88,
+   "worker_out": 136
+  }
+ }
+}

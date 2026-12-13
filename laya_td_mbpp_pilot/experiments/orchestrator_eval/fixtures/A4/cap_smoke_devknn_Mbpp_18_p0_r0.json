@@ -1,0 +1,119 @@
+{
+ "request": {
+  "model": "typesafe/jev-1.14",
+  "state": "\"\"\"\nWrite a function to remove characters from the first string which are present in the second string.\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan.\n\nSimilar dev tasks:\n- Write a function to remove uppercase substrings from a given string. -> solved by W_A, W_F\n- Write a function to replace characters in a string. -> solved by W_A, W_D, W_E, W_F\n- Write a function to replace whitespaces with an underscore and vice versa in a given string. -> solved by W_E\n- Write a function to remove all the words with k length in the given string. -> solved by W_A, W_D, W_E, W_F\n- Write a function to toggle the case of all characters in a string. -> solved by W_A, W_D, W_E\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_A": "W_A",
+     "W_D": "W_D",
+     "W_E": "W_E",
+     "W_F": "W_F"
+    }
+   }
+  }
+ },
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_A",
+    "probabilities": {
+     "W_A": 0.51,
+     "W_D": 0.31,
+     "W_E": 0.16,
+     "W_F": 0.02
+    },
+    "confidence": 0.35
+   }
+  },
+  "usage": {
+   "input_tokens": 659,
+   "output_tokens": 50,
+   "cost": 2.7678e-05,
+   "is_byok": false,
+   "cost_details": {
+    "upstream_inference_cost": 2.7678e-05,
+    "upstream_inference_prompt_cost": 2.7678e-05,
+    "upstream_inference_completions_cost": 0
+   }
+  },
+  "id": "gen-dec-1797151432-mbQ6sibzAyM8MexMeqbl",
+  "provider": "TypeSafe"
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devknn/A4/Mbpp/18/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/18",
+  "split": "dev",
+  "router": "A4",
+  "tag": "cap_smoke_devknn",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devknn",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.51,
+     "W_D": 0.31,
+     "W_E": 0.16,
+     "W_F": 0.02
+    },
+    "confidence": 0.35,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 659,
+    "router_out_tokens": 50,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 400,
+    "usd": 2.7678e-05,
+    "latency_s": 0.6306025999947451,
+    "input_hash": "16ecde03d7ae65a3b7d008c6e334131bcff5f0dcd834ca606cdab5579e7e4134",
+    "model": "typesafe/jev-1.14",
+    "model_version": "typesafe/jev-1.14-20261014",
+    "provider": "openrouter",
+    "called_at": "2026-12-13T08:43:49.830495+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 84,
+   "worker_out": 33
+  }
+ }
+}

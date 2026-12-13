@@ -3,6 +3,23 @@
 Every change to prompts, adapters, config or card placement. Changes are only allowed on dev (Stage 2–3);
 nothing changes after the freeze tag.
 
+## 2026-12-13 — Capability cards C1–C3 (stage 6; frozen with tag `capcards-frozen` before any test episode)
+New question, posed after the C0 test results were known: do the routers miss the baselines because the input lacks
+capability information, or because they cannot use it? C0 (`t1-nocost`, stage 5) is not rerun and its inputs are unchanged
+(`tests/test_capability_cards.py` checks every stage-5 `input_hash`).
+- Three card variants built from DEV labels only: `t1-devstats`, `t1-devcat`, `t1-devknn` (`capability.py`,
+  `configs/capability_cards.yaml`). This deliberately relaxes rule C6 (no run results in cards). Question, options, balanced
+  order and card placement are the same as in the main condition.
+- Choices the plan left open, fixed here: the workers in a "solved by" line follow the task's card order (a fixed order would
+  put W_A first on every task); neighbours are listed most similar first; a rule-router tie is resolved by the R1 ranking among
+  the tied workers; the Holm family is all 8 routers; the permutation p is one-sided ("beats").
+- `cap_smoke` is three tags (`cap_smoke_devstats`, ...), because the same task under one tag would give duplicate episode ids.
+  On dev tasks only `t1-devknn` leaves the task itself out; `t1-devstats`/`t1-devcat` (and R1/R2) include the task's own
+  label on dev, so dev numbers for them are optimistic and are used only to check the plumbing.
+- `run.py` stops if any input exceeds 1,024 Laya tokens. Maximum over the 277 test tasks (decision / generative rendering):
+  devstats 369/395, devknn 524/550, devcat 397/423, so k stays 5.
+- The stage-5 session now refuses to run, since the code differs from `orchestrator-eval-frozen`. This is intended.
+
 ## 2026-12-12 — Last changes before the freeze (no change to any router input or decision)
 - `verify_workers.py` (Stage 5): reruns the original generation batches that contain the 30 test tasks and checks
   Plus pass against `matrix.csv`; sends the same tasks as single requests to validate the latency estimate and to

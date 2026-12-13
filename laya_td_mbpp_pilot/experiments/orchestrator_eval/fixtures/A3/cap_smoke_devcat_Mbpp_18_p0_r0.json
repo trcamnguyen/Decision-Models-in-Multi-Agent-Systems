@@ -1,0 +1,112 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to remove characters from the first string which are present in the second string.\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 4): solved 11/16.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 4): solved 8/16.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 4): solved 9/16.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 4): solved 9/16.\n",
+  "question": {
+   "type": "choice",
+   "instructions": "Which worker is most likely to solve this task correctly?",
+   "criteria": {
+    "W_A": "W_A",
+    "W_D": "W_D",
+    "W_E": "W_E",
+    "W_F": "W_F"
+   }
+  }
+ },
+ "response": {
+  "key": 12,
+  "result": {
+   "answer": {
+    "type": "choice",
+    "probabilities": {
+     "W_A": 0.9963187647087649,
+     "W_D": 0.0001600827488777743,
+     "W_E": 0.0027677115976705627,
+     "W_F": 0.0007534409446867211
+    },
+    "choice": "W_A",
+    "confidence": 0.9950916862783532
+   },
+   "input_tokens": 354,
+   "raw_probabilities": [
+    0.9963186979293823,
+    0.00016008273814804852,
+    0.0027677114121615887,
+    0.0007534408941864967
+   ]
+  },
+  "error": null,
+  "latency_s": 0.13506673899999555
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A3/Mbpp/18/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/18",
+  "split": "dev",
+  "router": "A3",
+  "tag": "cap_smoke_devcat",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.9963187647087649,
+     "W_D": 0.0001600827488777743,
+     "W_E": 0.0027677115976705627,
+     "W_F": 0.0007534409446867211
+    },
+    "confidence": 0.9950916862783532,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 354,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 305,
+    "usd": null,
+    "latency_s": 0.13506673899999555,
+    "input_hash": "8cc15c9444ecfa0ab56860602c023332126de08cc3bd5c98d7fee1cdc6a8388d",
+    "model": "perplexity-ai/pplx-decider-v1.1-27b",
+    "model_version": "perplexity-ai/pplx-decider-v1.1-27b@61eca6f0005b60e4b5f673c51fa2fd0035071314",
+    "provider": "modal",
+    "called_at": "2026-12-13T08:45:15.652522+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 84,
+   "worker_out": 33
+  }
+ }
+}

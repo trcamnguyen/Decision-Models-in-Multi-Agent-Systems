@@ -1,0 +1,112 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to remove characters from the first string which are present in the second string.\nassert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan.\n\nSimilar dev tasks:\n- Write a function to remove uppercase substrings from a given string. -> solved by W_A, W_F\n- Write a function to replace characters in a string. -> solved by W_A, W_D, W_E, W_F\n- Write a function to replace whitespaces with an underscore and vice versa in a given string. -> solved by W_E\n- Write a function to remove all the words with k length in the given string. -> solved by W_A, W_D, W_E, W_F\n- Write a function to toggle the case of all characters in a string. -> solved by W_A, W_D, W_E\n",
+  "question": {
+   "type": "choice",
+   "instructions": "Which worker is most likely to solve this task correctly?",
+   "criteria": {
+    "W_A": "W_A",
+    "W_D": "W_D",
+    "W_E": "W_E",
+    "W_F": "W_F"
+   }
+  }
+ },
+ "response": {
+  "key": 7,
+  "result": {
+   "answer": {
+    "type": "choice",
+    "probabilities": {
+     "W_A": 0.3165016221478823,
+     "W_D": 0.2182361218070406,
+     "W_E": 0.2182361218070406,
+     "W_F": 0.2470261342380365
+    },
+    "choice": "W_A",
+    "confidence": 0.08866882953050974
+   },
+   "input_tokens": 419,
+   "raw_probabilities": [
+    0.3165016174316406,
+    0.21823611855506897,
+    0.21823611855506897,
+    0.24702613055706024
+   ]
+  },
+  "error": null,
+  "latency_s": 0.1630015329999992
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devknn/A3/Mbpp/18/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/18",
+  "split": "dev",
+  "router": "A3",
+  "tag": "cap_smoke_devknn",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devknn",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_A",
+    "probs": {
+     "W_A": 0.3165016221478823,
+     "W_D": 0.2182361218070406,
+     "W_E": 0.2182361218070406,
+     "W_F": 0.2470261342380365
+    },
+    "confidence": 0.08866882953050974,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 419,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 400,
+    "usd": null,
+    "latency_s": 0.1630015329999992,
+    "input_hash": "16ecde03d7ae65a3b7d008c6e334131bcff5f0dcd834ca606cdab5579e7e4134",
+    "model": "perplexity-ai/pplx-decider-v1.1-27b",
+    "model_version": "perplexity-ai/pplx-decider-v1.1-27b@61eca6f0005b60e4b5f673c51fa2fd0035071314",
+    "provider": "modal",
+    "called_at": "2026-12-13T08:45:15.652522+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_A",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 84,
+   "worker_out": 33
+  }
+ }
+}

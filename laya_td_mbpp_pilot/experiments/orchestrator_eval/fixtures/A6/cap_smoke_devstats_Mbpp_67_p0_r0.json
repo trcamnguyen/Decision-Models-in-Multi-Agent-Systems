@@ -1,0 +1,104 @@
+{
+ "request": {
+  "prompt_text": "\"\"\"\nWrite a function to find the number of ways to partition a set of Bell numbers.\nassert bell_number(2)==2\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\n\nQuestion: Which worker is most likely to solve this task correctly?\nOptions:\nW_A: W_A\nW_D: W_D\nW_E: W_E\nW_F: W_F\n\nAnswer with only the ID of one worker: W_A, W_D, W_E, W_F.",
+  "mode": "constrained"
+ },
+ "response": {
+  "key": 3,
+  "prompt_tokens": 290,
+  "constrained": {
+   "probs": {
+    "W_A": 0.19008016850592857,
+    "W_D": 0.8099163625521824,
+    "W_E": 3.4201559381988866e-06,
+    "W_F": 4.8785950833607854e-08
+   },
+   "seq_logprobs": {
+    "W_A": -1.7014199495315552,
+    "W_D": -0.25193488597869873,
+    "W_E": -12.626935005187988,
+    "W_F": -16.876934051513672
+   },
+   "latency_s": 0.4344739140000229
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A6/Mbpp/67/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/67",
+  "split": "dev",
+  "router": "A6",
+  "tag": "cap_smoke_devstats",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_D",
+    "probs": {
+     "W_A": 0.19008016850592857,
+     "W_D": 0.8099163625521824,
+     "W_E": 3.4201559381988866e-06,
+     "W_F": 4.8785950833607854e-08
+    },
+    "confidence": null,
+    "error_type": null,
+    "retries": 0,
+    "method": "logprob_4ids",
+    "router_in_tokens": 290,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 290,
+    "usd": null,
+    "latency_s": 0.4344739140000229,
+    "input_hash": "f9f02222baa7fbb35d784742d52d1b880166db812d0fce4b03df6f6dae775f70",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_version": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+    "provider": null,
+    "called_at": "2026-12-13T08:48:06.057588+00:00",
+    "extra": {
+     "seq_logprobs": {
+      "W_A": -1.7014199495315552,
+      "W_D": -0.25193488597869873,
+      "W_E": -12.626935005187988,
+      "W_F": -16.876934051513672
+     },
+     "scored_id_tokens": 8,
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 0,
+   "worker_in": 87,
+   "worker_out": 238
+  }
+ }
+}

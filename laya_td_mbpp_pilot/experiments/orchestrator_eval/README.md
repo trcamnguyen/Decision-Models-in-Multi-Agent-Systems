@@ -23,6 +23,9 @@ Run everything from this folder with the pilot environment: `..\..\.venv\Scripts
 | `metrics.py` | Accuracy, efficiency and paired statistics of one log tag |
 | `verify_workers.py` | Stage 5: 30-task matrix check, worker latency check, single-request pass/fail flips |
 | `determinism.py` | Stage 5: decisions that change when the same input is sent twice |
+| `capability.py` | Stage 6: dev-only capability information (dev stats, k-means categories, nearest dev tasks) |
+| `capability_rules.py` | Stage 6: rule routers R1–R3 using the same information, no model call |
+| `capability_report.py` | Stage 6: confirmatory and exploratory statistics of C1–C3 |
 | `CHANGELOG.md` | Every change to adapters, prompts or config made on dev |
 
 Configs: `../../configs/orchestrators.yaml` (pinned routers, card placement), `../../configs/pricing.yaml`.
@@ -30,3 +33,4 @@ Outputs: `results/` (tables, summaries), `logs/` (decision logs, `spend_log.json
 
 API keys are read only from environment variables (`OPENROUTER_API_KEY`, `OPENAI_API_KEY`, `DREX_API_KEY`).
 Test-split runs refuse to start unless the tag `orchestrator-eval-frozen` exists and the code matches it.
+Stage 6 (capability cards, `run.py --session stage6`) needs the tag `capcards-frozen` instead.

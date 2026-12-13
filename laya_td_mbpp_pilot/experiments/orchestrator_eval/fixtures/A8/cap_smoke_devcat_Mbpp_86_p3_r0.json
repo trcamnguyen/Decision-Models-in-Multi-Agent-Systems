@@ -1,0 +1,84 @@
+{
+ "request": {
+  "prompt_text": "\"\"\"\nWrite a function to find nth centered hexagonal number.\nassert centered_hexagonal_number(10) == 271\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 15/23.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 13/23.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. On dev tasks of this type (type 2): solved 15/23.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. On dev tasks of this type (type 2): solved 14/23.\n\nQuestion: Which worker is most likely to solve this task correctly?\nOptions:\nW_F: W_F\nW_A: W_A\nW_D: W_D\nW_E: W_E\n\nAnswer with only the ID of one worker: W_F, W_A, W_D, W_E.",
+  "mode": "freeform"
+ },
+ "response": {
+  "key": 14,
+  "prompt_tokens": 319,
+  "freeform": {
+   "text": "W_F",
+   "out_tokens": 3,
+   "finish_reason": "stop",
+   "latency_s": 0.28889528700000255
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devcat/A8/Mbpp/86/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/86",
+  "split": "dev",
+  "router": "A8",
+  "tag": "cap_smoke_devcat",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devcat",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_F",
+    "probs": null,
+    "confidence": null,
+    "error_type": null,
+    "retries": 0,
+    "method": "freeform_parse",
+    "router_in_tokens": 319,
+    "router_out_tokens": 3,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 316,
+    "usd": null,
+    "latency_s": 0.28889528700000255,
+    "input_hash": "090e1a098f088d26d3f57cd7b31a8733e42fbb6caacb6700879b572a1512affb",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_version": "Qwen/Qwen2.5-7B-Instruct@a09a35458c702b33eeacc393d103063234e8bc28",
+    "provider": null,
+    "called_at": "2026-12-13T08:48:01.724573+00:00",
+    "extra": {
+     "text": "W_F",
+     "finish_reason": "stop"
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_F",
+   "invalid": false,
+   "pass": 1,
+   "worker_in": 93,
+   "worker_out": 29
+  }
+ }
+}

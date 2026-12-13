@@ -1,0 +1,112 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to find nth centered hexagonal number.\nassert centered_hexagonal_number(10) == 271\n\"\"\"\n\nWorkers:\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\n",
+  "question": {
+   "type": "choice",
+   "instructions": "Which worker is most likely to solve this task correctly?",
+   "criteria": {
+    "W_F": "W_F",
+    "W_A": "W_A",
+    "W_D": "W_D",
+    "W_E": "W_E"
+   }
+  }
+ },
+ "response": {
+  "key": 4,
+  "result": {
+   "answer": {
+    "type": "choice",
+    "probabilities": {
+     "W_F": 0.001533393149631505,
+     "W_A": 0.004396356727125891,
+     "W_D": 0.0300086561676068,
+     "W_E": 0.9640615939556358
+    },
+    "choice": "W_E",
+    "confidence": 0.9520821252741811
+   },
+   "input_tokens": 319,
+   "raw_probabilities": [
+    0.001533393282443285,
+    0.004396357107907534,
+    0.03000865876674652,
+    0.9640616774559021
+   ]
+  },
+  "error": null,
+  "latency_s": 0.14021882400000152
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A3/Mbpp/86/p3/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/86",
+  "split": "dev",
+  "router": "A3",
+  "tag": "cap_smoke_devstats",
+  "perm": 3,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "card_order": [
+    "W_F",
+    "W_A",
+    "W_D",
+    "W_E"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_F",
+     "W_A",
+     "W_D",
+     "W_E"
+    ],
+    "choice": "W_E",
+    "probs": {
+     "W_F": 0.001533393149631505,
+     "W_A": 0.004396356727125891,
+     "W_D": 0.0300086561676068,
+     "W_E": 0.9640615939556358
+    },
+    "confidence": 0.9520821252741811,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 319,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 262,
+    "usd": null,
+    "latency_s": 0.14021882400000152,
+    "input_hash": "4e7ae8a98f1282a16aa11b9c47585f96ff6765ff47603d2c9a4409b9d7cab235",
+    "model": "perplexity-ai/pplx-decider-v1.1-27b",
+    "model_version": "perplexity-ai/pplx-decider-v1.1-27b@61eca6f0005b60e4b5f673c51fa2fd0035071314",
+    "provider": "modal",
+    "called_at": "2026-12-13T08:45:15.652522+00:00",
+    "extra": {
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_E",
+   "invalid": false,
+   "pass": 0,
+   "worker_in": 82,
+   "worker_out": 33
+  }
+ }
+}

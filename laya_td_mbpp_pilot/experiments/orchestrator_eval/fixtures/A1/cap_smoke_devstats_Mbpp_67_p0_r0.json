@@ -1,0 +1,135 @@
+{
+ "request": {
+  "state": "\"\"\"\nWrite a function to find the number of ways to partition a set of Bell numbers.\nassert bell_number(2)==2\n\"\"\"\n\nWorkers:\nW_A: A 1.5B-parameter code-specialized model (Qwen2.5-Coder). Writes the Python function directly, without a plan. Solved 60/100 dev tasks.\nW_D: A 7B-parameter general-purpose model (Qwen2.5). Writes a short step-by-step plan first, then the Python function. Solved 64/100 dev tasks.\nW_E: A 6.7B-parameter code-specialized model (DeepSeek-Coder). Writes the Python function directly, without a plan. Solved 67/100 dev tasks.\nW_F: An 8B-parameter general-purpose model (Llama-3.1). Writes the Python function directly, without a plan. Solved 59/100 dev tasks.\n",
+  "questions": {
+   "worker": {
+    "type": "choice",
+    "instructions": "Which worker is most likely to solve this task correctly?",
+    "criteria": {
+     "W_A": "W_A",
+     "W_D": "W_D",
+     "W_E": "W_E",
+     "W_F": "W_F"
+    }
+   }
+  },
+  "max_len": 1024,
+  "head_max_len": 256
+ },
+ "response": {
+  "model": "laya-rl-agent",
+  "answers": {
+   "worker": {
+    "type": "choice",
+    "choice": "W_D",
+    "probabilities": {
+     "W_A": 0.2197,
+     "W_D": 0.4411,
+     "W_E": 0.2108,
+     "W_F": 0.1284
+    },
+    "confidence": 0.0726,
+    "answer_confidence": 0.4411,
+    "action": {
+     "act_probability": 1.0
+    }
+   }
+  },
+  "usage": {
+   "input_tokens": 264,
+   "output_tokens": 0,
+   "state_tokens": 214,
+   "state_tokens_dropped": 0,
+   "truncated": false,
+   "truncated_questions": []
+  }
+ },
+ "episode": {
+  "schema": "episode_v1",
+  "episode_id": "cap_smoke_devstats/A1/Mbpp/67/p0/r0",
+  "dataset": "mbpp_plus",
+  "task_id": "Mbpp/67",
+  "split": "dev",
+  "router": "A1",
+  "tag": "cap_smoke_devstats",
+  "perm": 0,
+  "repeat": 0,
+  "placement": "state",
+  "design": {
+   "card_variant": "t1-devstats",
+   "option_description": "id",
+   "option_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "card_order": [
+    "W_A",
+    "W_D",
+    "W_E",
+    "W_F"
+   ],
+   "placement": "state"
+  },
+  "steps": [
+   {
+    "step": 0,
+    "option_order": [
+     "W_A",
+     "W_D",
+     "W_E",
+     "W_F"
+    ],
+    "choice": "W_D",
+    "probs": {
+     "W_A": 0.2197,
+     "W_D": 0.4411,
+     "W_E": 0.2108,
+     "W_F": 0.1284
+    },
+    "confidence": 0.4411,
+    "error_type": null,
+    "retries": 0,
+    "method": "choice_argmax",
+    "router_in_tokens": 264,
+    "router_out_tokens": 0,
+    "router_reasoning_tokens": null,
+    "router_in_tokens_laya": 264,
+    "usd": null,
+    "latency_s": 1.7127774999826215,
+    "input_hash": "f9f02222baa7fbb35d784742d52d1b880166db812d0fce4b03df6f6dae775f70",
+    "model": "convaiinnovations/laya-typed-decisions",
+    "model_version": "989e28febe5886389496fe13a8036c62b2a20ae0",
+    "provider": null,
+    "called_at": "2026-12-13T08:43:58.504268+00:00",
+    "extra": {
+     "laya_measure": {
+      "head_len": 49,
+      "option_lens": [
+       7,
+       7,
+       7,
+       7
+      ],
+      "options_text_len": 28,
+      "instruction_cut": false,
+      "any_option_cut": false,
+      "state_tokens": 214,
+      "state_tokens_dropped": 0,
+      "total_len": 264,
+      "rendered_len": 264
+     },
+     "prob_tie": false
+    }
+   }
+  ],
+  "outcome": {
+   "worker": "W_D",
+   "invalid": false,
+   "pass": 0,
+   "worker_in": 87,
+   "worker_out": 238
+  }
+ }
+}
