@@ -64,7 +64,7 @@ Khi chỉ train trên 100 bài dev và chấm trên 277 bài test, probe chính 
 
 ## 4. Có dấu hiệu nào khác không?
 
-Protocol cho phép báo cáo thêm hai đại lượng, không dùng để kết luận:
+Protocol cho phép báo cáo thêm hai đại lượng sau, không dùng để kết luận:
 
 | Đại lượng | Giá trị thật | Trung bình khi hoán vị | p một phía |
 |---|---|---|---|
@@ -76,6 +76,49 @@ Protocol cho phép báo cáo thêm hai đại lượng, không dùng để kết
 **p = 0,002 của lift dễ gây hiểu nhầm.** Phép hoán vị xóa cả liên hệ giữa đề bài và *độ khó chung*. Khi không còn gì để học, probe thường bám sát single-best (trung vị của Δ khi hoán vị là −0,001), nên phân phối hoán vị của lift hẹp và p dễ nhỏ. Vì vậy mình làm thêm một phép kiểm tra, **không có trong protocol**: chỉ xáo nhãn giữa các bài có cùng số worker giải được, để giữ nguyên độ khó và chỉ xóa thông tin "worker nào". Kết quả là **p ≈ 0,089**, và CI của lift cũng chứa 0. Phép này giữ nguyên lựa chọn của probe thay vì học lại, nên p chỉ là gần đúng.
 
 **Kể cả nếu lift 0,012 là thật thì vẫn chưa đủ.** Với tỉ lệ chọn hiện tại, rời W_D sang worker yếu hơn làm mất trung bình 0,015, lớn hơn phần thu được.
+
+### 4.1. Probe rời W_D thì được gì? (phân tích thêm)
+
+> Mục 4.1 và 4.2 **không có trong protocol** và được tính sau khi đã thấy kết quả H1. Chúng giúp hiểu kết quả và gợi ý giả thuyết, không làm thay đổi kết luận ở mục 1.
+
+Số bài trung bình mỗi lần lặp CV của probe chính, so với luôn chọn W_D:
+
+| Chuyển sang | Số bài | Cứu được | Làm hỏng |
+|---|---|---|---|
+| W_E | 61,5 | 7,5 | 9,2 |
+| W_F | 27,6 | 3,2 | 2,6 |
+| W_A | 8,2 | 0,4 | 0,3 |
+| **Tổng** | **97,3** | **11,1** | **12,1** |
+
+"Cứu được" là bài worker mới đúng còn W_D sai; "làm hỏng" là ngược lại.
+
+- **Phần được và mất bù nhau.** Để so sánh, oracle cứu được 47 bài mà không làm hỏng bài nào.
+- **Phần lớn lần chuyển không có tác dụng:** ở khoảng 74/97 bài, worker mới và W_D cùng đúng hoặc cùng sai.
+- **Quyết định chuyển không ổn định:** 201 bài được chuyển ít nhất một lần trong 10 lần lặp, nhưng chỉ 12 bài được chuyển ở cả 10 lần.
+
+### 4.2. Probe phân biệt được worker nào? (phân tích thêm)
+
+AUC trung bình 10 lần lặp; 0,5 là mức ngẫu nhiên. CI bootstrap theo nhóm, 1.000 lần, **chưa hiệu chỉnh cho việc xét nhiều worker và nhiều cặp**.
+
+| Dự đoán worker đúng/sai | AUC [CI 95%] |
+|---|---|
+| W_A | 0,542 [0,490; 0,592] |
+| W_D | 0,511 [0,454; 0,568] |
+| W_E | 0,552 [0,492; 0,606] |
+| W_F | 0,600 [0,545; 0,654] |
+
+| Cặp worker | Số bài đúng một trong hai giải được | AUC [CI 95%] |
+|---|---|---|
+| W_A và W_D | 83 | 0,607 [0,500; 0,723] |
+| W_A và W_E | 75 | 0,432 [0,327; 0,540] |
+| W_A và W_F | 71 | 0,501 [0,379; 0,617] |
+| W_D và W_E | 90 | 0,579 [0,471; 0,680] |
+| W_D và W_F | 72 | 0,675 [0,538; 0,789] |
+| W_E và W_F | 72 | 0,553 [0,445; 0,658] |
+
+- **Cặp W_D–W_F nổi nhất**, và W_F cũng là worker duy nhất có CI của AUC riêng nằm rõ trên 0,5. Vì đây là cặp cao nhất trong 6 cặp, được chú ý sau khi xem kết quả, nên chỉ xem là **giả thuyết cần kiểm tra trên dữ liệu mới**.
+- **Các cặp còn lại chưa rõ:** CI chứa hoặc chạm 0,5.
+- Phân biệt được một cặp chưa đủ để tăng pass@1: khi chuyển sang W_F, probe cứu trung bình 3,2 bài và làm hỏng 2,6 bài.
 
 ## 5. Độ nhạy của phép thử (hình b)
 
@@ -115,9 +158,11 @@ python run_h1.py selftest
 python run_h1.py main curve devtest
 python run_h1.py perm control --jobs 12
 python analyze_h1.py
+python posthoc_h1.py
 ```
 
 Toàn bộ chạy trên CPU, không gọi API. Lệnh thứ ba mất khoảng 2 giờ (73 phút hoán vị, 45 phút đối chứng dương) và chạy tiếp được nếu bị ngắt.
 
 - Protocol: `PROTOCOL.md`; kết quả: `results/`.
 - `analyze_h1.py` được viết sau khi có kết quả; nó tính p, tỉ lệ phát hiện, phép kiểm tra thêm ở mục 4 và vẽ hình.
+- `posthoc_h1.py` tính các số ở mục 4.1 và 4.2, cũng được viết sau khi có kết quả; đầu ra là `results/posthoc.json`.
