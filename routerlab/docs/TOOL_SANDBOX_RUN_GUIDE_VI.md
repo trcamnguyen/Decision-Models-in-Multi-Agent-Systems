@@ -1,5 +1,7 @@
 # Hướng dẫn chạy ToolSandbox dynamic routing v5
 
+Các lệnh dưới đây dành cho pilot và các cấu hình có sẵn. Xem [hướng dẫn tái lập bảng 129 task](TOOL_SANDBOX_V1_REPRODUCTION_VI.md) để chạy các cấu hình của harness v1 đã dùng trong [báo cáo chất lượng và chi phí](TOOL_SANDBOX_V1_PERFORMANCE_COST_REPORT_VI.md).
+
 ## 1. Cài đặt
 
 Nên dùng Python 3.11. Từ thư mục `routerlab`:

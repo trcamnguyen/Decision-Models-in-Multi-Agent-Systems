@@ -330,6 +330,7 @@ def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
 
 
 def run_episode(spec: dict, scenarios: dict, config: dict, clients: dict, policy) -> tuple[dict, dict]:
+    started_at = time.monotonic()
     environment = OfficialEnvironment(scenarios, spec["task_id"])
     state = EpisodeState(
         task_id=spec["task_id"],
@@ -401,11 +402,14 @@ def run_episode(spec: dict, scenarios: dict, config: dict, clients: dict, policy
             state.trajectory.append(event)
             break
         state.trajectory.append(event)
+    solve_seconds = time.monotonic() - started_at
     official = environment.evaluate().as_dict()
+    official["solve_seconds"] = solve_seconds
     public = {
         "task_id": state.task_id,
         "protocol": PROTOCOL,
         "termination_reason": termination,
+        "solve_seconds": solve_seconds,
         "executor_steps": state.executor_steps,
         "tool_calls": state.tool_calls,
         "role_counts": state.role_counts,
@@ -471,6 +475,9 @@ def run_episode_with_retry(spec: dict, scenarios: dict, config: dict, clients: d
             if isinstance(value, (int, float)) and not isinstance(value, bool):
                 combined_usage[key] = combined_usage.get(key, 0) + value
     final["usage"] = combined_usage
+    solve_seconds = sum(attempt["solve_seconds"] for attempt in attempts)
+    final["solve_seconds"] = solve_seconds
+    private["metrics"]["solve_seconds"] = solve_seconds
     final["attempt_count"] = len(attempts)
     final["retry_reason"] = (
         attempts[0].get("termination_reason") if len(attempts) > 1 else None

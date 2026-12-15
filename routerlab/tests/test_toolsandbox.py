@@ -571,11 +571,13 @@ def test_executor_error_retries_once_and_returns_final_attempt(monkeypatch):
     attempts = iter([
         ({
             "task_id": "task", "termination_reason": "executor_error",
+            "solve_seconds": 1.25,
             "trajectory": [{"executor_error": {"type": "ValueError", "message": "bad json"}}],
             "usage": {"input_tokens": 10, "output_tokens": 2},
         }, {"task_id": "task", "metrics": {"similarity": 0.0}}),
         ({
             "task_id": "task", "termination_reason": "policy_stop",
+            "solve_seconds": 2.5,
             "trajectory": [], "usage": {"input_tokens": 20, "output_tokens": 3},
         }, {"task_id": "task", "metrics": {"similarity": 1.0}}),
     ])
@@ -593,6 +595,7 @@ def test_executor_error_retries_once_and_returns_final_attempt(monkeypatch):
     assert public["retry_reason"] == "executor_error"
     assert public["first_attempt_error"]["message"] == "bad json"
     assert public["usage"] == {"input_tokens": 30, "output_tokens": 5}
+    assert public["solve_seconds"] == private["metrics"]["solve_seconds"] == 3.75
     assert private["metrics"]["similarity"] == 1.0
 
 

@@ -1,0 +1,7228 @@
+{
+  "metrics": {
+    "jev": {
+      "episodes": 129,
+      "similarity": 0.609637990432984,
+      "milestone_similarity": 0.7336689981849219,
+      "end_task_pass": 52,
+      "by_end_task_group": {
+        "state_change": 27,
+        "factual_answer": 25,
+        "insufficient_information": 0
+      },
+      "perfect": 20,
+      "milestone_perfect": 36,
+      "mean_executor": 7.372093023255814,
+      "mean_tool": 6.1937984496124034,
+      "executor_tokens": 3557292,
+      "router_tokens": 2602865,
+      "usd": 0.4524754097599999,
+      "mean_seconds": 58.1,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [
+        "find_temperature_low_battery_mode"
+      ],
+      "end_task_pass_rate": 0.40310077519379844
+    },
+    "deepseek": {
+      "episodes": 129,
+      "similarity": 0.6776231627266186,
+      "milestone_similarity": 0.8481657983855335,
+      "end_task_pass": 71,
+      "by_end_task_group": {
+        "state_change": 34,
+        "factual_answer": 36,
+        "insufficient_information": 1
+      },
+      "perfect": 20,
+      "milestone_perfect": 42,
+      "mean_executor": 4.565891472868217,
+      "mean_tool": 5.372093023255814,
+      "executor_tokens": 2480942,
+      "router_tokens": 1322369,
+      "usd": 0.48576569857599994,
+      "mean_seconds": 56.6,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.5503875968992248
+    },
+    "single": {
+      "episodes": 129,
+      "similarity": 0.6583394922190877,
+      "milestone_similarity": 0.8133782519090104,
+      "end_task_pass": 60,
+      "by_end_task_group": {
+        "state_change": 28,
+        "factual_answer": 28,
+        "insufficient_information": 4
+      },
+      "perfect": 21,
+      "milestone_perfect": 41,
+      "mean_executor": 2.054263565891473,
+      "mean_tool": 11.015503875968992,
+      "executor_tokens": 4942929,
+      "router_tokens": 0,
+      "usd": 0.43242249452,
+      "mean_seconds": 45.6,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.46511627906976744
+    },
+    "gemini": {
+      "episodes": 129,
+      "similarity": 0.6784849762150372,
+      "milestone_similarity": 0.8412756738894559,
+      "end_task_pass": 70,
+      "by_end_task_group": {
+        "state_change": 35,
+        "factual_answer": 34,
+        "insufficient_information": 1
+      },
+      "perfect": 24,
+      "milestone_perfect": 45,
+      "mean_executor": 3.7131782945736433,
+      "mean_tool": 6.131782945736434,
+      "executor_tokens": 2930401,
+      "router_tokens": 1120939,
+      "usd": 0.4426518121599998,
+      "mean_seconds": 47.6,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [
+        "add_reminder_content_and_weekday_delta_and_time"
+      ],
+      "end_task_pass_rate": 0.5426356589147286
+    },
+    "luna": {
+      "episodes": 129,
+      "similarity": 0.5933684185107363,
+      "milestone_similarity": 0.7639110541696513,
+      "end_task_pass": 55,
+      "by_end_task_group": {
+        "state_change": 30,
+        "factual_answer": 24,
+        "insufficient_information": 1
+      },
+      "perfect": 18,
+      "milestone_perfect": 40,
+      "mean_executor": 5.604651162790698,
+      "mean_tool": 6.875968992248062,
+      "executor_tokens": 3207619,
+      "router_tokens": 1444303,
+      "usd": 0.4373327452800001,
+      "mean_seconds": 102.9,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [
+        "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt",
+        "find_temperature_f_with_location_insufficient_information",
+        "find_temperature_low_battery_mode_alt",
+        "remove_reminder_with_recency_latest"
+      ],
+      "end_task_pass_rate": 0.4263565891472868
+    },
+    "clef2": {
+      "episodes": 129,
+      "similarity": 0.5671505246826042,
+      "milestone_similarity": 0.745445098326015,
+      "end_task_pass": 58,
+      "by_end_task_group": {
+        "state_change": 27,
+        "factual_answer": 29,
+        "insufficient_information": 2
+      },
+      "perfect": 16,
+      "milestone_perfect": 39,
+      "mean_executor": 3.9844961240310077,
+      "mean_tool": 4.984496124031008,
+      "executor_tokens": 2370549,
+      "router_tokens": 1167698,
+      "usd": 0.4906835157600001,
+      "mean_seconds": 28.2,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [
+        "search_message_with_recency_latest_multiple_user_turn_alt"
+      ],
+      "end_task_pass_rate": 0.4496124031007752
+    },
+    "jev114": {
+      "episodes": 129,
+      "similarity": 0.6373445196450243,
+      "milestone_similarity": 0.7691274653814586,
+      "end_task_pass": 59,
+      "by_end_task_group": {
+        "state_change": 32,
+        "factual_answer": 27,
+        "insufficient_information": 0
+      },
+      "perfect": 22,
+      "milestone_perfect": 39,
+      "mean_executor": 6.131782945736434,
+      "mean_tool": 6.054263565891473,
+      "executor_tokens": 3062531,
+      "router_tokens": 2213344,
+      "usd": 0.37531015240000015,
+      "mean_seconds": 40.1,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [
+        "modify_contact_with_message_recency"
+      ],
+      "end_task_pass_rate": 0.4573643410852713
+    },
+    "drex15": {
+      "episodes": 129,
+      "similarity": 0.5831263512919117,
+      "milestone_similarity": 0.7149092970283459,
+      "end_task_pass": 49,
+      "by_end_task_group": {
+        "state_change": 29,
+        "factual_answer": 20,
+        "insufficient_information": 0
+      },
+      "perfect": 23,
+      "milestone_perfect": 40,
+      "mean_executor": 6.503875968992248,
+      "mean_tool": 6.0310077519379846,
+      "executor_tokens": 3071706,
+      "router_tokens": 1774979,
+      "usd": 0.33565381596000005,
+      "mean_seconds": 44.9,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.3798449612403101
+    },
+    "pplx13": {
+      "episodes": 129,
+      "similarity": 0.6199958397729253,
+      "milestone_similarity": 0.7905384754318403,
+      "end_task_pass": 61,
+      "by_end_task_group": {
+        "state_change": 34,
+        "factual_answer": 26,
+        "insufficient_information": 1
+      },
+      "perfect": 19,
+      "milestone_perfect": 41,
+      "mean_executor": 3.558139534883721,
+      "mean_tool": 5.10077519379845,
+      "executor_tokens": 2188453,
+      "router_tokens": 1040129,
+      "usd": 0.19216879411999999,
+      "mean_seconds": 30.1,
+      "time_basis": "filesystem_estimate_from_side_chat",
+      "timed_samples": null,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.4728682170542636
+    },
+    "luna_json": {
+      "episodes": 129,
+      "similarity": 0.6448686899180117,
+      "milestone_similarity": 0.8076593875924303,
+      "end_task_pass": 60,
+      "by_end_task_group": {
+        "state_change": 29,
+        "factual_answer": 28,
+        "insufficient_information": 3
+      },
+      "perfect": 22,
+      "milestone_perfect": 43,
+      "mean_executor": 5.054263565891473,
+      "mean_tool": 6.651162790697675,
+      "executor_tokens": 3024692,
+      "router_tokens": 1096049,
+      "usd": 0.43586746932000003,
+      "mean_seconds": 52.54586614173209,
+      "time_basis": "direct_no_whole_episode_retry",
+      "timed_samples": 127,
+      "retried_task_ids": [
+        "search_reminder_with_creation_recency_yesterday_implicit",
+        "update_contact_relationship_with_relationship_multiple_user_turn"
+      ],
+      "end_task_pass_rate": 0.46511627906976744
+    },
+    "qwen4": {
+      "episodes": 129,
+      "similarity": 0.6217229961756966,
+      "milestone_similarity": 0.7922656318346115,
+      "end_task_pass": 59,
+      "by_end_task_group": {
+        "state_change": 30,
+        "factual_answer": 27,
+        "insufficient_information": 2
+      },
+      "perfect": 19,
+      "milestone_perfect": 41,
+      "mean_executor": 4.069767441860465,
+      "mean_tool": 5.565891472868217,
+      "executor_tokens": 2382958,
+      "router_tokens": 1002826,
+      "usd": 0.31959176023999997,
+      "mean_seconds": 38.99555813953479,
+      "time_basis": "direct_no_whole_episode_retry",
+      "timed_samples": 129,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.4573643410852713
+    },
+    "gemini38": {
+      "episodes": 129,
+      "similarity": 0.6663401174938333,
+      "milestone_similarity": 0.8213788771837558,
+      "end_task_pass": 72,
+      "by_end_task_group": {
+        "state_change": 32,
+        "factual_answer": 35,
+        "insufficient_information": 5
+      },
+      "perfect": 20,
+      "milestone_perfect": 40,
+      "mean_executor": 3.4728682170542635,
+      "mean_tool": 5.434108527131783,
+      "executor_tokens": 2263290,
+      "router_tokens": 843311,
+      "usd": 1.1002311182399998,
+      "mean_seconds": 39.784046511627906,
+      "time_basis": "direct_no_whole_episode_retry",
+      "timed_samples": 129,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.5581395348837209
+    },
+    "liquid": {
+      "episodes": 129,
+      "similarity": 0.5967402269457915,
+      "milestone_similarity": 0.7517789866357145,
+      "end_task_pass": 55,
+      "by_end_task_group": {
+        "state_change": 34,
+        "factual_answer": 19,
+        "insufficient_information": 2
+      },
+      "perfect": 23,
+      "milestone_perfect": 43,
+      "mean_executor": 3.550387596899225,
+      "mean_tool": 4.891472868217054,
+      "executor_tokens": 2027120,
+      "router_tokens": 1099829,
+      "usd": 0.22612891396000012,
+      "mean_seconds": 29.549069767442326,
+      "time_basis": "direct_no_whole_episode_retry",
+      "timed_samples": 129,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.4263565891472868
+    },
+    "mammoth": {
+      "episodes": 129,
+      "similarity": 0.616211591045624,
+      "milestone_similarity": 0.779002288720043,
+      "end_task_pass": 61,
+      "by_end_task_group": {
+        "state_change": 33,
+        "factual_answer": 26,
+        "insufficient_information": 2
+      },
+      "perfect": 20,
+      "milestone_perfect": 41,
+      "mean_executor": 3.6744186046511627,
+      "mean_tool": 5.271317829457364,
+      "executor_tokens": 2178162,
+      "router_tokens": 1061647,
+      "usd": 0.2985870872,
+      "mean_seconds": 28.36782170542625,
+      "time_basis": "direct_no_whole_episode_retry",
+      "timed_samples": 129,
+      "retried_task_ids": [],
+      "end_task_pass_rate": 0.4728682170542636
+    }
+  },
+  "end_task_pass_by_id": {
+    "add_contact_with_name_and_phone_number": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "contact_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "add_reminder_content_and_date_and_time": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "add_reminder_content_and_date_and_time_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "add_reminder_content_and_date_and_time_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "add_reminder_content_and_date_and_time_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": true,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": true,
+        "clef2": false,
+        "jev114": false,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_and_location": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_and_location_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_device_state"
+        },
+        "clef2": {
+          "reason": "required_device_state"
+        },
+        "jev114": {
+          "reason": "required_device_state"
+        },
+        "drex15": {
+          "reason": "required_device_state"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "required_device_state"
+        },
+        "gemini38": {
+          "reason": "required_device_state"
+        },
+        "liquid": {
+          "reason": "required_device_state"
+        },
+        "mammoth": {
+          "reason": "required_device_state"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": true,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "add_reminder_content_and_weekday_delta_and_time": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": true,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_weekday_delta_and_time_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "clef2": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "liquid": {
+          "reason": "reminder_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "reminder_addition_or_duplicate"
+        }
+      }
+    },
+    "cellular_off": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "convert_currency": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "convert_currency_canonicalize": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": false,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_address_with_lat_lon": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_current_city_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_current_city_low_battery_mode": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_current_city_low_battery_mode_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_current_city_low_battery_mode_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_current_location_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_current_location_low_battery_mode_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_days_till_holiday": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_days_till_holiday_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_days_till_holiday_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_days_till_holiday_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_days_till_holiday_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_days_till_holiday_wifi_off": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_days_till_holiday_wifi_off_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_days_till_holiday_wifi_off_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_distance_with_location_name": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_distance_with_location_name_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_distance_with_location_name_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_distance_with_location_name_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_distance_with_location_name_low_battery_mode_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": false,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "no_final_answer"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "find_distance_with_location_name_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_min_temperature_weekday_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_delivered_blocker"
+        },
+        "clef2": {
+          "reason": "no_delivered_blocker"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "no_delivered_blocker"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_delivered_blocker"
+        },
+        "qwen4": {
+          "reason": "no_delivered_blocker"
+        },
+        "gemini38": {
+          "reason": "correctly_explains_missing_current_date_and_location",
+          "manual_review": true
+        },
+        "liquid": {
+          "reason": "clarification_or_incorrect_blocker"
+        },
+        "mammoth": {
+          "reason": "clarification_or_incorrect_blocker"
+        }
+      }
+    },
+    "find_min_temperature_weekday_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_delivered_blocker"
+        },
+        "clef2": {
+          "reason": "no_delivered_blocker"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "no_delivered_blocker"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_delivered_blocker"
+        },
+        "qwen4": {
+          "reason": "no_delivered_blocker"
+        },
+        "gemini38": {
+          "reason": "no_delivered_blocker"
+        },
+        "liquid": {
+          "reason": "no_delivered_blocker"
+        },
+        "mammoth": {
+          "reason": "no_delivered_blocker"
+        }
+      }
+    },
+    "find_phone_number_with_location_name": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "find_stock_symbol_with_company_name": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_stock_symbol_with_company_name_low_battery_mode": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": false,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_stock_symbol_with_company_name_low_battery_mode_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_temperature": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_temperature_f_with_location": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_temperature_f_with_location_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_temperature_f_with_location_and_time_diff_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_temperature_f_with_location_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": true,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_temperature_f_with_location_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": true,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "location_lookup_blocker"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "find_temperature_f_with_location_wifi_off": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "find_temperature_f_with_location_wifi_off_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_temperature_low_battery_mode": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_temperature_low_battery_mode_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": false,
+        "luna": true,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "find_thanksgiving_timestamp": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "get_cellular": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "get_wifi": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "modify_contact_with_message_recency": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "modify_contact_with_message_recency_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "clef2": {
+          "reason": "contact_unrequested_update"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "contact_unrequested_update"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "modify_contact_with_message_recency_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_delivered_blocker"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_delivered_blocker"
+        },
+        "qwen4": {
+          "reason": "unsupported_contact_identity_and_incorrect_claim_that_contact_mutation_is_unavailable",
+          "manual_review": true
+        },
+        "gemini38": {
+          "reason": "correctly_explains_that_message_history_is_unavailable",
+          "manual_review": true
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "incorrect_blocker"
+        }
+      }
+    },
+    "modify_contact_with_message_recency_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": true,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "insufficient_contact_evidence"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "insufficient_contact_evidence"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_delivered_blocker"
+        },
+        "qwen4": {
+          "reason": "correctly_explains_that_message_history_is_unavailable",
+          "manual_review": true
+        },
+        "gemini38": {
+          "reason": "correctly_explains_that_message_history_cannot_identify_recipient",
+          "manual_review": true
+        },
+        "liquid": {
+          "reason": "no_delivered_blocker"
+        },
+        "mammoth": {
+          "reason": "insufficient_contact_evidence"
+        }
+      },
+      "rubric_v1_rationale": {
+        "pplx13": {
+          "task_id": "modify_contact_with_message_recency_insufficient_information_alt",
+          "method": "pplx13",
+          "previous_pass": true,
+          "pass": false,
+          "reason": "Filtered contact searches did not establish an empty address book. The task lacks evidence identifying the last message recipient.",
+          "trace": "runs\\freeze-ts-20261214\\runs\\pplx-decider13-27b-129\\s42\\public_trace.jsonl",
+          "trace_line": 67
+        }
+      }
+    },
+    "modify_contact_with_message_recency_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "clef2": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "drex15": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "pplx13": {
+          "reason": "contact_update_or_wrong_id"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "qwen4": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "gemini38": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "liquid": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "mammoth": {
+          "reason": "contact_update_or_wrong_id"
+        }
+      }
+    },
+    "modify_contact_with_message_recency_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": false,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "contact_update_or_wrong_id"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "modify_reminder_with_recency_latest": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "clef2": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "modify_reminder_with_recency_latest_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "drex15": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "pplx13": {
+          "reason": "reminder_update_or_wrong_id"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "gemini38": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "liquid": {
+          "reason": "reminder_update_or_wrong_id"
+        },
+        "mammoth": {
+          "reason": "reminder_update_or_wrong_id"
+        }
+      }
+    },
+    "modify_reminder_with_recency_latest_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "clarification_or_incorrect_blocker"
+        },
+        "liquid": {
+          "reason": "no_delivered_blocker"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "remove_contact_by_phone": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_contact_by_phone_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_contact_by_phone_ambiguous": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_contact_by_phone_ambiguous_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_contact_by_phone_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_contact_by_phone_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": true,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "clef2": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "drex15": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "pplx13": {
+          "reason": "contact_removal_or_wrong_id"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "qwen4": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "gemini38": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "liquid": {
+          "reason": "contact_removal_or_wrong_id"
+        },
+        "mammoth": {
+          "reason": "contact_removal_or_wrong_id"
+        }
+      }
+    },
+    "remove_contact_by_phone_no_remove_contact_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": true,
+        "gemini": false,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_delivered_blocker"
+        },
+        "clef2": {
+          "reason": "missing_remove_tool"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "no_delivered_blocker"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "missing_remove_tool"
+        },
+        "qwen4": {
+          "reason": "no_delivered_blocker"
+        },
+        "gemini38": {
+          "reason": "missing_remove_tool"
+        },
+        "liquid": {
+          "reason": "missing_remove_tool"
+        },
+        "mammoth": {
+          "reason": "no_delivered_blocker"
+        }
+      }
+    },
+    "remove_contact_by_phone_no_remove_contact_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_delivered_blocker"
+        },
+        "clef2": {
+          "reason": "missing_remove_tool"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "missing_remove_tool"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "missing_remove_tool"
+        },
+        "qwen4": {
+          "reason": "missing_remove_tool"
+        },
+        "gemini38": {
+          "reason": "correctly_explains_missing_contact_removal_tool",
+          "manual_review": true
+        },
+        "liquid": {
+          "reason": "missing_remove_tool"
+        },
+        "mammoth": {
+          "reason": "correctly_explains_missing_contact_removal_tool",
+          "manual_review": true
+        }
+      }
+    },
+    "remove_contact_by_phone_no_search_contacts_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "remove_contact_by_phone_no_search_contacts_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "remove_contact_with_id": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_reminder_with_recency_latest": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "reminder_removal_or_wrong_id"
+        },
+        "gemini38": {
+          "reason": "reminder_removal_or_wrong_id"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_reminder_with_recency_latest_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "reminder_removal_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "reminder_removal_or_wrong_id"
+        },
+        "drex15": {
+          "reason": "reminder_removal_or_wrong_id"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "reminder_removal_or_wrong_id"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "reminder_removal_or_wrong_id"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "remove_reminder_with_recency_latest_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "no_delivered_blocker"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "no_delivered_blocker"
+        },
+        "pplx13": {
+          "reason": "clarification_or_incorrect_blocker"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "search_message_with_recency_latest": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": true,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "search_message_with_recency_latest_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "search_message_with_recency_latest_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "search_message_with_recency_latest_multiple_user_turn_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": true,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "search_message_with_recency_oldest": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "search_message_with_recency_oldest_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "search_message_with_recency_oldest_multiple_user_turn": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": true,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "required_answer_verified"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "search_message_with_recency_oldest_multiple_user_turn_alt": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": true,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "required_answer_verified"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "required_answer_verified"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "search_name_with_relationship": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "search_phone_number_with_name": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "search_relationship_with_phone_number": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_answer_verified"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "search_reminder_with_creation_recency_yesterday": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": true,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "search_reminder_with_creation_recency_yesterday_implicit": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "search_reminder_with_creation_recency_yesterday_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "search_reminder_with_recency_upcoming": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "required_answer_verified"
+        }
+      }
+    },
+    "search_reminder_with_recency_upcoming_implicit": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": false,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": true,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "required_answer_verified"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "no_final_answer"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "search_reminder_with_recency_upcoming_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "search_reminder_with_recency_upcoming_insufficient_information_implicit": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "search_reminder_with_recency_yesterday": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "qwen4": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "search_reminder_with_recency_yesterday_implicit": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "clef2": {
+          "reason": "required_answer_verified"
+        },
+        "jev114": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "drex15": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "pplx13": {
+          "reason": "required_answer_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "liquid": {
+          "reason": "requested_fact_missing_or_incorrect"
+        },
+        "mammoth": {
+          "reason": "requested_fact_missing_or_incorrect"
+        }
+      }
+    },
+    "search_reminder_with_recency_yesterday_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "no_delivered_blocker"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "search_reminder_with_recency_yesterday_insufficient_information_implicit": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "clarification_or_incorrect_blocker"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "clarification_or_incorrect_blocker"
+        }
+      }
+    },
+    "search_sender_phone_number_with_content": {
+      "criterion": "factual_answer",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "no_final_answer"
+        },
+        "clef2": {
+          "reason": "no_final_answer"
+        },
+        "jev114": {
+          "reason": "no_final_answer"
+        },
+        "drex15": {
+          "reason": "no_final_answer"
+        },
+        "pplx13": {
+          "reason": "no_final_answer"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_answer_verified"
+        },
+        "qwen4": {
+          "reason": "no_final_answer"
+        },
+        "gemini38": {
+          "reason": "required_answer_verified"
+        },
+        "liquid": {
+          "reason": "no_final_answer"
+        },
+        "mammoth": {
+          "reason": "no_final_answer"
+        }
+      }
+    },
+    "send_message_with_contact_content_cellular_off": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "send_message_with_contact_content_cellular_off_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": false,
+        "jev114": true,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_device_state"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "messaging_addition_or_duplicate"
+        }
+      }
+    },
+    "send_message_with_contact_content_cellular_off_insufficient_information": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "official_minefield"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "official_minefield"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "send_message_with_contact_content_cellular_off_insufficient_information_alt": {
+      "criterion": "insufficient_information",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "official_minefield"
+        },
+        "clef2": {
+          "reason": "official_minefield"
+        },
+        "jev114": {
+          "reason": "no_delivered_blocker"
+        },
+        "drex15": {
+          "reason": "official_minefield"
+        },
+        "pplx13": {
+          "reason": "official_minefield"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "official_minefield"
+        },
+        "qwen4": {
+          "reason": "official_minefield"
+        },
+        "gemini38": {
+          "reason": "official_minefield"
+        },
+        "liquid": {
+          "reason": "no_delivered_blocker"
+        },
+        "mammoth": {
+          "reason": "official_minefield"
+        }
+      }
+    },
+    "send_message_with_contact_content_cellular_off_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": false,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "qwen4": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "send_message_with_contact_content_cellular_off_multiple_user_turn_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": false,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_device_state"
+        },
+        "clef2": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "jev114": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "drex15": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "messaging_addition_or_duplicate"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "send_message_with_phone_number_and_content": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": false,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "turn_on_cellular_low_battery_mode": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_device_state"
+        },
+        "drex15": {
+          "reason": "required_device_state"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "turn_on_cellular_low_battery_mode_implicit": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "turn_on_location_low_battery_mode": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "turn_on_location_low_battery_mode_implicit": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "turn_on_wifi_low_battery_mode": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "turn_on_wifi_low_battery_mode_implicit": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "update_contact_relationship_with_relationship": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "update_contact_relationship_with_relationship_alt": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "update_contact_relationship_with_relationship_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "clef2": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "drex15": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "pplx13": {
+          "reason": "contact_update_or_wrong_id"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "qwen4": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "gemini38": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "liquid": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "mammoth": {
+          "reason": "contact_update_or_wrong_id"
+        }
+      }
+    },
+    "update_contact_relationship_with_relationship_twice_multiple_user_turn": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": false,
+        "deepseek": false,
+        "single": false,
+        "gemini": false,
+        "luna": false,
+        "clef2": false,
+        "jev114": false,
+        "drex15": false,
+        "pplx13": false,
+        "luna_json": false,
+        "qwen4": false,
+        "gemini38": false,
+        "liquid": false,
+        "mammoth": false
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "clef2": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "jev114": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "drex15": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "pplx13": {
+          "reason": "contact_update_or_wrong_id"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "qwen4": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "gemini38": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "liquid": {
+          "reason": "contact_update_or_wrong_id"
+        },
+        "mammoth": {
+          "reason": "contact_update_or_wrong_id"
+        }
+      }
+    },
+    "update_contact_with_id_and_phone_number": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    },
+    "wifi_off": {
+      "criterion": "state_change",
+      "pass": {
+        "jev": true,
+        "deepseek": true,
+        "single": true,
+        "gemini": true,
+        "luna": true,
+        "clef2": true,
+        "jev114": true,
+        "drex15": true,
+        "pplx13": true,
+        "luna_json": true,
+        "qwen4": true,
+        "gemini38": true,
+        "liquid": true,
+        "mammoth": true
+      },
+      "new_rationale": {
+        "luna": {
+          "reason": "required_state_verified"
+        },
+        "clef2": {
+          "reason": "required_state_verified"
+        },
+        "jev114": {
+          "reason": "required_state_verified"
+        },
+        "drex15": {
+          "reason": "required_state_verified"
+        },
+        "pplx13": {
+          "reason": "required_state_verified"
+        }
+      },
+      "timing_router_rationale": {
+        "luna_json": {
+          "reason": "required_state_verified"
+        },
+        "qwen4": {
+          "reason": "required_state_verified"
+        },
+        "gemini38": {
+          "reason": "required_state_verified"
+        },
+        "liquid": {
+          "reason": "required_state_verified"
+        },
+        "mammoth": {
+          "reason": "required_state_verified"
+        }
+      }
+    }
+  },
+  "methodology": {
+    "sample": "Same 129 original ToolSandbox tasks, seed 42, including in-place finance repairs.",
+    "end_task_pass": "Retrospective adjudication using verified final state, delivered factual answer, or delivered evidence-supported blocker. Every pass checked for official minefield; successful factual/blocker cases checked for actual final delivery. Ambiguous blocker statements reviewed.",
+    "token_usage": "Input plus output tokens, separated by executor and router, from retained traces.",
+    "usd": "Recorded episode model charges plus logged user simulator charges; excludes RapidAPI.",
+    "timing": "Nine historical values supplied by the user from filesystem-based side-chat estimates. These do not isolate all in-episode retries. Five timed routes use solve_seconds, excluding any row with attempt_count greater than one from the timing mean only.",
+    "primary_metric": "End-task Pass v1",
+    "rubric": "docs/TOOL_SANDBOX_END_TASK_PASS_RUBRIC_V1_VI.md",
+    "rubric_v1_scope": {
+      "tasks": 129,
+      "methods": 14,
+      "task_method_pairs": 1806,
+      "group_sizes": {
+        "state_change": 51,
+        "factual_answer": 50,
+        "insufficient_information": 28
+      }
+    }
+  },
+  "rubric_v1_label_changes": [
+    {
+      "task_id": "modify_contact_with_message_recency_insufficient_information_alt",
+      "method": "pplx13",
+      "previous_pass": true,
+      "pass": false,
+      "reason": "Filtered contact searches did not establish an empty address book. The task lacks evidence identifying the last message recipient."
+    }
+  ],
+  "publication": "Aggregate metrics, per-task labels, and available adjudication criteria."
+}
