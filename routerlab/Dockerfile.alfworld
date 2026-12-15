@@ -1,0 +1,24 @@
+FROM python:3.12-bookworm
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential libffi-dev curl git \
+    && rm -rf /var/lib/apt/lists/*
+
+# This remote-router pilot imports project code from the Windows bind mount.
+# It does not need torch, transformers, evalplus, laya or the project-wide extras.
+RUN printf 'setuptools<81\n' > /tmp/alfworld-build-constraints.txt \
+    && PIP_CONSTRAINT=/tmp/alfworld-build-constraints.txt \
+       python -m pip install --no-cache-dir \
+       'alfworld==0.4.2' 'textworld[pddl]==1.7.0' \
+       'openai>=1.50.0' 'python-dotenv>=1.0.0' 'PyYAML>=6.0.1'
+
+# Fail the build if a damaged system library or Python package cannot be loaded.
+RUN python -c "import binascii, zlib, yaml, alfworld, textworld, openai; print('ALFWorld runtime imports OK')"
+
+# Include the package so the default command works without a source bind mount.
+COPY src/ /workspace/src/
+
+# Runtime code/config/logs may still be bind mounted from the Windows checkout.
+ENV PYTHONPATH=/workspace/src
+WORKDIR /workspace
+CMD ["python", "-m", "routerlab.cli", "alfworld", "--help"]

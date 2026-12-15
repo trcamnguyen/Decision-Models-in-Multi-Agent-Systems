@@ -358,6 +358,8 @@ def build_parser() -> argparse.ArgumentParser:
     decision_models.set_defaults(handler=decision_models_command)
     from .toolsandbox.cli import add_parser as add_toolsandbox_parser
     add_toolsandbox_parser(subparsers)
+    from .alfworld.cli import add_parser as add_alfworld_parser
+    add_alfworld_parser(subparsers)
     return parser
 
 

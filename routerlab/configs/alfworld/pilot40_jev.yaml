@@ -1,0 +1,30 @@
+policy: jev
+output_dir: ../../runs/alfworld/pilot40_jev_qwen35_9b
+dataset:
+  manifest: ../../manifests/alfworld_pilot40_valid_seen_s42.json
+  root_env: ALFWORLD_DATA
+budget:
+  max_environment_steps: 50
+  option_length: 5
+  max_dispatches: 16
+  wall_time_seconds: 900
+worker:
+  checkpoint: qwen/qwen3.5-9b
+  base_url: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  context_limit: 32768
+  max_tokens: 256
+  temperature: 0
+  top_p: 1
+  thinking: false
+  extra_body:
+    reasoning:
+      enabled: false
+requests:
+  worker_timeout_seconds: 60
+  max_transient_retries: 1
+router_model:
+  name: jev
+  provider: openrouter
+  context_limit: 16384
+  timeout_seconds: 45
