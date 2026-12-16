@@ -103,7 +103,8 @@ def test_qwen_router_configs():
     body = q38["router_model"]["extra_body"]
     assert q38["router_model"]["checkpoint"] == "qwen/qwen3.8-27b"
     assert body["reasoning"] == {"enabled": False}
-    assert body["provider"] == {"order": ["cerebras/fp16"], "allow_fallbacks": False, "require_parameters": True}
+    assert body["provider"] == {"order": ["crusoe/bf16"], "allow_fallbacks": False, "require_parameters": True}
+    assert q38["router_model"]["context_limit"] == 262144
     assert set(q25["router_model"]["extra_body"]) == {"response_format"}
     assert q25["router_model"]["checkpoint"] == "Qwen/Qwen2.5-7B-Instruct"
 

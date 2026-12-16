@@ -6,9 +6,9 @@
       "cpu_core": 1.31e-05,
       "mem_gib": 2.22e-06
     },
-    "openrouter_qwen38_27b_cerebras_fp16_per_token": {
-      "prompt": 9.9e-07,
-      "completion": 1.49e-06
+    "openrouter_qwen38_27b_crusoe_bf16_per_token": {
+      "prompt": 2.5e-07,
+      "completion": 2e-06
     }
   },
   "per_router_from_traces": {
@@ -219,35 +219,35 @@
     "worst_12": 0.004965091138028815
   },
   "decisions_per_task_mean": 5.711985688729874,
-  "qwen38_router_usd_per_decision": 0.0012995580020318065,
+  "qwen38_router_usd_per_decision": 0.00034440858637166833,
   "openrouter_usd_by_part": {
     "S1_random_x3": 0.8096513092262012,
     "S2_fixed": 0.3202483784028586,
     "S3_laya": 0.25150096264553656,
     "S4_pplx11_executor": 0.25150096264553656,
     "S5_qwen38_executor": 0.25150096264553656,
-    "S5_qwen38_router": 0.9575743154971288,
+    "S5_qwen38_router": 0.2537761422195547,
     "S6_qwen25_executor": 0.25150096264553656,
-    "S7_old_routers": 1.7280468142967464,
-    "S7_qwen38": 0.6237878409752671
+    "S7_old_routers": 1.5552421328670718,
+    "S7_qwen38": 0.1487845093125607
   },
-  "openrouter_smoke_usd": 0.13615572855766372,
-  "openrouter_total_usd": 5.5814682375380125,
-  "s7_calls_per_router": 480,
+  "openrouter_smoke_usd": 0.10177034959389875,
+  "openrouter_total_usd": 4.195476672204292,
+  "s7_calls_per_router": 432,
   "s7_old_router_usd": {
-    "jev": 0.046529205333333386,
-    "gemini": 0.08849518421052643,
-    "luna": 0.08136918309859142,
-    "clef2": 0.20920499160186656,
-    "jev114": 0.04643761773913048,
-    "drex15": 0.032692403305785135,
+    "jev": 0.041876284800000045,
+    "gemini": 0.07964566578947378,
+    "luna": 0.07323226478873228,
+    "clef2": 0.18828449244167988,
+    "jev114": 0.04179385596521743,
+    "drex15": 0.02942316297520662,
     "pplx13": 0.0,
-    "liquid": 0.03777266207836451,
-    "mammoth": 0.08446121393034822,
-    "deepseek": 0.16611582298562672,
-    "luna_json": 0.10331423815620995,
-    "qwen4": 0.08115037504587151,
-    "gemini38": 0.7505039168110922
+    "liquid": 0.03399539587052806,
+    "mammoth": 0.0760150925373134,
+    "deepseek": 0.14950424068706403,
+    "luna_json": 0.09298281434058896,
+    "qwen4": 0.07303533754128436,
+    "gemini38": 0.675453525129983
   },
   "modal": {
     "S4_pplx11_run_hours_assumed": 0.75,

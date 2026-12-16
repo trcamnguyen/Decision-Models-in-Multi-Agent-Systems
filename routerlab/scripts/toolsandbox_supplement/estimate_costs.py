@@ -17,9 +17,9 @@ from routerlab.toolsandbox.official import RAPID_API_TOOLS
 
 PRICES = {  # looked up 2026-12-16
     "modal_usd_per_s": {"A100-80GB": 0.000747, "L4": 0.000206, "cpu_core": 0.0000131, "mem_gib": 0.00000222},
-    "openrouter_qwen38_27b_cerebras_fp16_per_token": {"prompt": 0.99e-6, "completion": 1.49e-6},
+    "openrouter_qwen38_27b_crusoe_bf16_per_token": {"prompt": 0.25e-6, "completion": 2.0e-6},
 }
-S7_STATES, S7_ORDERS = 60, 8
+S7_STATES, S7_ORDERS = 54, 8          # frozen s7_states.json holds 54 states
 
 
 def method_stats(method: str) -> dict:
@@ -59,7 +59,7 @@ def main() -> int:
     rapid_max = max(s["rapidapi_calls"] for s in stats.values())
     in_tok = statistics.fmean(stats[m]["router_in_per_decision"] for m in OLD_JSON_LLMS)
     decisions_per_task = statistics.fmean(s["decisions"] / s["tasks"] for s in stats.values())
-    q = PRICES["openrouter_qwen38_27b_cerebras_fp16_per_token"]
+    q = PRICES["openrouter_qwen38_27b_crusoe_bf16_per_token"]
     qwen_decision = in_tok * q["prompt"] + 10 * q["completion"]
 
     # Random: P(STOP)=1/7 per decision, at most 12 dispatches; expected dispatches:

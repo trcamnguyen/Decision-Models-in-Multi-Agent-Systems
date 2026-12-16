@@ -75,7 +75,7 @@
     "checkpoint": "qwen/qwen3.8-27b",
     "base_url": "https://openrouter.ai/api/v1",
     "api_key_env": "OPENROUTER_API_KEY",
-    "context_limit": 65536,
+    "context_limit": 262144,
     "temperature": 0,
     "extra_body": {
       "reasoning": {
@@ -83,7 +83,7 @@
       },
       "provider": {
         "order": [
-          "cerebras/fp16"
+          "crusoe/bf16"
         ],
         "allow_fallbacks": false,
         "require_parameters": true
