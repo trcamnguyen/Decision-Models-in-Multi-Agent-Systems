@@ -33,6 +33,7 @@ from routerlab.cli import _load_environment
 from routerlab.database.clients import ChatClient
 from routerlab.toolsandbox.cli import _preflight, _read
 from routerlab.toolsandbox.config import config_digest, load_config
+from routerlab.toolsandbox.maps import maps_provider
 from routerlab.toolsandbox.official import load_named_scenarios
 from routerlab.toolsandbox.runlog import RunStore
 from routerlab.toolsandbox.workflow import run_episode_with_retry
@@ -68,13 +69,19 @@ def run(args) -> int:
     write_once(store.path / "run_metadata.json", encode(meta))
     clients = {alias: ChatClient(settings, config["requests"]) for alias, settings in config["models"].items()}
     episodes = manifest["episodes"][:args.limit] if args.limit else manifest["episodes"]
-    for index, spec in enumerate(episodes, 1):
-        if spec["task_id"] in store.completed:
-            continue
-        print(f"[{index}/{len(episodes)}] {spec['task_id']}", flush=True)
-        public, private = run_episode_with_retry(spec, scenarios, config, clients, policy)
-        public["policy_override"] = {"policy": args.policy, "policy_seed": args.policy_seed}
-        store.write(public, private)
+    map_events = []
+    # As in toolsandbox.cli.run_command; v1 configs use the "upstream" backend, for which this is a no-op.
+    with maps_provider(config["services"]["maps_backend"], map_events):
+        for index, spec in enumerate(episodes, 1):
+            if spec["task_id"] in store.completed:
+                continue
+            print(f"[{index}/{len(episodes)}] {spec['task_id']}", flush=True)
+            map_events.clear()
+            public, private = run_episode_with_retry(spec, scenarios, config, clients, policy)
+            if map_events:
+                public["maps_requests"] = map_events.copy()
+            public["policy_override"] = {"policy": args.policy, "policy_seed": args.policy_seed}
+            store.write(public, private)
     print(json.dumps(store.summarize(), indent=2))
     return 0
 

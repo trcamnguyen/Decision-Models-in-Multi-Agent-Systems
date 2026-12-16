@@ -1,0 +1,13 @@
+{
+  "rule": "per group: min sha256('smoke|42|task'); factual task restricted to RapidAPI tasks",
+  "tasks": {
+    "state_change": "add_reminder_content_and_week_delta_and_time_and_location",
+    "factual_answer": "find_stock_symbol_with_company_name_low_battery_mode",
+    "insufficient_information": "find_min_temperature_weekday_insufficient_information"
+  },
+  "uses_rapidapi": {
+    "state_change": true,
+    "factual_answer": true,
+    "insufficient_information": true
+  }
+}

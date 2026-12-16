@@ -29,7 +29,11 @@ PORT = 8000
 app = modal.App("kltn-toolsandbox-qwen25")
 hf_volume = modal.Volume.from_name("kltn-pool-selection-hf")
 HF_MOUNT, HF_HOME = "/vol", "/vol/hf"
-image = (modal.Image.debian_slim(python_version="3.12")
+# vLLM's default torch.compile path needs nvcc; debian_slim has none ("Could not find nvcc"), so the
+# engine failed to start. A CUDA devel base matching vLLM 0.21's torch (2.11.0+cu130) provides it,
+# keeping vLLM's default settings instead of switching to --enforce-eager.
+image = (modal.Image.from_registry("nvidia/cuda:13.0.1-devel-ubuntu24.04", add_python="3.12")
+         .entrypoint([])
          .uv_pip_install("vllm==0.21.0", "huggingface-hub[hf_transfer]")
          .env({"HF_HOME": HF_HOME, "HF_HUB_OFFLINE": "1"}))
 
