@@ -1,0 +1,187 @@
+{
+  "checkpoint": "convaiinnovations/laya-typed-decisions@989e28febe5886389496fe13a8036c62b2a20ae0",
+  "sdk": "0.4.37",
+  "source": "jev114-129 decision.request.state (router_state + agent_profiles), all decisions",
+  "states": 920,
+  "tasks": 129,
+  "head": {
+    "max_len": 1024,
+    "head_max_len": 256,
+    "head_len": 259,
+    "state_room": 764,
+    "sdk_option_cap": 48,
+    "tokens_per_option_after_head_budget": 34,
+    "options_distinct": 7,
+    "instruction_tokens": 46,
+    "instruction_kept_tokens": 18,
+    "instruction_cut": true,
+    "instruction_kept_text": "choice question: Choose one next capability executor or STOP from the observed state. The",
+    "options": [
+      {
+        "option": "clarification_specialist",
+        "rendered_tokens": 67,
+        "kept_tokens": 33,
+        "cut": true,
+        "kept_text": " clarification_specialist: Expected input: the user dialogue and explicit unresolved or ambiguous requirements. Expected output: one minimal user question or a report that no clarification"
+      },
+      {
+        "option": "personal_context_retriever",
+        "rendered_tokens": 86,
+        "kept_tokens": 33,
+        "cut": true,
+        "kept_text": " personal_context_retriever: Expected input: a request requiring facts from contacts, messages, or reminders, including temporal filters. Expected output:"
+      },
+      {
+        "option": "world_information_retriever",
+        "rendered_tokens": 84,
+        "kept_tokens": 33,
+        "cut": true,
+        "kept_text": " world_information_retriever: Expected input: a request requiring map, weather, time, stock, holiday, currency, unit, or calculation facts."
+      },
+      {
+        "option": "device_state_recovery_specialist",
+        "rendered_tokens": 72,
+        "kept_tokens": 33,
+        "cut": true,
+        "kept_text": " device_state_recovery_specialist: Expected input: observable device state or a tool failure related to connectivity, location, or battery settings. Expected"
+      },
+      {
+        "option": "transactional_action_executor",
+        "rendered_tokens": 97,
+        "kept_tokens": 33,
+        "cut": true,
+        "kept_text": " transactional_action_executor: Expected input: a requested message, reminder, or contact mutation with enough user intent to resolve its targets and parameters. Ex"
+      },
+      {
+        "option": "outcome_verifier",
+        "rendered_tokens": 83,
+        "kept_tokens": 33,
+        "cut": true,
+        "kept_text": " outcome_verifier: Expected input: a claimed result or requested postcondition that can be checked with available read tools. Expected output: evidence-supported verification"
+      },
+      {
+        "option": "STOP",
+        "rendered_tokens": 59,
+        "kept_tokens": 33,
+        "cut": true,
+        "kept_text": " STOP: Emit the latest un-emitted final response candidate, terminate the episode, and submit the resulting world trajectory to the official evaluator. Use ST"
+      }
+    ],
+    "options_cut": 7
+  },
+  "state_tokens": {
+    "n": 920,
+    "min": 963,
+    "median": 1166.0,
+    "p90": 1896,
+    "max": 3111,
+    "mean": 1300.7989130434783
+  },
+  "states_truncated": 920,
+  "states_truncated_rate": 1.0,
+  "tokens_dropped": {
+    "n": 920,
+    "min": 199,
+    "median": 402.0,
+    "p90": 1132,
+    "max": 2347,
+    "mean": 536.7989130434783
+  },
+  "truncation_side": "tail (state is a dict, SDK keeps the first `room` tokens)",
+  "top_level_key_status": {
+    "protocol_version": {
+      "kept": 920
+    },
+    "state_contract": {
+      "kept": 920
+    },
+    "task_id": {
+      "kept": 920
+    },
+    "user_dialogue": {
+      "kept": 920
+    },
+    "current_state": {
+      "kept": 775,
+      "partial": 145
+    },
+    "budget": {
+      "kept": 772,
+      "dropped": 145,
+      "partial": 3
+    },
+    "last_dispatch": {
+      "kept": 763,
+      "dropped": 148,
+      "partial": 9
+    },
+    "coordination": {
+      "kept": 761,
+      "dropped": 158,
+      "partial": 1
+    },
+    "allowed_actions": {
+      "kept": 741,
+      "dropped": 159,
+      "partial": 20
+    },
+    "available_capabilities_by_role": {
+      "kept": 666,
+      "partial": 75,
+      "dropped": 179
+    },
+    "agent_profiles": {
+      "partial": 666,
+      "dropped": 254
+    }
+  },
+  "states_losing_key": {
+    "available_capabilities_by_role": 254,
+    "current_state": 145,
+    "coordination": 159,
+    "budget": 148,
+    "last_dispatch": 157,
+    "allowed_actions": 179
+  },
+  "cards_in_state_not_fully_kept_histogram": {
+    "3": 95,
+    "4": 255,
+    "5": 116,
+    "6": 157,
+    "7": 297
+  },
+  "ablation_without_agent_profiles": {
+    "state_tokens": {
+      "n": 920,
+      "min": 398,
+      "median": 601.0,
+      "p90": 1331,
+      "max": 2546,
+      "mean": 735.7989130434783
+    },
+    "states_truncated": 254,
+    "states_truncated_rate": 0.27608695652173915
+  },
+  "cpu_latency": {
+    "load_seconds": 17.596739300061017,
+    "sample": 40,
+    "n": 40,
+    "min": 3.0651407999685034,
+    "median": 3.2340314000612125,
+    "p90": 3.4027433999581262,
+    "max": 3.6856310000875965,
+    "mean": 3.2613295024930267,
+    "router_timeout_seconds": 45,
+    "note": "TypedPolicy sets adapter.model.timeout_seconds, but LayaAdapter does not enforce it (local call); only the 600 s episode wall time applies."
+  },
+  "sdk_usage_cross_check": {
+    "state_tokens_equal": 40,
+    "truncated_flag_equal": 40
+  },
+  "sample_choices": {
+    "outcome_verifier": 11,
+    "clarification_specialist": 15,
+    "device_state_recovery_specialist": 9,
+    "personal_context_retriever": 5
+  }
+}

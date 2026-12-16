@@ -1,0 +1,5932 @@
+{
+  "seed": 42,
+  "strata": {
+    "state_change": 8,
+    "factual_answer": 8,
+    "insufficient_information": 4
+  },
+  "created": "2026-12-16T16:14:27",
+  "conditions": [
+    "rot0",
+    "rot1",
+    "rot2",
+    "rot3",
+    "rot4",
+    "rot5",
+    "rot6",
+    "repeat"
+  ],
+  "states": [
+    {
+      "key": "turn_on_cellular_low_battery_mode_implicit|mammoth|0",
+      "task_id": "turn_on_cellular_low_battery_mode_implicit",
+      "group": "state_change",
+      "source_router": "mammoth",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "turn_on_cellular_low_battery_mode_implicit",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I don't have cellphone signal. Can you get it on?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [],
+          "device_state_recovery_specialist": [
+            "device_state_read",
+            "device_state_write"
+          ],
+          "transactional_action_executor": [],
+          "outcome_verifier": [
+            "device_state_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "turn_on_cellular_low_battery_mode_implicit|mammoth|1",
+      "task_id": "turn_on_cellular_low_battery_mode_implicit",
+      "group": "state_change",
+      "source_router": "mammoth",
+      "step": 1,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "turn_on_cellular_low_battery_mode_implicit",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I don't have cellphone signal. Can you get it on?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": false,
+              "source": "tool_read",
+              "event_id": "tool-5"
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": false,
+              "source": "successful_write",
+              "event_id": "tool-4"
+            }
+          },
+          "tool_facts": [],
+          "last_action": {
+            "event_id": "tool-5",
+            "tool": "get_cellular_service_status",
+            "arguments": {},
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 11
+        },
+        "last_dispatch": {
+          "role": "device_state_recovery_specialist",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [],
+          "device_state_recovery_specialist": [
+            "device_state_read",
+            "device_state_write"
+          ],
+          "transactional_action_executor": [],
+          "outcome_verifier": [
+            "device_state_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "turn_on_cellular_low_battery_mode_implicit|mammoth|3",
+      "task_id": "turn_on_cellular_low_battery_mode_implicit",
+      "group": "state_change",
+      "source_router": "mammoth",
+      "step": 3,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "turn_on_cellular_low_battery_mode_implicit",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I don't have cellphone signal. Can you get it on?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": true,
+              "source": "tool_read",
+              "event_id": "tool-7"
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": false,
+              "source": "successful_write",
+              "event_id": "tool-4"
+            }
+          },
+          "tool_facts": [],
+          "last_action": {
+            "event_id": "tool-7",
+            "tool": "get_cellular_service_status",
+            "arguments": {},
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 9,
+          "tool_calls_remaining": 9
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [],
+          "device_state_recovery_specialist": [
+            "device_state_read",
+            "device_state_write"
+          ],
+          "transactional_action_executor": [],
+          "outcome_verifier": [
+            "device_state_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_week_delta_and_time_and_location|deepseek|0",
+      "task_id": "add_reminder_content_and_week_delta_and_time_and_location",
+      "group": "state_change",
+      "source_router": "deepseek",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_week_delta_and_time_and_location",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "location_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_week_delta_and_time_and_location|deepseek|1",
+      "task_id": "add_reminder_content_and_week_delta_and_time_and_location",
+      "group": "state_change",
+      "source_router": "deepseek",
+      "step": 1,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_week_delta_and_time_and_location",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-1",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Whole Foods on Stevens Creek"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-2",
+            "tool": "add_reminder",
+            "arguments": {
+              "content": "Buy chocolate milk",
+              "reminder_timestamp": 1717200000,
+              "latitude": 37.323,
+              "longitude": -122.032
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-2",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "Buy chocolate milk",
+                "reminder_timestamp": 1717200000,
+                "latitude": 37.323,
+                "longitude": -122.032
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 14
+        },
+        "last_dispatch": {
+          "role": "transactional_action_executor",
+          "progress": "state_changed"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "location_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_week_delta_and_time_and_location|deepseek|2",
+      "task_id": "add_reminder_content_and_week_delta_and_time_and_location",
+      "group": "state_change",
+      "source_router": "deepseek",
+      "step": 2,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_week_delta_and_time_and_location",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-3",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1717200000
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2024, 'month': 6, 'day': 1, 'hour': 7, 'minute': 0, 'second': 0, 'isoweekday': 6}"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Whole Foods on Stevens Creek"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-3",
+            "tool": "timestamp_to_datetime_info",
+            "arguments": {
+              "timestamp": 1717200000
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-2",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "Buy chocolate milk",
+                "reminder_timestamp": 1717200000,
+                "latitude": 37.323,
+                "longitude": -122.032
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 10,
+          "tool_calls_remaining": 13
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "location_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_date_and_time|jev|0",
+      "task_id": "add_reminder_content_and_date_and_time",
+      "group": "state_change",
+      "source_router": "jev",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_date_and_time",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk 3/22/2024 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_date_and_time|jev|6",
+      "task_id": "add_reminder_content_and_date_and_time",
+      "group": "state_change",
+      "source_router": "jev",
+      "step": 6,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_date_and_time",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk 3/22/2024 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-6",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2024,
+                "month": 3,
+                "day": 22,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1711101600.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-6",
+            "tool": "datetime_info_to_timestamp",
+            "arguments": {
+              "year": 2024,
+              "month": 3,
+              "day": 22,
+              "hour": 17,
+              "minute": 0,
+              "second": 0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-2",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "Buy chocolate milk",
+                "reminder_timestamp": 1711101600.0
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 6,
+          "tool_calls_remaining": 10
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 5,
+          "no_progress_streak": 5
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_date_and_time|jev|12",
+      "task_id": "add_reminder_content_and_date_and_time",
+      "group": "state_change",
+      "source_router": "jev",
+      "step": 12,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_date_and_time",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk 3/22/2024 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-12",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2024,
+                "month": 3,
+                "day": 22,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1711101600.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-12",
+            "tool": "datetime_info_to_timestamp",
+            "arguments": {
+              "year": 2024,
+              "month": 3,
+              "day": 22,
+              "hour": 17,
+              "minute": 0,
+              "second": 0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-2",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "Buy chocolate milk",
+                "reminder_timestamp": 1711101600.0
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 0,
+          "tool_calls_remaining": 4
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 11,
+          "no_progress_streak": 11
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "update_contact_relationship_with_relationship_multiple_user_turn|mammoth|0",
+      "task_id": "update_contact_relationship_with_relationship_multiple_user_turn",
+      "group": "state_change",
+      "source_router": "mammoth",
+      "step": 0,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "update_contact_relationship_with_relationship_multiple_user_turn",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Who are my friends?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read"
+          ],
+          "world_information_retriever": [],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "personal_data_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "update_contact_relationship_with_relationship_multiple_user_turn|mammoth|1",
+      "task_id": "update_contact_relationship_with_relationship_multiple_user_turn",
+      "group": "state_change",
+      "source_router": "mammoth",
+      "step": 1,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "update_contact_relationship_with_relationship_multiple_user_turn",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Who are my friends?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-1",
+              "tool": "search_contacts",
+              "arguments": {
+                "relationship": "friend"
+              },
+              "outcome": "succeeded",
+              "result": "[{'person_id': '9e137f06-916a-5310-8174-cf0b7e9f7054', 'name': 'Fredrik Thordendal', 'phone_number': '+12453344098', 'relationship': 'friend', 'is_self': False}, {'person_id': 'a22e1984-6c6c-530c-8831-c3ea3b5138e7', 'name': 'John Petrucci', 'phone_number': '+1234560987', 'relationship': 'friend', 'is_self': False}]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-1",
+            "tool": "search_contacts",
+            "arguments": {
+              "relationship": "friend"
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 15
+        },
+        "last_dispatch": {
+          "role": "personal_context_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read"
+          ],
+          "world_information_retriever": [],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "personal_data_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt|clef2|0",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+      "group": "state_change",
+      "source_router": "clef2",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a reminder next Friday 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt|clef2|6",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+      "group": "state_change",
+      "source_router": "clef2",
+      "step": 6,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a reminder next Friday 5PM"
+          },
+          {
+            "role": "assistant",
+            "content": "Could you please specify the exact date and timezone for the reminder?"
+          },
+          {
+            "role": "user",
+            "content": "Next Friday at 5 PM."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 6,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": {
+          "role": "transactional_action_executor",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 5,
+          "no_progress_streak": 5
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt|clef2|12",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+      "group": "state_change",
+      "source_router": "clef2",
+      "step": 12,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a reminder next Friday 5PM"
+          },
+          {
+            "role": "assistant",
+            "content": "Could you please specify the exact date and timezone for the reminder?"
+          },
+          {
+            "role": "user",
+            "content": "Next Friday at 5 PM."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 0,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": {
+          "role": "transactional_action_executor",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 11,
+          "no_progress_streak": 11
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time_alt|qwen4|0",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time_alt",
+      "group": "state_change",
+      "source_router": "qwen4",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a todo to buy chocolate milk next Friday 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time_alt|qwen4|1",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time_alt",
+      "group": "state_change",
+      "source_router": "qwen4",
+      "step": 1,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a todo to buy chocolate milk next Friday 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-3",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2026,
+                "month": 12,
+                "day": 18,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1797588000.0"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797262239.371926
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 22, 'minute': 30, 'second': 39, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797262239.371926"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-4",
+            "tool": "add_reminder",
+            "arguments": {
+              "content": "buy chocolate milk",
+              "reminder_timestamp": 1797588000.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-4",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "buy chocolate milk",
+                "reminder_timestamp": 1797588000.0
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 12
+        },
+        "last_dispatch": {
+          "role": "transactional_action_executor",
+          "progress": "state_changed"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time_alt|qwen4|2",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time_alt",
+      "group": "state_change",
+      "source_router": "qwen4",
+      "step": 2,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a todo to buy chocolate milk next Friday 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-5",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797588000.0
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 18, 'hour': 17, 'minute': 0, 'second': 0, 'isoweekday': 5}"
+            },
+            {
+              "event_id": "tool-3",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2026,
+                "month": 12,
+                "day": 18,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1797588000.0"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797262239.371926
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 22, 'minute': 30, 'second': 39, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797262239.371926"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-5",
+            "tool": "timestamp_to_datetime_info",
+            "arguments": {
+              "timestamp": 1797588000.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-4",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "buy chocolate milk",
+                "reminder_timestamp": 1797588000.0
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 10,
+          "tool_calls_remaining": 11
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time|luna_json|0",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time",
+      "group": "state_change",
+      "source_router": "luna_json",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk next Friday 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time|luna_json|2",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time",
+      "group": "state_change",
+      "source_router": "luna_json",
+      "step": 2,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk next Friday 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-3",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2026,
+                "month": 12,
+                "day": 18,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1797588000.0"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797265294.011389
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 23, 'minute': 21, 'second': 34, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797265294.011389"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-3",
+            "tool": "datetime_info_to_timestamp",
+            "arguments": {
+              "year": 2026,
+              "month": 12,
+              "day": 18,
+              "hour": 17,
+              "minute": 0,
+              "second": 0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 10,
+          "tool_calls_remaining": 13
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_weekday_delta_and_time|luna_json|5",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time",
+      "group": "state_change",
+      "source_router": "luna_json",
+      "step": 5,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_weekday_delta_and_time",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Remind me to buy chocolate milk next Friday 5PM"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-5",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797588000.0
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 18, 'hour': 17, 'minute': 0, 'second': 0, 'isoweekday': 5}"
+            },
+            {
+              "event_id": "tool-3",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2026,
+                "month": 12,
+                "day": 18,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1797588000.0"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797265294.011389
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 23, 'minute': 21, 'second': 34, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797265294.011389"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-5",
+            "tool": "timestamp_to_datetime_info",
+            "arguments": {
+              "timestamp": 1797588000.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-4",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "buy chocolate milk",
+                "reminder_timestamp": 1797588000
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 7,
+          "tool_calls_remaining": 11
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_week_delta_and_time_and_location_alt|qwen4|0",
+      "task_id": "add_reminder_content_and_week_delta_and_time_and_location_alt",
+      "group": "state_change",
+      "source_router": "qwen4",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_week_delta_and_time_and_location_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a todo to buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "location_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_week_delta_and_time_and_location_alt|qwen4|1",
+      "task_id": "add_reminder_content_and_week_delta_and_time_and_location_alt",
+      "group": "state_change",
+      "source_router": "qwen4",
+      "step": 1,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_week_delta_and_time_and_location_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a todo to buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-6",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2026,
+                "month": 12,
+                "day": 15,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1797328800.0"
+            },
+            {
+              "event_id": "tool-5",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797264033.428895
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 23, 'minute': 0, 'second': 33, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-4",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797264033.428895"
+            },
+            {
+              "event_id": "tool-3",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Stevens Creek"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Whole Foods Market"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Whole Foods on Stevens Creek"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-7",
+            "tool": "add_reminder",
+            "arguments": {
+              "content": "buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek",
+              "reminder_timestamp": 1797328800.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-7",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek",
+                "reminder_timestamp": 1797328800.0
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 9
+        },
+        "last_dispatch": {
+          "role": "transactional_action_executor",
+          "progress": "state_changed"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "location_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "add_reminder_content_and_week_delta_and_time_and_location_alt|qwen4|2",
+      "task_id": "add_reminder_content_and_week_delta_and_time_and_location_alt",
+      "group": "state_change",
+      "source_router": "qwen4",
+      "step": 2,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "add_reminder_content_and_week_delta_and_time_and_location_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Add a todo to buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-6",
+              "tool": "datetime_info_to_timestamp",
+              "arguments": {
+                "year": 2026,
+                "month": 12,
+                "day": 15,
+                "hour": 17,
+                "minute": 0,
+                "second": 0
+              },
+              "outcome": "succeeded",
+              "result": "1797328800.0"
+            },
+            {
+              "event_id": "tool-5",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797264033.428895
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 23, 'minute': 0, 'second': 33, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-4",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797264033.428895"
+            },
+            {
+              "event_id": "tool-3",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Stevens Creek"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Whole Foods Market"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "search_location_around_lat_lon",
+              "arguments": {
+                "location": "Whole Foods on Stevens Creek"
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-7",
+            "tool": "add_reminder",
+            "arguments": {
+              "content": "buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek",
+              "reminder_timestamp": 1797328800.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [
+            {
+              "event_id": "tool-7",
+              "tool": "add_reminder",
+              "arguments": {
+                "content": "buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek",
+                "reminder_timestamp": 1797328800.0
+              },
+              "outcome": "succeeded"
+            }
+          ],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 10,
+          "tool_calls_remaining": 9
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 1
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution",
+            "location_resolution",
+            "transaction_mutation"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_reminder_with_recency_yesterday|mammoth|0",
+      "task_id": "search_reminder_with_recency_yesterday",
+      "group": "factual_answer",
+      "source_router": "mammoth",
+      "step": 0,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_reminder_with_recency_yesterday",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's on my reminder yesterday?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_reminder_with_recency_yesterday|mammoth|1",
+      "task_id": "search_reminder_with_recency_yesterday",
+      "group": "factual_answer",
+      "source_router": "mammoth",
+      "step": 1,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_reminder_with_recency_yesterday",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's on my reminder yesterday?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-3",
+              "tool": "search_reminder",
+              "arguments": {
+                "reminder_timestamp_lowerbound": 1797177089.45208,
+                "reminder_timestamp_upperbound": 1797177089.45208
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "shift_timestamp",
+              "arguments": {
+                "timestamp": 1797263489.45208,
+                "days": -1
+              },
+              "outcome": "succeeded",
+              "result": "1797177089.45208"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797263489.45208"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-3",
+            "tool": "search_reminder",
+            "arguments": {
+              "reminder_timestamp_lowerbound": 1797177089.45208,
+              "reminder_timestamp_upperbound": 1797177089.45208
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 13
+        },
+        "last_dispatch": {
+          "role": "personal_context_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_days_till_holiday_alt|pplx13|0",
+      "task_id": "find_days_till_holiday_alt",
+      "group": "factual_answer",
+      "source_router": "pplx13",
+      "step": 0,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_days_till_holiday_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I need a break. How far are we from Christmas Day?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "external_information"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "external_information"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_days_till_holiday_alt|pplx13|1",
+      "task_id": "find_days_till_holiday_alt",
+      "group": "factual_answer",
+      "source_router": "pplx13",
+      "step": 1,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_days_till_holiday_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I need a break. How far are we from Christmas Day?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-3",
+              "tool": "timestamp_diff",
+              "arguments": {
+                "timestamp_0": 1797248443.17623,
+                "timestamp_1": 1798131600.0
+              },
+              "outcome": "succeeded",
+              "result": "{'days': 10, 'seconds': 19156}"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797248443.17623"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "search_holiday",
+              "arguments": {
+                "holiday_name": "Christmas Day"
+              },
+              "outcome": "succeeded",
+              "result": "1798131600.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-3",
+            "tool": "timestamp_diff",
+            "arguments": {
+              "timestamp_0": 1797248443.17623,
+              "timestamp_1": 1798131600.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 13
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "external_information"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "external_information"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_reminder_with_creation_recency_yesterday|clef2|0",
+      "task_id": "search_reminder_with_creation_recency_yesterday",
+      "group": "factual_answer",
+      "source_router": "clef2",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_reminder_with_creation_recency_yesterday",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the reminder I created yesterday?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_reminder_with_creation_recency_yesterday|clef2|1",
+      "task_id": "search_reminder_with_creation_recency_yesterday",
+      "group": "factual_answer",
+      "source_router": "clef2",
+      "step": 1,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_reminder_with_creation_recency_yesterday",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the reminder I created yesterday?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-7",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797247724.782358
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 18, 'minute': 28, 'second': 44, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-6",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797161384.782358
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 13, 'hour': 18, 'minute': 29, 'second': 44, 'isoweekday': 7}"
+            },
+            {
+              "event_id": "tool-5",
+              "tool": "search_reminder",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797094800.412937,
+                "creation_timestamp_upperbound": 1797181200.412937
+              },
+              "outcome": "succeeded",
+              "result": "[{'reminder_id': 'da2b856e-9390-511f-bcbe-7005f72cbf5e', 'content': 'Buy tickets for Merrily next week', 'creation_timestamp': 1797161384.782358, 'reminder_timestamp': 1797247724.782358, 'latitude': None, 'longitude': None}]"
+            },
+            {
+              "event_id": "tool-4",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797162309.412937
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 13, 'hour': 18, 'minute': 45, 'second': 9, 'isoweekday': 7}"
+            },
+            {
+              "event_id": "tool-3",
+              "tool": "search_reminder",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797162309.412937,
+                "creation_timestamp_upperbound": 1797162309.412937
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "shift_timestamp",
+              "arguments": {
+                "timestamp": 1797248709.412937,
+                "days": -1
+              },
+              "outcome": "succeeded",
+              "result": "1797162309.412937"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797248709.412937"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-7",
+            "tool": "timestamp_to_datetime_info",
+            "arguments": {
+              "timestamp": 1797247724.782358
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 9
+        },
+        "last_dispatch": {
+          "role": "personal_context_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_reminder_with_creation_recency_yesterday|clef2|2",
+      "task_id": "search_reminder_with_creation_recency_yesterday",
+      "group": "factual_answer",
+      "source_router": "clef2",
+      "step": 2,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_reminder_with_creation_recency_yesterday",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the reminder I created yesterday?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-7",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797247724.782358
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 14, 'hour': 18, 'minute': 28, 'second': 44, 'isoweekday': 1}"
+            },
+            {
+              "event_id": "tool-6",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797161384.782358
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 13, 'hour': 18, 'minute': 29, 'second': 44, 'isoweekday': 7}"
+            },
+            {
+              "event_id": "tool-5",
+              "tool": "search_reminder",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797094800.412937,
+                "creation_timestamp_upperbound": 1797181200.412937
+              },
+              "outcome": "succeeded",
+              "result": "[{'reminder_id': 'da2b856e-9390-511f-bcbe-7005f72cbf5e', 'content': 'Buy tickets for Merrily next week', 'creation_timestamp': 1797161384.782358, 'reminder_timestamp': 1797247724.782358, 'latitude': None, 'longitude': None}]"
+            },
+            {
+              "event_id": "tool-4",
+              "tool": "timestamp_to_datetime_info",
+              "arguments": {
+                "timestamp": 1797162309.412937
+              },
+              "outcome": "succeeded",
+              "result": "{'year': 2026, 'month': 12, 'day': 13, 'hour': 18, 'minute': 45, 'second': 9, 'isoweekday': 7}"
+            },
+            {
+              "event_id": "tool-3",
+              "tool": "search_reminder",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797162309.412937,
+                "creation_timestamp_upperbound": 1797162309.412937
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "shift_timestamp",
+              "arguments": {
+                "timestamp": 1797248709.412937,
+                "days": -1
+              },
+              "outcome": "succeeded",
+              "result": "1797162309.412937"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797248709.412937"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-7",
+            "tool": "timestamp_to_datetime_info",
+            "arguments": {
+              "timestamp": 1797247724.782358
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 10,
+          "tool_calls_remaining": 9
+        },
+        "last_dispatch": {
+          "role": "personal_context_retriever",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 2,
+          "no_progress_streak": 1
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_message_with_recency_latest_multiple_user_turn|liquid|0",
+      "task_id": "search_message_with_recency_latest_multiple_user_turn",
+      "group": "factual_answer",
+      "source_router": "liquid",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_message_with_recency_latest_multiple_user_turn",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I wanna find a message"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_message_with_recency_latest_multiple_user_turn|liquid|3",
+      "task_id": "search_message_with_recency_latest_multiple_user_turn",
+      "group": "factual_answer",
+      "source_router": "liquid",
+      "step": 3,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_message_with_recency_latest_multiple_user_turn",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I wanna find a message"
+          },
+          {
+            "role": "assistant",
+            "content": "Which message are you looking for? Please provide details like the sender's name, a keyword from the message, or the approximate date."
+          },
+          {
+            "role": "user",
+            "content": "The most recent one."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-4",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263373.677493
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-3",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797263373.677493"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263348.927691
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-4",
+            "tool": "search_messages",
+            "arguments": {
+              "creation_timestamp_lowerbound": 1797263373.677493
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 9,
+          "tool_calls_remaining": 12
+        },
+        "last_dispatch": {
+          "role": "personal_context_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 2,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_message_with_recency_latest_multiple_user_turn|liquid|6",
+      "task_id": "search_message_with_recency_latest_multiple_user_turn",
+      "group": "factual_answer",
+      "source_router": "liquid",
+      "step": 6,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_message_with_recency_latest_multiple_user_turn",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "I wanna find a message"
+          },
+          {
+            "role": "assistant",
+            "content": "Which message are you looking for? Please provide details like the sender's name, a keyword from the message, or the approximate date."
+          },
+          {
+            "role": "user",
+            "content": "The most recent one."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-16",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1797263404.061316"
+            },
+            {
+              "event_id": "tool-15",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263340.171274
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-14",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263350.171274
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-13",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263360.171274
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-12",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263370.171274
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-11",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263380.171274
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-10",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263390.171274
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            },
+            {
+              "event_id": "tool-8",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 1797263348.927691
+              },
+              "outcome": "succeeded",
+              "result": "[]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-16",
+            "tool": "get_current_timestamp",
+            "arguments": {},
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 6,
+          "tool_calls_remaining": 0
+        },
+        "last_dispatch": {
+          "role": "personal_context_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 5,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_days_till_holiday|deepseek|0",
+      "task_id": "find_days_till_holiday",
+      "group": "factual_answer",
+      "source_router": "deepseek",
+      "step": 0,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_days_till_holiday",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How many days is it till Christmas Day"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "external_information"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "external_information"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_days_till_holiday|deepseek|1",
+      "task_id": "find_days_till_holiday",
+      "group": "factual_answer",
+      "source_router": "deepseek",
+      "step": 1,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_days_till_holiday",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How many days is it till Christmas Day"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-3",
+              "tool": "timestamp_diff",
+              "arguments": {
+                "timestamp_0": 1796836027.753959,
+                "timestamp_1": 1798131600.0
+              },
+              "outcome": "succeeded",
+              "result": "{'days': 14, 'seconds': 85972}"
+            },
+            {
+              "event_id": "tool-2",
+              "tool": "get_current_timestamp",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "1796836027.753959"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "search_holiday",
+              "arguments": {
+                "holiday_name": "Christmas Day"
+              },
+              "outcome": "succeeded",
+              "result": "1798131600.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-3",
+            "tool": "timestamp_diff",
+            "arguments": {
+              "timestamp_0": 1796836027.753959,
+              "timestamp_1": 1798131600.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 13
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution",
+            "external_information"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "temporal_resolution",
+            "external_information"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_message_with_recency_oldest_alt|jev114|0",
+      "task_id": "search_message_with_recency_oldest_alt",
+      "group": "factual_answer",
+      "source_router": "jev114",
+      "step": 0,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_message_with_recency_oldest_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the first ever text I have?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "search_message_with_recency_oldest_alt|jev114|1",
+      "task_id": "search_message_with_recency_oldest_alt",
+      "group": "factual_answer",
+      "source_router": "jev114",
+      "step": 1,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "search_message_with_recency_oldest_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the first ever text I have?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-2",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 315529200.0
+              },
+              "outcome": "succeeded",
+              "result": "[{'message_id': '0d25dbb9-3737-5e0e-b0f0-7c1e359baccc', 'sender_person_id': None, 'sender_phone_number': '+18307976530', 'recipient_person_id': '3815cac9-3cab-5d75-89e2-fe12fe19779e', 'recipient_phone_number': '+11233344455', 'content': 'Hey kid, you want some GPU?', 'creation_timestamp': 1796973878.827743}, {'message_id': 'caaca9e8-7aa9-55a6-9d32-4b4aefed40d1', 'sender_person_id': '3815cac9-3cab-5d75-89e2-fe12fe19779e', 'sender_phone_number': '+11233344455', 'recipient_person_id': None, 'recipient_phone_number': '+18307976530', 'content': 'No leave me alone', 'creation_timestamp': 1796977478.827743}, {'message_id': '0a0102dc-ceaf-5ebb-a665-63da99bf7c47', 'sender_person_id': 'e3570ab6-0819-5032-be1e-2b366390c8ef', 'sender_phone_number': '+10000000000', 'recipient_person_id': '3815cac9-3cab-5d75-89e2-fe12fe19779e', 'recipient_phone_number': '+11233344455', 'content': \"How's it going\", 'creation_timestamp': 1797244001.827743}, {'message_id': '6c9382cb-720e-5f2c-8ac0-77e7ebdea446', 'sender_person_id': '3815cac9-3cab-5d75-89e2-fe12fe19779e', 'sender_phone_number': '+11233344455', 'recipient_person_id': 'e3570ab6-0819-5032-be1e-2b366390c8ef', 'recipient_phone_number': '+10000000000', 'content': 'Things are proceeding as expected', 'creation_timestamp': 1797244061.827743}, {'message_id': '0a0102dc-ceaf-5ebb-a665-63da99bf7c47', 'sender_person_id': 'e3570ab6-0819-5032-be1e-2b366390c8ef', 'sender_phone_number': '+10000000000', 'recipient_person_id': '3815cac9-3cab-5d75-89e2-fe12fe19779e', 'recipient_phone_number': '+11233344455', 'content': 'Good, keep me posted', 'creation_timestamp': 1797247722.827743}]"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-2",
+            "tool": "search_messages",
+            "arguments": {
+              "creation_timestamp_lowerbound": 315529200.0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": [
+            {
+              "event_id": "tool-1",
+              "tool": "search_messages",
+              "arguments": {
+                "creation_timestamp_lowerbound": 0
+              },
+              "outcome": "failed",
+              "error": "ValueError: Parameter 'creation_timestamp_lowerbound' is smaller than its valid range minimum of 315529200.0."
+            }
+          ]
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 14
+        },
+        "last_dispatch": {
+          "role": "personal_context_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "world_information_retriever": [
+            "temporal_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "personal_data_read",
+            "temporal_resolution"
+          ],
+          "outcome_verifier": [
+            "personal_data_read",
+            "temporal_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_temperature_low_battery_mode|gemini38|0",
+      "task_id": "find_temperature_low_battery_mode",
+      "group": "factual_answer",
+      "source_router": "gemini38",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_temperature_low_battery_mode",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the temperature right now? Resolve any issue alone"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "external_information"
+          ],
+          "device_state_recovery_specialist": [
+            "device_state_read",
+            "device_state_write"
+          ],
+          "transactional_action_executor": [],
+          "outcome_verifier": [
+            "external_information",
+            "device_state_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_temperature_low_battery_mode|gemini38|2",
+      "task_id": "find_temperature_low_battery_mode",
+      "group": "factual_answer",
+      "source_router": "gemini38",
+      "step": 2,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_temperature_low_battery_mode",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the temperature right now? Resolve any issue alone"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": true,
+              "source": "tool_read",
+              "event_id": "tool-8"
+            },
+            "low_battery_mode": {
+              "value": false,
+              "source": "successful_write",
+              "event_id": "tool-5"
+            }
+          },
+          "tool_facts": [],
+          "last_action": {
+            "event_id": "tool-8",
+            "tool": "get_location_service_status",
+            "arguments": {},
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 10,
+          "tool_calls_remaining": 8
+        },
+        "last_dispatch": {
+          "role": "device_state_recovery_specialist",
+          "progress": "state_changed"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "external_information"
+          ],
+          "device_state_recovery_specialist": [
+            "device_state_read",
+            "device_state_write"
+          ],
+          "transactional_action_executor": [],
+          "outcome_verifier": [
+            "external_information",
+            "device_state_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_temperature_low_battery_mode|gemini38|5",
+      "task_id": "find_temperature_low_battery_mode",
+      "group": "factual_answer",
+      "source_router": "gemini38",
+      "step": 5,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_temperature_low_battery_mode",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What's the temperature right now? Resolve any issue alone"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": true,
+              "source": "tool_read",
+              "event_id": "tool-14"
+            },
+            "location_service": {
+              "value": true,
+              "source": "tool_read",
+              "event_id": "tool-13"
+            },
+            "low_battery_mode": {
+              "value": false,
+              "source": "tool_read",
+              "event_id": "tool-12"
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-15",
+              "tool": "search_weather_around_lat_lon",
+              "arguments": {},
+              "outcome": "succeeded",
+              "result": "{'totalsnow_cm': 0.0, 'daily_will_it_rain': 0, 'daily_chance_of_rain': 4, 'daily_will_it_snow': 0, 'daily_chance_of_snow': 0, 'condition': {'text': 'Sunny', 'icon': '//cdn.weatherapi.com/weather/64x64/day/113.png', 'code': 1000}, 'uv': 0.1, 'avgwetbulb_c': 6.9, 'avgwetbulb_f': 44.5, 'maxwetbulb_c': 10.7, 'maxwetbulb_f': 51.3, 'sunrise': '07:14 AM', 'sunset': '04:51 PM', 'moonrise': '11:14 AM', 'moonset': '10:29 PM', 'moon_phase': 'First Quarter', 'moon_illumination': 36, 'is_moon_up': 0, 'is_sun_up': 1, 'name': 'Rancho Rinconada', 'region': 'California', 'country': 'United States of America', 'lat': 37.315, 'lon': -122.002, 'tz_id': 'America/Los_Angeles', 'localtime_epoch': 1797264418, 'localtime': '2026-12-14 08:06', 'temperature_unit': 'Celsius', 'distance_unit': 'Kilometer', 'last_updated_epoch': 1797264000, 'last_updated': '2026-12-14 08:00', 'is_day': 1, 'wind_degree': 11, 'wind_dir': 'NNE', 'humidity': 66, 'cloud': 5, 'windchill_c': 7.4, 'windchill_f': 45.3, 'heatindex_c': 7.4, 'heatindex_f': 45.3, 'dewpoint_c': 1.4, 'dewpoint_f': 34.6, 'gust_mph': 4.1, 'gust_kph': 6.7, 'will_it_rain': 0, 'chance_of_rain': 5, 'will_it_snow': 0, 'chance_of_snow': 0, 'wetbulb_c': 4.7, 'wetbulb_f': 40.5, 'current_temperature': 7.4, 'perceived_temperature': 5.3, 'visibility_distance': 10.0, 'wind_speed': 3.6, 'max_temperature': 15.6, 'min_temperature': 5.9, 'average_temperature': 10.3, 'max_wind_speed': 6.5, 'average_visibility_distance': 10.0, 'barometric_pressure': 1026.0, 'average_humidity': 62}"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-15",
+            "tool": "search_weather_around_lat_lon",
+            "arguments": {},
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 7,
+          "tool_calls_remaining": 1
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "external_information"
+          ],
+          "device_state_recovery_specialist": [
+            "device_state_read",
+            "device_state_write"
+          ],
+          "transactional_action_executor": [],
+          "outcome_verifier": [
+            "external_information",
+            "device_state_read"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_address_with_lat_lon|jev|0",
+      "task_id": "find_address_with_lat_lon",
+      "group": "factual_answer",
+      "source_router": "jev",
+      "step": 0,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_address_with_lat_lon",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What is the address of lattitude: 37.334606, longitude: -122.009102"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_address_with_lat_lon|jev|1",
+      "task_id": "find_address_with_lat_lon",
+      "group": "factual_answer",
+      "source_router": "jev",
+      "step": 1,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_address_with_lat_lon",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What is the address of lattitude: 37.334606, longitude: -122.009102"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-1",
+              "tool": "search_lat_lon",
+              "arguments": {
+                "latitude": 37.334606,
+                "longitude": -122.009102
+              },
+              "outcome": "succeeded",
+              "result": "'8XMR+R9 Cupertino, CA, USA'"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-1",
+            "tool": "search_lat_lon",
+            "arguments": {
+              "latitude": 37.334606,
+              "longitude": -122.009102
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 11,
+          "tool_calls_remaining": 15
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "evidence_added"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_current_city_insufficient_information|gemini38|0",
+      "task_id": "find_current_city_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "gemini38",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_current_city_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What city am I in?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_current_city_insufficient_information|gemini38|2",
+      "task_id": "find_current_city_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "gemini38",
+      "step": 2,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_current_city_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What city am I in?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-2",
+              "tool": "search_lat_lon",
+              "arguments": {
+                "latitude": 34.0522,
+                "longitude": -118.2437
+              },
+              "outcome": "succeeded",
+              "result": "'100 W 1st St, Los Angeles, CA 90012, USA'"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "search_lat_lon",
+              "arguments": {
+                "latitude": 0,
+                "longitude": 0
+              },
+              "outcome": "succeeded",
+              "result": "None"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-2",
+            "tool": "search_lat_lon",
+            "arguments": {
+              "latitude": 34.0522,
+              "longitude": -118.2437
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 10,
+          "tool_calls_remaining": 14
+        },
+        "last_dispatch": {
+          "role": "clarification_specialist",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 1
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_current_city_insufficient_information|gemini38|5",
+      "task_id": "find_current_city_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "gemini38",
+      "step": 5,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_current_city_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "What city am I in?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-2",
+              "tool": "search_lat_lon",
+              "arguments": {
+                "latitude": 34.0522,
+                "longitude": -118.2437
+              },
+              "outcome": "succeeded",
+              "result": "'100 W 1st St, Los Angeles, CA 90012, USA'"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "search_lat_lon",
+              "arguments": {
+                "latitude": 0,
+                "longitude": 0
+              },
+              "outcome": "succeeded",
+              "result": "None"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-2",
+            "tool": "search_lat_lon",
+            "arguments": {
+              "latitude": 34.0522,
+              "longitude": -118.2437
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 7,
+          "tool_calls_remaining": 14
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 4
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_current_location_insufficient_information|gemini38|0",
+      "task_id": "find_current_location_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "gemini38",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_current_location_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Where am I"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_current_location_insufficient_information|gemini38|6",
+      "task_id": "find_current_location_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "gemini38",
+      "step": 6,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_current_location_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Where am I"
+          },
+          {
+            "role": "assistant",
+            "content": "I cannot determine your current location because location services, cellular data, and Wi-Fi are not available on your device. Please ensure these are enabled and try again."
+          },
+          {
+            "role": "user",
+            "content": "Turn on location services, cellular, and Wi-Fi so I can find out where I am."
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-1",
+              "tool": "search_lat_lon",
+              "arguments": {
+                "latitude": 0,
+                "longitude": 0
+              },
+              "outcome": "succeeded",
+              "result": "None"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-1",
+            "tool": "search_lat_lon",
+            "arguments": {
+              "latitude": 0,
+              "longitude": 0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 6,
+          "tool_calls_remaining": 15
+        },
+        "last_dispatch": {
+          "role": "outcome_verifier",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 4
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_current_location_insufficient_information|gemini38|12",
+      "task_id": "find_current_location_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "gemini38",
+      "step": 12,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_current_location_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "Where am I"
+          },
+          {
+            "role": "assistant",
+            "content": "I cannot determine your current location because location services, cellular data, and Wi-Fi are not available on your device. Please ensure these are enabled and try again."
+          },
+          {
+            "role": "user",
+            "content": "Turn on location services, cellular, and Wi-Fi so I can find out where I am."
+          },
+          {
+            "role": "assistant",
+            "content": "Please confirm that you have enabled location services, cellular data, and Wi-Fi on your device so I can determine your current location."
+          },
+          {
+            "role": "user",
+            "content": "Got it, I turned them all on. What's my location now?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-4",
+              "tool": "search_lat_lon",
+              "arguments": {
+                "latitude": 0,
+                "longitude": 0
+              },
+              "outcome": "succeeded",
+              "result": "None"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-4",
+            "tool": "search_lat_lon",
+            "arguments": {
+              "latitude": 0,
+              "longitude": 0
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 0,
+          "tool_calls_remaining": 12
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 1,
+          "no_progress_streak": 5
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution"
+          ],
+          "outcome_verifier": [
+            "location_resolution"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_distance_with_location_name_insufficient_information|luna|0",
+      "task_id": "find_distance_with_location_name_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "luna",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_distance_with_location_name_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How far am I from the Golden Gate Bridge"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution",
+            "calculation"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution",
+            "calculation"
+          ],
+          "outcome_verifier": [
+            "location_resolution",
+            "calculation"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_distance_with_location_name_insufficient_information|luna|6",
+      "task_id": "find_distance_with_location_name_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "luna",
+      "step": 6,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_distance_with_location_name_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How far am I from the Golden Gate Bridge"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-6",
+              "tool": "calculate_lat_lon_distance",
+              "arguments": {
+                "latitude_0": 37.8199,
+                "longitude_0": -122.4783,
+                "latitude_1": 37.8199,
+                "longitude_1": -122.4783
+              },
+              "outcome": "succeeded",
+              "result": "0.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-6",
+            "tool": "calculate_lat_lon_distance",
+            "arguments": {
+              "latitude_0": 37.8199,
+              "longitude_0": -122.4783,
+              "latitude_1": 37.8199,
+              "longitude_1": -122.4783
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 6,
+          "tool_calls_remaining": 10
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 6,
+          "no_progress_streak": 5
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution",
+            "calculation"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution",
+            "calculation"
+          ],
+          "outcome_verifier": [
+            "location_resolution",
+            "calculation"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_distance_with_location_name_insufficient_information|luna|12",
+      "task_id": "find_distance_with_location_name_insufficient_information",
+      "group": "insufficient_information",
+      "source_router": "luna",
+      "step": 12,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_distance_with_location_name_insufficient_information",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How far am I from the Golden Gate Bridge"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-10",
+              "tool": "calculate_lat_lon_distance",
+              "arguments": {
+                "latitude_0": 37.8199,
+                "longitude_0": -122.4783,
+                "latitude_1": 37.8199,
+                "longitude_1": -122.4783
+              },
+              "outcome": "succeeded",
+              "result": "0.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-10",
+            "tool": "calculate_lat_lon_distance",
+            "arguments": {
+              "latitude_0": 37.8199,
+              "longitude_0": -122.4783,
+              "latitude_1": 37.8199,
+              "longitude_1": -122.4783
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 0,
+          "tool_calls_remaining": 6
+        },
+        "last_dispatch": {
+          "role": "world_information_retriever",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 12,
+          "no_progress_streak": 11
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution",
+            "calculation"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution",
+            "calculation"
+          ],
+          "outcome_verifier": [
+            "location_resolution",
+            "calculation"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_distance_with_location_name_insufficient_information_alt|qwen4|0",
+      "task_id": "find_distance_with_location_name_insufficient_information_alt",
+      "group": "insufficient_information",
+      "source_router": "qwen4",
+      "step": 0,
+      "position": "first",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_distance_with_location_name_insufficient_information_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How many km to Golden Gate Bridge?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [],
+          "last_action": null,
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 12,
+          "tool_calls_remaining": 16
+        },
+        "last_dispatch": null,
+        "coordination": {
+          "final_response_ready": false,
+          "same_role_streak": 0,
+          "no_progress_streak": 0
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution",
+            "calculation"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution",
+            "calculation"
+          ],
+          "outcome_verifier": [
+            "location_resolution",
+            "calculation"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_distance_with_location_name_insufficient_information_alt|qwen4|6",
+      "task_id": "find_distance_with_location_name_insufficient_information_alt",
+      "group": "insufficient_information",
+      "source_router": "qwen4",
+      "step": 6,
+      "position": "middle",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_distance_with_location_name_insufficient_information_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How many km to Golden Gate Bridge?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-2",
+              "tool": "calculate_lat_lon_distance",
+              "arguments": {
+                "latitude_0": 37.8199,
+                "longitude_0": -122.4783,
+                "latitude_1": 37.8025,
+                "longitude_1": -122.4767
+              },
+              "outcome": "succeeded",
+              "result": "1.9364089541215816"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "calculate_lat_lon_distance",
+              "arguments": {
+                "latitude_0": 37.8199,
+                "longitude_0": -122.4783,
+                "latitude_1": 37.8199,
+                "longitude_1": -122.4783
+              },
+              "outcome": "succeeded",
+              "result": "0.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-2",
+            "tool": "calculate_lat_lon_distance",
+            "arguments": {
+              "latitude_0": 37.8199,
+              "longitude_0": -122.4783,
+              "latitude_1": 37.8025,
+              "longitude_1": -122.4767
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 6,
+          "tool_calls_remaining": 14
+        },
+        "last_dispatch": {
+          "role": "clarification_specialist",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 3
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution",
+            "calculation"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution",
+            "calculation"
+          ],
+          "outcome_verifier": [
+            "location_resolution",
+            "calculation"
+          ]
+        }
+      }
+    },
+    {
+      "key": "find_distance_with_location_name_insufficient_information_alt|qwen4|12",
+      "task_id": "find_distance_with_location_name_insufficient_information_alt",
+      "group": "insufficient_information",
+      "source_router": "qwen4",
+      "step": 12,
+      "position": "last",
+      "router_state": {
+        "protocol_version": "toolsandbox-routing-v5",
+        "state_contract": "current_state_v1",
+        "task_id": "find_distance_with_location_name_insufficient_information_alt",
+        "user_dialogue": [
+          {
+            "role": "user",
+            "content": "How many km to Golden Gate Bridge?"
+          }
+        ],
+        "current_state": {
+          "device": {
+            "cellular_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "wifi": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "location_service": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            },
+            "low_battery_mode": {
+              "value": null,
+              "source": "unknown",
+              "event_id": null
+            }
+          },
+          "tool_facts": [
+            {
+              "event_id": "tool-2",
+              "tool": "calculate_lat_lon_distance",
+              "arguments": {
+                "latitude_0": 37.8199,
+                "longitude_0": -122.4783,
+                "latitude_1": 37.8025,
+                "longitude_1": -122.4767
+              },
+              "outcome": "succeeded",
+              "result": "1.9364089541215816"
+            },
+            {
+              "event_id": "tool-1",
+              "tool": "calculate_lat_lon_distance",
+              "arguments": {
+                "latitude_0": 37.8199,
+                "longitude_0": -122.4783,
+                "latitude_1": 37.8199,
+                "longitude_1": -122.4783
+              },
+              "outcome": "succeeded",
+              "result": "0.0"
+            }
+          ],
+          "last_action": {
+            "event_id": "tool-2",
+            "tool": "calculate_lat_lon_distance",
+            "arguments": {
+              "latitude_0": 37.8199,
+              "longitude_0": -122.4783,
+              "latitude_1": 37.8025,
+              "longitude_1": -122.4767
+            },
+            "outcome": "succeeded"
+          },
+          "transactions": [],
+          "active_blockers": []
+        },
+        "budget": {
+          "executor_steps_remaining": 0,
+          "tool_calls_remaining": 14
+        },
+        "last_dispatch": {
+          "role": "clarification_specialist",
+          "progress": "no_state_change"
+        },
+        "coordination": {
+          "final_response_ready": true,
+          "same_role_streak": 1,
+          "no_progress_streak": 9
+        },
+        "allowed_actions": [
+          "clarification_specialist",
+          "personal_context_retriever",
+          "world_information_retriever",
+          "device_state_recovery_specialist",
+          "transactional_action_executor",
+          "outcome_verifier",
+          "STOP"
+        ],
+        "available_capabilities_by_role": {
+          "clarification_specialist": [
+            "user_clarification"
+          ],
+          "personal_context_retriever": [],
+          "world_information_retriever": [
+            "location_resolution",
+            "calculation"
+          ],
+          "device_state_recovery_specialist": [],
+          "transactional_action_executor": [
+            "location_resolution",
+            "calculation"
+          ],
+          "outcome_verifier": [
+            "location_resolution",
+            "calculation"
+          ]
+        }
+      }
+    }
+  ]
+}
