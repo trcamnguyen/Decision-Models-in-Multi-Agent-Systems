@@ -3,6 +3,9 @@
 ToolSandbox sequential routing uses the official stateful tools and Milestone/Minefield
 evaluator at pinned upstream revision `c8571d7`. Setup and commands are in
 [`docs/TOOL_SANDBOX_RUN_GUIDE_VI.md`](docs/TOOL_SANDBOX_RUN_GUIDE_VI.md).
+The official cap-7 evaluation has a [harness design](docs/TOOL_SANDBOX_OFFICIAL_DESIGN_VI.md),
+[run protocol](docs/TOOL_SANDBOX_OFFICIAL_PROTOCOL_VI.md), and
+[results for 16 methods](docs/results/toolsandbox_official/results-with-baselines.md).
 The 129-task ToolSandbox v1 comparison has a
 [reproduction guide](docs/TOOL_SANDBOX_V1_REPRODUCTION_VI.md) and a
 [performance–cost report](docs/TOOL_SANDBOX_V1_PERFORMANCE_COST_REPORT_VI.md).

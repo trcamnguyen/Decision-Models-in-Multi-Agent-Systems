@@ -23,6 +23,7 @@ dependencies = [
 dev = ["pytest>=8.0.0"]
 modal = ["modal>=1.0.0,<2.0.0"]
 decision-local = ["transformers>=5.22.2"]
+toolsandbox-native = ["autogen-agentchat==0.7.5"]
 toolsandbox = [
   "attrs>=23.2.0",
   "ccy==1.3.1",

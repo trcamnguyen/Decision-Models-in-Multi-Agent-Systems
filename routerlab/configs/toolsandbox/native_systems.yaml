@@ -1,0 +1,32 @@
+output_dir: runs/toolsandbox/native-systems
+manifest: ../../manifests/toolsandbox_inventory_s42.json
+seed: 42
+services:
+  maps_backend: data3
+budget:
+  dispatches: 12
+  tool_calls: 16
+  user_turns: 4
+  wall_seconds: 600
+models:
+  orchestrator:
+    checkpoint: google/gemini-3.8-flash
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    temperature: 0
+  worker: &qwen
+    checkpoint: qwen/qwen3.5-9b
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    temperature: 0
+    top_p: 1
+    extra_body:
+      reasoning:
+        enabled: false
+      chat_template_kwargs:
+        enable_thinking: false
+  user: *qwen
+skillorchestra:
+  upstream: ../../../.codex-tmp/SkillOrchestra
+  upstream_revision: be0603bc29f4656a1c301c2a5d78dc6f1d7a5bd4
+  lambda_cost: 0.1

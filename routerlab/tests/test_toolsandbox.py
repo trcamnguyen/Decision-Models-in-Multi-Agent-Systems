@@ -571,15 +571,15 @@ def test_executor_error_retries_once_and_returns_final_attempt(monkeypatch):
     attempts = iter([
         ({
             "task_id": "task", "termination_reason": "executor_error",
-            "solve_seconds": 1.25,
             "trajectory": [{"executor_error": {"type": "ValueError", "message": "bad json"}}],
             "usage": {"input_tokens": 10, "output_tokens": 2},
+            "solve_seconds": 1.25,
         }, {"task_id": "task", "metrics": {"similarity": 0.0}}),
         ({
             "task_id": "task", "termination_reason": "policy_stop",
-            "solve_seconds": 2.5,
             "trajectory": [], "usage": {"input_tokens": 20, "output_tokens": 3},
-        }, {"task_id": "task", "metrics": {"similarity": 1.0}}),
+            "solve_seconds": 3.75,
+        }, {"task_id": "task", "metrics": {"similarity": 1.0, "solve_seconds": 3.75}}),
     ])
     monkeypatch.setattr(
         "routerlab.toolsandbox.workflow.run_episode",
@@ -595,8 +595,8 @@ def test_executor_error_retries_once_and_returns_final_attempt(monkeypatch):
     assert public["retry_reason"] == "executor_error"
     assert public["first_attempt_error"]["message"] == "bad json"
     assert public["usage"] == {"input_tokens": 30, "output_tokens": 5}
-    assert public["solve_seconds"] == private["metrics"]["solve_seconds"] == 3.75
     assert private["metrics"]["similarity"] == 1.0
+    assert public["solve_seconds"] == private["metrics"]["solve_seconds"] == 5.0
 
 
 def test_official_environment_records_tools_in_upstream_evaluator():
@@ -607,14 +607,18 @@ def test_official_environment_records_tools_in_upstream_evaluator():
         load_named_scenarios(42), "search_sender_phone_number_with_content"
     )
     before = environment.evaluate().milestone_similarity
+    call_ids = ["01a277c5654c0fd76436e3fa9fbf6c30", "call_2"]
     events = environment.execute_tool_calls(
         "personal_context_retriever",
-        [{"id": "call_1", "name": "search_messages", "arguments": {"content": "GPU"}}],
+        [{"id": call_id, "name": "search_messages", "arguments": {"content": "GPU"}} for call_id in call_ids],
         start_index=0,
     )
     after = environment.evaluate().milestone_similarity
-    assert events[0]["error"] is None
-    assert events[0]["tool"] == "search_messages"
+    assert [event["event_id"] for event in events] == ["tool-1", "tool-2"]
+    assert all(event["error"] is None and event["tool"] == "search_messages" for event in events)
+    tool_requests = [message for message in environment._messages() if message.openai_tool_call_id in call_ids
+                     and message.sender == environment.api["RoleType"].AGENT]
+    assert [message.openai_tool_call_id for message in tool_requests] == call_ids
     assert after > before
 
 

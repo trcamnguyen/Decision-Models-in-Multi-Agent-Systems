@@ -115,6 +115,9 @@ class Artifact:
     evidence_refs: tuple[str, ...] = ()
     message_to_user: str | None = None
     confidence: float = 0.0
+    task_outcome: str | None = None
+    blocked_tool: str | None = None
+    outcome_check: str | None = None
 
 
 @dataclass
@@ -133,6 +136,7 @@ class EpisodeState:
     tool_calls: int = 0
     response_revision: int = 0
     pending_response: tuple[int, Artifact] | None = None
+    clarification_revision: int | None = None
 
     def unresolved(self) -> list[str]:
         resolved = {x for item in self.artifacts for x in item.resolved_requirements}

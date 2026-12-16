@@ -1,0 +1,11 @@
+# Maps Data3 và nguồn số liệu ToolSandbox
+
+Bảng chính thức ghép 18 trace Maps Data3 mới với 111 trace gốc cho mỗi phương pháp trong nhóm gồm single agent cap 7 và 12 router đã chạy trước đó. Phần chạy lại bao gồm mọi task thực sự được cấp `search_location_around_lat_lon`, kể cả khi agent bỏ qua công cụ. Harness và parser của từng phương pháp theo bản đã đóng băng. Nemotron chạy 129 task bằng bản trả phí trên OpenRouter Decisions API. Run yêu cầu alias `nvidia/nemotron-3.5-decision-8b` và cả 450 quyết định trả về checkpoint `nvidia/nemotron-3.5-decision-8b-20261208`. [Danh sách 18 task](results/toolsandbox_official/maps-task-ids.json) · [Bảng 16 phương pháp](results/toolsandbox_official/results-with-baselines.md)
+
+Maps Data3 chỉ thay transport của công cụ tìm địa điểm. Công cụ tra cứu địa chỉ từ tọa độ, thời tiết và tài chính giữ transport tương ứng. Request Maps thử tối đa ba lần với lỗi tạm thời. HTTP lỗi và kết quả rỗng được ghi riêng. Cache dùng lại kết quả HTTP 200 có địa điểm cho request cùng tham số và vẫn tôn trọng Wi-Fi của thiết bị. [Transport Maps trong CLI](../src/routerlab/toolsandbox/maps.py)
+
+Đợt 234 lượt dùng một cache chung cho các tiến trình. Một truy vấn Whole Foods được nạp từ kết quả Data3 đã xác minh ở lượt chẩn đoán. Trong 234 trace, 163 kết quả tra cứu dùng cache, 6 kết quả HTTP 200 trực tiếp và hai lần HTTP 500 đều có kết quả thành công trong cùng episode. Bản CLI trong repository dùng cache trong từng tiến trình, khởi tạo rỗng. Giá trị thời gian đã công bố mô tả hai đợt thu dữ liệu và mức dùng cache khi đo. Các lượt chạy lại có thể cho thời gian và kết quả tool khác do dịch vụ ngoài.
+
+Magentic-One chạy toàn bộ 129 task. SkillOrchestra được báo cáo trên 73 task test giữ lại sau bước học handbook trên 43 task và chọn handbook trên 13 task validation. Trong SkillOrchestra test, bảy ca lỗi Maps 403 được thay bằng trace chạy lại với Data3. Bảng ghép cặp giới hạn mọi phương pháp ở đúng 73 task test. [Quy trình baseline và split](TOOL_SANDBOX_NATIVE_SYSTEMS_VI.md)
+
+Audit công bố giữ nhãn ETP, similarity và tài nguyên theo task để kiểm tra lại bảng và kiểm định. Các phản hồi thô, payload dịch vụ và bản cache của đợt thu dữ liệu được lưu trong các run cục bộ. [Audit công bố](results/toolsandbox_official/audit-with-baselines.csv)

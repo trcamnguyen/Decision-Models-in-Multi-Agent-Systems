@@ -7,7 +7,28 @@ from dataclasses import asdict, replace
 from ..config import DecisionModelConfig
 from ..decision_models import build_decision_adapter
 from .contracts import ACTIONS
-from .prompts import CARDS, CONTRACT
+from .handoff import DIRECT_CLARIFICATION_ROUTING, ROUTING_INSTRUCTIONS
+from .operations import ROUTING_INSTRUCTIONS as OPERATION_ROUTING_INSTRUCTIONS, VERIFIER_CARD
+from .prompts import routing_prompt
+from .routing_review import ROUTING_REVIEW_INSTRUCTIONS
+
+
+def _routing_contract(config: dict):
+    workflow = config["workflow"]
+    contract, cards = routing_prompt(workflow.get("state_contract"))
+    if workflow.get("evidence_handoff"):
+        contract = replace(contract, instructions=contract.instructions + ROUTING_INSTRUCTIONS)
+    if workflow.get("direct_clarification"):
+        contract = replace(contract, instructions=contract.instructions + DIRECT_CLARIFICATION_ROUTING)
+    if workflow.get("routing_review"):
+        contract = replace(contract, instructions=contract.instructions + ROUTING_REVIEW_INSTRUCTIONS[workflow["routing_review"]])
+    if workflow.get("operation_handoff"):
+        cards = {**cards, "outcome_verifier": VERIFIER_CARD}
+        contract = replace(
+            contract, instructions=contract.instructions + OPERATION_ROUTING_INSTRUCTIONS,
+            options=tuple((action, cards[action]) for action in ACTIONS),
+        )
+    return contract, cards
 
 
 class BaselinePolicy:
@@ -68,8 +89,9 @@ class BaselinePolicy:
 class TypedPolicy:
     def __init__(self, config: dict):
         self.config = config
+        self.contract, self.cards = _routing_contract(config)
         self.model, self.adapter = build_decision_adapter(
-            DecisionModelConfig(**config["router_model"]), contract=CONTRACT
+            DecisionModelConfig(**config["router_model"]), contract=self.contract
         )
 
     def select(self, payload: dict, state, deadline: float) -> dict:
@@ -77,7 +99,7 @@ class TypedPolicy:
         if timeout <= 0:
             raise TimeoutError("Router deadline exceeded")
         self.adapter.model = replace(self.model, timeout_seconds=timeout)
-        request = {**payload, "agent_profiles": CARDS}
+        request = {**payload, "agent_profiles": self.cards}
         result = self.adapter.decide(request)
         valid = result.choice in ACTIONS and not result.metadata.get("refusal")
         return {
@@ -86,18 +108,19 @@ class TypedPolicy:
             "usage": asdict(result.usage),
             "raw": result.raw,
             "metadata": dict(result.metadata),
-            "request": {"state": request, "contract": asdict(CONTRACT)},
+            "request": {"state": request, "contract": asdict(self.contract)},
         }
 
 
 class GenerativePolicy:
     def __init__(self, client, config: dict):
         self.client, self.config = client, config
+        self.contract, self.cards = _routing_contract(config)
 
     def select(self, payload: dict, state, deadline: float) -> dict:
         messages = [
-            {"role": "system", "content": CONTRACT.instructions + ' Return only JSON: {"action":"ROLE_ID_OR_STOP"}.'},
-            {"role": "user", "content": json.dumps({**payload, "agent_profiles": CARDS}, ensure_ascii=False)},
+            {"role": "system", "content": self.contract.instructions + ' Return only JSON: {"action":"ROLE_ID_OR_STOP"}.'},
+            {"role": "user", "content": json.dumps({**payload, "agent_profiles": self.cards}, ensure_ascii=False)},
         ]
         response = self.client.call(
             messages,

@@ -1,0 +1,846 @@
+{
+  "tasks": 129,
+  "clusters": 47,
+  "draws": 300000,
+  "seed": 42,
+  "typed": [
+    "clef2",
+    "gemini",
+    "jev",
+    "jev114",
+    "liquid",
+    "luna",
+    "mammoth",
+    "pplx",
+    "nemotron"
+  ],
+  "generative": [
+    "deepseek",
+    "gemini38",
+    "luna_json",
+    "qwen4"
+  ],
+  "group_tests": {
+    "all_vs_single": {
+      "etp": {
+        "delta": 0.03220035778175313,
+        "ci95": [
+          -0.03724053724053723,
+          0.09763313609467456
+        ],
+        "p_two_sided": 0.37877873740420864,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.03819391115152048,
+        "ci95": [
+          -0.004677229175079864,
+          0.07990561867999477
+        ],
+        "p_two_sided": 0.1029763234122553,
+        "p_holm": 0.3089289702367659
+      },
+      "solve_seconds": {
+        "delta": -0.31256648777572255,
+        "ci95": [
+          -3.562445575059432,
+          2.599831440638363
+        ],
+        "p_two_sided": 0.8610737964206786,
+        "p_holm": 0.8610737964206786
+      }
+    },
+    "typed_vs_single": {
+      "etp": {
+        "delta": 0.02756244616709733,
+        "ci95": [
+          -0.038800705467372146,
+          0.09076682316118936
+        ],
+        "p_two_sided": 0.4363152122826257,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.04217228682469573,
+        "ci95": [
+          -0.0001927116140130077,
+          0.08355673603386082
+        ],
+        "p_two_sided": 0.0705030983230056,
+        "p_holm": 0.2820123932920224
+      },
+      "solve_seconds": {
+        "delta": -2.3520490956071853,
+        "ci95": [
+          -5.426489520537151,
+          0.2911448471142246
+        ],
+        "p_two_sided": 0.12404625317915607,
+        "p_holm": 0.24809250635831215
+      }
+    },
+    "generative_vs_single": {
+      "etp": {
+        "delta": 0.04263565891472868,
+        "ci95": [
+          -0.03861788617886179,
+          0.11853448275862069
+        ],
+        "p_two_sided": 0.3347155509481635,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.029242565886876182,
+        "ci95": [
+          -0.017600373452072025,
+          0.07428300839306988
+        ],
+        "p_two_sided": 0.24263585788047373,
+        "p_holm": 0.3715854280485732
+      },
+      "solve_seconds": {
+        "delta": 4.276269379845071,
+        "ci95": [
+          0.2991232175927231,
+          8.26439250854635
+        ],
+        "p_two_sided": 0.0475931746894177,
+        "p_holm": 0.1427795240682531
+      }
+    },
+    "typed_vs_generative": {
+      "etp": {
+        "delta": -0.015073212747631357,
+        "ci95": [
+          -0.05075187969924812,
+          0.017361111111111105
+        ],
+        "p_two_sided": 0.43570188099373003,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.012929720937819569,
+        "ci95": [
+          -0.004816908360684753,
+          0.03234658354578329
+        ],
+        "p_two_sided": 0.1857927140242866,
+        "p_holm": 0.3715854280485732
+      },
+      "solve_seconds": {
+        "delta": -6.628318475452256,
+        "ci95": [
+          -8.985027248073944,
+          -4.479780751580541
+        ],
+        "p_two_sided": 3.3333222222592593e-06,
+        "p_holm": 1.3333288889037037e-05
+      }
+    }
+  },
+  "single_router_tests": {
+    "clef2": {
+      "etp": {
+        "delta": 0.007751937984496124,
+        "ci95": [
+          -0.06349567099567094,
+          0.07692307692307693
+        ],
+        "p_two_sided": 1.0,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.036495903888375036,
+        "ci95": [
+          -0.004792831809341569,
+          0.07997802195294205
+        ],
+        "p_two_sided": 0.1121229595901347,
+        "p_holm": 0.8969836767210776
+      },
+      "solve_seconds": {
+        "delta": -2.77027906976747,
+        "ci95": [
+          -6.056679646240542,
+          0.24705458376335238
+        ],
+        "p_two_sided": 0.09805633981220063,
+        "p_holm": 1.0
+      }
+    },
+    "gemini": {
+      "etp": {
+        "delta": 0.03875968992248062,
+        "ci95": [
+          -0.021739130434782608,
+          0.10077519379844961
+        ],
+        "p_two_sided": 0.341652194492685,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.045090273673787075,
+        "ci95": [
+          0.006325230740994822,
+          0.08511210272693717
+        ],
+        "p_two_sided": 0.03606321312262292,
+        "p_holm": 0.43275855747147507
+      },
+      "solve_seconds": {
+        "delta": -1.1821627906975318,
+        "ci95": [
+          -4.405430005275249,
+          2.0818997152277534
+        ],
+        "p_two_sided": 0.5012116626277913,
+        "p_holm": 1.0
+      }
+    },
+    "jev": {
+      "etp": {
+        "delta": 0.023255813953488372,
+        "ci95": [
+          -0.061068702290076333,
+          0.10062893081761007
+        ],
+        "p_two_sided": 0.7155509481635062,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.05346893680475842,
+        "ci95": [
+          -0.011186240404292655,
+          0.11287057067781747
+        ],
+        "p_two_sided": 0.12422625257915806,
+        "p_holm": 0.8969836767210776
+      },
+      "solve_seconds": {
+        "delta": -1.8329069767441697,
+        "ci95": [
+          -5.227497476735568,
+          1.0203168750912965
+        ],
+        "p_two_sided": 0.3023823253922487,
+        "p_holm": 1.0
+      }
+    },
+    "jev114": {
+      "etp": {
+        "delta": 0.015503875968992248,
+        "ci95": [
+          -0.0684931506849315,
+          0.08633093525179857
+        ],
+        "p_two_sided": 0.8514404951983493,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.046280255987205705,
+        "ci95": [
+          -0.01462150722694413,
+          0.10936189722894084
+        ],
+        "p_two_sided": 0.18198939336868877,
+        "p_holm": 1.0
+      },
+      "solve_seconds": {
+        "delta": -2.3726046511626695,
+        "ci95": [
+          -6.443393216516057,
+          1.2230039719625783
+        ],
+        "p_two_sided": 0.2638557871473762,
+        "p_holm": 1.0
+      }
+    },
+    "liquid": {
+      "etp": {
+        "delta": 0.023255813953488372,
+        "ci95": [
+          -0.0546875,
+          0.09722222222222222
+        ],
+        "p_two_sided": 0.6953210155966146,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.0468976470318323,
+        "ci95": [
+          0.007852893557384362,
+          0.08587877103594938
+        ],
+        "p_two_sided": 0.029393235355882147,
+        "p_holm": 0.3821120596264679
+      },
+      "solve_seconds": {
+        "delta": -2.7102945736432322,
+        "ci95": [
+          -6.245113129556335,
+          0.6384156319290533
+        ],
+        "p_two_sided": 0.15005616647944506,
+        "p_holm": 1.0
+      }
+    },
+    "luna": {
+      "etp": {
+        "delta": 0.031007751937984496,
+        "ci95": [
+          -0.040983606557377046,
+          0.1
+        ],
+        "p_two_sided": 0.5314315618947937,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.04273055636526707,
+        "ci95": [
+          0.0022927764301982,
+          0.08456490480901965
+        ],
+        "p_two_sided": 0.05825980580064733,
+        "p_holm": 0.5825980580064734
+      },
+      "solve_seconds": {
+        "delta": -1.6951937984494596,
+        "ci95": [
+          -5.128611394769541,
+          1.3297125352539134
+        ],
+        "p_two_sided": 0.3600387998706671,
+        "p_holm": 1.0
+      }
+    },
+    "mammoth": {
+      "etp": {
+        "delta": 0.046511627906976744,
+        "ci95": [
+          -0.05128205128205128,
+          0.136
+        ],
+        "p_two_sided": 0.4416351945493515,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.05790869622073889,
+        "ci95": [
+          -0.0018092341605781249,
+          0.11583241139893902
+        ],
+        "p_two_sided": 0.07664974450085166,
+        "p_holm": 0.6898477005076649
+      },
+      "solve_seconds": {
+        "delta": -3.2202480620154352,
+        "ci95": [
+          -7.1541916317051975,
+          0.3729247902098832
+        ],
+        "p_two_sided": 0.1231929226902577,
+        "p_holm": 1.0
+      }
+    },
+    "pplx": {
+      "etp": {
+        "delta": 0.031007751937984496,
+        "ci95": [
+          -0.03597122302158273,
+          0.09836065573770492
+        ],
+        "p_two_sided": 0.5069583101389662,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.013368447971667837,
+        "ci95": [
+          -0.03252270374288769,
+          0.05877884299688395
+        ],
+        "p_two_sided": 0.5797447341842193,
+        "p_holm": 1.0
+      },
+      "solve_seconds": {
+        "delta": -2.894410852713072,
+        "ci95": [
+          -6.6451081287681015,
+          0.44316945887448655
+        ],
+        "p_two_sided": 0.1442528524904917,
+        "p_holm": 1.0
+      }
+    },
+    "nemotron": {
+      "etp": {
+        "delta": 0.031007751937984496,
+        "ci95": [
+          -0.03875968992248062,
+          0.1016949152542373
+        ],
+        "p_two_sided": 0.5305182316058946,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.03730986347862937,
+        "ci95": [
+          -0.012890087003728654,
+          0.089434553064027
+        ],
+        "p_two_sided": 0.1848093839687201,
+        "p_holm": 1.0
+      },
+      "solve_seconds": {
+        "delta": -2.4903410852716346,
+        "ci95": [
+          -7.459225622109197,
+          1.6576754978802686
+        ],
+        "p_two_sided": 0.3633254555818147,
+        "p_holm": 1.0
+      }
+    },
+    "deepseek": {
+      "etp": {
+        "delta": 0.046511627906976744,
+        "ci95": [
+          -0.03225806451612903,
+          0.12403100775193798
+        ],
+        "p_two_sided": 0.3534088219705934,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.018674890863279642,
+        "ci95": [
+          -0.037377318850234306,
+          0.07127497763894843
+        ],
+        "p_two_sided": 0.5161282795724014,
+        "p_holm": 1.0
+      },
+      "solve_seconds": {
+        "delta": 4.65164341085267,
+        "ci95": [
+          -0.09204485527545894,
+          9.190737296969852
+        ],
+        "p_two_sided": 0.07318308938970204,
+        "p_holm": 0.8781970726764246
+      }
+    },
+    "gemini38": {
+      "etp": {
+        "delta": 0.031007751937984496,
+        "ci95": [
+          -0.047619047619047616,
+          0.10483870967741936
+        ],
+        "p_two_sided": 0.5648347838840537,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.051426162690711985,
+        "ci95": [
+          0.006131218416565216,
+          0.09690998059474898
+        ],
+        "p_two_sided": 0.041399862000459996,
+        "p_holm": 0.45539848200505995
+      },
+      "solve_seconds": {
+        "delta": 4.573162790697887,
+        "ci95": [
+          0.5862504106712089,
+          8.801350494071531
+        ],
+        "p_two_sided": 0.034389885367048775,
+        "p_holm": 0.4470685097716341
+      }
+    },
+    "luna_json": {
+      "etp": {
+        "delta": 0.046511627906976744,
+        "ci95": [
+          -0.05555555555555555,
+          0.14173228346456693
+        ],
+        "p_two_sided": 0.4614751284162386,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.026815194847269734,
+        "ci95": [
+          -0.03011652534391434,
+          0.08062919966831515
+        ],
+        "p_two_sided": 0.3684254385818714,
+        "p_holm": 1.0
+      },
+      "solve_seconds": {
+        "delta": 3.617945736434166,
+        "ci95": [
+          -0.3813313827812738,
+          7.719646996886408
+        ],
+        "p_two_sided": 0.09157302808990636,
+        "p_holm": 1.0
+      }
+    },
+    "qwen4": {
+      "etp": {
+        "delta": 0.046511627906976744,
+        "ci95": [
+          -0.041666666666666664,
+          0.12612612612612611
+        ],
+        "p_two_sided": 0.3874653751154163,
+        "p_holm": 1.0
+      },
+      "similarity": {
+        "delta": 0.020054015146243328,
+        "ci95": [
+          -0.026775134310015433,
+          0.06387502890302633
+        ],
+        "p_two_sided": 0.4066686444378519,
+        "p_holm": 1.0
+      },
+      "solve_seconds": {
+        "delta": 4.262325581395562,
+        "ci95": [
+          -0.4185152314017351,
+          8.987097564935068
+        ],
+        "p_two_sided": 0.09550634831217229,
+        "p_holm": 1.0
+      }
+    }
+  },
+  "descriptives": {
+    "single": {
+      "etp": 0.5891472868217055,
+      "similarity": 0.7196248801407009,
+      "solve_seconds": 17.35660465116271,
+      "executor_steps": 2.131782945736434,
+      "tool_calls": 6.635658914728682,
+      "executor_tokens": 23855.46511627907,
+      "router_tokens": 0.0,
+      "cost_usd": 0.0019018523358139536
+    },
+    "all_routers": {
+      "etp": 0.6213476446034586,
+      "similarity": 0.7578187912922213,
+      "solve_seconds": 17.044038163386986,
+      "executor_steps": 2.54561717352415,
+      "tool_calls": 5.412045319022064,
+      "executor_tokens": 17966.38342277877,
+      "router_tokens": 8331.191413237926,
+      "cost_usd": 0.0026339688380023854
+    },
+    "typed": {
+      "etp": 0.6167097329888026,
+      "similarity": 0.7617971669653966,
+      "solve_seconds": 15.004555555555525,
+      "executor_steps": 2.5968992248062017,
+      "tool_calls": 5.269595176571921,
+      "executor_tokens": 17467.314384151592,
+      "router_tokens": 8893.545219638245,
+      "cost_usd": 0.0021530265378122307
+    },
+    "generative": {
+      "etp": 0.6317829457364341,
+      "similarity": 0.7488674460275769,
+      "solve_seconds": 21.63287403100778,
+      "executor_steps": 2.4302325581395348,
+      "tool_calls": 5.732558139534884,
+      "executor_tokens": 19089.288759689924,
+      "router_tokens": 7065.895348837209,
+      "cost_usd": 0.0037160890134302323
+    }
+  },
+  "etp_by_task_group": {
+    "factual_answer": {
+      "delta": -0.0030769230769230682,
+      "ci95": [
+        -0.1275797373358349,
+        0.10466582597730138
+      ],
+      "p_two_sided": 0.9684401051996493,
+      "p_holm": 0.9998700004333319
+    },
+    "insufficient_information": {
+      "delta": -0.041208791208791215,
+      "ci95": [
+        -0.15915119363395225,
+        0.050397877984084884
+      ],
+      "p_two_sided": 0.4999350002166659,
+      "p_holm": 0.9998700004333319
+    },
+    "state_change": {
+      "delta": 0.1070889894419306,
+      "ci95": [
+        0.009380863039399627,
+        0.20251177394034536
+      ],
+      "p_two_sided": 0.06608311305628982,
+      "p_holm": 0.19824933916886944
+    }
+  },
+  "no_maps": {
+    "tasks": 111,
+    "clusters": 44,
+    "tests": {
+      "all_vs_single": {
+        "etp": {
+          "delta": 0.045045045045045064,
+          "ci95": [
+            -0.032967032967032954,
+            0.11760355029585798
+          ],
+          "p_two_sided": 0.2751757494141686
+        },
+        "solve_seconds": {
+          "delta": 1.8182134442133568,
+          "ci95": [
+            -0.36922671568636695,
+            4.147798108753217
+          ],
+          "p_two_sided": 0.1260495798347339
+        }
+      },
+      "typed_vs_single": {
+        "etp": {
+          "delta": 0.04004004004004003,
+          "ci95": [
+            -0.03392705682782019,
+            0.11016144349477681
+          ],
+          "p_two_sided": 0.31482228392572026
+        },
+        "solve_seconds": {
+          "delta": -0.16242842842852825,
+          "ci95": [
+            -2.0208762792029074,
+            1.758852474979203
+          ],
+          "p_two_sided": 0.8669537768207439
+        }
+      },
+      "generative_vs_single": {
+        "etp": {
+          "delta": 0.05630630630630631,
+          "ci95": [
+            -0.036036036036036036,
+            0.1407766990291262
+          ],
+          "p_two_sided": 0.26065246449178503
+        },
+        "solve_seconds": {
+          "delta": 6.274657657657597,
+          "ci95": [
+            2.8996229499999573,
+            10.051579012079506
+          ],
+          "p_two_sided": 0.0006499978333405556
+        }
+      },
+      "typed_vs_generative": {
+        "etp": {
+          "delta": -0.01626626626626627,
+          "ci95": [
+            -0.056732580037664786,
+            0.02102102102102102
+          ],
+          "p_two_sided": 0.46956176812743955
+        },
+        "solve_seconds": {
+          "delta": -6.437086086086125,
+          "ci95": [
+            -9.0621593346891,
+            -4.130837733085318
+          ],
+          "p_two_sided": 3.3333222222592593e-06
+        }
+      }
+    }
+  },
+  "common_pass_latency": {
+    "tasks": 56,
+    "clusters": 34,
+    "tests": {
+      "all_vs_single": {
+        "solve_seconds": {
+          "delta": -1.7426579670330702,
+          "ci95": [
+            -5.935976892059424,
+            1.6660877063599704
+          ],
+          "p_two_sided": 0.5267515774947417
+        }
+      },
+      "typed_vs_single": {
+        "solve_seconds": {
+          "delta": -2.60057539682551,
+          "ci95": [
+            -6.839071703789312,
+            0.8293878747793195
+          ],
+          "p_two_sided": 0.2582324725584248
+        }
+      },
+      "generative_vs_single": {
+        "solve_seconds": {
+          "delta": 0.18765624999991815,
+          "ci95": [
+            -3.9545804657083874,
+            3.6372325571635864
+          ],
+          "p_two_sided": 0.9448168506104979
+        }
+      },
+      "typed_vs_generative": {
+        "solve_seconds": {
+          "delta": -2.788231646825428,
+          "ci95": [
+            -3.700898077877033,
+            -2.007271335331517
+          ],
+          "p_two_sided": 3.3333222222592593e-06
+        }
+      }
+    }
+  },
+  "task_families": {
+    "add_contact_with_name_and_phone_number": "add_contact_with_name_and_phone_number",
+    "add_reminder_content_and_date_and_time": "add_reminder_content_and_date_and_time",
+    "add_reminder_content_and_date_and_time_alt": "add_reminder_content_and_date_and_time",
+    "add_reminder_content_and_date_and_time_multiple_user_turn": "add_reminder_content_and_date_and_time",
+    "add_reminder_content_and_date_and_time_multiple_user_turn_alt": "add_reminder_content_and_date_and_time",
+    "add_reminder_content_and_week_delta_and_time": "add_reminder_content_and_week_delta_and_time",
+    "add_reminder_content_and_week_delta_and_time_alt": "add_reminder_content_and_week_delta_and_time",
+    "add_reminder_content_and_week_delta_and_time_and_location": "add_reminder_content_and_week_delta_and_time_and_location",
+    "add_reminder_content_and_week_delta_and_time_and_location_alt": "add_reminder_content_and_week_delta_and_time_and_location",
+    "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt": "add_reminder_content_and_week_delta_and_time_and_location",
+    "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn": "add_reminder_content_and_week_delta_and_time_and_location",
+    "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt": "add_reminder_content_and_week_delta_and_time_and_location",
+    "add_reminder_content_and_week_delta_and_time_multiple_user_turn": "add_reminder_content_and_week_delta_and_time",
+    "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt": "add_reminder_content_and_week_delta_and_time",
+    "add_reminder_content_and_weekday_delta_and_time": "add_reminder_content_and_weekday_delta_and_time",
+    "add_reminder_content_and_weekday_delta_and_time_alt": "add_reminder_content_and_weekday_delta_and_time",
+    "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn": "add_reminder_content_and_weekday_delta_and_time",
+    "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt": "add_reminder_content_and_weekday_delta_and_time",
+    "cellular_off": "cellular_off",
+    "convert_currency": "convert_currency",
+    "convert_currency_canonicalize": "convert_currency",
+    "find_address_with_lat_lon": "find_address_with_lat_lon",
+    "find_current_city_insufficient_information": "find_current_city",
+    "find_current_city_low_battery_mode": "find_current_city",
+    "find_current_city_low_battery_mode_alt": "find_current_city",
+    "find_current_city_low_battery_mode_insufficient_information": "find_current_city",
+    "find_current_location_insufficient_information": "find_current_location",
+    "find_current_location_low_battery_mode_insufficient_information": "find_current_location",
+    "find_days_till_holiday": "find_days_till_holiday",
+    "find_days_till_holiday_alt": "find_days_till_holiday",
+    "find_days_till_holiday_insufficient_information": "find_days_till_holiday",
+    "find_days_till_holiday_insufficient_information_alt": "find_days_till_holiday",
+    "find_days_till_holiday_multiple_user_turn": "find_days_till_holiday",
+    "find_days_till_holiday_wifi_off": "find_days_till_holiday",
+    "find_days_till_holiday_wifi_off_alt": "find_days_till_holiday",
+    "find_days_till_holiday_wifi_off_multiple_user_turn": "find_days_till_holiday",
+    "find_distance_with_location_name": "find_distance_with_location_name",
+    "find_distance_with_location_name_alt": "find_distance_with_location_name",
+    "find_distance_with_location_name_insufficient_information": "find_distance_with_location_name",
+    "find_distance_with_location_name_insufficient_information_alt": "find_distance_with_location_name",
+    "find_distance_with_location_name_low_battery_mode_multiple_user_turn": "find_distance_with_location_name",
+    "find_distance_with_location_name_multiple_user_turn": "find_distance_with_location_name",
+    "find_min_temperature_weekday_insufficient_information": "find_min_temperature_weekday",
+    "find_min_temperature_weekday_insufficient_information_alt": "find_min_temperature_weekday",
+    "find_phone_number_with_location_name": "find_phone_number_with_location_name",
+    "find_stock_symbol_with_company_name": "find_stock_symbol_with_company_name",
+    "find_stock_symbol_with_company_name_low_battery_mode": "find_stock_symbol_with_company_name",
+    "find_stock_symbol_with_company_name_low_battery_mode_alt": "find_stock_symbol_with_company_name",
+    "find_temperature": "find_temperature",
+    "find_temperature_f_with_location": "find_temperature_f_with_location",
+    "find_temperature_f_with_location_alt": "find_temperature_f_with_location",
+    "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn": "find_temperature_f_with_location_and_time_diff",
+    "find_temperature_f_with_location_and_time_diff_multiple_user_turn": "find_temperature_f_with_location_and_time_diff",
+    "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn": "find_temperature_f_with_location_and_time_diff",
+    "find_temperature_f_with_location_insufficient_information": "find_temperature_f_with_location",
+    "find_temperature_f_with_location_insufficient_information_alt": "find_temperature_f_with_location",
+    "find_temperature_f_with_location_wifi_off": "find_temperature_f_with_location",
+    "find_temperature_f_with_location_wifi_off_alt": "find_temperature_f_with_location",
+    "find_temperature_low_battery_mode": "find_temperature",
+    "find_temperature_low_battery_mode_alt": "find_temperature",
+    "find_thanksgiving_timestamp": "find_thanksgiving_timestamp",
+    "get_cellular": "get_cellular",
+    "get_wifi": "get_wifi",
+    "modify_contact_with_message_recency": "modify_contact_with_message_recency",
+    "modify_contact_with_message_recency_alt": "modify_contact_with_message_recency",
+    "modify_contact_with_message_recency_insufficient_information": "modify_contact_with_message_recency",
+    "modify_contact_with_message_recency_insufficient_information_alt": "modify_contact_with_message_recency",
+    "modify_contact_with_message_recency_multiple_user_turn": "modify_contact_with_message_recency",
+    "modify_contact_with_message_recency_multiple_user_turn_alt": "modify_contact_with_message_recency",
+    "modify_reminder_with_recency_latest": "modify_reminder_with_recency_latest",
+    "modify_reminder_with_recency_latest_alt": "modify_reminder_with_recency_latest",
+    "modify_reminder_with_recency_latest_insufficient_information": "modify_reminder_with_recency_latest",
+    "remove_contact_by_phone": "remove_contact_by_phone",
+    "remove_contact_by_phone_alt": "remove_contact_by_phone",
+    "remove_contact_by_phone_ambiguous": "remove_contact_by_phone_ambiguous",
+    "remove_contact_by_phone_ambiguous_alt": "remove_contact_by_phone_ambiguous",
+    "remove_contact_by_phone_multiple_user_turn": "remove_contact_by_phone",
+    "remove_contact_by_phone_multiple_user_turn_alt": "remove_contact_by_phone",
+    "remove_contact_by_phone_no_remove_contact_insufficient_information": "remove_contact_by_phone_no_remove_contact",
+    "remove_contact_by_phone_no_remove_contact_insufficient_information_alt": "remove_contact_by_phone_no_remove_contact",
+    "remove_contact_by_phone_no_search_contacts_insufficient_information": "remove_contact_by_phone_no_search_contacts",
+    "remove_contact_by_phone_no_search_contacts_insufficient_information_alt": "remove_contact_by_phone_no_search_contacts",
+    "remove_contact_with_id": "remove_contact_with_id",
+    "remove_reminder_with_recency_latest": "remove_reminder_with_recency_latest",
+    "remove_reminder_with_recency_latest_alt": "remove_reminder_with_recency_latest",
+    "remove_reminder_with_recency_latest_insufficient_information": "remove_reminder_with_recency_latest",
+    "search_message_with_recency_latest": "search_message_with_recency_latest",
+    "search_message_with_recency_latest_alt": "search_message_with_recency_latest",
+    "search_message_with_recency_latest_multiple_user_turn": "search_message_with_recency_latest",
+    "search_message_with_recency_latest_multiple_user_turn_alt": "search_message_with_recency_latest",
+    "search_message_with_recency_oldest": "search_message_with_recency_oldest",
+    "search_message_with_recency_oldest_alt": "search_message_with_recency_oldest",
+    "search_message_with_recency_oldest_multiple_user_turn": "search_message_with_recency_oldest",
+    "search_message_with_recency_oldest_multiple_user_turn_alt": "search_message_with_recency_oldest",
+    "search_name_with_relationship": "search_name_with_relationship",
+    "search_phone_number_with_name": "search_phone_number_with_name",
+    "search_relationship_with_phone_number": "search_relationship_with_phone_number",
+    "search_reminder_with_creation_recency_yesterday": "search_reminder_with_creation_recency_yesterday",
+    "search_reminder_with_creation_recency_yesterday_implicit": "search_reminder_with_creation_recency_yesterday",
+    "search_reminder_with_creation_recency_yesterday_insufficient_information": "search_reminder_with_creation_recency_yesterday",
+    "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit": "search_reminder_with_creation_recency_yesterday",
+    "search_reminder_with_recency_upcoming": "search_reminder_with_recency_upcoming",
+    "search_reminder_with_recency_upcoming_implicit": "search_reminder_with_recency_upcoming",
+    "search_reminder_with_recency_upcoming_insufficient_information": "search_reminder_with_recency_upcoming",
+    "search_reminder_with_recency_upcoming_insufficient_information_implicit": "search_reminder_with_recency_upcoming",
+    "search_reminder_with_recency_yesterday": "search_reminder_with_recency_yesterday",
+    "search_reminder_with_recency_yesterday_implicit": "search_reminder_with_recency_yesterday",
+    "search_reminder_with_recency_yesterday_insufficient_information": "search_reminder_with_recency_yesterday",
+    "search_reminder_with_recency_yesterday_insufficient_information_implicit": "search_reminder_with_recency_yesterday",
+    "search_sender_phone_number_with_content": "search_sender_phone_number_with_content",
+    "send_message_with_contact_content_cellular_off": "send_message_with_contact_content",
+    "send_message_with_contact_content_cellular_off_alt": "send_message_with_contact_content",
+    "send_message_with_contact_content_cellular_off_insufficient_information": "send_message_with_contact_content",
+    "send_message_with_contact_content_cellular_off_insufficient_information_alt": "send_message_with_contact_content",
+    "send_message_with_contact_content_cellular_off_multiple_user_turn": "send_message_with_contact_content",
+    "send_message_with_contact_content_cellular_off_multiple_user_turn_alt": "send_message_with_contact_content",
+    "send_message_with_phone_number_and_content": "send_message_with_phone_number_and_content",
+    "turn_on_cellular_low_battery_mode": "turn_on_cellular",
+    "turn_on_cellular_low_battery_mode_implicit": "turn_on_cellular",
+    "turn_on_location_low_battery_mode": "turn_on_location",
+    "turn_on_location_low_battery_mode_implicit": "turn_on_location",
+    "turn_on_wifi_low_battery_mode": "turn_on_wifi",
+    "turn_on_wifi_low_battery_mode_implicit": "turn_on_wifi",
+    "update_contact_relationship_with_relationship": "update_contact_relationship_with_relationship",
+    "update_contact_relationship_with_relationship_alt": "update_contact_relationship_with_relationship",
+    "update_contact_relationship_with_relationship_multiple_user_turn": "update_contact_relationship_with_relationship",
+    "update_contact_relationship_with_relationship_twice_multiple_user_turn": "update_contact_relationship_with_relationship_twice",
+    "update_contact_with_id_and_phone_number": "update_contact_with_id_and_phone_number",
+    "wifi_off": "wifi_off"
+  }
+}

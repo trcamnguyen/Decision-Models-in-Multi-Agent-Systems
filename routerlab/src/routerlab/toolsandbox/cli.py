@@ -10,9 +10,10 @@ from pathlib import Path
 from ..database.clients import ChatClient
 from . import PROTOCOL, UPSTREAM_REVISION
 from .config import config_digest, load_config
-from .contracts import ACTIONS, EpisodeState
-from .current_state import CURRENT_STATE_CONTRACT, current_payload
+from .contracts import ACTIONS, ROUTED_ROLES, EpisodeState
+from .current_state import CURRENT_STATE_CONTRACT, CURRENT_STATE_CONTRACTS, current_payload, uses_exact_tools
 from .evaluator import aggregate
+from .maps import maps_provider
 from .official import (
     RAPID_API_TOOLS,
     ToolSandboxUnavailable,
@@ -82,7 +83,7 @@ def _preflight(config: dict, *, require_credentials: bool = True) -> dict:
             RAPID_API_TOOLS.intersection(item.get("required_tools", []))
             for item in manifest.get("episodes", [])
         )
-        if needs_rapid and not os.getenv("RAPID_API_KEY"):
+        if require_credentials and needs_rapid and not os.getenv("RAPID_API_KEY"):
             errors.append("RAPID_API_KEY is required by map/weather/stock/currency scenarios in this manifest")
     except Exception as exc:
         return {"ok": False, "errors": [f"ToolSandbox dataset: {exc}"]}
@@ -175,16 +176,27 @@ def probe_command(args) -> int:
                 "allowed_actions": list(ACTIONS),
                 "budget": {"executor_steps_remaining": 8, "tool_calls_remaining": 12},
             }
-            if config["workflow"].get("state_contract") == CURRENT_STATE_CONTRACT:
+            contract = config["workflow"].get("state_contract")
+            if contract in CURRENT_STATE_CONTRACTS:
                 state = EpisodeState("probe", (), dialogue=payload["user_dialogue"])
                 budget = config["budget"]
                 payload = {
-                    **current_payload(state, budget["max_executor_steps"], budget["max_tool_calls"]),
+                    **current_payload(
+                        state, budget["max_executor_steps"], budget["max_tool_calls"], contract=contract,
+                    ),
                     "allowed_actions": payload["allowed_actions"],
-                    "available_capabilities_by_role": payload["available_capabilities_by_role"],
-                    "coordination": {"final_response_ready": False},
                     "last_dispatch": None,
                 }
+                if uses_exact_tools(config["workflow"]):
+                    payload["available_tools_by_role"] = {role: [] for role in ROUTED_ROLES}
+                    payload["available_tools_by_role"]["personal_context_retriever"] = ["search_contacts"]
+                else:
+                    payload["available_capabilities_by_role"] = {
+                        "clarification_specialist": ["user_clarification"],
+                        "personal_context_retriever": ["personal_data_read"],
+                    }
+                if contract == CURRENT_STATE_CONTRACT:
+                    payload["coordination"] = {"final_response_ready": False}
                 if config["workflow"].get("routing_streaks"):
                     payload["coordination"].update(state.dispatch_streaks())
             decision = policy.select(payload, None, time.monotonic() + 60)
@@ -220,12 +232,17 @@ def run_command(args) -> int:
     else:
         policy = None
     episodes = manifest["episodes"][:args.limit] if args.limit else manifest["episodes"]
-    for index, spec in enumerate(episodes, 1):
-        if spec["task_id"] in store.completed:
-            continue
-        print(f"[{index}/{len(episodes)}] {spec['task_id']}", flush=True)
-        public, private = run_episode_with_retry(spec, scenarios, config, clients, policy)
-        store.write(public, private)
+    map_events = []
+    with maps_provider(config["services"]["maps_backend"], map_events):
+        for index, spec in enumerate(episodes, 1):
+            if spec["task_id"] in store.completed:
+                continue
+            print(f"[{index}/{len(episodes)}] {spec['task_id']}", flush=True)
+            map_events.clear()
+            public, private = run_episode_with_retry(spec, scenarios, config, clients, policy)
+            if map_events:
+                public["maps_requests"] = map_events.copy()
+            store.write(public, private)
     print(json.dumps(store.summarize(), indent=2))
     return 0
 
@@ -259,6 +276,8 @@ def summarize_command(args) -> int:
 
 
 def add_parser(subparsers) -> None:
+    from .native_cli import add_parser as add_native_parser
+
     root = subparsers.add_parser("toolsandbox", help="ToolSandbox sequential routing benchmark")
     commands = root.add_subparsers(dest="toolsandbox_command", required=True)
     inventory = commands.add_parser("inventory")
@@ -290,3 +309,4 @@ def add_parser(subparsers) -> None:
     summarize.add_argument("--run-dir", required=True)
     summarize.add_argument("--output")
     summarize.set_defaults(handler=summarize_command)
+    add_native_parser(commands)

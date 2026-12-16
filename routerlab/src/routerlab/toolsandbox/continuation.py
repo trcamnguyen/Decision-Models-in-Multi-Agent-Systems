@@ -35,6 +35,8 @@ def observed_device_state(events: list[dict], *, use_tool_errors: bool = False) 
         for setting in DEVICE_SETTINGS
     }
     for event in events:
+        if event.get("cached_from"):
+            continue
         if event.get("error"):
             if use_tool_errors and (requirement := device_requirement(str(event["error"]))):
                 setting, required_value = requirement
