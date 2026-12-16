@@ -607,14 +607,18 @@ def test_official_environment_records_tools_in_upstream_evaluator():
         load_named_scenarios(42), "search_sender_phone_number_with_content"
     )
     before = environment.evaluate().milestone_similarity
+    call_ids = ["01a277c5654c0fd76436e3fa9fbf6c30", "call_2"]
     events = environment.execute_tool_calls(
         "personal_context_retriever",
-        [{"id": "call_1", "name": "search_messages", "arguments": {"content": "GPU"}}],
+        [{"id": call_id, "name": "search_messages", "arguments": {"content": "GPU"}} for call_id in call_ids],
         start_index=0,
     )
     after = environment.evaluate().milestone_similarity
-    assert events[0]["error"] is None
-    assert events[0]["tool"] == "search_messages"
+    assert [event["event_id"] for event in events] == ["tool-1", "tool-2"]
+    assert all(event["error"] is None and event["tool"] == "search_messages" for event in events)
+    tool_requests = [message for message in environment._messages() if message.openai_tool_call_id in call_ids
+                     and message.sender == environment.api["RoleType"].AGENT]
+    assert [message.openai_tool_call_id for message in tool_requests] == call_ids
     assert after > before
 
 

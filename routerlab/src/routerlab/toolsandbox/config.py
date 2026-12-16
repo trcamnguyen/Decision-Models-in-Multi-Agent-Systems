@@ -9,7 +9,10 @@ import yaml
 
 from . import PROTOCOL, UPSTREAM_REVISION
 from .contracts import ACTIONS, ROUTED_ROLES
-from .current_state import CURRENT_STATE_CONTRACT
+from .current_state import (
+    CURRENT_STATE_CONTRACT, CURRENT_STATE_CONTRACTS, OUTCOME_STATE_CONTRACT, TOOL_RESPONSE_CONTRACT,
+)
+from .routing_review import PROGRESS, TERMINAL
 
 
 DEFAULTS = {
@@ -78,6 +81,9 @@ def validate(config: dict) -> None:
     method = config["workflow"].get("method")
     if method not in ("e1", "e2", "e3"):
         raise ValueError("workflow.method must be e1, e2 or e3")
+    single_dispatch_cap = config["workflow"].get("single_agent_dispatch_cap", False)
+    if not isinstance(single_dispatch_cap, bool) or (single_dispatch_cap and method != "e1"):
+        raise ValueError("workflow.single_agent_dispatch_cap is a boolean option for e1")
     router = config["workflow"].get("router")
     if method == "e3" and router not in ("heuristic", "decision_model", "model"):
         raise ValueError("Unknown E3 router")
@@ -92,15 +98,43 @@ def validate(config: dict) -> None:
     if executor_context not in ("v5", "journal_v1"):
         raise ValueError("workflow.executor_context must be v5 or journal_v1")
     state_contract = config["workflow"].get("state_contract", "v5")
-    if state_contract not in ("v5", CURRENT_STATE_CONTRACT):
-        raise ValueError(f"workflow.state_contract must be v5 or {CURRENT_STATE_CONTRACT}")
-    if state_contract == CURRENT_STATE_CONTRACT and (router_state != "evidence_only" or executor_context != "v5"):
-        raise ValueError(f"{CURRENT_STATE_CONTRACT} requires evidence_only and cannot be combined with journal_v1")
+    if state_contract not in ("v5", *CURRENT_STATE_CONTRACTS):
+        raise ValueError(f"workflow.state_contract must be one of {('v5', *CURRENT_STATE_CONTRACTS)}")
+    if state_contract in CURRENT_STATE_CONTRACTS:
+        local_current_state = (
+            method == "e1" and state_contract == TOOL_RESPONSE_CONTRACT
+        ) or config["workflow"].get("operation_handoff") is True
+        if executor_context != "v5" or (router_state != "evidence_only" and not local_current_state):
+            raise ValueError(f"{state_contract} requires evidence_only for routed workflows and cannot be combined with journal_v1")
+    operations = config["workflow"].get("operation_handoff", False)
+    if not isinstance(operations, bool) or (operations and state_contract != OUTCOME_STATE_CONTRACT):
+        raise ValueError(f"workflow.operation_handoff is a boolean option for {OUTCOME_STATE_CONTRACT}")
+    grounding = config["workflow"].get("operation_grounding", False)
+    if not isinstance(grounding, bool) or (grounding and not operations):
+        raise ValueError("workflow.operation_grounding requires operation_handoff")
+    observe_repeats = config["workflow"].get("observe_tool_repeats", False)
+    if not isinstance(observe_repeats, bool) or (observe_repeats and not operations):
+        raise ValueError("workflow.observe_tool_repeats is a boolean option that requires operation_handoff")
+    exact_tools = config["workflow"].get("exact_tools", False)
+    if not isinstance(exact_tools, bool) or (exact_tools and state_contract != CURRENT_STATE_CONTRACT):
+        raise ValueError(f"workflow.exact_tools is a boolean opt-in for {CURRENT_STATE_CONTRACT}")
     routing_streaks = config["workflow"].get("routing_streaks", False)
     if not isinstance(routing_streaks, bool):
         raise ValueError("workflow.routing_streaks must be boolean")
-    if routing_streaks and state_contract != CURRENT_STATE_CONTRACT:
-        raise ValueError(f"workflow.routing_streaks requires {CURRENT_STATE_CONTRACT}")
+    if routing_streaks and state_contract not in CURRENT_STATE_CONTRACTS:
+        raise ValueError("workflow.routing_streaks requires a current-state contract")
+    handoff = config["workflow"].get("evidence_handoff", False)
+    if not isinstance(handoff, bool) or (handoff and state_contract != OUTCOME_STATE_CONTRACT):
+        raise ValueError(f"workflow.evidence_handoff is a boolean opt-in for {OUTCOME_STATE_CONTRACT}")
+    direct_clarification = config["workflow"].get("direct_clarification", False)
+    if not isinstance(direct_clarification, bool) or (direct_clarification and not (handoff or operations)):
+        raise ValueError("workflow.direct_clarification requires evidence_handoff or operation_handoff")
+    review = config["workflow"].get("routing_review")
+    if review is not None and (review not in (TERMINAL, PROGRESS) or not handoff):
+        raise ValueError("workflow.routing_review must be terminal or progress and requires evidence_handoff")
+    fill_reply = config["workflow"].get("fill_read_reply", False)
+    if not isinstance(fill_reply, bool) or (fill_reply and not handoff):
+        raise ValueError("workflow.fill_read_reply is a boolean option and requires evidence_handoff")
     sequence = config["workflow"].get("fixed_sequence", [])
     if any(action not in ACTIONS for action in sequence):
         raise ValueError("fixed_sequence contains an unknown action")

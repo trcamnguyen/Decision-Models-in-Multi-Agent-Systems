@@ -234,7 +234,11 @@ class OfficialEnvironment:
         }
 
     def available_tools(self, role: str) -> dict:
+        if role == "outcome_verifier" and getattr(self, "operation_pool", False):
+            return {}
         allowed = ALL_AGENT_TOOLS if role == "single_agent" else ROLE_TOOLS[role]
+        if role == "device_state_recovery_specialist" and getattr(self, "operation_grounding", False):
+            allowed = allowed - {"get_current_location"}
         tools = {
             name: tool for name, tool in self._all_agent_tools().items()
             if tool.__name__ in allowed
@@ -243,6 +247,10 @@ class OfficialEnvironment:
 
     def tool_schemas(self, role: str) -> list[dict]:
         return [_tool_schema(name, tool) for name, tool in self.available_tools(role).items()]
+
+    def available_tools_by_role(self, *, single_agent: bool = False) -> dict[str, list[str]]:
+        roles = ("single_agent",) if single_agent else ROUTED_ROLES
+        return {role: sorted(self.available_tools(role)) for role in roles}
 
     def available_capabilities_by_role(self) -> dict[str, list[str]]:
         """Expose scenario-enabled capability groups, not tool-selection details."""
@@ -303,7 +311,8 @@ class OfficialEnvironment:
         available = self.available_tools(role)
         events = []
         for offset, call in enumerate(calls):
-            event_id = f"tool-{start_index + offset + 1}"
+            call_index = start_index + offset + 1
+            event_id = f"tool-{call_index}"
             agent_name = str(call.get("name", ""))
             tool = available.get(agent_name)
             if tool is None:
@@ -316,12 +325,13 @@ class OfficialEnvironment:
                 })
                 continue
             actual_name = tool.__name__
-            safe_id = re.sub(r"\W", "_", str(call.get("id") or event_id))
+            # Provider IDs are opaque and may begin with digits.
+            variable = f"routerlab_tool_{call_index}"
             arguments = call.get("arguments") if isinstance(call.get("arguments"), dict) else {}
             code = (
-                f"{safe_id}_parameters = {arguments!r}\n"
-                f"{safe_id}_response = {actual_name}(**{safe_id}_parameters)\n"
-                f"print(repr({safe_id}_response))"
+                f"{variable}_parameters = {arguments!r}\n"
+                f"{variable}_response = {actual_name}(**{variable}_parameters)\n"
+                f"print(repr({variable}_response))"
             )
             self._add_message(self.api["Message"](
                 sender=roles.AGENT,

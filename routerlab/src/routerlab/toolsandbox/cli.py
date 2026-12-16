@@ -10,8 +10,8 @@ from pathlib import Path
 from ..database.clients import ChatClient
 from . import PROTOCOL, UPSTREAM_REVISION
 from .config import config_digest, load_config
-from .contracts import ACTIONS, EpisodeState
-from .current_state import CURRENT_STATE_CONTRACT, current_payload
+from .contracts import ACTIONS, ROUTED_ROLES, EpisodeState
+from .current_state import CURRENT_STATE_CONTRACT, CURRENT_STATE_CONTRACTS, current_payload, uses_exact_tools
 from .evaluator import aggregate
 from .official import (
     RAPID_API_TOOLS,
@@ -175,16 +175,27 @@ def probe_command(args) -> int:
                 "allowed_actions": list(ACTIONS),
                 "budget": {"executor_steps_remaining": 8, "tool_calls_remaining": 12},
             }
-            if config["workflow"].get("state_contract") == CURRENT_STATE_CONTRACT:
+            contract = config["workflow"].get("state_contract")
+            if contract in CURRENT_STATE_CONTRACTS:
                 state = EpisodeState("probe", (), dialogue=payload["user_dialogue"])
                 budget = config["budget"]
                 payload = {
-                    **current_payload(state, budget["max_executor_steps"], budget["max_tool_calls"]),
+                    **current_payload(
+                        state, budget["max_executor_steps"], budget["max_tool_calls"], contract=contract,
+                    ),
                     "allowed_actions": payload["allowed_actions"],
-                    "available_capabilities_by_role": payload["available_capabilities_by_role"],
-                    "coordination": {"final_response_ready": False},
                     "last_dispatch": None,
                 }
+                if uses_exact_tools(config["workflow"]):
+                    payload["available_tools_by_role"] = {role: [] for role in ROUTED_ROLES}
+                    payload["available_tools_by_role"]["personal_context_retriever"] = ["search_contacts"]
+                else:
+                    payload["available_capabilities_by_role"] = {
+                        "clarification_specialist": ["user_clarification"],
+                        "personal_context_retriever": ["personal_data_read"],
+                    }
+                if contract == CURRENT_STATE_CONTRACT:
+                    payload["coordination"] = {"final_response_ready": False}
                 if config["workflow"].get("routing_streaks"):
                     payload["coordination"].update(state.dispatch_streaks())
             decision = policy.select(payload, None, time.monotonic() + 60)

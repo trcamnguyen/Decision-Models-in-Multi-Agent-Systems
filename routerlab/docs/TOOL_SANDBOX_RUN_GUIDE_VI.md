@@ -1,4 +1,6 @@
-# Hướng dẫn chạy ToolSandbox dynamic routing v5
+# Hướng dẫn chạy ToolSandbox
+
+Kết quả dùng trong báo cáo chính thức nằm trong [thiết kế, cấu hình và bảng kết quả 129 task](TOOL_SANDBOX_OFFICIAL_PROTOCOL_VI.md). Single agent và các role chuyên biệt cùng dùng tối đa 7 tool call mỗi dispatch. Các lệnh pilot và cấu hình lịch sử được ghi bên dưới.
 
 Các lệnh dưới đây dành cho pilot và các cấu hình có sẵn. Xem [hướng dẫn tái lập bảng 129 task](TOOL_SANDBOX_V1_REPRODUCTION_VI.md) để chạy các cấu hình của harness v1 đã dùng trong [báo cáo chất lượng và chi phí](TOOL_SANDBOX_V1_PERFORMANCE_COST_REPORT_VI.md).
 
@@ -110,7 +112,7 @@ python -m routerlab.cli toolsandbox summarize --run-dir runs\toolsandbox\<run_na
 - Expert: `Qwen/Qwen3.5-9B`.
 - Một executor ở mỗi step; router chỉ chọn role hoặc `STOP`.
 - Pilot budget: 8 executor steps, 12 tool calls, tối đa 4 tool calls/dispatch.
-- Metric: `similarity`, `milestone_similarity`, `minefield_similarity`, `turn_count`; không dùng pass threshold tự định nghĩa.
+- Evaluator upstream báo `similarity`, `milestone_similarity`, `minefield_similarity` và `turn_count`. Bảng so sánh 129 task dùng [End-task Pass v1](TOOL_SANDBOX_END_TASK_PASS_RUBRIC_V1_VI.md) làm chỉ số chính và giữ `similarity` để đối chiếu.
 - Tool pool cho phép overlap theo công việc tự nhiên: role transaction tự chuẩn hóa thời gian/vị trí và đọc đối tượng cần mutate; verifier có các read-only tool xuyên domain.
 - Intermediate expert response chỉ là candidate nội bộ. Clarification question được gửi ngay; final response chỉ được phát một lần khi router chọn `STOP`.
 - Router nhận `available_capabilities_by_role` theo nhóm capability đang có trong scenario, không nhận tool schema hoặc mô tả cách dùng tool.
