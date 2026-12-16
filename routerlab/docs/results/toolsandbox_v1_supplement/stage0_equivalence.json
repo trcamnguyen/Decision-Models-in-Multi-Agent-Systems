@@ -1,14 +1,14 @@
 {
   "digests": {
-    "raw": "dc0b04429997067c32d6cca02168c1fe4e0d412be8b3a3fa3622107af0227640",
-    "lf_normalised": "ed770e96132e91073e37b9eced7995759b0f16937758ace79ff046ca0da01abf",
+    "raw": "215fef5fb00f512535ccc7ac92f3e0f3fe60e17b90455e99f59906990b7f4a32",
+    "lf_normalised": "3e4dc617de083c245300e339b3ac9258c8ee42bd2e21284d318d7701c5da5e97",
     "raw_matches_recorded": false,
     "lf_matches_recorded": false,
     "recorded": [
       "9c53d3fe1d5de4f838914b9200939a4fd75b9af5d1fe714afb8243c76e05a0f3",
       "f52902a4fa7f1d5e2a26d39e86450ad8c88f57603bbe07be8738c70cb3427463"
     ],
-    "files": 37
+    "files": 47
   },
   "batch_config": {
     "jev114": {
@@ -101,6 +101,111 @@
       "task_set_ok": true,
       "mean_executor_matches_audit": true,
       "mean_tool_matches_audit": true
+    }
+  },
+  "policy_contracts_equal_v1": {
+    "v1_report/jev.json": true,
+    "v1_report/gemini.json": true,
+    "v1_report/luna.json": true,
+    "v1_report/clef2.json": true,
+    "v1_report/jev114.json": true,
+    "v1_report/drex15.json": true,
+    "v1_report/pplx13.json": true,
+    "v1_report/liquid.json": true,
+    "v1_report/mammoth.json": true,
+    "v1_report/deepseek.json": true,
+    "v1_report/luna_json.json": true,
+    "v1_report/qwen4.json": true,
+    "v1_report/gemini38.json": true,
+    "v1_supplement/fixed.json": true,
+    "v1_supplement/laya.json": true,
+    "v1_supplement/pplx11.json": true,
+    "v1_supplement/qwen25_7b.json": true,
+    "v1_supplement/qwen38_27b.json": true,
+    "v1_supplement/random.json": true
+  },
+  "tool_call_id_syntax_errors_v1": {
+    "jev": {
+      "tool_events": 799,
+      "syntax_error_from_call_id": 3,
+      "tasks": [
+        "find_days_till_holiday_wifi_off_multiple_user_turn",
+        "find_stock_symbol_with_company_name_low_battery_mode",
+        "update_contact_relationship_with_relationship"
+      ]
+    },
+    "deepseek": {
+      "tool_events": 693,
+      "syntax_error_from_call_id": 3,
+      "tasks": [
+        "find_stock_symbol_with_company_name_low_battery_mode",
+        "search_reminder_with_recency_yesterday",
+        "turn_on_cellular_low_battery_mode_implicit"
+      ]
+    },
+    "single": {
+      "tool_events": 1421,
+      "syntax_error_from_call_id": 1,
+      "tasks": [
+        "add_contact_with_name_and_phone_number"
+      ]
+    },
+    "gemini": {
+      "tool_events": 791,
+      "tasks": []
+    },
+    "luna": {
+      "tool_events": 887,
+      "syntax_error_from_call_id": 2,
+      "tasks": [
+        "find_stock_symbol_with_company_name_low_battery_mode",
+        "send_message_with_contact_content_cellular_off_alt"
+      ]
+    },
+    "clef2": {
+      "tool_events": 643,
+      "tasks": []
+    },
+    "jev114": {
+      "tool_events": 781,
+      "syntax_error_from_call_id": 1,
+      "tasks": [
+        "turn_on_location_low_battery_mode"
+      ]
+    },
+    "drex15": {
+      "tool_events": 778,
+      "tasks": []
+    },
+    "pplx13": {
+      "tool_events": 658,
+      "syntax_error_from_call_id": 1,
+      "tasks": [
+        "add_reminder_content_and_weekday_delta_and_time_alt"
+      ]
+    },
+    "luna_json": {
+      "tool_events": 858,
+      "tasks": []
+    },
+    "qwen4": {
+      "tool_events": 718,
+      "tasks": []
+    },
+    "gemini38": {
+      "tool_events": 701,
+      "tasks": []
+    },
+    "liquid": {
+      "tool_events": 631,
+      "syntax_error_from_call_id": 1,
+      "tasks": [
+        "find_days_till_holiday_insufficient_information"
+      ]
+    },
+    "mammoth": {
+      "tool_events": 680,
+      "tasks": []
     }
   },
   "contract_and_cards": {

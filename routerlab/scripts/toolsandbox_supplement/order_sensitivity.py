@@ -26,6 +26,7 @@ import common
 from common import OLD_DECISION_MODELS, OLD_JSON_LLMS, OLD_ROUTERS, old_rows, task_groups
 from routerlab.decision_models import DecisionContract
 from routerlab.toolsandbox.contracts import ACTIONS
+from routerlab.toolsandbox.policies import _routing_contract
 from routerlab.toolsandbox.prompts import CARDS, CONTRACT
 
 STATES_FILE = common.RESULTS / "s7_states.json"
@@ -68,8 +69,8 @@ def permute_state(state: dict, order) -> dict:
     return out
 
 
-def permute_contract(order, contract: DecisionContract = CONTRACT) -> DecisionContract:
-    return DecisionContract(contract.name, contract.instructions, tuple((k, CARDS[k]) for k in order))
+def permute_contract(order, contract: DecisionContract = CONTRACT, cards: dict = CARDS) -> DecisionContract:
+    return DecisionContract(contract.name, contract.instructions, tuple((k, cards[k]) for k in order))
 
 
 def permute_response_format(response_format: dict, order) -> dict:
@@ -135,19 +136,22 @@ class DecisionCaller:
         from routerlab.config import DecisionModelConfig
         from routerlab.decision_models import build_decision_adapter
         self.config = config
+        # The contract and cards the frozen policies send for this config (v1: CONTRACT, CARDS).
+        self.contract, self.cards = _routing_contract(config)
         self.adapters = {}
         agent = None                      # load a local model (Laya) once, share it across orders
         for condition in CONDITIONS:
             order = order_for(condition)
             if order not in self.adapters:
                 self.adapters[order] = build_decision_adapter(
-                    DecisionModelConfig(**config["router_model"]), contract=permute_contract(order), agent=agent)
+                    DecisionModelConfig(**config["router_model"]),
+                    contract=permute_contract(order, self.contract, self.cards), agent=agent)
                 agent = getattr(self.adapters[order][1], "agent", None)
 
     def __call__(self, state: dict, order) -> dict:
         model, adapter = self.adapters[order]
         adapter.model = replace(model, timeout_seconds=self.config["requests"]["router_timeout_seconds"])
-        request = permute_state({**state, "agent_profiles": CARDS}, order)
+        request = permute_state({**state, "agent_profiles": self.cards}, order)
         result = adapter.decide(request)
         return {"action": result.choice, "valid": result.choice in ACTIONS and not result.metadata.get("refusal"),
                 "usage": asdict(result.usage), "metadata": dict(result.metadata),
@@ -159,6 +163,7 @@ class JsonCaller:
 
     def __init__(self, config: dict):
         self.config = config
+        self.contract, self.cards = _routing_contract(config)
 
     def __call__(self, state: dict, order) -> dict:
         from routerlab.database.clients import ChatClient
@@ -166,8 +171,8 @@ class JsonCaller:
         settings["extra_body"]["response_format"] = permute_response_format(
             settings["extra_body"]["response_format"], order)
         messages = [
-            {"role": "system", "content": CONTRACT.instructions + ' Return only JSON: {"action":"ROLE_ID_OR_STOP"}.'},
-            {"role": "user", "content": json.dumps(permute_state({**state, "agent_profiles": CARDS}, order),
+            {"role": "system", "content": self.contract.instructions + ' Return only JSON: {"action":"ROLE_ID_OR_STOP"}.'},
+            {"role": "user", "content": json.dumps(permute_state({**state, "agent_profiles": self.cards}, order),
                                                    ensure_ascii=False)},
         ]
         response = ChatClient(settings, self.config["requests"]).call(

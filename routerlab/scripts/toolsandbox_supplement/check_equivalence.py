@@ -191,6 +191,37 @@ def replay_executor(rows: dict[str, dict], config: dict) -> dict:
     return {**counts, "examples": examples}
 
 
+def check_policy_contracts() -> dict:
+    """The contract/cards TypedPolicy and GenerativePolicy build must equal the v1 CONTRACT/CARDS."""
+    from routerlab.toolsandbox.policies import _routing_contract
+    out = {}
+    paths = [common.ORIGINAL_CONFIGS / f"{m}.json" for m in OLD_ROUTERS] + sorted(common.SUPPLEMENT_CONFIGS.glob("*.json"))
+    for path in paths:
+        contract, cards = _routing_contract(load_config(path))
+        out[f"{path.parent.name}/{path.name}"] = contract == CONTRACT and cards == CARDS and list(cards) == list(CARDS)
+    return out
+
+
+def check_tool_call_ids() -> dict:
+    """v1 named the tool-code variable after the provider call id; ids starting with a digit made
+    invalid Python and the call failed with SyntaxError. The updated official.py uses a positional
+    name, so those calls would now execute. Count them in the retained traces."""
+    import re
+    out = {}
+    for method in OLD_TRACES:
+        counts, tasks = Counter(), []
+        for row in old_rows(method).values():
+            for event in row["trajectory"]:
+                executor = event.get("executor") or {}
+                for call in executor.get("tool_calls", []):
+                    counts["tool_events"] += 1
+                    if "SyntaxError" in str(call.get("error") or ""):
+                        counts["syntax_error_from_call_id"] += 1
+                        tasks.append(row["task_id"])
+        out[method] = {**counts, "tasks": sorted(set(tasks))}
+    return out
+
+
 def check_mapping() -> dict:
     audit = json.loads(common.AUDIT.read_text(encoding="utf-8"))["metrics"]
     out = {}
@@ -224,6 +255,8 @@ def main() -> int:
         "digests": digests(),
         "batch_config": check_batch_configs(),
         "trace_mapping": check_mapping(),
+        "policy_contracts_equal_v1": check_policy_contracts(),
+        "tool_call_id_syntax_errors_v1": check_tool_call_ids(),
         "contract_and_cards": check_contract(),
         "router_state_step0": check_router_states(config),
         "executor_replay": {m: replay_executor(old_rows(m), config) for m in ("jev114",) + tuple(

@@ -20,7 +20,10 @@ from collections import Counter
 import common
 from common import old_rows
 from routerlab.decision_models import _load_laya, _systemone_question
-from routerlab.toolsandbox.prompts import CARDS, CONTRACT
+from routerlab.toolsandbox.config import load_config
+from routerlab.toolsandbox.policies import _routing_contract
+
+CONTRACT, CARDS = _routing_contract(load_config(common.SUPPLEMENT_CONFIGS / "laya.json"))
 
 CHECKPOINT = "convaiinnovations/laya-typed-decisions"
 REVISION = "989e28febe5886389496fe13a8036c62b2a20ae0"

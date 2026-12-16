@@ -249,3 +249,18 @@ def test_rotation_of_logged_states_round_trips():
         for r in range(7):
             assert json.dumps(canonical_state(permute_state(copy.deepcopy(request), rotation(r))),
                               ensure_ascii=False) == json.dumps(request, ensure_ascii=False)
+
+
+# ----------------------------------------------------------------------------- updated base (781c4bb)
+@pytest.mark.parametrize("name", sorted(BASES))
+def test_policies_build_the_v1_contract_for_supplement_configs(name):
+    from routerlab.toolsandbox.policies import _routing_contract
+    config = load_config(NEW / name)
+    contract, cards = _routing_contract(config)
+    assert contract == CONTRACT and cards == CARDS and list(cards) == list(CARDS)
+    # none of the official cap-7 opt-ins may be switched on by the copied v1 configs
+    for flag in ("operation_handoff", "operation_grounding", "observe_tool_repeats", "exact_tools",
+                 "evidence_handoff", "direct_clarification", "routing_review", "fill_read_reply",
+                 "single_agent_dispatch_cap"):
+        assert not config["workflow"].get(flag)
+    assert config["services"] == {"maps_backend": "upstream"}
