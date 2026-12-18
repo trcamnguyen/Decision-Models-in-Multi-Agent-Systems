@@ -60,6 +60,12 @@ REPAIR_INSTRUCTIONS = (
 EVENT_FIELDS = ("event_id", "tool", "arguments", "result", "error", "cached_from", "rejected_proposal")
 
 
+def reached_environment(call: dict) -> bool:
+    """False for calls the harness answered itself: cached reads, refused proposals and other roles' tools."""
+    return not (call.get("cached_from") or call.get("rejected_proposal")
+                or call.get("error") == "tool_not_allowed_for_role")
+
+
 def digest(value: object) -> str:
     raw = json.dumps(value, ensure_ascii=False, sort_keys=True, default=str).encode()
     return hashlib.sha256(raw).hexdigest()
@@ -300,9 +306,9 @@ class _Episode:
             "artifact": {
                 "version": latest["version"],
                 "expert": latest["expert"],
-                "expert_responsibility": self.policy.cards[latest["expert"]],
                 **latest["output"],
             },
+            "expert_responsibilities": {role: self.policy.cards[role] for role in ROUTED_ROLES},
             "available_tools_by_role": self.environment.available_tools_by_role(),
         }
 
@@ -320,9 +326,7 @@ class _Episode:
     def review(self, progress):
         view = self.review_view()
         calls = self.outputs[-1]["output"]["tool_calls"]
-        event = self._log("review", state_hash=digest(view), attempts=[], executed_tool_calls=sum(
-            not call.get("cached_from") and not call.get("rejected_proposal") for call in calls
-        ))
+        event = self._log("review", state_hash=digest(view), attempts=[], executed_tool_calls=sum(map(reached_environment, calls)))
         messages = [
             {"role": "system", "content": REVIEW_PROMPT},
             {"role": "user", "content": json.dumps(view, ensure_ascii=False, default=str)},

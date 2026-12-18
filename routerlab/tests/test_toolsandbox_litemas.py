@@ -13,7 +13,7 @@ import yaml
 
 from routerlab.toolsandbox.config import load_config, validate
 from routerlab.toolsandbox.contracts import ROUTED_ROLES
-from routerlab.toolsandbox.litemas import LiteMASPolicy, parse_review, pool_fingerprint
+from routerlab.toolsandbox.litemas import LiteMASPolicy, parse_review, pool_fingerprint, reached_environment
 from routerlab.toolsandbox.workflow import run_episode_with_retry
 
 
@@ -182,6 +182,8 @@ def test_screener_and_reviewer_get_the_same_input_without_scoring_data(play):
     assert reviewed["artifact"]["tool_calls"][0]["outcome"] == "succeeded"
     assert [item["expert"] for item in reviewed["previous_outputs"]] == [CONTACT]
     assert result.screener.calls[0][0]["previous_outputs"] == []
+    assert set(reviewed["expert_responsibilities"]) == set(reviewed["available_tools_by_role"]) == set(ROUTED_ROLES)
+    assert all(reviewed["expert_responsibilities"].values())
     seen = json.dumps([result.screener.calls, result.reviewer.calls, result.router.calls])
     assert "secret_scenario_name" not in seen and "HIDDEN_CATEGORY" not in seen
 
@@ -231,3 +233,14 @@ def test_unparsable_review_is_retried_then_reported(play, config):
 def test_parse_review_rejects_malformed_verdicts(text):
     with pytest.raises(ValueError):
         parse_review(text)
+
+
+@pytest.mark.parametrize("call, expected", [
+    ({"error": None}, True),
+    ({"error": "NoDataError: no match"}, True),
+    ({"error": "tool_not_allowed_for_role"}, False),
+    ({"cached_from": "tool-1"}, False),
+    ({"rejected_proposal": "ungrounded"}, False),
+])
+def test_only_calls_that_reached_the_environment_count_as_executed(call, expected):
+    assert reached_environment(call) is expected

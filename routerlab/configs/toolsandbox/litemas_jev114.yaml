@@ -106,3 +106,5 @@ litemas:
     (partial progress) and recoverable_blocker (another role must unblock it) are valid and carry no message_to_user.'
   - 'Questions: the artifact passes if it asks the user only for information that the dialogue and the available
     tools cannot supply.'
+  - 'All criteria: for tool calls that have already executed, request a revision only if the consequence can still be
+    corrected by further calls or the report misstates what happened. Never ask to remove or undo an executed call.'
