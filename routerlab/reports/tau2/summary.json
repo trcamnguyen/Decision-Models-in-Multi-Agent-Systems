@@ -1,0 +1,289 @@
+{
+  "n": 54,
+  "totals": {
+    "single": {
+      "score": 40,
+      "agent_errors": 61,
+      "with_error": 20,
+      "tools": 426,
+      "wrong_domain": 33,
+      "invalid": 9,
+      "worker_calls": 975,
+      "worker_tokens": 19564994,
+      "user_tokens": 4118287,
+      "caller_usd": 0.0274166304,
+      "judge_usd": 0.1662085,
+      "routing": 0,
+      "screens": 0,
+      "drafts": 0,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 0,
+      "elapsed": 5319.997999999949,
+      "router_usd": 0,
+      "router_tokens": 0,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 19564994,
+      "transferred": 17,
+      "mms_checked": 10,
+      "mms_success": 8,
+      "max_steps": 0,
+      "non_domain_errors": 28,
+      "api_usd": 0.1936251304,
+      "median_seconds": 70.65600000000268,
+      "domains": {
+        "airline": 8,
+        "retail": 9,
+        "telecom": 23
+      }
+    },
+    "v31": {
+      "score": 43,
+      "agent_errors": 14,
+      "with_error": 11,
+      "tools": 393,
+      "wrong_domain": 1,
+      "invalid": 3,
+      "worker_calls": 878,
+      "worker_tokens": 7661469,
+      "user_tokens": 3390820,
+      "caller_usd": 0.022778188799999998,
+      "judge_usd": 0.07535275,
+      "routing": 913,
+      "screens": 0,
+      "drafts": 0,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 35,
+      "elapsed": 5561.069769100024,
+      "router_usd": 0.2465309,
+      "router_tokens": 2466222,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 10127691,
+      "transferred": 10,
+      "mms_checked": 10,
+      "mms_success": 10,
+      "max_steps": 0,
+      "non_domain_errors": 13,
+      "api_usd": 0.3446618388,
+      "median_seconds": 84.72210695000831,
+      "domains": {
+        "airline": 10,
+        "retail": 9,
+        "telecom": 24
+      }
+    },
+    "v32": {
+      "score": 40,
+      "agent_errors": 20,
+      "with_error": 13,
+      "tools": 404,
+      "wrong_domain": 5,
+      "invalid": 2,
+      "worker_calls": 910,
+      "worker_tokens": 7968516,
+      "user_tokens": 3494159,
+      "caller_usd": 0.0199644408,
+      "judge_usd": 0.08111225,
+      "routing": 997,
+      "screens": 0,
+      "drafts": 55,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 32,
+      "elapsed": 4902.180312300159,
+      "router_usd": 0.2823935,
+      "router_tokens": 2824932,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 10793448,
+      "transferred": 12,
+      "mms_checked": 10,
+      "mms_success": 9,
+      "max_steps": 0,
+      "non_domain_errors": 15,
+      "api_usd": 0.3834701908,
+      "median_seconds": 87.16313120000996,
+      "domains": {
+        "airline": 9,
+        "retail": 8,
+        "telecom": 23
+      }
+    },
+    "core": {
+      "score": 37,
+      "agent_errors": 18,
+      "with_error": 9,
+      "tools": 452,
+      "wrong_domain": 6,
+      "invalid": 2,
+      "worker_calls": 1132,
+      "worker_tokens": 10555396,
+      "user_tokens": 3425774,
+      "caller_usd": 0.0354127584,
+      "judge_usd": 0.07120825,
+      "routing": 1033,
+      "screens": 252,
+      "drafts": 252,
+      "reviews": 210,
+      "repairs": 139,
+      "stops": 40,
+      "elapsed": 8041.902455999894,
+      "router_usd": 0.137669784,
+      "router_tokens": 3333554,
+      "screen_usd": 0.086751546,
+      "screen_tokens": 2074251,
+      "review_usd": 0.1016343096,
+      "review_tokens": 1573098,
+      "service_tokens": 17536299,
+      "transferred": 18,
+      "mms_checked": 10,
+      "mms_success": 8,
+      "max_steps": 4,
+      "non_domain_errors": 12,
+      "api_usd": 0.432676648,
+      "median_seconds": 88.32704074998037,
+      "domains": {
+        "airline": 8,
+        "retail": 9,
+        "telecom": 20
+      }
+    }
+  },
+  "paired": {
+    "single": {
+      "wins": [
+        "telecom-043",
+        "airline-006",
+        "airline-005",
+        "retail-003"
+      ],
+      "losses": [
+        "telecom-018",
+        "airline-010",
+        "retail-092",
+        "airline-041",
+        "telecom-021",
+        "telecom-046",
+        "telecom-037"
+      ],
+      "exact_p": 0.548828125
+    },
+    "v31": {
+      "wins": [
+        "retail-035",
+        "retail-011",
+        "airline-021"
+      ],
+      "losses": [
+        "telecom-018",
+        "airline-010",
+        "retail-092",
+        "retail-094",
+        "airline-041",
+        "telecom-021",
+        "telecom-046",
+        "airline-013",
+        "telecom-037"
+      ],
+      "exact_p": 0.14599609375
+    },
+    "v32": {
+      "wins": [
+        "retail-035",
+        "retail-107",
+        "telecom-050",
+        "retail-044",
+        "airline-021"
+      ],
+      "losses": [
+        "telecom-018",
+        "retail-068",
+        "airline-010",
+        "retail-094",
+        "airline-041",
+        "telecom-021",
+        "telecom-046",
+        "telecom-037"
+      ],
+      "exact_p": 0.5810546875
+    }
+  },
+  "gates": {
+    "PASS": 41,
+    "ESCALATE": 211
+  },
+  "verdicts": {
+    "REVISE": 200,
+    "ACCEPT": 10
+  },
+  "outcomes": {
+    "executed": 51,
+    "returned": 139,
+    "withdrawn": 60,
+    "pending": 2
+  },
+  "tool_error_free": {
+    "wins": [
+      "telecom-033",
+      "retail-011",
+      "airline-040",
+      "telecom-043",
+      "airline-006",
+      "telecom-020",
+      "retail-094",
+      "airline-041",
+      "telecom-021",
+      "airline-005",
+      "airline-012",
+      "telecom-025",
+      "airline-050",
+      "retail-003"
+    ],
+    "losses": [
+      "retail-092",
+      "telecom-045",
+      "telecom-037"
+    ],
+    "exact_p": 0.012725830078125
+  },
+  "unique_proposals": 57,
+  "reviewed_tasks": 13,
+  "probe55": {
+    "counts": {
+      "no_error_PASS_ACCEPT": 38,
+      "no_error_ESCALATE_REVISE": 7,
+      "error_ESCALATE_REVISE": 2,
+      "no_error_ESCALATE_ACCEPT": 6,
+      "error_PASS_REVISE": 1,
+      "no_error_PASS_REVISE": 1
+    },
+    "api_usd": 0.04042194599999999
+  },
+  "transport_retries": 75,
+  "errors": [
+    {
+      "id": "retail-003",
+      "stage": "evaluation",
+      "kind": "APIError"
+    },
+    {
+      "id": "telecom-016",
+      "stage": "run",
+      "kind": "RateLimitError"
+    },
+    {
+      "id": "telecom-019",
+      "stage": "run",
+      "kind": "RateLimitError"
+    }
+  ]
+}

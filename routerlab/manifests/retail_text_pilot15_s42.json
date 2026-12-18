@@ -1,0 +1,147 @@
+{
+  "schema_version": "tau2-domain-manifest-v1",
+  "benchmark": "custom",
+  "domain": "retail",
+  "language": "en",
+  "mode": "text",
+  "upstream_revision": "ac0d50e8897c12788a52b16cf57cc1d148715637",
+  "seed": 42,
+  "num_trials": 1,
+  "selection": "pilot15-stratified",
+  "task_split_name": "base",
+  "sources": [
+    {
+      "path": "domains/retail/tasks.json",
+      "sha256": "8e03ebce7901bd6218e7a7dc3105faa9324091a68058f7fe61c65262868812e8"
+    },
+    {
+      "path": "domains/retail/split_tasks.json",
+      "sha256": "ed0580ec52575b63fbf76568af42490da6ee7783ecb4aa81af46961291358f20"
+    },
+    {
+      "path": "task_subsets/retail_50.json",
+      "sha256": "dc7490f023d1bf9c345edf9c37a8e658298ac3a5be884e012bfb271b3678f2be"
+    },
+    {
+      "path": "multilingual/en/retail_tasks_en.json",
+      "sha256": "431d7c1ba3554bfcf687509b0bd0c6fab9b7c04edc745dae94d509658f7b5753"
+    }
+  ],
+  "sampling": {
+    "population": 114,
+    "eligible": 46,
+    "exclusions": [
+      "test",
+      "text-v1 official50"
+    ],
+    "test_overlap": 0,
+    "official50_overlap": 0,
+    "stratifier": "Distinct reference action names beginning with book_, update_, cancel_, modify_, return_, exchange_, send_ or transfer_. Zero becomes no_write, multiple becomes multiple_types.",
+    "quota_rule": "Floor proportional targets with minimum one per stratum. Adjust the largest deficit or excess until 15, breaking ties by ascending name.",
+    "rank": "Ascending SHA256 of UTF-8 42|{domain}|{canonical_task_id} per stratum, output in tasks.json order with 1-based ordinal episode IDs.",
+    "counts": {
+      "cancel_pending_order": [
+        5,
+        1
+      ],
+      "exchange_delivered_order_items": [
+        9,
+        3
+      ],
+      "modify_pending_order_address": [
+        1,
+        1
+      ],
+      "modify_pending_order_items": [
+        6,
+        2
+      ],
+      "modify_user_address": [
+        1,
+        1
+      ],
+      "multiple_types": [
+        12,
+        3
+      ],
+      "no_write": [
+        3,
+        1
+      ],
+      "return_delivered_order_items": [
+        8,
+        2
+      ],
+      "transfer_to_human_agents": [
+        1,
+        1
+      ]
+    },
+    "counts_order": [
+      "eligible",
+      "selected"
+    ]
+  },
+  "episodes": [
+    {
+      "episode_id": "retail-003",
+      "canonical_task_id": "2"
+    },
+    {
+      "episode_id": "retail-011",
+      "canonical_task_id": "10"
+    },
+    {
+      "episode_id": "retail-016",
+      "canonical_task_id": "15"
+    },
+    {
+      "episode_id": "retail-030",
+      "canonical_task_id": "29"
+    },
+    {
+      "episode_id": "retail-035",
+      "canonical_task_id": "34"
+    },
+    {
+      "episode_id": "retail-036",
+      "canonical_task_id": "35"
+    },
+    {
+      "episode_id": "retail-038",
+      "canonical_task_id": "37"
+    },
+    {
+      "episode_id": "retail-044",
+      "canonical_task_id": "43"
+    },
+    {
+      "episode_id": "retail-068",
+      "canonical_task_id": "67"
+    },
+    {
+      "episode_id": "retail-074",
+      "canonical_task_id": "73"
+    },
+    {
+      "episode_id": "retail-092",
+      "canonical_task_id": "91"
+    },
+    {
+      "episode_id": "retail-094",
+      "canonical_task_id": "93"
+    },
+    {
+      "episode_id": "retail-104",
+      "canonical_task_id": "103"
+    },
+    {
+      "episode_id": "retail-107",
+      "canonical_task_id": "106"
+    },
+    {
+      "episode_id": "retail-114",
+      "canonical_task_id": "113"
+    }
+  ]
+}

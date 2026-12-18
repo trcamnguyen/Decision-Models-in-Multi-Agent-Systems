@@ -1,5 +1,13 @@
 # Dynamic Router Lab
 
+## τ²-Bench · Pilot54
+
+[Báo cáo phát triển](routerlab/docs/TAU2_DEVELOPMENT_REPORT_VI.md) · [Cài đặt và kiểm tra](routerlab/docs/TAU2_REPRODUCTION_VI.md) · [Dữ liệu và kết quả](routerlab/reports/tau2/README.md)
+
+Nhánh này bổ sung Telecom, Airline và Retail trên nền RouterLab của nhánh `codex/toolsandbox-dynamic-routing`. Chạy `python -B routerlab/scripts/verify_tau2_report.py` từ thư mục gốc để tính lại kết quả Pilot54 mà không cần API.
+
+## MBPP+ and other RouterLab experiments
+
 This repository contains an independent experimental framework for evaluating dynamic
 executor routing in multi-agent code-generation systems.
 

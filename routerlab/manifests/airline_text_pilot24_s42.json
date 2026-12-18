@@ -1,0 +1,170 @@
+{
+  "schema_version": "tau2-domain-manifest-v1",
+  "benchmark": "custom",
+  "domain": "airline",
+  "language": "en",
+  "mode": "text",
+  "upstream_revision": "ac0d50e8897c12788a52b16cf57cc1d148715637",
+  "seed": 42,
+  "num_trials": 1,
+  "selection": "pilot24-stratified",
+  "task_split_name": "base",
+  "sources": [
+    {
+      "path": "domains/airline/tasks.json",
+      "sha256": "ccd8ba737b4cc371415af70151187788f728d6108d0916e73bb4317b40542052"
+    },
+    {
+      "path": "domains/airline/split_tasks.json",
+      "sha256": "b22ced4d9a9850ac9aea31c53bdcb6d6009058140bd9acc7db37c1d36222ba8b"
+    },
+    {
+      "path": "task_subsets/airline_50.json",
+      "sha256": "055b5d4f8a0a09d297226ee1fe6f2fb01115ac0953e705388fd3dc34b46998db"
+    }
+  ],
+  "sampling": {
+    "population": 50,
+    "eligible": 30,
+    "exclusions": [
+      "test"
+    ],
+    "test_overlap": 0,
+    "official50_overlap": 24,
+    "stratifier": "Distinct reference action names beginning with book_, update_, cancel_, modify_, return_, exchange_, send_ or transfer_. Zero becomes no_write, multiple becomes multiple_types.",
+    "quota_rule": "Floor proportional targets with minimum one per stratum. Adjust the largest deficit or excess until 24, breaking ties by ascending name.",
+    "rank": "Ascending SHA256 of UTF-8 42|{domain}|{canonical_task_id} per stratum, output in tasks.json order with 1-based ordinal episode IDs.",
+    "counts": {
+      "book_reservation": [
+        1,
+        1
+      ],
+      "cancel_reservation": [
+        2,
+        2
+      ],
+      "multiple_types": [
+        6,
+        5
+      ],
+      "no_write": [
+        17,
+        13
+      ],
+      "update_reservation_baggages": [
+        1,
+        1
+      ],
+      "update_reservation_flights": [
+        2,
+        1
+      ],
+      "update_reservation_passengers": [
+        1,
+        1
+      ]
+    },
+    "counts_order": [
+      "eligible",
+      "selected"
+    ]
+  },
+  "episodes": [
+    {
+      "episode_id": "airline-001",
+      "canonical_task_id": "0"
+    },
+    {
+      "episode_id": "airline-004",
+      "canonical_task_id": "3"
+    },
+    {
+      "episode_id": "airline-005",
+      "canonical_task_id": "4"
+    },
+    {
+      "episode_id": "airline-006",
+      "canonical_task_id": "5"
+    },
+    {
+      "episode_id": "airline-008",
+      "canonical_task_id": "7"
+    },
+    {
+      "episode_id": "airline-010",
+      "canonical_task_id": "9"
+    },
+    {
+      "episode_id": "airline-011",
+      "canonical_task_id": "10"
+    },
+    {
+      "episode_id": "airline-012",
+      "canonical_task_id": "11"
+    },
+    {
+      "episode_id": "airline-013",
+      "canonical_task_id": "12"
+    },
+    {
+      "episode_id": "airline-015",
+      "canonical_task_id": "14"
+    },
+    {
+      "episode_id": "airline-018",
+      "canonical_task_id": "17"
+    },
+    {
+      "episode_id": "airline-021",
+      "canonical_task_id": "20"
+    },
+    {
+      "episode_id": "airline-024",
+      "canonical_task_id": "23"
+    },
+    {
+      "episode_id": "airline-028",
+      "canonical_task_id": "27"
+    },
+    {
+      "episode_id": "airline-034",
+      "canonical_task_id": "33"
+    },
+    {
+      "episode_id": "airline-035",
+      "canonical_task_id": "34"
+    },
+    {
+      "episode_id": "airline-037",
+      "canonical_task_id": "36"
+    },
+    {
+      "episode_id": "airline-040",
+      "canonical_task_id": "39"
+    },
+    {
+      "episode_id": "airline-041",
+      "canonical_task_id": "40"
+    },
+    {
+      "episode_id": "airline-043",
+      "canonical_task_id": "42"
+    },
+    {
+      "episode_id": "airline-044",
+      "canonical_task_id": "43"
+    },
+    {
+      "episode_id": "airline-047",
+      "canonical_task_id": "46"
+    },
+    {
+      "episode_id": "airline-048",
+      "canonical_task_id": "47"
+    },
+    {
+      "episode_id": "airline-050",
+      "canonical_task_id": "49"
+    }
+  ]
+}

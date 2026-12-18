@@ -1,0 +1,54 @@
+{
+  "retail-038": {
+    "requests": 46,
+    "identical": 30,
+    "withdrawn": 15,
+    "pending": 1
+  },
+  "airline-040": {
+    "requests": 13,
+    "identical": 9,
+    "withdrawn": 4
+  },
+  "telecom-035": {
+    "requests": 23,
+    "identical": 14,
+    "withdrawn": 6,
+    "non_write": 3
+  },
+  "retail-092": {
+    "requests": 1,
+    "non_write": 1
+  },
+  "airline-041": {
+    "requests": 1,
+    "non_write": 1
+  },
+  "airline-044": {
+    "requests": 1,
+    "non_write": 1
+  },
+  "telecom-021": {
+    "requests": 52,
+    "identical": 35,
+    "withdrawn": 17
+  },
+  "airline-012": {
+    "requests": 33,
+    "non_write": 2,
+    "identical": 21,
+    "withdrawn": 10
+  },
+  "telecom-037": {
+    "requests": 26,
+    "identical": 15,
+    "withdrawn": 7,
+    "non_write": 4
+  },
+  "airline-021": {
+    "requests": 4,
+    "non_write": 1,
+    "identical": 2,
+    "withdrawn": 1
+  }
+}

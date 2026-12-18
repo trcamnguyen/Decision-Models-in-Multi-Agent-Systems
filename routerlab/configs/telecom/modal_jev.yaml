@@ -1,0 +1,43 @@
+method: dynamic
+enforce_communication_protocol: false
+output_dir: ../../runs/telecom/jev
+dataset:
+  manifest: ../../manifests/telecom_text_v1_pilot24_s42.json
+  seed: 42
+budget:
+  max_native_steps: 150
+  max_errors: 10
+  wall_time_seconds: 900
+worker:
+  num_retries: 2
+  mixed_response: tool_only
+  checkpoint: openai/qwen/qwen3.5-9b
+  revision: c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  api_base: modal:qwen35-9b
+  api_key_env: MODAL_PROXY_TOKEN
+  max_tokens: 512
+  temperature: 0
+  top_p: 1
+  timeout_seconds: 360
+  extra_body:
+    chat_template_kwargs:
+      enable_thinking: false
+user_simulator:
+  num_retries: 2
+  checkpoint: openrouter/deepseek/deepseek-v4.1-flash-1214
+  api_key_env: OPENROUTER_API_KEY
+  max_tokens: 512
+  temperature: 0
+  top_p: 1
+  timeout_seconds: 60
+  extra_body:
+    provider:
+      only: [together]
+      allow_fallbacks: false
+    reasoning:
+      enabled: false
+router_model:
+  name: jev
+  provider: openrouter
+  context_limit: 32768
+  timeout_seconds: 45
