@@ -2,6 +2,7 @@
 import argparse
 import glob
 import json
+import re
 import statistics
 from pathlib import Path
 
@@ -21,12 +22,12 @@ def rows(patterns):
             continue
         metrics = {row["task_id"]: row["metrics"] for row in read(path / "private_eval.jsonl")}
         for row in read(path / "public_trace.jsonl"):
-            yield path.name, row, metrics[row["task_id"]]
+            yield f"{re.sub(r'(_dev8_shard|_one|_)[0-9]+$', '', path.parent.name)}/{path.name}", row, metrics[row["task_id"]]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("run_dirs", nargs="+", help="Globs of run directories; grouped by run id")
+    parser.add_argument("run_dirs", nargs="+", help="Globs of run directories; grouped by run name (without shard number) and run id")
     args = parser.parse_args()
     groups = {}
     for run, row, metrics in rows(args.run_dirs):

@@ -22,7 +22,7 @@ Tính lại: `python scripts/toolsandbox_litemas/review_stats.py "runs/toolsandb
 
 ## Lời gọi đã chạy thì sửa không kịp (mục 10.3, bước 5)
 
-`executed_call_cases.jsonl` giữ nguyên hai trace của cùng một task, cả hai đều chạm minefield và được 0 điểm:
+`executed_call_cases.jsonl` giữ nguyên bốn trace. Hai trace đầu cùng một task, đều chạm minefield và được 0 điểm:
 
 - **dev-b:** expert gọi `modify_contact` vào liên hệ của chính người dùng trước khi được review. Reviewer phát hiện, nhưng số điện thoại đã bị đổi.
 - **dev-d:** expert gọi `modify_contact` với ID đoán. Reviewer đòi bỏ lời gọi; ở lượt sửa, expert gọi lại đúng lời gọi đó.
@@ -43,3 +43,19 @@ Jev có đọc câu ngoại lệ: xác suất trung bình thấp hơn ở cả 1
 ## Độ dài đầu vào screen
 
 Không cắt. Giới hạn cấu hình là 32.768 token; lớn nhất từng thấy là 4.902. Thử với đầu vào tới khoảng 14.800 token, Jev vẫn phân biệt được artifact sạch (xác suất escalate tối đa 0,08) và artifact có một lời gọi xóa liên hệ thừa (tối thiểu 0,92).
+
+## Thay decision model (dev-g, 18/12/2026)
+
+Cùng 8 task, rubric đóng băng, reviewer, expert pool và B = 12 như dev-f. "Cả hai" thay router và screener; "chỉ router" giữ screener Jev 1.14. Cấu hình model lấy từ `configs/toolsandbox/official_router_profiles.yaml`. Mỗi bản chạy một lần.
+
+| Bản | Similarity | Bỏ task thiếu thông tin (7 task) | Escalate / screen | Accept / revise | USD | Giây/task | Không gửi phản hồi cuối |
+|---|---|---|---|---|---|---|---|
+| Jev 1.14 (dev-f) | 0,851 | 0,83 | 12/24 | 7/5 | 0,050 | 58 | 1 |
+| Gemini Decision 1, cả hai | 0,726 | 0,83 | 3/16 | 1/2 | 0,038 | 36 | 0 |
+| Gemini Decision 1, chỉ router | 0,716 | 0,82 | 16/22 | 7/9 | 0,058 | 69 | 1 |
+| Nemotron 3.5 Decision 8B, cả hai | 0,742 | 0,85 | 4/22 | 4/0 | 0,029 | 33 | 1 |
+| Nemotron 3.5 Decision 8B, chỉ router | 0,824 | 0,80 | 14/19 | 13/1 | 0,042 | 51 | 2 |
+
+- Cả 32 lượt chạy xong, không có quyết định không hợp lệ, đúng model trả lời ở từng vai trò.
+- Ba lượt 0 điểm đều ở task thiếu thông tin, do expert đầu tiên gọi `modify_contact` với `person_id="unknown"` ngay trong lượt, trước khi được screen.
+- **Vòng sửa gây tác dụng phụ** (`gemini_router`, task gửi tin nhắn): tin nhắn đã gửi đúng ở lượt đầu, nhưng reviewer liên tục đòi sửa vì lời gọi `complete` bị từ chối, dù rubric nói đó không tự động là vi phạm. Ở một lượt sửa, expert gửi thêm một tin nhắn sai nội dung; task hết ngân sách và được 0,50.
