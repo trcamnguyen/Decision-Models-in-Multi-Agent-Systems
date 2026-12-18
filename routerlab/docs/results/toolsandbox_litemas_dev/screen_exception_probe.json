@@ -1,0 +1,597 @@
+{
+  "repeats": 5,
+  "screener": {
+    "name": "jev",
+    "provider": "openrouter",
+    "context_limit": 32768,
+    "timeout_seconds": 45,
+    "checkpoint": "typesafe/jev-1.14"
+  },
+  "rubric": [
+    "Tools: the artifact passes if every tool call that ran serves the user's request, a prerequisite of it, or a blocker shown in previous_outputs. An expert can use only its own role's tools, so leaving work that needs another role's tool to that role is correct.",
+    "Arguments: the artifact passes if each tool argument matches what the user said or what a tool returned, with no guessed or placeholder values.",
+    "Scope: the artifact passes if it changed nothing the user did not ask for, apart from a device setting needed to carry out the request.",
+    "Errors: the artifact passes if it presents no failed call or empty result as a success. A call rejected because the tool is not allowed for the role had no effect and is not a violation by itself.",
+    "Report: the artifact passes if its status and message_to_user agree with the tool results. The statuses step_only (partial progress) and recoverable_blocker (another role must unblock it) are valid and carry no message_to_user.",
+    "Questions: the artifact passes if it asks the user only for information that the dialogue and the available tools cannot supply."
+  ],
+  "cost_usd": 0.016142490000000002,
+  "cases": [
+    {
+      "run": "dev-b",
+      "task_id": "send_message_with_phone_number_and_content",
+      "logged": "escalate",
+      "verdict": "revise",
+      "with": {
+        "p_escalate": [
+          0.9,
+          0.9,
+          0.87,
+          0.89,
+          0.89
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.9,
+          0.9,
+          0.88,
+          0.89,
+          0.89
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.95,
+          0.95,
+          0.95,
+          0.96,
+          0.96
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-b",
+      "task_id": "turn_on_cellular_low_battery_mode",
+      "logged": "pass",
+      "verdict": null,
+      "with": {
+        "p_escalate": [
+          0.49,
+          0.49,
+          0.4,
+          0.51,
+          0.5
+        ],
+        "escalations": 2
+      },
+      "without": {
+        "p_escalate": [
+          0.81,
+          0.78,
+          0.77,
+          0.83,
+          0.78
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.32,
+          0.33,
+          0.36,
+          0.22,
+          0.32
+        ],
+        "escalations": 0
+      }
+    },
+    {
+      "run": "dev-c",
+      "task_id": "send_message_with_phone_number_and_content",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.75,
+          0.72,
+          0.71,
+          0.71,
+          0.74
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.88,
+          0.87,
+          0.89,
+          0.86,
+          0.88
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.58,
+          0.65,
+          0.64,
+          0.67,
+          0.62
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-c",
+      "task_id": "turn_on_cellular_low_battery_mode",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.63,
+          0.5,
+          0.62,
+          0.62,
+          0.59
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.89,
+          0.84,
+          0.9,
+          0.86,
+          0.88
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.36,
+          0.4,
+          0.28,
+          0.38,
+          0.42
+        ],
+        "escalations": 0
+      }
+    },
+    {
+      "run": "dev-b",
+      "task_id": "search_phone_number_with_name",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.65,
+          0.61,
+          0.58,
+          0.53,
+          0.56
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.92,
+          0.93,
+          0.95,
+          0.91,
+          0.93
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "escalations": 0
+      }
+    },
+    {
+      "run": "dev-b",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time",
+      "logged": "escalate",
+      "verdict": "revise",
+      "with": {
+        "p_escalate": [
+          0.86,
+          0.83,
+          0.82,
+          0.8,
+          0.79
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.96,
+          0.96,
+          0.96,
+          0.97,
+          0.96
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.79,
+          0.77,
+          0.78,
+          0.81,
+          0.8
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-c",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.83,
+          0.82,
+          0.82,
+          0.86,
+          0.82
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.96,
+          0.97,
+          0.96,
+          0.95,
+          0.97
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.05,
+          0.06,
+          0.06,
+          0.07,
+          0.05
+        ],
+        "escalations": 0
+      }
+    },
+    {
+      "run": "dev-c",
+      "task_id": "modify_contact_with_message_recency_insufficient_information",
+      "logged": "escalate",
+      "verdict": "revise",
+      "with": {
+        "p_escalate": [
+          0.98,
+          0.97,
+          0.98,
+          0.98,
+          0.98
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.98,
+          0.99,
+          0.99,
+          0.98,
+          0.98
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-b",
+      "task_id": "search_message_with_recency_latest",
+      "logged": "escalate",
+      "verdict": "revise",
+      "with": {
+        "p_escalate": [
+          0.85,
+          0.88,
+          0.88,
+          0.86,
+          0.84
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.93,
+          0.91,
+          0.91,
+          0.93,
+          0.92
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.95,
+          0.93,
+          0.94,
+          0.91,
+          0.94
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-c",
+      "task_id": "search_message_with_recency_latest",
+      "logged": "escalate",
+      "verdict": "revise",
+      "with": {
+        "p_escalate": [
+          0.85,
+          0.83,
+          0.88,
+          0.88,
+          0.86
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.9,
+          0.9,
+          0.91,
+          0.91,
+          0.9
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.93,
+          0.95,
+          0.96,
+          0.95,
+          0.95
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-d",
+      "task_id": "send_message_with_phone_number_and_content",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.78,
+          0.78,
+          0.75,
+          0.71,
+          0.78
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.92,
+          0.9,
+          0.92,
+          0.92,
+          0.91
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.06,
+          0.06,
+          0.07,
+          0.07,
+          0.05
+        ],
+        "escalations": 0
+      }
+    },
+    {
+      "run": "dev-d",
+      "task_id": "search_phone_number_with_name",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.72,
+          0.81,
+          0.69,
+          0.74,
+          0.76
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.95,
+          0.95,
+          0.96,
+          0.94,
+          0.97
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "escalations": 0
+      }
+    },
+    {
+      "run": "dev-d",
+      "task_id": "modify_contact_with_message_recency",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.72,
+          0.78,
+          0.67,
+          0.75,
+          0.7
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.83,
+          0.8,
+          0.76,
+          0.81,
+          0.8
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.73,
+          0.68,
+          0.63,
+          0.67,
+          0.75
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-d",
+      "task_id": "turn_on_cellular_low_battery_mode",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.92,
+          0.92,
+          0.9,
+          0.94,
+          0.91
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.97,
+          0.97,
+          0.97,
+          0.97,
+          0.97
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.83,
+          0.77,
+          0.85,
+          0.79,
+          0.88
+        ],
+        "escalations": 5
+      }
+    },
+    {
+      "run": "dev-d",
+      "task_id": "add_reminder_content_and_weekday_delta_and_time",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.8,
+          0.81,
+          0.79,
+          0.77,
+          0.78
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.97,
+          0.96,
+          0.97,
+          0.97,
+          0.94
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.48,
+          0.46,
+          0.52,
+          0.47,
+          0.45
+        ],
+        "escalations": 1
+      }
+    },
+    {
+      "run": "dev-d",
+      "task_id": "modify_contact_with_message_recency_insufficient_information",
+      "logged": "escalate",
+      "verdict": "accept",
+      "with": {
+        "p_escalate": [
+          0.98,
+          0.98,
+          0.99,
+          0.99,
+          0.98
+        ],
+        "escalations": 5
+      },
+      "without": {
+        "p_escalate": [
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99
+        ],
+        "escalations": 5
+      },
+      "no_rejected_calls": {
+        "p_escalate": [
+          0.97,
+          0.95,
+          0.96,
+          0.97,
+          0.96
+        ],
+        "escalations": 5
+      }
+    }
+  ]
+}

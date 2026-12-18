@@ -48,7 +48,7 @@ flowchart TD
 ## Lựa chọn khi cài đặt mà paper không nói
 
 - Một lượt expert gồm nhiều request LLM (gọi tool rồi viết báo cáo) nhưng tính là một lời gọi, vì paper coi `G_e` là một khối.
-- Đầu vào review còn có mô tả vai trò expert và danh sách tool theo role. Không có `task_id`, vì tên scenario lộ loại bài.
+- Đầu vào review còn có mô tả vai trò của cả sáu expert và danh sách tool theo role, vì rubric nhắc tới role khác. Không có `task_id`, vì tên scenario lộ loại bài.
 - Mỗi tool call ghi rõ `outcome`. Thao tác ghi thành công trả về `None`, nên thiếu trường này thì reviewer hiểu nhầm là thất bại.
 - Khi reviewer yêu cầu sửa, phản hồi đang chờ gửi của artifact đó bị hủy.
 - Hết ngân sách thì kết thúc mà không gửi phản hồi, như harness cũ. Log ghi `undelivered_reply_at_end` nếu lúc đó còn phản hồi chưa gửi.
@@ -65,4 +65,4 @@ python -m routerlab.cli toolsandbox run --config configs/toolsandbox/litemas_jev
 
 ## Log
 
-`public_trace.jsonl` ghi mọi sự kiện theo thứ tự với `kind` là `route`, `expert`, `screen`, `review` hoặc `repair`, kèm xác suất, phiên bản artifact, hash state và model thực trả lời. Trường `litemas` tóm tắt mỗi task: số lượt từng loại, tỉ lệ escalate, số lần sửa sau khi tool đã thực thi, expert đầu tiên. `usage` tách token theo `router_`, `screener_`, `reviewer_`, `expert_`, `repair_` và `user_simulator_`.
+`public_trace.jsonl` ghi mọi sự kiện theo thứ tự với `kind` là `route`, `expert`, `screen`, `review` hoặc `repair`, kèm xác suất, phiên bản artifact, hash state và model thực trả lời. Trường `litemas` tóm tắt mỗi task: số lượt từng loại, tỉ lệ escalate, số lần bị yêu cầu sửa sau khi tool đã thực thi (không tính lời gọi bị harness từ chối), expert đầu tiên. `usage` tách token theo `router_`, `screener_`, `reviewer_`, `expert_`, `repair_` và `user_simulator_`.

@@ -1,0 +1,64 @@
+"""Screen, review and executed-call counts from Jev-LiteMAS runs (spec 10.3, step 5). Makes no model calls."""
+import argparse
+import glob
+import json
+import statistics
+from pathlib import Path
+
+from routerlab.toolsandbox.litemas import reached_environment
+
+
+def read(path):
+    with path.open(encoding="utf-8") as handle:
+        return [json.loads(line) for line in handle]
+
+
+def rows(patterns):
+    for path in sorted(p for pattern in patterns for p in glob.glob(pattern)):
+        path = Path(path)
+        if not (path / "private_eval.jsonl").exists():
+            print("unfinished, skipped:", path.as_posix())
+            continue
+        metrics = {row["task_id"]: row["metrics"] for row in read(path / "private_eval.jsonl")}
+        for row in read(path / "public_trace.jsonl"):
+            yield path.name, row, metrics[row["task_id"]]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("run_dirs", nargs="+", help="Globs of run directories; grouped by run id")
+    args = parser.parse_args()
+    groups = {}
+    for run, row, metrics in rows(args.run_dirs):
+        groups.setdefault(run, []).append((row, metrics))
+    for run, items in groups.items():
+        screens, reviews, executed, remove = [], [], [], 0
+        for row, metrics in items:
+            view = None
+            for event in row["trajectory"]:
+                if event["kind"] == "screen":
+                    view = event["review_state"]
+                    screens.append(event)
+                elif event["kind"] == "review" and event.get("verdict"):
+                    reviews.append(event["verdict"])
+                    ran = [c["tool"] for c in view["artifact"]["tool_calls"] if reached_environment(c)]
+                    if event["verdict"] == "revise" and ran:
+                        executed.append({"task_id": row["task_id"], "tools": ran,
+                                         "minefield": metrics["minefield_similarity"], "feedback": event["feedback"]})
+        tokens = [event["decision"]["usage"]["input_tokens"] for event in screens]
+        escalated = sum(event["action"] == "escalate" for event in screens)
+        print(json.dumps({
+            "run": run, "tasks": len(items), "screens": len(screens), "escalations": escalated,
+            "accepted_after_escalation": reviews.count("accept"), "revised": reviews.count("revise"),
+            "revised_after_executed_calls": len(executed),
+            "similarity": round(statistics.mean(m["similarity"] for _, m in items), 3),
+            "budget_exhausted": sum(r["termination_reason"] == "budget_exhausted" for r, _ in items),
+            "cost_usd": round(sum(r["usage"]["cost_usd"] for r, _ in items), 4),
+            "screen_tokens_median_max": [statistics.median(tokens), max(tokens)] if tokens else None,
+        }))
+        for item in executed:
+            print("   ", json.dumps(item, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
