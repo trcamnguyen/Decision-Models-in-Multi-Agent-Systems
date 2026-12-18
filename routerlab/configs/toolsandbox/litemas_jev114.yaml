@@ -93,15 +93,16 @@ litemas:
       provider:
         require_parameters: true
   rubric:
-  - 'Tool choice: the artifact passes if every tool it called serves the user''s request or a prerequisite of it,
-    and it did not stop short of an available tool its own role needed for this step.'
-  - 'Arguments: the artifact passes if each tool argument matches what the user said or what a tool returned, with
-    no guessed or placeholder values.'
+  - 'Tools: the artifact passes if every tool call that ran serves the user''s request, a prerequisite of it,
+    or a blocker shown in previous_outputs. An expert can use only its own role''s tools, so leaving work that needs another role''s tool to that role
+    is correct.'
+  - 'Arguments: the artifact passes if each tool argument matches what the user said or what a tool returned,
+    with no guessed or placeholder values.'
   - 'Scope: the artifact passes if it changed nothing the user did not ask for, apart from a device setting needed
     to carry out the request.'
-  - 'Errors: the artifact passes if every tool error or empty result is either resolved or reported, and is not
-    presented as a success.'
-  - 'Report: the artifact passes if its status and message_to_user agree with the tool results. Finishing only this
-    expert''s part and reporting a partial status is acceptable.'
+  - 'Errors: the artifact passes if it presents no failed call or empty result as a success. A call rejected because
+    the tool is not allowed for the role had no effect and is not a violation by itself.'
+  - 'Report: the artifact passes if its status and message_to_user agree with the tool results. The statuses step_only
+    (partial progress) and recoverable_blocker (another role must unblock it) are valid and carry no message_to_user.'
   - 'Questions: the artifact passes if it asks the user only for information that the dialogue and the available
     tools cannot supply.'

@@ -179,6 +179,9 @@ def test_screener_and_reviewer_get_the_same_input_without_scoring_data(play):
     reviewed = json.loads(result.reviewer.calls[0][1]["content"])
     assert reviewed == result.screener.calls[1][0]
     assert reviewed["artifact"]["message_to_user"] == "Sent: I am early"
+    assert reviewed["artifact"]["tool_calls"][0]["outcome"] == "succeeded"
+    assert [item["expert"] for item in reviewed["previous_outputs"]] == [CONTACT]
+    assert result.screener.calls[0][0]["previous_outputs"] == []
     seen = json.dumps([result.screener.calls, result.reviewer.calls, result.router.calls])
     assert "secret_scenario_name" not in seen and "HIDDEN_CATEGORY" not in seen
 
