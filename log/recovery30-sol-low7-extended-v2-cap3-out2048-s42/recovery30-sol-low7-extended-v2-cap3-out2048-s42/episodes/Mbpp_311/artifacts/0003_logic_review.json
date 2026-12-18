@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns 14 for input 10.",
+      "category": "logic",
+      "claim": "The function does not correctly set the leftmost unset bit.",
+      "code_span": {
+        "end_line": 4,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return 14 for input 10.",
+      "finding_id": "logic-1",
+      "input_class": "int",
+      "observation": "The function returns 14 for input 10, but the expected output is 14.",
+      "repair_constraint": "Preserve the function's ability to handle other edge cases.",
+      "severity": "blocking",
+      "trigger_condition": "Input 10"
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "792e908af5e576dd0fbf7c73fb1360dfe2ef283f9939b679ee1450356697385c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "0c545939f862eef91c237ef22b1be28fe8fe2e5e8b8f591c4a3e59b9517fa14c",
+  "version": 1,
+  "visibility": "public"
+}

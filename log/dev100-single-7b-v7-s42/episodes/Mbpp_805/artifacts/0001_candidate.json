@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "722dfce1106628e696dd5f4574a15d763ddd3a3966cac4c4c6da6d84fa0fd221",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "45913e946cd8e4642d9a5dd032e5d499c3b36d1c8c494d602e78934657138bc5",
+    "source": "def max_sum_list(list_of_lists):\n    return max(list_of_lists, key=sum)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "45913e946cd8e4642d9a5dd032e5d499c3b36d1c8c494d602e78934657138bc5"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "6ea292acc8a8938f8143db7e4badc6b40e1b508adcb3a9445def6c893171372d",
+  "version": 1,
+  "visibility": "public"
+}

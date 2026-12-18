@@ -1,0 +1,1263 @@
+{
+  "final_code_sha256": "5b50db84866f7f996819790c9c457941dacf0b7f61a680192df624f440993d07",
+  "method": "e3",
+  "steps": [
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 0,
+      "code_version_before": 0,
+      "latency_ms": 2245.0033000004623,
+      "metadata": {
+        "action_mask": "masked",
+        "adapter": "laya",
+        "budget_violation": false,
+        "checkpoint": "convaiinnovations/laya-typed-decisions",
+        "confidence": 0.5546,
+        "counts_model_call": true,
+        "decision_model": "laya",
+        "dropped_tokens": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "excerpted": {
+          "code": false,
+          "events": false,
+          "findings": false
+        },
+        "executable": true,
+        "field_tokens_after": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "field_tokens_before": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "forced_action": false,
+        "head_len": 77,
+        "input_truncated": false,
+        "instruction_truncated": false,
+        "laya_amp_enabled": false,
+        "laya_backend": "eager",
+        "laya_device": "cpu",
+        "laya_dtype": "torch.float32",
+        "laya_head_max_len": 256,
+        "laya_max_len": 1024,
+        "laya_render": {
+          "head_len": 77,
+          "head_max_len": 256,
+          "input_truncated": false,
+          "instruction_tokens": 17,
+          "instruction_tokens_kept": 17,
+          "instruction_truncated": false,
+          "max_len": 1024,
+          "option_tokens": {
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19
+          },
+          "option_tokens_kept": {
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19
+          },
+          "option_truncated": false,
+          "options": 3,
+          "options_distinct": 3,
+          "rendered_input_hash": "8164b8d31bbc10a98987349c9c65ef89875a984f546f8a93798cfa3f14be69ae",
+          "rendered_len": 252,
+          "state_len": 174,
+          "state_tokens": 174,
+          "state_tokens_dropped": 0,
+          "state_tokens_used": 174,
+          "token_count_method": "laya==0.4.37:build_sequence",
+          "tokens_per_option": null,
+          "total_len": 252,
+          "truncated_options": []
+        },
+        "laya_revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "legal_actions": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst"
+        ],
+        "non_execution_reason": null,
+        "option_order": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst"
+        ],
+        "option_style": "short",
+        "option_truncated": false,
+        "options_distinct": 3,
+        "probabilities": {
+          "coder": 0.5546,
+          "edge_case_analyst": 0.2237,
+          "logic_reviewer": 0.2217
+        },
+        "protocol_version": "v7",
+        "provider": "local",
+        "refusal": false,
+        "remaining_steps_before_action": 7,
+        "rendered_input_hash": "8164b8d31bbc10a98987349c9c65ef89875a984f546f8a93798cfa3f14be69ae",
+        "resolved_model": "laya-rl-agent",
+        "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "router_raw_output": "{\"model\": \"laya-rl-agent\", \"answers\": {\"next_action\": {\"type\": \"choice\", \"choice\": \"coder\", \"probabilities\": {\"coder\": 0.5546, \"logic_reviewer\": 0.2217, \"edge_case_analyst\": 0.2237}, \"confidence\": 0.0935, \"answer_confidence\": 0.5546, \"action\": {\"act_probability\": 1.0}}}, \"usage\": {\"input_tokens\": 252, \"output_tokens\": 0, \"state_tokens\": 174, \"state_tokens_dropped\": 0, \"truncated\": false, \"truncated_questions\": []}}",
+        "router_type": "decision_model",
+        "router_view_budget": "laya_shared",
+        "router_view_hash": "63b4ea70306da3a162ee205bc3021cb6919320304ba9e31ebe015ac0cc62c63f",
+        "router_view_max_len": 1024,
+        "state_len": 174,
+        "state_tokens": 174,
+        "state_tokens_dropped": 0,
+        "token_count_method": "laya==0.4.37:build_sequence",
+        "total_len": 252,
+        "valid": true,
+        "view_format": "router_view_v7"
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 252,
+        "output_tokens": 0
+      },
+      "router_decision": true,
+      "step_index": 0
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": true,
+      "code_version_after": 1,
+      "code_version_before": 0,
+      "latency_ms": 5342.165099999875,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [
+          "0001_candidate",
+          "0002_base_execution"
+        ],
+        "base_passed": true,
+        "base_passed_tests": 3,
+        "base_status": "pass",
+        "base_total_tests": 3,
+        "candidate_changed": true,
+        "code_changed": true,
+        "delivered_evidence": [],
+        "duplicate_candidate": false,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 283,
+        "protocol_version": "v7",
+        "semantic_delta": true,
+        "source_changed": true,
+        "status": "ok_artifact",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 293,
+        "output_tokens": 33
+      },
+      "router_decision": false,
+      "step_index": 1
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 4556.957400000101,
+      "metadata": {
+        "action_mask": "masked",
+        "adapter": "laya",
+        "budget_violation": false,
+        "checkpoint": "convaiinnovations/laya-typed-decisions",
+        "confidence": 0.3762,
+        "counts_model_call": true,
+        "decision_model": "laya",
+        "dropped_tokens": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "excerpted": {
+          "code": false,
+          "events": false,
+          "findings": false
+        },
+        "executable": true,
+        "field_tokens_after": {
+          "code": 33,
+          "events": 86,
+          "findings": 0
+        },
+        "field_tokens_before": {
+          "code": 33,
+          "events": 86,
+          "findings": 0
+        },
+        "forced_action": false,
+        "head_len": 106,
+        "input_truncated": false,
+        "instruction_truncated": false,
+        "laya_amp_enabled": false,
+        "laya_backend": "eager",
+        "laya_device": "cpu",
+        "laya_dtype": "torch.float32",
+        "laya_head_max_len": 256,
+        "laya_max_len": 1024,
+        "laya_render": {
+          "head_len": 106,
+          "head_max_len": 256,
+          "input_truncated": false,
+          "instruction_tokens": 17,
+          "instruction_tokens_kept": 17,
+          "instruction_truncated": false,
+          "max_len": 1024,
+          "option_tokens": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_tokens_kept": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_truncated": false,
+          "options": 5,
+          "options_distinct": 5,
+          "rendered_input_hash": "2d1455f0026efead8b9eec97fe0f3857dc74207d7edca88bca43d9b72afca6c2",
+          "rendered_len": 443,
+          "state_len": 336,
+          "state_tokens": 336,
+          "state_tokens_dropped": 0,
+          "state_tokens_used": 336,
+          "token_count_method": "laya==0.4.37:build_sequence",
+          "tokens_per_option": null,
+          "total_len": 443,
+          "truncated_options": []
+        },
+        "laya_revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "legal_actions": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "non_execution_reason": null,
+        "option_order": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "option_style": "short",
+        "option_truncated": false,
+        "options_distinct": 5,
+        "probabilities": {
+          "STOP": 0.097,
+          "coder": 0.3762,
+          "edge_case_analyst": 0.1588,
+          "logic_reviewer": 0.1584,
+          "repair_agent": 0.2095
+        },
+        "protocol_version": "v7",
+        "provider": "local",
+        "refusal": false,
+        "remaining_steps_before_action": 6,
+        "rendered_input_hash": "2d1455f0026efead8b9eec97fe0f3857dc74207d7edca88bca43d9b72afca6c2",
+        "resolved_model": "laya-rl-agent",
+        "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "router_raw_output": "{\"model\": \"laya-rl-agent\", \"answers\": {\"next_action\": {\"type\": \"choice\", \"choice\": \"coder\", \"probabilities\": {\"coder\": 0.3762, \"logic_reviewer\": 0.1584, \"edge_case_analyst\": 0.1588, \"repair_agent\": 0.2095, \"STOP\": 0.097}, \"confidence\": 0.0645, \"answer_confidence\": 0.3762, \"action\": {\"act_probability\": 1.0}}}, \"usage\": {\"input_tokens\": 443, \"output_tokens\": 0, \"state_tokens\": 336, \"state_tokens_dropped\": 0, \"truncated\": false, \"truncated_questions\": []}}",
+        "router_type": "decision_model",
+        "router_view_budget": "laya_shared",
+        "router_view_hash": "4e6254b75db1d4bb93bb07733e08b4bcbdcf3b15376485b873f69c88567cc0b4",
+        "router_view_max_len": 1024,
+        "state_len": 336,
+        "state_tokens": 336,
+        "state_tokens_dropped": 0,
+        "token_count_method": "laya==0.4.37:build_sequence",
+        "total_len": 443,
+        "valid": true,
+        "view_format": "router_view_v7"
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 443,
+        "output_tokens": 0
+      },
+      "router_decision": true,
+      "step_index": 2
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 4506.6704000000755,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "9b0f5fa0c7b363a9e95793eb20850aa4c2af0406710b6a388d4c33e01bb344c8"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 922,
+        "protocol_version": "v7",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1339,
+        "output_tokens": 33
+      },
+      "router_decision": false,
+      "step_index": 3
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 5232.506399999693,
+      "metadata": {
+        "action_mask": "masked",
+        "adapter": "laya",
+        "budget_violation": false,
+        "checkpoint": "convaiinnovations/laya-typed-decisions",
+        "confidence": 0.332,
+        "counts_model_call": true,
+        "decision_model": "laya",
+        "dropped_tokens": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "excerpted": {
+          "code": false,
+          "events": false,
+          "findings": false
+        },
+        "executable": true,
+        "field_tokens_after": {
+          "code": 33,
+          "events": 153,
+          "findings": 0
+        },
+        "field_tokens_before": {
+          "code": 33,
+          "events": 153,
+          "findings": 0
+        },
+        "forced_action": false,
+        "head_len": 106,
+        "input_truncated": false,
+        "instruction_truncated": false,
+        "laya_amp_enabled": false,
+        "laya_backend": "eager",
+        "laya_device": "cpu",
+        "laya_dtype": "torch.float32",
+        "laya_head_max_len": 256,
+        "laya_max_len": 1024,
+        "laya_render": {
+          "head_len": 106,
+          "head_max_len": 256,
+          "input_truncated": false,
+          "instruction_tokens": 17,
+          "instruction_tokens_kept": 17,
+          "instruction_truncated": false,
+          "max_len": 1024,
+          "option_tokens": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_tokens_kept": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_truncated": false,
+          "options": 5,
+          "options_distinct": 5,
+          "rendered_input_hash": "09d67bd184179a093b4ccf374de4f9156f771ab428778e7e0d9794bf0d2f8860",
+          "rendered_len": 510,
+          "state_len": 403,
+          "state_tokens": 403,
+          "state_tokens_dropped": 0,
+          "state_tokens_used": 403,
+          "token_count_method": "laya==0.4.37:build_sequence",
+          "tokens_per_option": null,
+          "total_len": 510,
+          "truncated_options": []
+        },
+        "laya_revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "legal_actions": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "non_execution_reason": null,
+        "option_order": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "option_style": "short",
+        "option_truncated": false,
+        "options_distinct": 5,
+        "probabilities": {
+          "STOP": 0.1025,
+          "coder": 0.332,
+          "edge_case_analyst": 0.1976,
+          "logic_reviewer": 0.1813,
+          "repair_agent": 0.1865
+        },
+        "protocol_version": "v7",
+        "provider": "local",
+        "refusal": false,
+        "remaining_steps_before_action": 5,
+        "rendered_input_hash": "09d67bd184179a093b4ccf374de4f9156f771ab428778e7e0d9794bf0d2f8860",
+        "resolved_model": "laya-rl-agent",
+        "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "router_raw_output": "{\"model\": \"laya-rl-agent\", \"answers\": {\"next_action\": {\"type\": \"choice\", \"choice\": \"coder\", \"probabilities\": {\"coder\": 0.332, \"logic_reviewer\": 0.1813, \"edge_case_analyst\": 0.1976, \"repair_agent\": 0.1865, \"STOP\": 0.1025}, \"confidence\": 0.0414, \"answer_confidence\": 0.332, \"action\": {\"act_probability\": 1.0}}}, \"usage\": {\"input_tokens\": 510, \"output_tokens\": 0, \"state_tokens\": 403, \"state_tokens_dropped\": 0, \"truncated\": false, \"truncated_questions\": []}}",
+        "router_type": "decision_model",
+        "router_view_budget": "laya_shared",
+        "router_view_hash": "8b250514bb6ad06aadb0248c9cb0b0949ae1d1cec5e6c857d6ff77bec9d6b54e",
+        "router_view_max_len": 1024,
+        "state_len": 403,
+        "state_tokens": 403,
+        "state_tokens_dropped": 0,
+        "token_count_method": "laya==0.4.37:build_sequence",
+        "total_len": 510,
+        "valid": true,
+        "view_format": "router_view_v7"
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 510,
+        "output_tokens": 0
+      },
+      "router_decision": true,
+      "step_index": 4
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 3500.2481000001353,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "9b0f5fa0c7b363a9e95793eb20850aa4c2af0406710b6a388d4c33e01bb344c8"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1026,
+        "protocol_version": "v7",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1458,
+        "output_tokens": 33
+      },
+      "router_decision": false,
+      "step_index": 5
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 5626.638000000639,
+      "metadata": {
+        "action_mask": "masked",
+        "adapter": "laya",
+        "budget_violation": false,
+        "checkpoint": "convaiinnovations/laya-typed-decisions",
+        "confidence": 0.3612,
+        "counts_model_call": true,
+        "decision_model": "laya",
+        "dropped_tokens": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "excerpted": {
+          "code": false,
+          "events": false,
+          "findings": false
+        },
+        "executable": true,
+        "field_tokens_after": {
+          "code": 33,
+          "events": 181,
+          "findings": 0
+        },
+        "field_tokens_before": {
+          "code": 33,
+          "events": 181,
+          "findings": 0
+        },
+        "forced_action": false,
+        "head_len": 106,
+        "input_truncated": false,
+        "instruction_truncated": false,
+        "laya_amp_enabled": false,
+        "laya_backend": "eager",
+        "laya_device": "cpu",
+        "laya_dtype": "torch.float32",
+        "laya_head_max_len": 256,
+        "laya_max_len": 1024,
+        "laya_render": {
+          "head_len": 106,
+          "head_max_len": 256,
+          "input_truncated": false,
+          "instruction_tokens": 17,
+          "instruction_tokens_kept": 17,
+          "instruction_truncated": false,
+          "max_len": 1024,
+          "option_tokens": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_tokens_kept": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_truncated": false,
+          "options": 5,
+          "options_distinct": 5,
+          "rendered_input_hash": "492cbc3f10ccdb395ac15c54e80f8dfdb88cadbdc14433544d01313b796a12de",
+          "rendered_len": 538,
+          "state_len": 431,
+          "state_tokens": 431,
+          "state_tokens_dropped": 0,
+          "state_tokens_used": 431,
+          "token_count_method": "laya==0.4.37:build_sequence",
+          "tokens_per_option": null,
+          "total_len": 538,
+          "truncated_options": []
+        },
+        "laya_revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "legal_actions": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "non_execution_reason": null,
+        "option_order": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "option_style": "short",
+        "option_truncated": false,
+        "options_distinct": 5,
+        "probabilities": {
+          "STOP": 0.1048,
+          "coder": 0.3612,
+          "edge_case_analyst": 0.1782,
+          "logic_reviewer": 0.1624,
+          "repair_agent": 0.1935
+        },
+        "protocol_version": "v7",
+        "provider": "local",
+        "refusal": false,
+        "remaining_steps_before_action": 4,
+        "rendered_input_hash": "492cbc3f10ccdb395ac15c54e80f8dfdb88cadbdc14433544d01313b796a12de",
+        "resolved_model": "laya-rl-agent",
+        "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "router_raw_output": "{\"model\": \"laya-rl-agent\", \"answers\": {\"next_action\": {\"type\": \"choice\", \"choice\": \"coder\", \"probabilities\": {\"coder\": 0.3612, \"logic_reviewer\": 0.1624, \"edge_case_analyst\": 0.1782, \"repair_agent\": 0.1935, \"STOP\": 0.1048}, \"confidence\": 0.0528, \"answer_confidence\": 0.3612, \"action\": {\"act_probability\": 1.0}}}, \"usage\": {\"input_tokens\": 538, \"output_tokens\": 0, \"state_tokens\": 431, \"state_tokens_dropped\": 0, \"truncated\": false, \"truncated_questions\": []}}",
+        "router_type": "decision_model",
+        "router_view_budget": "laya_shared",
+        "router_view_hash": "c933215706642fa32a70c4c7e8263a4e739732666fe60a02b9650c37bb10d169",
+        "router_view_max_len": 1024,
+        "state_len": 431,
+        "state_tokens": 431,
+        "state_tokens_dropped": 0,
+        "token_count_method": "laya==0.4.37:build_sequence",
+        "total_len": 538,
+        "valid": true,
+        "view_format": "router_view_v7"
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 538,
+        "output_tokens": 0
+      },
+      "router_decision": true,
+      "step_index": 6
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 3708.902900000794,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "9b0f5fa0c7b363a9e95793eb20850aa4c2af0406710b6a388d4c33e01bb344c8"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1032,
+        "protocol_version": "v7",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1463,
+        "output_tokens": 33
+      },
+      "router_decision": false,
+      "step_index": 7
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 5326.762400000007,
+      "metadata": {
+        "action_mask": "masked",
+        "adapter": "laya",
+        "budget_violation": false,
+        "checkpoint": "convaiinnovations/laya-typed-decisions",
+        "confidence": 0.3625,
+        "counts_model_call": true,
+        "decision_model": "laya",
+        "dropped_tokens": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "excerpted": {
+          "code": false,
+          "events": false,
+          "findings": false
+        },
+        "executable": true,
+        "field_tokens_after": {
+          "code": 33,
+          "events": 182,
+          "findings": 0
+        },
+        "field_tokens_before": {
+          "code": 33,
+          "events": 182,
+          "findings": 0
+        },
+        "forced_action": false,
+        "head_len": 106,
+        "input_truncated": false,
+        "instruction_truncated": false,
+        "laya_amp_enabled": false,
+        "laya_backend": "eager",
+        "laya_device": "cpu",
+        "laya_dtype": "torch.float32",
+        "laya_head_max_len": 256,
+        "laya_max_len": 1024,
+        "laya_render": {
+          "head_len": 106,
+          "head_max_len": 256,
+          "input_truncated": false,
+          "instruction_tokens": 17,
+          "instruction_tokens_kept": 17,
+          "instruction_truncated": false,
+          "max_len": 1024,
+          "option_tokens": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_tokens_kept": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_truncated": false,
+          "options": 5,
+          "options_distinct": 5,
+          "rendered_input_hash": "217c6f39c4c331b90a5102d6138b004d8f5faa8d36d2010508fc908f3241faaa",
+          "rendered_len": 539,
+          "state_len": 432,
+          "state_tokens": 432,
+          "state_tokens_dropped": 0,
+          "state_tokens_used": 432,
+          "token_count_method": "laya==0.4.37:build_sequence",
+          "tokens_per_option": null,
+          "total_len": 539,
+          "truncated_options": []
+        },
+        "laya_revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "legal_actions": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "non_execution_reason": null,
+        "option_order": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "option_style": "short",
+        "option_truncated": false,
+        "options_distinct": 5,
+        "probabilities": {
+          "STOP": 0.1051,
+          "coder": 0.3625,
+          "edge_case_analyst": 0.1748,
+          "logic_reviewer": 0.1602,
+          "repair_agent": 0.1973
+        },
+        "protocol_version": "v7",
+        "provider": "local",
+        "refusal": false,
+        "remaining_steps_before_action": 3,
+        "rendered_input_hash": "217c6f39c4c331b90a5102d6138b004d8f5faa8d36d2010508fc908f3241faaa",
+        "resolved_model": "laya-rl-agent",
+        "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "router_raw_output": "{\"model\": \"laya-rl-agent\", \"answers\": {\"next_action\": {\"type\": \"choice\", \"choice\": \"coder\", \"probabilities\": {\"coder\": 0.3625, \"logic_reviewer\": 0.1602, \"edge_case_analyst\": 0.1748, \"repair_agent\": 0.1973, \"STOP\": 0.1051}, \"confidence\": 0.0536, \"answer_confidence\": 0.3625, \"action\": {\"act_probability\": 1.0}}}, \"usage\": {\"input_tokens\": 539, \"output_tokens\": 0, \"state_tokens\": 432, \"state_tokens_dropped\": 0, \"truncated\": false, \"truncated_questions\": []}}",
+        "router_type": "decision_model",
+        "router_view_budget": "laya_shared",
+        "router_view_hash": "1a73c737fb91813aa8f80bc80e4f7971a333d6818b4e16e5e28704264b93359a",
+        "router_view_max_len": 1024,
+        "state_len": 432,
+        "state_tokens": 432,
+        "state_tokens_dropped": 0,
+        "token_count_method": "laya==0.4.37:build_sequence",
+        "total_len": 539,
+        "valid": true,
+        "view_format": "router_view_v7"
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 539,
+        "output_tokens": 0
+      },
+      "router_decision": true,
+      "step_index": 8
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 3460.2986999998393,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "9b0f5fa0c7b363a9e95793eb20850aa4c2af0406710b6a388d4c33e01bb344c8"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1023,
+        "protocol_version": "v7",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1452,
+        "output_tokens": 33
+      },
+      "router_decision": false,
+      "step_index": 9
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 5993.937199999891,
+      "metadata": {
+        "action_mask": "masked",
+        "adapter": "laya",
+        "budget_violation": false,
+        "checkpoint": "convaiinnovations/laya-typed-decisions",
+        "confidence": 0.3607,
+        "counts_model_call": true,
+        "decision_model": "laya",
+        "dropped_tokens": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "excerpted": {
+          "code": false,
+          "events": false,
+          "findings": false
+        },
+        "executable": true,
+        "field_tokens_after": {
+          "code": 33,
+          "events": 182,
+          "findings": 0
+        },
+        "field_tokens_before": {
+          "code": 33,
+          "events": 182,
+          "findings": 0
+        },
+        "forced_action": false,
+        "head_len": 106,
+        "input_truncated": false,
+        "instruction_truncated": false,
+        "laya_amp_enabled": false,
+        "laya_backend": "eager",
+        "laya_device": "cpu",
+        "laya_dtype": "torch.float32",
+        "laya_head_max_len": 256,
+        "laya_max_len": 1024,
+        "laya_render": {
+          "head_len": 106,
+          "head_max_len": 256,
+          "input_truncated": false,
+          "instruction_tokens": 17,
+          "instruction_tokens_kept": 17,
+          "instruction_truncated": false,
+          "max_len": 1024,
+          "option_tokens": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_tokens_kept": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_truncated": false,
+          "options": 5,
+          "options_distinct": 5,
+          "rendered_input_hash": "661cc3931557251eff6fede4b2261e459a8430f181ed6dac1782c50a2ff5eb30",
+          "rendered_len": 539,
+          "state_len": 432,
+          "state_tokens": 432,
+          "state_tokens_dropped": 0,
+          "state_tokens_used": 432,
+          "token_count_method": "laya==0.4.37:build_sequence",
+          "tokens_per_option": null,
+          "total_len": 539,
+          "truncated_options": []
+        },
+        "laya_revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "legal_actions": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "non_execution_reason": null,
+        "option_order": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "option_style": "short",
+        "option_truncated": false,
+        "options_distinct": 5,
+        "probabilities": {
+          "STOP": 0.1062,
+          "coder": 0.3607,
+          "edge_case_analyst": 0.1758,
+          "logic_reviewer": 0.16,
+          "repair_agent": 0.1972
+        },
+        "protocol_version": "v7",
+        "provider": "local",
+        "refusal": false,
+        "remaining_steps_before_action": 2,
+        "rendered_input_hash": "661cc3931557251eff6fede4b2261e459a8430f181ed6dac1782c50a2ff5eb30",
+        "resolved_model": "laya-rl-agent",
+        "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "router_raw_output": "{\"model\": \"laya-rl-agent\", \"answers\": {\"next_action\": {\"type\": \"choice\", \"choice\": \"coder\", \"probabilities\": {\"coder\": 0.3607, \"logic_reviewer\": 0.16, \"edge_case_analyst\": 0.1758, \"repair_agent\": 0.1972, \"STOP\": 0.1062}, \"confidence\": 0.0525, \"answer_confidence\": 0.3607, \"action\": {\"act_probability\": 1.0}}}, \"usage\": {\"input_tokens\": 539, \"output_tokens\": 0, \"state_tokens\": 432, \"state_tokens_dropped\": 0, \"truncated\": false, \"truncated_questions\": []}}",
+        "router_type": "decision_model",
+        "router_view_budget": "laya_shared",
+        "router_view_hash": "cf046bdf67de803a76d5bd26dc683ac5c3bf4c0d1ddd5f6c36bfd68b7188a851",
+        "router_view_max_len": 1024,
+        "state_len": 432,
+        "state_tokens": 432,
+        "state_tokens_dropped": 0,
+        "token_count_method": "laya==0.4.37:build_sequence",
+        "total_len": 539,
+        "valid": true,
+        "view_format": "router_view_v7"
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 539,
+        "output_tokens": 0
+      },
+      "router_decision": true,
+      "step_index": 10
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 5123.796400000174,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "9b0f5fa0c7b363a9e95793eb20850aa4c2af0406710b6a388d4c33e01bb344c8"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1024,
+        "protocol_version": "v7",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1455,
+        "output_tokens": 33
+      },
+      "router_decision": false,
+      "step_index": 11
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 5602.223199999571,
+      "metadata": {
+        "action_mask": "masked",
+        "adapter": "laya",
+        "budget_violation": false,
+        "checkpoint": "convaiinnovations/laya-typed-decisions",
+        "confidence": 0.3614,
+        "counts_model_call": true,
+        "decision_model": "laya",
+        "dropped_tokens": {
+          "code": 0,
+          "events": 0,
+          "findings": 0
+        },
+        "excerpted": {
+          "code": false,
+          "events": false,
+          "findings": false
+        },
+        "executable": true,
+        "field_tokens_after": {
+          "code": 33,
+          "events": 182,
+          "findings": 0
+        },
+        "field_tokens_before": {
+          "code": 33,
+          "events": 182,
+          "findings": 0
+        },
+        "forced_action": false,
+        "head_len": 106,
+        "input_truncated": false,
+        "instruction_truncated": false,
+        "laya_amp_enabled": false,
+        "laya_backend": "eager",
+        "laya_device": "cpu",
+        "laya_dtype": "torch.float32",
+        "laya_head_max_len": 256,
+        "laya_max_len": 1024,
+        "laya_render": {
+          "head_len": 106,
+          "head_max_len": 256,
+          "input_truncated": false,
+          "instruction_tokens": 17,
+          "instruction_tokens_kept": 17,
+          "instruction_truncated": false,
+          "max_len": 1024,
+          "option_tokens": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_tokens_kept": {
+            "STOP": 13,
+            "coder": 14,
+            "edge_case_analyst": 21,
+            "logic_reviewer": 19,
+            "repair_agent": 14
+          },
+          "option_truncated": false,
+          "options": 5,
+          "options_distinct": 5,
+          "rendered_input_hash": "a1b508a4b399f87d8afd2c889f39b6aaaa939d82cc068388129fa44c099a26c3",
+          "rendered_len": 539,
+          "state_len": 432,
+          "state_tokens": 432,
+          "state_tokens_dropped": 0,
+          "state_tokens_used": 432,
+          "token_count_method": "laya==0.4.37:build_sequence",
+          "tokens_per_option": null,
+          "total_len": 539,
+          "truncated_options": []
+        },
+        "laya_revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "legal_actions": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "non_execution_reason": null,
+        "option_order": [
+          "coder",
+          "logic_reviewer",
+          "edge_case_analyst",
+          "repair_agent",
+          "STOP"
+        ],
+        "option_style": "short",
+        "option_truncated": false,
+        "options_distinct": 5,
+        "probabilities": {
+          "STOP": 0.1059,
+          "coder": 0.3614,
+          "edge_case_analyst": 0.1745,
+          "logic_reviewer": 0.1604,
+          "repair_agent": 0.1978
+        },
+        "protocol_version": "v7",
+        "provider": "local",
+        "refusal": false,
+        "remaining_steps_before_action": 1,
+        "rendered_input_hash": "a1b508a4b399f87d8afd2c889f39b6aaaa939d82cc068388129fa44c099a26c3",
+        "resolved_model": "laya-rl-agent",
+        "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+        "router_raw_output": "{\"model\": \"laya-rl-agent\", \"answers\": {\"next_action\": {\"type\": \"choice\", \"choice\": \"coder\", \"probabilities\": {\"coder\": 0.3614, \"logic_reviewer\": 0.1604, \"edge_case_analyst\": 0.1745, \"repair_agent\": 0.1978, \"STOP\": 0.1059}, \"confidence\": 0.0529, \"answer_confidence\": 0.3614, \"action\": {\"act_probability\": 1.0}}}, \"usage\": {\"input_tokens\": 539, \"output_tokens\": 0, \"state_tokens\": 432, \"state_tokens_dropped\": 0, \"truncated\": false, \"truncated_questions\": []}}",
+        "router_type": "decision_model",
+        "router_view_budget": "laya_shared",
+        "router_view_hash": "1ae47307f31d82ec689e53ac4df143bec130659247e8843954b55db096a89577",
+        "router_view_max_len": 1024,
+        "state_len": 432,
+        "state_tokens": 432,
+        "state_tokens_dropped": 0,
+        "token_count_method": "laya==0.4.37:build_sequence",
+        "total_len": 539,
+        "valid": true,
+        "view_format": "router_view_v7"
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 539,
+        "output_tokens": 0
+      },
+      "router_decision": true,
+      "step_index": 12
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 8229.083199999877,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "9b0f5fa0c7b363a9e95793eb20850aa4c2af0406710b6a388d4c33e01bb344c8"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1024,
+        "protocol_version": "v7",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1456,
+        "output_tokens": 33
+      },
+      "router_decision": false,
+      "step_index": 13
+    }
+  ],
+  "task_id": "Mbpp/273",
+  "termination_reason": "step_budget_exhausted",
+  "usage": {
+    "base_executions": 2,
+    "cost_usd": 0.0,
+    "input_tokens": 12276,
+    "model_calls": 14,
+    "output_tokens": 231,
+    "steps": 7,
+    "wall_time_ms": 69951.59839999996
+  }
+}

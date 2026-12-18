@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "2a25795fdf29a304d090a9d487a0665f3b719f7baaf04df95bac4517f401ca8e",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "ff027a4a5abe78ef15b7eff3831f7f435d5ceea01064b3185bd3eb7172a0803e",
+    "source": "def max_product(arr):\n    n = len(arr)\n    if n == 0:\n        return 0\n    if n == 1:\n        return arr[0]\n    \n    # Initialize the dp array where dp[i] will store the maximum product\n    # of an increasing subsequence ending with arr[i]\n    dp = [0] * n\n    for i in range(n):\n        dp[i] = arr[i]\n    \n    # Fill dp array\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j] and dp[i] < dp[j] * arr[i]:\n                dp[i] = dp[j] * arr[i]\n    \n    # The maximum value in dp array is the answer\n    return max(dp)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "ff027a4a5abe78ef15b7eff3831f7f435d5ceea01064b3185bd3eb7172a0803e"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "c8a9ac52095b2c00dc12e8504e8583f1641ace3b685f518b96809bb546446695",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,42 @@
+[1/33] add_contact_with_name_and_phone_number
+[2/33] add_reminder_content_and_date_and_time_multiple_user_turn_alt
+[3/33] add_reminder_content_and_week_delta_and_time_and_location_alt
+[4/33] add_reminder_content_and_week_delta_and_time_multiple_user_turn
+[5/33] add_reminder_content_and_weekday_delta_and_time_multiple_user_turn
+[6/33] convert_currency_canonicalize
+[7/33] find_current_city_low_battery_mode_alt
+[8/33] find_days_till_holiday
+[9/33] find_days_till_holiday_multiple_user_turn
+[10/33] find_distance_with_location_name
+[11/33] find_distance_with_location_name_low_battery_mode_multiple_user_turn
+[12/33] find_phone_number_with_location_name
+[13/33] find_temperature
+[14/33] find_temperature_f_with_location_and_time_diff_multiple_user_turn
+[15/33] find_temperature_f_with_location_wifi_off
+[16/33] find_thanksgiving_timestamp
+[17/33] modify_contact_with_message_recency_alt
+[18/33] modify_contact_with_message_recency_multiple_user_turn_alt
+[19/33] remove_contact_by_phone
+[20/33] remove_contact_by_phone_multiple_user_turn
+[21/33] remove_contact_by_phone_no_search_contacts_insufficient_information
+[22/33] remove_reminder_with_recency_latest_alt
+[23/33] search_message_with_recency_latest_multiple_user_turn
+[24/33] search_message_with_recency_oldest_multiple_user_turn
+[25/33] search_relationship_with_phone_number
+[26/33] search_reminder_with_creation_recency_yesterday_insufficient_information_implicit
+[27/33] search_reminder_with_recency_upcoming_insufficient_information_implicit
+[28/33] search_reminder_with_recency_yesterday_insufficient_information_implicit
+[29/33] send_message_with_contact_content_cellular_off_insufficient_information
+[30/33] send_message_with_phone_number_and_content
+[31/33] turn_on_location_low_battery_mode_implicit
+[32/33] update_contact_relationship_with_relationship_alt
+[33/33] wifi_off
+{
+  "episodes": 33,
+  "similarity": 0.681844362282501,
+  "milestone_similarity": 0.8030564834946222,
+  "minefield_similarity": 0.12121212121212122,
+  "turn_count": 12.272727272727273,
+  "timed_episodes": 33,
+  "mean_solve_seconds": 35.01648484848446
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "be8651c97c79a14cfedd585110b29c3c70879696564e6530137bc3a7c291534f",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "f34b0a3a3f80ea2f1280d604af69c70187a1b3658d360403a1b8e09fc8c4528e",
+    "source": "def largest_subset(nums):\n    nums.sort()\n    n = len(nums)\n    dp = [1] * n\n    for i in range(1, n):\n        for j in range(i):\n            if nums[i] % nums[j] == 0:\n                dp[i] = max(dp[i], dp[j] + 1)\n    return max(dp)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "f34b0a3a3f80ea2f1280d604af69c70187a1b3658d360403a1b8e09fc8c4528e"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "bf411aec94a083d179692e274ce490320e76a74e5148f5311e720c0a9978ea65",
+  "version": 1,
+  "visibility": "public"
+}

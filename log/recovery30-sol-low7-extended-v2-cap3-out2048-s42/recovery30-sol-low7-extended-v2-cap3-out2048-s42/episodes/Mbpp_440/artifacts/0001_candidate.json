@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "e64018e43814b294ad3523d522460c6a0e435a8b1747bf598f7257d4a7fa2807",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "0b2ca99470c8923a1e37a57a1ad194a1e9a6fc2b436bccc27efb0cb98996d5e4",
+    "source": "import re\n\ndef find_adverb_position(sentence):\n    adverb_pattern = r\"\\b\\w+ly\\b\"\n    match = re.search(adverb_pattern, sentence)\n    if match:\n        start = match.start()\n        end = match.end()\n        adverb = match.group()\n        return (start, end, adverb)\n    else:\n        return None"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "0b2ca99470c8923a1e37a57a1ad194a1e9a6fc2b436bccc27efb0cb98996d5e4"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "b4a520fcadc5a75598c404579707e0e850ad6c0a8ab9498e60a2a557537a57ad",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,61 @@
+{
+  "coder": {
+    "action_rejections": 0,
+    "calls": 3,
+    "consecutive_no_progress": 2,
+    "duplicate_candidates": 2,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [],
+      "candidate_changed": false,
+      "duplicate_candidate": true,
+      "failure_reason": null,
+      "input_candidate_version": 2,
+      "output_candidate_version": 2,
+      "semantic_delta": false,
+      "source_changed": false,
+      "status": "ok_no_change"
+    }
+  },
+  "logic_reviewer": {
+    "action_rejections": 0,
+    "calls": 1,
+    "consecutive_no_progress": 0,
+    "duplicate_candidates": 0,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [
+        "0005_logic_review"
+      ],
+      "candidate_changed": false,
+      "duplicate_candidate": false,
+      "failure_reason": null,
+      "input_candidate_version": 2,
+      "output_candidate_version": 2,
+      "semantic_delta": true,
+      "source_changed": false,
+      "status": "ok_artifact"
+    }
+  },
+  "repair_agent": {
+    "action_rejections": 0,
+    "calls": 3,
+    "consecutive_no_progress": 2,
+    "duplicate_candidates": 2,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [],
+      "candidate_changed": false,
+      "duplicate_candidate": true,
+      "failure_reason": null,
+      "input_candidate_version": 2,
+      "output_candidate_version": 2,
+      "semantic_delta": false,
+      "source_changed": false,
+      "status": "ok_no_change"
+    }
+  }
+}

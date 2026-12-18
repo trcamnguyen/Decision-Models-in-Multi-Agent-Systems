@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0005_candidate",
+  "content": {
+    "presentation_fingerprint": "18af23e8ab65aa1aeb057432a62108466559d5f5863c6304697f4760fe88099d",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "e980960bb69449ba428b4fc1ec428c71cc62c989457eea484c629ebcbb7f33c8",
+    "source": "def is_Sum_Of_Powers_Of_Two(n):\n    if n < 0:\n        return False\n    if n == 0:\n        return False\n    while n > 0:\n        if n % 2 == 1:\n            n -= 1\n        else:\n            n //= 2\n    return n == 0"
+  },
+  "created_at_event": 14,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "e980960bb69449ba428b4fc1ec428c71cc62c989457eea484c629ebcbb7f33c8"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 5,
+  "scope": "candidate",
+  "sha256": "7e4e8af5312d504f423639eedf3bc28f202ecb4a412b120a586823ed2b6dfba5",
+  "version": 2,
+  "visibility": "public"
+}

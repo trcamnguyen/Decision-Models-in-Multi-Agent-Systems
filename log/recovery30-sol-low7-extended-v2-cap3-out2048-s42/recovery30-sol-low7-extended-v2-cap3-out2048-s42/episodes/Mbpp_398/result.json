@@ -1,0 +1,569 @@
+{
+  "final_code_sha256": "8a8d4a3346cfc78d1146a9c1ebee89e96f24c258d01b444e55c20696d5aaefc4",
+  "method": "e3",
+  "steps": [
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 0,
+      "code_version_before": 0,
+      "latency_ms": 1081.4048000029288,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 7,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"coder\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.002146,
+        "input_tokens": 1013,
+        "output_tokens": 12
+      },
+      "router_decision": true,
+      "step_index": 0
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": true,
+      "code_version_after": 1,
+      "code_version_before": 0,
+      "latency_ms": 1939.3371000187472,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [
+          "0001_candidate",
+          "0002_base_execution"
+        ],
+        "base_passed": false,
+        "base_passed_tests": 2,
+        "base_status": "fail",
+        "base_total_tests": 3,
+        "candidate_changed": true,
+        "code_changed": true,
+        "delivered_evidence": [],
+        "duplicate_candidate": false,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 258,
+        "protocol_version": "v6",
+        "semantic_delta": true,
+        "source_changed": true,
+        "status": "ok_artifact",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 265,
+        "output_tokens": 55
+      },
+      "router_decision": false,
+      "step_index": 1
+    },
+    {
+      "action_id": "logic_reviewer",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 3332.557999994606,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 6,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"logic_reviewer\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.0067985,
+        "input_tokens": 2304,
+        "output_tokens": 104
+      },
+      "router_decision": true,
+      "step_index": 2
+    },
+    {
+      "action_id": "logic_reviewer",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 3396.446200029459,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [
+          "0003_logic_review"
+        ],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "775ed980a2df586c8af45ea46799c21e229f2392e9100f80a5d575475afcf502"
+          }
+        ],
+        "duplicate_candidate": false,
+        "failure_origin": null,
+        "finding_count": 1,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1185,
+        "protocol_version": "v6",
+        "semantic_delta": true,
+        "source_changed": false,
+        "status": "ok_artifact",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1192,
+        "output_tokens": 196
+      },
+      "router_decision": false,
+      "step_index": 3
+    },
+    {
+      "action_id": "edge_case_analyst",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 3716.9960999744944,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 5,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"edge_case_analyst\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.0085785,
+        "input_tokens": 2968,
+        "output_tokens": 116
+      },
+      "router_decision": true,
+      "step_index": 4
+    },
+    {
+      "action_id": "edge_case_analyst",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 4455.836199980695,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [
+          "0004_edge_case_analysis"
+        ],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "775ed980a2df586c8af45ea46799c21e229f2392e9100f80a5d575475afcf502"
+          },
+          {
+            "artifact_id": "0003_logic_review",
+            "fresh": true,
+            "kind": "logic_review",
+            "sha256": "36f69ae00aace6deca481c2976039193221639ac819f444199ae631f23340d4b"
+          }
+        ],
+        "duplicate_candidate": false,
+        "failure_origin": null,
+        "finding_count": 3,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1775,
+        "protocol_version": "v6",
+        "semantic_delta": true,
+        "source_changed": false,
+        "status": "ok_artifact",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1782,
+        "output_tokens": 428
+      },
+      "router_decision": false,
+      "step_index": 5
+    },
+    {
+      "action_id": "repair_agent",
+      "base_test_ran": false,
+      "code_version_after": 1,
+      "code_version_before": 1,
+      "latency_ms": 3776.37949999189,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 4,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"repair_agent\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.0102135,
+        "input_tokens": 3770,
+        "output_tokens": 79
+      },
+      "router_decision": true,
+      "step_index": 6
+    },
+    {
+      "action_id": "repair_agent",
+      "base_test_ran": true,
+      "code_version_after": 2,
+      "code_version_before": 1,
+      "latency_ms": 2790.9956999938004,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [
+          "0005_candidate",
+          "0006_base_execution"
+        ],
+        "base_passed": false,
+        "base_passed_tests": 2,
+        "base_status": "fail",
+        "base_total_tests": 3,
+        "candidate_changed": true,
+        "code_changed": true,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0002_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "775ed980a2df586c8af45ea46799c21e229f2392e9100f80a5d575475afcf502"
+          },
+          {
+            "artifact_id": "0003_logic_review",
+            "fresh": true,
+            "kind": "logic_review",
+            "sha256": "36f69ae00aace6deca481c2976039193221639ac819f444199ae631f23340d4b"
+          },
+          {
+            "artifact_id": "0004_edge_case_analysis",
+            "fresh": true,
+            "kind": "edge_case_analysis",
+            "sha256": "d2d9ca6566354e07e9f8bb1051379db26f7a18dc7b55bfd83b868b165a917c09"
+          }
+        ],
+        "duplicate_candidate": false,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 2267,
+        "protocol_version": "v6",
+        "semantic_delta": true,
+        "source_changed": true,
+        "status": "ok_artifact",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 2274,
+        "output_tokens": 112
+      },
+      "router_decision": false,
+      "step_index": 7
+    },
+    {
+      "action_id": "repair_agent",
+      "base_test_ran": false,
+      "code_version_after": 2,
+      "code_version_before": 2,
+      "latency_ms": 4149.960900016595,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 3,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"repair_agent\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.011141,
+        "input_tokens": 4061,
+        "output_tokens": 99
+      },
+      "router_decision": true,
+      "step_index": 8
+    },
+    {
+      "action_id": "repair_agent",
+      "base_test_ran": false,
+      "code_version_after": 2,
+      "code_version_before": 2,
+      "latency_ms": 2645.7872000173666,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0006_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "283393959571ed686c1e9e759b2d5b9a41f0d9cdf5d6b06e903280123b949e4c"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1471,
+        "protocol_version": "v6",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1478,
+        "output_tokens": 112
+      },
+      "router_decision": false,
+      "step_index": 9
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 2,
+      "code_version_before": 2,
+      "latency_ms": 3944.9987999978475,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 2,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"coder\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.010836,
+        "input_tokens": 4027,
+        "output_tokens": 77
+      },
+      "router_decision": true,
+      "step_index": 10
+    },
+    {
+      "action_id": "coder",
+      "base_test_ran": false,
+      "code_version_after": 2,
+      "code_version_before": 2,
+      "latency_ms": 2475.256100005936,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0006_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "283393959571ed686c1e9e759b2d5b9a41f0d9cdf5d6b06e903280123b949e4c"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1421,
+        "protocol_version": "v6",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1428,
+        "output_tokens": 112
+      },
+      "router_decision": false,
+      "step_index": 11
+    },
+    {
+      "action_id": "repair_agent",
+      "base_test_ran": false,
+      "code_version_after": 2,
+      "code_version_before": 2,
+      "latency_ms": 4068.2388999848627,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 1,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"repair_agent\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.0124135,
+        "input_tokens": 4002,
+        "output_tokens": 241
+      },
+      "router_decision": true,
+      "step_index": 12
+    },
+    {
+      "action_id": "repair_agent",
+      "base_test_ran": false,
+      "code_version_after": 2,
+      "code_version_before": 2,
+      "latency_ms": 2496.1543999961577,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [],
+        "base_passed": null,
+        "base_passed_tests": null,
+        "base_status": null,
+        "base_total_tests": null,
+        "candidate_changed": false,
+        "code_changed": false,
+        "delivered_evidence": [
+          {
+            "artifact_id": "0006_base_execution",
+            "fresh": true,
+            "kind": "base_execution",
+            "sha256": "283393959571ed686c1e9e759b2d5b9a41f0d9cdf5d6b06e903280123b949e4c"
+          }
+        ],
+        "duplicate_candidate": true,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 1437,
+        "protocol_version": "v6",
+        "semantic_delta": false,
+        "source_changed": false,
+        "status": "ok_no_change",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 1444,
+        "output_tokens": 112
+      },
+      "router_decision": false,
+      "step_index": 13
+    },
+    {
+      "action_id": "STOP",
+      "base_test_ran": false,
+      "code_version_after": 2,
+      "code_version_before": 2,
+      "latency_ms": 1436.443499987945,
+      "metadata": {
+        "budget_violation": false,
+        "checkpoint": "openai/gpt-6-sol",
+        "counts_model_call": true,
+        "executable": true,
+        "non_execution_reason": null,
+        "protocol_version": "v6",
+        "remaining_steps_before_action": 0,
+        "resolved_model": "openai/gpt-6-sol",
+        "router_raw_output": "{\"action\":\"STOP\"}",
+        "router_type": "generative_model",
+        "valid": true
+      },
+      "model_usage": {
+        "cost_usd": 0.0100785,
+        "input_tokens": 3984,
+        "output_tokens": 12
+      },
+      "router_decision": true,
+      "step_index": 14
+    }
+  ],
+  "task_id": "Mbpp/398",
+  "termination_reason": "router_stop",
+  "usage": {
+    "base_executions": 3,
+    "cost_usd": 0.07220549999999999,
+    "input_tokens": 35992,
+    "model_calls": 15,
+    "output_tokens": 1867,
+    "steps": 7,
+    "wall_time_ms": 49478.72760001337
+  }
+}

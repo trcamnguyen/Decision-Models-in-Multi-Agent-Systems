@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "da19560459151008fe8f8f49461f12db9fb4734f6c769e5f7367f5e2dc256bf3",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "df02c4c9197306e1f11144f863d84bc79221fd8e019296b861dbae155e27ed2a",
+    "source": "def is_Sub_Array(main_list, sub_list):\n    if not sub_list:\n        return True\n    if len(sub_list) > len(main_list):\n        return False\n    for i in range(len(main_list)):\n        if main_list[i] == sub_list[0]:\n            n = 1\n            while (n < len(sub_list)) and (main_list[i + n] == sub_list[n]):\n                n += 1\n            if n == len(sub_list):\n                return True\n    return False"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "df02c4c9197306e1f11144f863d84bc79221fd8e019296b861dbae155e27ed2a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "1ce757c9581ee8f9285cd5d3ad478d7870f83aa90b0ec49ed6fbe700207f1818",
+  "version": 1,
+  "visibility": "public"
+}

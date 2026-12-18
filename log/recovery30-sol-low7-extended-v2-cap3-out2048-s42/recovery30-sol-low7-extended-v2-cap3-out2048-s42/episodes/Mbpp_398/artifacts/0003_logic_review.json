@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function correctly handles negative numbers by taking their absolute value before summing the digits.",
+      "category": "logic",
+      "claim": "The function does not handle negative numbers correctly.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the sum of digits of each number in the list, including negative numbers.",
+      "finding_id": "logic-1",
+      "input_class": "List of integers including negative numbers.",
+      "observation": "The function uses `abs(number)` to handle negative numbers, which is correct.",
+      "repair_constraint": "Preserve the logic for handling negative numbers.",
+      "severity": "blocking",
+      "trigger_condition": "Input list containing negative numbers."
+    }
+  ],
+  "created_at_event": 5,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "b44c153d0a43ded18343f725c4ade3801d786797f786679cfe3ba16bf949ac10"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 2,
+  "scope": "candidate",
+  "sha256": "36f69ae00aace6deca481c2976039193221639ac819f444199ae631f23340d4b",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0004_candidate",
+  "content": {
+    "presentation_fingerprint": "a49e3abd01b60fe41621f2a67c2ef30787188240fa25aeb09d4149e01ace0d58",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "fac663b2db16c589acf58118003a0971ab0021a156b9b9dc2a30ae344167a74f",
+    "source": "def sum(a, b):\n    common_divisors = [i for i in range(1, min(a, b) + 1) if a % i == 0 and b % i == 0]\n    return sum(common_divisors)"
+  },
+  "created_at_event": 10,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "fac663b2db16c589acf58118003a0971ab0021a156b9b9dc2a30ae344167a74f"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 4,
+  "scope": "candidate",
+  "sha256": "89042d9aa3c39e709d7f1a11a7fdd46a3e8772951995051b2b84a791fc0636ae",
+  "version": 1,
+  "visibility": "public"
+}

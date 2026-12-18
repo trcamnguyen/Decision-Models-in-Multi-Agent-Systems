@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "9138015871421a06dbdb51f74c8fd6f89c508547bf05a8229ef453428ec00258",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "398d25a111140e95174d7632c0463bedbf3ae46100399c6ee5d3b877010ff7dc",
+    "source": "def perfect_squares(start, end):\n    return [i**2 for i in range(int(start**0.5), int(end**0.5) + 1) if i**2 >= start and i**2 <= end]"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "398d25a111140e95174d7632c0463bedbf3ae46100399c6ee5d3b877010ff7dc"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "a07bcb707a6d08bab25726ca5b0c8bd0a2e8e93f848d356fdf972f62ee3cd97c",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "e5843a31128c6285ab5be2974b2c333f6f90a40951a5c8e3c5f77b0ab93d8508",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "a2360b59e0a38ab25a7fa827d91be2883052befb4a234a106502be1b5b3a5c40",
+    "source": "def count_Occurrence(tup, lst):\n    count = 0\n    for item in tup:\n        if item in lst:\n            count += 1\n    return count"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "a2360b59e0a38ab25a7fa827d91be2883052befb4a234a106502be1b5b3a5c40"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "eeb0d046d353466c4990a59871c4091679c0534c548fdeda7bf6c5b3d248d77d",
+  "version": 1,
+  "visibility": "public"
+}

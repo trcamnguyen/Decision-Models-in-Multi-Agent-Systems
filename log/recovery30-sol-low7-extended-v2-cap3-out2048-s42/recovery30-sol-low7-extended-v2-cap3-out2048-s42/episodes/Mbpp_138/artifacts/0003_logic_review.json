@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function does not correctly implement the logic for determining if a number can be represented as the sum of non-zero powers of 2.",
+      "category": "logic",
+      "claim": "The function does not correctly determine if a number can be represented as the sum of non-zero powers of 2.",
+      "code_span": {
+        "end_line": 5,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return True if the number can be represented as the sum of non-zero powers of 2, and False otherwise.",
+      "finding_id": "logic-1",
+      "input_class": "Any integer input",
+      "observation": "The function repeatedly subtracts 1 from the number if it is odd and divides it by 2 if it is even, eventually returning whether the number is 0.",
+      "repair_constraint": "The repair must preserve the function's ability to correctly determine if a number can be represented as the sum of non-zero powers of 2.",
+      "severity": "blocking",
+      "trigger_condition": "Any input number that cannot be represented as the sum of non-zero powers of 2."
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "b1965947b398d3b0e565f4ce1e370695fd25cf4ea4127d62375577c7d7b79611"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "6f5d4d92606ef5bed6fafa261d7422e0f97dba5dd3c5b1e592e21f5858cf16d6",
+  "version": 1,
+  "visibility": "public"
+}

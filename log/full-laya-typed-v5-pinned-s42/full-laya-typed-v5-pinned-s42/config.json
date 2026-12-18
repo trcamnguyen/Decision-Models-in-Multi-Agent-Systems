@@ -1,0 +1,48 @@
+{
+  "run_name": "mbpp_e3_laya_modal",
+  "output_dir": "runs",
+  "dataset": {
+    "name": "mbpp",
+    "version": "default",
+    "manifest": "manifests\\mbpp_plus_full.json",
+    "limit": null,
+    "seed": 42
+  },
+  "expert_model": {
+    "backend": "openai_compatible",
+    "checkpoint": "Qwen/Qwen2.5-Coder-3B-Instruct",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_output_tokens": 1024,
+    "context_limit": 8192,
+    "device": "auto",
+    "dtype": "auto",
+    "base_url": "https://bt299784--routerlab-qwen25-coder-3b-serve.us-east.modal.run/v1",
+    "base_url_env": null,
+    "api_key_env": "MODAL_PROXY_TOKEN"
+  },
+  "budget": {
+    "max_steps": 7,
+    "max_base_executions": 20,
+    "max_wall_time_seconds": 900
+  },
+  "workflow": {
+    "method": "e3",
+    "fixed_rounds": 2,
+    "router": "decision_model"
+  },
+  "router_model": {
+    "name": "laya",
+    "provider": "local",
+    "checkpoint": "convaiinnovations/laya-typed-decisions",
+    "revision": "989e28febe5886389496fe13a8036c62b2a20ae0",
+    "adapter": null,
+    "base_url": null,
+    "base_url_env": null,
+    "api_key_env": null,
+    "device": "cpu",
+    "context_limit": 1024,
+    "timeout_seconds": 120.0
+  },
+  "prompt_version": "v5-capability-cards-current-code"
+}

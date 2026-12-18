@@ -1,0 +1,59 @@
+{
+  "artifact_id": "0004_edge_case_analysis",
+  "content": [
+    {
+      "category": "edge_case",
+      "claim": "The function does not handle negative inputs correctly.",
+      "code_span": null,
+      "confidence": "high",
+      "expected_behavior": "The function should return False for negative inputs.",
+      "finding_id": "edge-1",
+      "input_class": "negative integer",
+      "observation": "The function does not check if the input is negative.",
+      "repair_constraint": "The repair must handle negative inputs correctly.",
+      "severity": "blocking",
+      "trigger_condition": "Any negative integer input."
+    },
+    {
+      "category": "edge_case",
+      "claim": "The function does not handle zero correctly.",
+      "code_span": null,
+      "confidence": "high",
+      "expected_behavior": "The function should return False for zero.",
+      "finding_id": "edge-2",
+      "input_class": "zero",
+      "observation": "The function does not check if the input is zero.",
+      "repair_constraint": "The repair must handle zero correctly.",
+      "severity": "major",
+      "trigger_condition": "The input is zero."
+    },
+    {
+      "category": "edge_case",
+      "claim": "The function does not handle very large inputs efficiently.",
+      "code_span": null,
+      "confidence": "high",
+      "expected_behavior": "The function should handle very large inputs efficiently.",
+      "finding_id": "edge-3",
+      "input_class": "large integer",
+      "observation": "The function uses a while loop that can be inefficient for very large inputs.",
+      "repair_constraint": "The repair must ensure efficient handling of large inputs.",
+      "severity": "major",
+      "trigger_condition": "Very large integer input."
+    }
+  ],
+  "created_at_event": 11,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "b1965947b398d3b0e565f4ce1e370695fd25cf4ea4127d62375577c7d7b79611"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "edge_case_analysis",
+  "producer_action": "edge_case_analyst",
+  "producer_step": 4,
+  "scope": "candidate",
+  "sha256": "82e9daac1487e806ff6728276da57a0924490c45504a26f16d8ffea2e65073cb",
+  "version": 1,
+  "visibility": "public"
+}

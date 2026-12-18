@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "29de1c82185d43b8bb4ff2a542a757395358b668a69e512b463f474904e35978",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "097a0a30187a59d63dc7edf1a877c3b8207c47c02adb5182be96ad3cb82578c2",
+    "source": "def get_median(arr1, arr2, n):\n    i = 0\n    j = 0\n    m1 = -1\n    m2 = -1\n    \n    count = 0\n    while count < n + 1:\n        count += 1\n        if i == n:\n            m1 = m2\n            m2 = arr2[0]\n            break\n        elif j == n:\n            m1 = m2\n            m2 = arr1[0]\n            break\n        if arr1[i] <= arr2[j]:\n            m1 = m2\n            m2 = arr1[i]\n            i += 1\n        else:\n            m1 = m2\n            m2 = arr2[j]\n            j += 1\n    \n    return (m1 + m2) / 2.0"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "097a0a30187a59d63dc7edf1a877c3b8207c47c02adb5182be96ad3cb82578c2"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "631689effde6187597ccd017e8a2b3f43a1b2b80063fa32f82f4ceac1ba740ab",
+  "version": 1,
+  "visibility": "public"
+}

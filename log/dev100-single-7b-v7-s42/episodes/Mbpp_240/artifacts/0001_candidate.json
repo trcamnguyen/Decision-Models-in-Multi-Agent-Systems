@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "d7012fdb76e6fb72b231001eed2ae4fecbf46f5cf649ea6c7ab8e860d314df95",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "7177007c7d96a2c74c44f01a8672c3ec5ec1e7703511e15c2b1edc95bb74568a",
+    "source": "def replace_list(lst1, lst2):\n    if lst1:\n        lst1[-1:] = lst2\n    return lst1"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "7177007c7d96a2c74c44f01a8672c3ec5ec1e7703511e15c2b1edc95bb74568a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "e5679f8034cdf777b49cb12c3b2119acbbd141700158f0f768dec9d957e40091",
+  "version": 1,
+  "visibility": "public"
+}

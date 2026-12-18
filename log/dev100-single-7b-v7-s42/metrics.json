@@ -1,0 +1,68 @@
+{
+  "task_count": 100,
+  "quality": {
+    "initial_base_pass_rate": 0.86,
+    "final_base_pass_rate": 0.87,
+    "initial_plus_pass_rate": null,
+    "final_plus_pass_rate": 0.73,
+    "absolute_plus_improvement": null,
+    "normalized_plus_improvement": null,
+    "repair_recovery_rate": null,
+    "base_recovery_opportunities": 14,
+    "base_recoveries": 1,
+    "base_recovery_rate": 0.07142857142857142,
+    "base_regressions": 0
+  },
+  "efficiency": {
+    "mean_executor_steps": 1.79,
+    "mean_model_calls": 1.79,
+    "mean_total_tokens": 1495.69,
+    "mean_base_executions": 2.01,
+    "mean_wall_time_ms": 14618.449816000048,
+    "total_cost_usd": 0.0,
+    "cost_per_solved_task_usd": 0.0
+  },
+  "routing": {
+    "executor_utilization": {
+      "single_agent": 179
+    },
+    "router_decisions": 0,
+    "invalid_router_decisions": 0,
+    "invalid_router_rate": 0.0,
+    "budget_violation_decisions": 0,
+    "budget_violation_rate": 0.0,
+    "no_op_actions": 0,
+    "no_op_action_rate": 0.0,
+    "action_rejections": 0,
+    "action_rejection_rate": 0.0,
+    "duplicate_candidates": 78,
+    "duplicate_candidate_rate": 0.43575418994413406,
+    "semantic_progress_actions": 101,
+    "semantic_progress_rate": 0.5642458100558659,
+    "context_budget_failures": 0,
+    "no_submission_rate": 0.0,
+    "premature_stop_rate": 0.0,
+    "mean_routing_steps_to_first_code": 0,
+    "mean_model_calls_to_first_code": 1
+  },
+  "termination_reasons": {
+    "base_passed": 87,
+    "step_budget_exhausted": 13
+  },
+  "router_errors": {
+    "episodes_ended_by_router_error": 0,
+    "router_error_episode_rate": 0.0,
+    "by_category": {
+      "router_input_truncated": 0,
+      "router_input_overflow": 0,
+      "router_invalid_choice": 0,
+      "router_refusal": 0,
+      "router_transport_error": 0,
+      "router_distribution_invalid": 0
+    },
+    "infrastructure_error_episodes": 0,
+    "valid_episodes": 100,
+    "final_plus_pass_rate_valid_episodes": 0.73
+  },
+  "forced_actions": 0
+}

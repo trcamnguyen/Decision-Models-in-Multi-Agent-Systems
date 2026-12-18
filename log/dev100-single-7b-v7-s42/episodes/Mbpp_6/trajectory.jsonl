@@ -1,0 +1,3 @@
+{"event_index": 0, "event": "candidate_registered", "code_version": 1, "role": "single_agent", "source_changed": true, "candidate_changed": true}
+{"event_index": 1, "event": "base_execution", "code_version": 1, "status": "pass", "passed": true, "passed_tests": 6, "total_tests": 6}
+{"event_index": 2, "event": "role_result", "code_version": 1, "role": "single_agent", "status": "ok_artifact", "semantic_delta": true, "artifact_ids": ["0001_candidate", "0002_base_execution"], "addressed_finding_count": 0}

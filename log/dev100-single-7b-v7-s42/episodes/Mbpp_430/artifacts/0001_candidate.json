@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "dbe75fe26914b646c304478b70c35d56a4541673f21b6631d4a66b0584922e4f",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "548d36f4bd4abe93c3bedb0c3db8ec97eb152110195a1ffcba5b45c415adcb24",
+    "source": "def parabola_directrix(a, b, c):\n    return -c / (4 * a)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "548d36f4bd4abe93c3bedb0c3db8ec97eb152110195a1ffcba5b45c415adcb24"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "d0640580548ca748eaa69ef5eef095892035c89a06f023688b9088f1dc6ca5e8",
+  "version": 1,
+  "visibility": "public"
+}

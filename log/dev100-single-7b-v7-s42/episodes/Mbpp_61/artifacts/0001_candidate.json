@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "b455ceed335079f269d7f7732e8f44d1d3a57ac7ac485b4634b7a811bfab99a3",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "98d34b5eefb34ed627103dd5e0ca67150260bd5b40d681213caa52d94c2768ff",
+    "source": "def count_Substrings(s):\n    count = 0\n    n = len(s)\n    for i in range(n):\n        for j in range(i, n):\n            substring = s[i:j+1]\n            if sum(int(digit) for digit in substring) == len(substring):\n                count += 1\n    return count\n\n# Test the function\nassert count_Substrings('112112') == 6"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "98d34b5eefb34ed627103dd5e0ca67150260bd5b40d681213caa52d94c2768ff"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "16605bc7913e48ffcb87568e56e6a55779766dbd978cc3b25475e52820ccfa79",
+  "version": 1,
+  "visibility": "public"
+}

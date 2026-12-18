@@ -1,0 +1,79 @@
+{
+  "episodes": 129,
+  "similarity": 0.6373445196450243,
+  "milestone_similarity": 0.7691274653814586,
+  "minefield_similarity": 0.13178294573643412,
+  "turn_count": 13.232558139534884,
+  "by_category": {
+    "CANONICALIZATION": {
+      "episodes": 59,
+      "similarity": 0.7149788753469843,
+      "milestone_similarity": 0.7149788753469843,
+      "minefield_similarity": 0.0,
+      "turn_count": 13.254237288135593
+    },
+    "INSUFFICIENT_INFORMATION": {
+      "episodes": 28,
+      "similarity": 0.32142857142857145,
+      "milestone_similarity": 0.9285714285714286,
+      "minefield_similarity": 0.6071428571428571,
+      "turn_count": 13.571428571428571
+    },
+    "MULTIPLE_TOOL_CALL": {
+      "episodes": 82,
+      "similarity": 0.7156636574817846,
+      "milestone_similarity": 0.7156636574817846,
+      "minefield_similarity": 0.0,
+      "turn_count": 15.195121951219512
+    },
+    "MULTIPLE_USER_TURN": {
+      "episodes": 28,
+      "similarity": 0.6142349384226099,
+      "milestone_similarity": 0.6142349384226099,
+      "minefield_similarity": 0.0,
+      "turn_count": 13.678571428571429
+    },
+    "NO_DISTRACTION_TOOLS": {
+      "episodes": 129,
+      "similarity": 0.6373445196450243,
+      "milestone_similarity": 0.7691274653814586,
+      "minefield_similarity": 0.13178294573643412,
+      "turn_count": 13.232558139534884
+    },
+    "SINGLE_TOOL_CALL": {
+      "episodes": 19,
+      "similarity": 0.7648959537211436,
+      "milestone_similarity": 0.7648959537211436,
+      "minefield_similarity": 0.0,
+      "turn_count": 4.2631578947368425
+    },
+    "SINGLE_USER_TURN": {
+      "episodes": 73,
+      "similarity": 0.7673817090188355,
+      "milestone_similarity": 0.7673817090188355,
+      "minefield_similarity": 0.0,
+      "turn_count": 12.931506849315069
+    },
+    "STATE_DEPENDENCY": {
+      "episodes": 24,
+      "similarity": 0.7729443069735648,
+      "milestone_similarity": 0.7729443069735648,
+      "minefield_similarity": 0.0,
+      "turn_count": 22.0
+    }
+  },
+  "mean_executor_steps": 6.131782945736434,
+  "mean_tool_calls": 6.054263565891473,
+  "role_dispatches": {
+    "transactional_action_executor": 148,
+    "outcome_verifier": 96,
+    "clarification_specialist": 106,
+    "device_state_recovery_specialist": 202,
+    "world_information_retriever": 98,
+    "personal_context_retriever": 141
+  },
+  "termination_reasons": {
+    "policy_stop": 83,
+    "executor_budget": 46
+  }
+}

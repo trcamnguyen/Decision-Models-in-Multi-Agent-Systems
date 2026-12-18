@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "null",
+      "category": "logic",
+      "claim": "The function does not correctly identify amicable numbers.",
+      "code_span": {
+        "end_line": 10,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return 31626 for the input 999.",
+      "finding_id": "logic-1",
+      "input_class": "int",
+      "observation": "The function returns 504 for the input 999, which is incorrect.",
+      "repair_constraint": "The function must correctly identify and sum all amicable numbers up to the specified limit.",
+      "severity": "blocking",
+      "trigger_condition": "Input 999"
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "c507e363d8e53f3ae95f7e1e9148bd683f5226bce78b209dbb44aabac6c8a692"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "e737e8dc3c512a0717c2ff927e95c0308459dc52dc63db06e4d87b3970cc9914",
+  "version": 1,
+  "visibility": "public"
+}

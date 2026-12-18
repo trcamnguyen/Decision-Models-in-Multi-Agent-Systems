@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "231fdbd1f29570a0efac6d139164990a47082f526af8069bf2e962f6d9875347",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "498fab52c4b560e6c7e3a524fdc9aca2e017e06e8999c07e8a1e6c60bdc7e7ba",
+    "source": "def dict_filter(dictionary, n):\n    return {key: value for key, value in dictionary.items() if value >= n}"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "498fab52c4b560e6c7e3a524fdc9aca2e017e06e8999c07e8a1e6c60bdc7e7ba"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "c9da1cfd17a79272bc1e9543e7f7a16e19bd9b625bb650526976da791eeabe4e",
+  "version": 1,
+  "visibility": "public"
+}

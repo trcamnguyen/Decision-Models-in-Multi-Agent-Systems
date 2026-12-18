@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "1648fe265d5acb2a44765f94662d09c2089c30c6425ec41a06393079e9a9ac34",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "3eb2a75fc9ca78c65338d3426ccd49355fb233a570307d25b198b038152607aa",
+    "source": "def find_tuples(lst, k):\n    return [t for t in lst if all(x % k == 0 for x in t)]"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "3eb2a75fc9ca78c65338d3426ccd49355fb233a570307d25b198b038152607aa"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "3f7c5084638420451bd72327494a4dab807ac45305f4032c097a03b5c154b71e",
+  "version": 1,
+  "visibility": "public"
+}

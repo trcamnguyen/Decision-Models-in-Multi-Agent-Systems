@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0005_candidate",
+  "content": {
+    "presentation_fingerprint": "f9211f65801b78a405895677c29902c637579f70dcd6b5d08cd9f59d04d33dc4",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "8a8d4a3346cfc78d1146a9c1ebee89e96f24c258d01b444e55c20696d5aaefc4",
+    "source": "def sum_of_digits(numbers):\n    if not all(isinstance(num, int) for num in numbers):\n        raise TypeError(\"All elements in the list must be integers\")\n    return sum(sum(int(digit) for digit in str(abs(number))) for number in numbers)\n\n# Test the function\nassert sum_of_digits([10, 2, 56]) == 14\nassert sum_of_digits([-10, -2, -56]) == 14\nassert sum_of_digits([]) == 0"
+  },
+  "created_at_event": 11,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "8a8d4a3346cfc78d1146a9c1ebee89e96f24c258d01b444e55c20696d5aaefc4"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "repair_agent",
+  "producer_step": 4,
+  "scope": "candidate",
+  "sha256": "41656dc846d6d92cfb503ceb4a88df3680e481986893a36277f7566eb2664e75",
+  "version": 2,
+  "visibility": "public"
+}

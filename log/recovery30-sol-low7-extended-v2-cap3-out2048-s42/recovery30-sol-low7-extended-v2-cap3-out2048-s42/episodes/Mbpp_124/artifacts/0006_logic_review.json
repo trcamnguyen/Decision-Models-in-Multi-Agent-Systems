@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0006_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns 0 when both real and imaginary parts are zero.",
+      "category": "logic",
+      "claim": "The function does not handle the case where both real and imaginary parts are zero.",
+      "code_span": {
+        "end_line": 10,
+        "start_line": 4
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return 0 when both real and imaginary parts are zero.",
+      "finding_id": "logic-1",
+      "input_class": "complex number with both real and imaginary parts zero",
+      "observation": "The function returns 0 when both real and imaginary parts are zero, which is incorrect.",
+      "repair_constraint": "The function must handle the case where both real and imaginary parts are zero.",
+      "severity": "blocking",
+      "trigger_condition": "angle_complex(0, 0)"
+    }
+  ],
+  "created_at_event": 15,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "1dfed19cd6649d90c2b4b6e21b5f9d190e6b1122dcaeeedef2d7fe68290ad87f"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 5,
+  "scope": "candidate",
+  "sha256": "895a523dbd0ff2886ef0f10f1447b4f72377a8d70d36424f926a2845b3ebc16d",
+  "version": 2,
+  "visibility": "public"
+}

@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns `True`.",
+      "category": "logic",
+      "claim": "The function does not correctly check if each element of the second tuple is smaller than its corresponding element in the first tuple.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return `False` for the input `(1, 2, 3), (2, 3, 4)`.",
+      "finding_id": "logic-1",
+      "input_class": "(tuple, tuple)",
+      "observation": "The function returns `True` for the input `(1, 2, 3), (2, 3, 4)`.",
+      "repair_constraint": "The function must correctly compare each element of the second tuple with its corresponding element in the first tuple.",
+      "severity": "blocking",
+      "trigger_condition": "The input `(1, 2, 3), (2, 3, 4)`."
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "6d356ce980c5b31ddb491f5f8e30d356592153dfc13edfc4f11cc9ddf71c7b0f"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "c200f48e18789d3a55e2b8dc0b3f233bc237e13f3c38abc8a7282e6a7f6b9a39",
+  "version": 1,
+  "visibility": "public"
+}

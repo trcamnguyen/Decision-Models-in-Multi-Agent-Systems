@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "aba34433cc0c826b080e8b813ea97609406f032b71be11369771098a455ae2a3",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "ec77320111fcdbe0a31c726cced260304671cc18ffa05cf290a5efe62c04eeb2",
+    "source": "def heap_sort(arr):\n    def heapify(arr, n, i):\n        largest = i\n        left = 2 * i + 1\n        right = 2 * i + 2\n\n        if left < n and arr[i] < arr[left]:\n            largest = left\n\n        if right < n and arr[largest] < arr[right]:\n            largest = right\n\n        if largest != i:\n            arr[i], arr[largest] = arr[largest], arr[i]\n            heapify(arr, n, largest)\n\n    n = len(arr)\n\n    for i in range(n // 2 - 1, -1, -1):\n        heapify(arr, n, i)\n\n    for i in range(n - 1, 0, -1):\n        arr[i], arr[0] = arr[0], arr[i]\n        heapify(arr, i, 0)\n\n    return arr"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "ec77320111fcdbe0a31c726cced260304671cc18ffa05cf290a5efe62c04eeb2"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "84e94ee8ffcc3a986bb7d6153ec9ebb333e220e2c9bff51a5f03cb58fe4c08ef",
+  "version": 1,
+  "visibility": "public"
+}

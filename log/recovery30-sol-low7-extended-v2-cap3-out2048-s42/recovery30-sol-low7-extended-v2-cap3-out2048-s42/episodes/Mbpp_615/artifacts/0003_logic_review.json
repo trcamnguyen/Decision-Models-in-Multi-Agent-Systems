@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function will raise a ZeroDivisionError if an empty tuple is encountered.",
+      "category": "logic",
+      "claim": "The function does not handle empty tuples correctly.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return an empty list if any of the tuples are empty.",
+      "finding_id": "logic-1",
+      "input_class": "tuple of tuples",
+      "observation": "The function does not check if a tuple is empty before attempting to calculate the average.",
+      "repair_constraint": "The function must handle empty tuples without raising an error.",
+      "severity": "blocking",
+      "trigger_condition": "Input containing an empty tuple, e.g., ((10, 10, 10, 12), (), (81, 80, 39, 32), (1, 2, 3, 4))"
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "bc2ad482899ab88c7f03f931895b13c34199c62c3f0f8c0df2e3417b881a573c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "449cb116fa37223f797d5a09251884de895331588da9b9f5f045aa2b05b9f317",
+  "version": 1,
+  "visibility": "public"
+}

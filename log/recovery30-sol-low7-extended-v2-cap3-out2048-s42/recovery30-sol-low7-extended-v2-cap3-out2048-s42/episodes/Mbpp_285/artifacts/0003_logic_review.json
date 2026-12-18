@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns True for 'ac'.",
+      "category": "logic",
+      "claim": "The function does not correctly match the specified pattern.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return False for 'ac'.",
+      "finding_id": "logic-1",
+      "input_class": "String input",
+      "observation": "The function returns True for 'ac', which does not match the pattern 'a' followed by two or three 'b' characters.",
+      "repair_constraint": "The function must correctly match the pattern 'a' followed by two or three 'b' characters.",
+      "severity": "blocking",
+      "trigger_condition": "Input string 'ac'"
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "ec3b6ddddbb14d0ae5124de7236fd0ac686dca881870c175b004351618e2118d"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "eb5f099f7afd248cbd75390de463f8c0feda9223398e67b912410f1ed3aa0699",
+  "version": 1,
+  "visibility": "public"
+}

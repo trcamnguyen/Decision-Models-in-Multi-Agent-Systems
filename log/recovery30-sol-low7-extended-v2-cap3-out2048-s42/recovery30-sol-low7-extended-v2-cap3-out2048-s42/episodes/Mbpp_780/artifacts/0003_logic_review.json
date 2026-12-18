@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "null",
+      "category": "logic",
+      "claim": "The function does not correctly handle all combinations of tuples.",
+      "code_span": {
+        "end_line": 5,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should consider all possible combinations of tuples in the list.",
+      "finding_id": "logic-1",
+      "input_class": "List of tuples with more than two elements.",
+      "observation": "The function only considers combinations where the first tuple is before the second in the list.",
+      "repair_constraint": "The function must generate all possible combinations of sums from the tuples.",
+      "severity": "blocking",
+      "trigger_condition": "Input with more than two tuples."
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "c4fe465beb34b983607fbe40ca372c0919ae75bfffdd0692a76f2f1c7cc27c47"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "daf3dd3ea62e0bb0cf8e02d4cf9e1c2ef16abdacc75450d7649b9c5d3874804f",
+  "version": 1,
+  "visibility": "public"
+}

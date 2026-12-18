@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "b1f0a14b687b30468bc6dca40d3490c1765fef4daa013d8af4c08680589134df",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "8af97ef5dce35cc3473f6a1dad157888cc4f2405b7c54672ffe131d7e93e51ae",
+    "source": "import math\n\ndef volume_cylinder(radius, height):\n    return math.pi * radius ** 2 * height"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "8af97ef5dce35cc3473f6a1dad157888cc4f2405b7c54672ffe131d7e93e51ae"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "44635b1b3f6160f119bbf9a03c3cfc08b2239173ecb51e462731880a420aaaa2",
+  "version": 1,
+  "visibility": "public"
+}

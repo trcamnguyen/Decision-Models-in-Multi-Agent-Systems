@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0003_candidate",
+  "content": {
+    "presentation_fingerprint": "dfba364eb2a8af2e33574db137c5f969b5513240060b6bcdffe74e817b4fe979",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "6352dd2f5af5e2be7cfe3e4bf3312eb70507059d5cefa48c8f15f3b9536828f5",
+    "source": "def pancake_sort(arr):\n    def flip(sub_arr, k):\n        sub_arr[:k+1] = reversed(sub_arr[:k+1])\n\n    n = len(arr)\n    for i in range(n, 1, -1):\n        # Find the index of the maximum element in arr[0..i-1]\n        max_index = arr.index(max(arr[:i]))\n\n        # Move the maximum element to the beginning\n        if max_index != i - 1:\n            # Flip the array from 0 to max_index\n            flip(arr, max_index)\n            # Flip the array from 0 to i-1\n            flip(arr, i - 1)\n\n    return arr\n\n# Test the function\nassert pancake_sort([15, 79, 25, 38, 69]) == [15, 25, 38, 69, 79]"
+  },
+  "created_at_event": 5,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "6352dd2f5af5e2be7cfe3e4bf3312eb70507059d5cefa48c8f15f3b9536828f5"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 2,
+  "scope": "candidate",
+  "sha256": "dbdb474fd6d5e5025c37dc97da2b512baf7deecfccafeb74b036ba98f50de782",
+  "version": 2,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "a1988d22edf1166ea985ef248e9f8a2563adc702eb9d555c4ddc378416ad0a1e",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "5a86a64000a4a872d4d2f8a6cbddfe2718f4d7a7f037c421b73b78005c004cf1",
+    "source": "def split_Arr(arr, n):\n    return arr[n:] + arr[:n]"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "5a86a64000a4a872d4d2f8a6cbddfe2718f4d7a7f037c421b73b78005c004cf1"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "a13ca6c5c66845677c311bc94d680bb6f672493d117038b14d73c32d0625d061",
+  "version": 1,
+  "visibility": "public"
+}

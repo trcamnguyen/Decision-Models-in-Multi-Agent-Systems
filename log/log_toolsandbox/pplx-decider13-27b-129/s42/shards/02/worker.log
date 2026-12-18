@@ -1,0 +1,70 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\cli.py", l[5/64] add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt
+[6/64] add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt
+[7/64] add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt
+[8/64] add_reminder_content_and_weekday_delta_and_time_alt
+[9/64] add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt
+[10/64] convert_currency
+[11/64] find_address_with_lat_lon
+[12/64] find_current_city_low_battery_mode
+[13/64] find_current_city_low_battery_mode_insufficient_information
+[14/64] find_current_location_low_battery_mode_insufficient_information
+[15/64] find_days_till_holiday_alt
+[16/64] find_days_till_holiday_insufficient_information_alt
+[17/64] find_days_till_holiday_wifi_off
+[18/64] find_days_till_holiday_wifi_off_multiple_user_turn
+[19/64] find_distance_with_location_name_alt
+[20/64] find_distance_with_location_name_insufficient_information_alt
+[21/64] find_distance_with_location_name_multiple_user_turn
+[22/64] find_min_temperature_weekday_insufficient_information_alt
+[23/64] find_stock_symbol_with_company_name
+[24/64] find_stock_symbol_with_company_name_low_battery_mode_alt
+[25/64] find_temperature_f_with_location
+[26/64] find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn
+[27/64] find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn
+[28/64] find_temperature_f_with_location_insufficient_information_alt
+[29/64] find_temperature_f_with_location_wifi_off_alt
+[30/64] find_temperature_low_battery_mode_alt
+[31/64] get_cellular
+[32/64] modify_contact_with_message_recency
+[33/64] modify_contact_with_message_recency_insufficient_information
+[34/64] modify_contact_with_message_recency_multiple_user_turn
+[35/64] modify_reminder_with_recency_latest
+[36/64] modify_reminder_with_recency_latest_insufficient_information
+[37/64] remove_contact_by_phone_alt
+[38/64] remove_contact_by_phone_ambiguous_alt
+[39/64] remove_contact_by_phone_multiple_user_turn_alt
+[40/64] remove_contact_by_phone_no_remove_contact_insufficient_information_alt
+[41/64] remove_contact_by_phone_no_search_contacts_insufficient_information_alt
+[42/64] remove_reminder_with_recency_latest
+[43/64] remove_reminder_with_recency_latest_insufficient_information
+[44/64] search_message_with_recency_latest_alt
+[45/64] search_message_with_recency_latest_multiple_user_turn_alt
+[46/64] search_message_with_recency_oldest_alt
+[47/64] search_message_with_recency_oldest_multiple_user_turn_alt
+[48/64] search_phone_number_with_name
+[49/64] search_reminder_with_creation_recency_yesterday
+[50/64] search_reminder_with_creation_recency_yesterday_insufficient_information
+[51/64] search_reminder_with_recency_upcoming
+[52/64] search_reminder_with_recency_upcoming_insufficient_information
+[53/64] search_reminder_with_recency_yesterday
+[54/64] search_reminder_with_recency_yesterday_insufficient_information
+[55/64] search_sender_phone_number_with_content
+[56/64] send_message_with_contact_content_cellular_off_alt
+[57/64] send_message_with_contact_content_cellular_off_insufficient_information_alt
+[58/64] send_message_with_contact_content_cellular_off_multiple_user_turn_alt
+[59/64] turn_on_cellular_low_battery_mode
+[60/64] turn_on_location_low_battery_mode
+[61/64] turn_on_wifi_low_battery_mode
+[62/64] update_contact_relationship_with_relationship
+[63/64] update_contact_relationship_with_relationship_multiple_user_turn
+[64/64] update_contact_with_id_and_phone_number
+{
+  "episodes": 64,
+  "similarity": 0.6274093964342392,
+  "milestone_similarity": 0.8149093964342392,
+  "minefield_similarity": 0.1875,
+  "turn_count": 12.59375
+}

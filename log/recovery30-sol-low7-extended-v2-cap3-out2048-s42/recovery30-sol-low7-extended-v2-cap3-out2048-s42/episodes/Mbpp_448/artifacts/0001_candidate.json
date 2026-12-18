@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "126d994c1bc92856c0ebd75838572b95af11696e4ace2a5ef98c7fe507b18317",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "d33dee0c4d79048ef3dd4674d5df07a607937e04b70a3c40fafbf8179092666a",
+    "source": "def cal_sum(n):\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 2\n    elif n == 2:\n        return 5\n    \n    perrin = [3, 0, 2]\n    for i in range(3, n):\n        next_value = perrin[i-2] + perrin[i-3]\n        perrin.append(next_value)\n    \n    return sum(perrin)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d33dee0c4d79048ef3dd4674d5df07a607937e04b70a3c40fafbf8179092666a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "be5e43f226c7311f72ce134eadf8c718259f96a394d3e936d0dfe95528d4c563",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "8d2f98d137908f27132b48a75e087eed791c4e5371f0e19740d35bac827f98db",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "6d356ce980c5b31ddb491f5f8e30d356592153dfc13edfc4f11cc9ddf71c7b0f",
+    "source": "def check_smaller(t1, t2):\n    return all(x < y for x, y in zip(t1, t2))"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "6d356ce980c5b31ddb491f5f8e30d356592153dfc13edfc4f11cc9ddf71c7b0f"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "9be0b0ea6fffcaa754714a63576b25455b3b7aa889aa25b5b37837302790f09a",
+  "version": 1,
+  "visibility": "public"
+}

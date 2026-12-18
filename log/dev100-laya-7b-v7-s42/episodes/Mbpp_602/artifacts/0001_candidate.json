@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "9d85c606640ba7505f358809869ef88e59312a0b1983a4d200071d4ecd7a1dc0",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "02c468e4ba17ac01e3faad3c2dbc38328db2b953ba4b2d6f90a526b47d728aa8",
+    "source": "def first_repeated_char(s):\n    seen = set()\n    for char in s:\n        if char in seen:\n            return char\n        seen.add(char)\n    return None"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "02c468e4ba17ac01e3faad3c2dbc38328db2b953ba4b2d6f90a526b47d728aa8"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "02c84f6aba882016d1d898dd5d7c674734a376823808a40a4b085a7502af7c7a",
+  "version": 1,
+  "visibility": "public"
+}

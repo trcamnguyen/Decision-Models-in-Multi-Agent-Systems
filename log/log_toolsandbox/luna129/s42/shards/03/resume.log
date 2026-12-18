@@ -1,0 +1,102 @@
+[4/26] add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt
+[5/26] find_current_city_insufficient_information
+[6/26] find_current_location_low_battery_mode_insufficient_information
+[7/26] find_days_till_holiday_multiple_user_turn
+[8/26] find_distance_with_location_name_alt
+[9/26] find_min_temperature_weekday_insufficient_information
+[10/26] find_stock_symbol_with_company_name_low_battery_mode_alt
+[11/26] find_temperature_f_with_location_and_time_diff_multiple_user_turn
+[12/26] find_temperature_f_with_location_wifi_off_alt
+[13/26] get_wifi
+[14/26] modify_contact_with_message_recency_multiple_user_turn
+[15/26] remove_contact_by_phone
+[16/26] remove_contact_by_phone_multiple_user_turn_alt
+[17/26] remove_contact_with_id
+[18/26] search_message_with_recency_latest_alt
+[19/26] search_message_with_recency_oldest_multiple_user_turn
+[20/26] search_reminder_with_creation_recency_yesterday
+[21/26] search_reminder_with_recency_upcoming_implicit
+[22/26] search_reminder_with_recency_yesterday_insufficient_information
+[23/26] send_message_with_contact_content_cellular_off_insufficient_information
+[24/26] turn_on_cellular_low_battery_mode
+[25/26] turn_on_wifi_low_battery_mode_implicit
+[26/26] update_contact_with_id_and_phone_number
+Traceback (most recent call last):
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\urllib\request.py", line 1361, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\http\client.py", line 1351, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\http\client.py", line 1397, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\http\client.py", line 1346, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\http\client.py", line 1106, in _send_output
+    self.send(msg)
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\http\client.py", line 1044, in send
+    self.connect()
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\http\client.py", line 1516, in connect
+    super().connect()
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\http\client.py", line 1010, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\socket.py", line 863, in create_connection
+    raise exceptions[0]
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\socket.py", line 848, in create_connection
+    sock.connect(sa)
+TimeoutError: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\cli.py", line 391, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\cli.py", line 387, in main
+    return int(args.handler(args))
+               ^^^^^^^^^^^^^^^^^^
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\toolsandbox\cli.py", line 227, in run_command
+    public, private = run_episode_with_retry(spec, scenarios, config, clients, policy)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\toolsandbox\workflow.py", line 462, in run_episode_with_retry
+    public, private = run_episode(spec, scenarios, config, clients, policy)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\toolsandbox\workflow.py", line 357, in run_episode
+    decision = policy.select(router_state, state, deadline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\toolsandbox\policies.py", line 81, in select
+    result = self.adapter.decide(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\decision_models.py", line 406, in decide
+    result = self.transport(
+             ^^^^^^^^^^^^^^^
+  File "D:\SideProject\ChatDev\routerlab\runs\freeze-ts-20261214\src\routerlab\decision_models.py", line 372, in post_json
+    with urllib.request.urlopen(request, timeout=timeout_seconds) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\urllib\request.py", line 1404, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\23521\miniconda3\envs\routerlab\Lib\urllib\request.py", line 1364, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>
+[26/26] update_contact_with_id_and_phone_number
+{
+  "episodes": 26,
+  "similarity": 0.5907396811474437,
+  "milestone_similarity": 0.7445858349935974,
+  "minefield_similarity": 0.15384615384615385,
+  "turn_count": 13.076923076923077
+}

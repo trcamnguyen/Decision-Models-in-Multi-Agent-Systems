@@ -1,0 +1,36 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "category": "logic",
+      "claim": "The function does not handle empty input correctly.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return a list containing an empty list.",
+      "finding_id": "logic-1",
+      "input_class": "Empty list",
+      "observation": "The function returns an empty list for an empty input list.",
+      "repair_constraint": "The function must handle empty input correctly.",
+      "severity": "blocking",
+      "trigger_condition": "An empty input list."
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "bcd4e247b067326f203b6a849b50653ae4f4f1506389ccfadcb9399d97f2ce39"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "cdb9e3a4bd1fa9bbb69290eb264e4cd60b258f69887f0b4511af8ac4f5be243d",
+  "version": 1,
+  "visibility": "public"
+}

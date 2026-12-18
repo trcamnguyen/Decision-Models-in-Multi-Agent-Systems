@@ -1,0 +1,36 @@
+{
+  "artifact_id": "0002_base_execution",
+  "content": {
+    "candidate_sha256": "82441ec2f00df662f47872457269c29c4796808a59f4fd06d5dd53094ad5c65a",
+    "candidate_version": 1,
+    "diagnostic": {
+      "exception_class": null,
+      "generated_code_line": null,
+      "message": "Base Tests: pass; 4/4 passed",
+      "redacted": true
+    },
+    "failure_count": 0,
+    "failure_kind": "none",
+    "failure_signature": "a1a82bf58d1ddca45ffbb9abd4ae24710355828e3dae3e35f30866a16f64d902",
+    "passed": true,
+    "passed_tests": 4,
+    "status": "pass",
+    "summary": "Base Tests: pass; 4/4 passed",
+    "total_tests": 4
+  },
+  "created_at_event": 2,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "82441ec2f00df662f47872457269c29c4796808a59f4fd06d5dd53094ad5c65a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "base_execution",
+  "producer_action": "automatic_base_evaluator",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "8466ada0f0d14cd5cbde67dddd68c20696fb93888ae51c213506a66df9bb6bfa",
+  "version": 1,
+  "visibility": "public"
+}

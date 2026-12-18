@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns 0 for all inputs.",
+      "category": "logic",
+      "claim": "The function does not correctly compute the sum of the product of consecutive binomial coefficients.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the sum of the product of consecutive binomial coefficients.",
+      "finding_id": "logic-1",
+      "input_class": "Any integer n >= 1",
+      "observation": "The function returns 0 for all inputs, not the expected values.",
+      "repair_constraint": "Preserve the correctness of the function for all valid inputs.",
+      "severity": "blocking",
+      "trigger_condition": "Any input value for n."
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "575b08b818edbde352e78ff7e65a78150a419185b79b00bed3746ff57932f48c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "360bc65ee09f6d3f76a9a1c4b6ad6cdae2d9613bfeabc4a38f53415a8df3e180",
+  "version": 1,
+  "visibility": "public"
+}

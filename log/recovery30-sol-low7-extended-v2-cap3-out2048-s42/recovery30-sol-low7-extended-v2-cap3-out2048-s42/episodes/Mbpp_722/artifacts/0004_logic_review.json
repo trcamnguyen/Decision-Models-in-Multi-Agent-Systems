@@ -1,0 +1,32 @@
+{
+  "artifact_id": "0004_logic_review",
+  "content": [
+    {
+      "category": "logic",
+      "claim": "Function does not handle non-numeric height or weight values.",
+      "code_span": null,
+      "confidence": "unknown",
+      "expected_behavior": "The function should raise an error or handle non-numeric values appropriately.",
+      "finding_id": "logic-1",
+      "observation": "The function does not handle non-numeric height or weight values.",
+      "repair_constraint": "The function must handle non-numeric values gracefully.",
+      "severity": "major",
+      "trigger_condition": "Non-numeric height or weight values are provided."
+    }
+  ],
+  "created_at_event": 14,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "3064f07868652a9e354cb43b27f8c3de788fc6e38e0eedb0eb5c3e71c2d564cf"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 5,
+  "scope": "candidate",
+  "sha256": "1133fca3f0ab4a640558cb064ad18fc1105641b7b32b959ea599738e1b09d398",
+  "version": 1,
+  "visibility": "public"
+}

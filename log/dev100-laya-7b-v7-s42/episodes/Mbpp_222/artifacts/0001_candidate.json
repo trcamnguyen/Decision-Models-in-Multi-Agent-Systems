@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "8f634fc5ba046b0fd5c3d3aeb6ed416ee64fcfb39d58a27fa04c7157c2f6b1da",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "95fb0c467645c772082cf3e63261faae12a44bb5d98c206cade66a0cb1054efb",
+    "source": "def check_type(tup):\n    if not tup:\n        return True\n    first_type = type(tup[0])\n    return all(isinstance(element, first_type) for element in tup)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "95fb0c467645c772082cf3e63261faae12a44bb5d98c206cade66a0cb1054efb"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "27a0d567c671829e43d85088b47b4ffe14a2f2d83d967e6cee542d5da5726885",
+  "version": 1,
+  "visibility": "public"
+}

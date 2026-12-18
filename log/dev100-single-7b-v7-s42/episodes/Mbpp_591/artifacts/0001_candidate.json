@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "d849b4cabcde34f51287452eb345073137384b29665a6654a9ca32c54e3f736c",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "a77b3d30755f9f2666fbafad1645fb5b8676039c5944dcc94bd5b7b9f1fc7805",
+    "source": "def swap_List(newList):\n    size = len(newList)\n    temp = newList[0]\n    newList[0] = newList[size - 1]\n    newList[size - 1] = temp\n    return newList"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "a77b3d30755f9f2666fbafad1645fb5b8676039c5944dcc94bd5b7b9f1fc7805"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "3582d2b2292cb1d32394c084399149a20bfa4fc95d629ab19795c4c7910d394b",
+  "version": 1,
+  "visibility": "public"
+}

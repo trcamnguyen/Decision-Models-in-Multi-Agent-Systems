@@ -1,0 +1,58 @@
+{
+  "final_code_sha256": "c68669ff31eb2840666b0998783400f3c925fba66048991c6d34ca1836a806bb",
+  "method": "e1",
+  "steps": [
+    {
+      "action_id": "single_agent",
+      "base_test_ran": true,
+      "code_version_after": 1,
+      "code_version_before": 0,
+      "latency_ms": 1558.3732000013697,
+      "metadata": {
+        "addressed_finding_count": 0,
+        "addressed_findings": [],
+        "artifact_ids": [
+          "0001_candidate",
+          "0002_base_execution"
+        ],
+        "base_passed": true,
+        "base_passed_tests": 3,
+        "base_status": "pass",
+        "base_total_tests": 3,
+        "candidate_changed": true,
+        "code_changed": true,
+        "delivered_evidence": [],
+        "duplicate_candidate": false,
+        "failure_origin": null,
+        "finding_count": 0,
+        "no_op": false,
+        "no_op_reason": null,
+        "packed_input_tokens": 212,
+        "protocol_version": "v7",
+        "semantic_delta": true,
+        "source_changed": true,
+        "status": "ok_artifact",
+        "token_count_method": "utf8_bytes_estimate_v1",
+        "trimmed": []
+      },
+      "model_usage": {
+        "cost_usd": 0.0,
+        "input_tokens": 209,
+        "output_tokens": 14
+      },
+      "router_decision": false,
+      "step_index": 0
+    }
+  ],
+  "task_id": "Mbpp/565",
+  "termination_reason": "base_passed",
+  "usage": {
+    "base_executions": 2,
+    "cost_usd": 0.0,
+    "input_tokens": 209,
+    "model_calls": 1,
+    "output_tokens": 14,
+    "steps": 1,
+    "wall_time_ms": 2482.7314999984083
+  }
+}

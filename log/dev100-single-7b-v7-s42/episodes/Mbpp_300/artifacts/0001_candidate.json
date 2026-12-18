@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "acc1d26a9996521c02e4878b3b0047ac7bcd8de5e6e67872e0a2f2461ca53b99",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "dc4e4cddd0eeee21460c9480520d15e799ee6832cd81668549367cc034e2eeff",
+    "source": "import math\n\ndef count_binary_seq(n):\n    if n == 0:\n        return 1.0\n    count = 0\n    for i in range(2**n):\n        binary_str = format(i, f'0{2*n}b')\n        if sum(int(bit) for bit in binary_str[:n]) == sum(int(bit) for bit in binary_str[n:]):\n            count += 1\n    return count / 2**n\n\n# Test the function\nassert math.isclose(count_binary_seq(1), 2.0, rel_tol=0.001)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "dc4e4cddd0eeee21460c9480520d15e799ee6832cd81668549367cc034e2eeff"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "a056a373fe5bf6bc74acb0181b27c95a92c7c87e897c9dc5ccc3feecdf2a4989",
+  "version": 1,
+  "visibility": "public"
+}

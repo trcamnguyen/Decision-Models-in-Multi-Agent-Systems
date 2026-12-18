@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0003_candidate",
+  "content": {
+    "presentation_fingerprint": "0510b5d9351d106802381968df71cef3a16356957cbec3e72cb89649dd64d07b",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "03198f396f4a7209a4f81a2c3ab6183a7b82c29118edf4f4153fc261bfb3331e",
+    "source": "def check_greater(arr, num):\n    return all(num > x for x in arr)"
+  },
+  "created_at_event": 3,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "03198f396f4a7209a4f81a2c3ab6183a7b82c29118edf4f4153fc261bfb3331e"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 2,
+  "scope": "candidate",
+  "sha256": "1a54b01bf49a7447a503dd7338b0f21690bcb880c0a381b04d831dc49e083d8b",
+  "version": 2,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "4fae7e78b36a70cd1404a399a2d2b49152d35584d3cb33c8339f2d44bab6b631",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "42a9347f496228216ab3f77f86dd62f29ac523b9fcbb6b61b58ae4be3fab78a2",
+    "source": "def find_lucas(n):\n    if n == 0:\n        return 2\n    elif n == 1:\n        return 1\n    else:\n        a, b = 2, 1\n        for _ in range(2, n + 1):\n            a, b = b, a + b\n        return b"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "42a9347f496228216ab3f77f86dd62f29ac523b9fcbb6b61b58ae4be3fab78a2"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "7f2b68375a9a72863a57ed72f2283b05aef0d2ad10a8e9ca6bb1b271ee341ebe",
+  "version": 1,
+  "visibility": "public"
+}

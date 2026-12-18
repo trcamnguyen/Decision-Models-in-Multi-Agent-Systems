@@ -1,0 +1,22 @@
+{"event_index": 0, "event": "router_decision", "code_version": 0, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 1, "event": "candidate_registered", "code_version": 1, "role": "coder", "source_changed": true, "candidate_changed": true}
+{"event_index": 2, "event": "base_execution", "code_version": 1, "status": "fail", "passed": false, "passed_tests": 0, "total_tests": 3}
+{"event_index": 3, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_artifact", "semantic_delta": true, "artifact_ids": ["0001_candidate", "0002_base_execution"], "addressed_finding_count": 0}
+{"event_index": 4, "event": "router_decision", "code_version": 1, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 5, "event": "duplicate_candidate", "code_version": 1, "role": "coder", "presentation_duplicate": true}
+{"event_index": 6, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 7, "event": "router_decision", "code_version": 1, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 8, "event": "duplicate_candidate", "code_version": 1, "role": "coder", "presentation_duplicate": true}
+{"event_index": 9, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 10, "event": "router_decision", "code_version": 1, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 11, "event": "duplicate_candidate", "code_version": 1, "role": "coder", "presentation_duplicate": true}
+{"event_index": 12, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 13, "event": "router_decision", "code_version": 1, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 14, "event": "duplicate_candidate", "code_version": 1, "role": "coder", "presentation_duplicate": true}
+{"event_index": 15, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 16, "event": "router_decision", "code_version": 1, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 17, "event": "duplicate_candidate", "code_version": 1, "role": "coder", "presentation_duplicate": true}
+{"event_index": 18, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 19, "event": "router_decision", "code_version": 1, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 20, "event": "duplicate_candidate", "code_version": 1, "role": "coder", "presentation_duplicate": true}
+{"event_index": 21, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}

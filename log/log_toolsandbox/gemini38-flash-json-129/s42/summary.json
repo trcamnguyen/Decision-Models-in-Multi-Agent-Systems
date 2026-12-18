@@ -1,0 +1,97 @@
+{
+  "episodes": 129,
+  "similarity": 0.6663401174938333,
+  "milestone_similarity": 0.8213788771837558,
+  "minefield_similarity": 0.15503875968992248,
+  "turn_count": 12.426356589147288,
+  "timed_episodes": 129,
+  "mean_solve_seconds": 39.784046511627906,
+  "by_category": {
+    "CANONICALIZATION": {
+      "episodes": 59,
+      "similarity": 0.7249011304793295,
+      "milestone_similarity": 0.7249011304793295,
+      "minefield_similarity": 0.0,
+      "turn_count": 13.610169491525424,
+      "timed_episodes": 59,
+      "mean_solve_seconds": 43.51615254237266
+    },
+    "INSUFFICIENT_INFORMATION": {
+      "episodes": 28,
+      "similarity": 0.2568240924232253,
+      "milestone_similarity": 0.9711098067089395,
+      "minefield_similarity": 0.7142857142857143,
+      "turn_count": 12.392857142857142,
+      "timed_episodes": 28,
+      "mean_solve_seconds": 51.66789285714341
+    },
+    "MULTIPLE_TOOL_CALL": {
+      "episodes": 82,
+      "similarity": 0.7578609402944728,
+      "milestone_similarity": 0.7578609402944728,
+      "minefield_similarity": 0.0,
+      "turn_count": 14.097560975609756,
+      "timed_episodes": 82,
+      "mean_solve_seconds": 40.00762195121942
+    },
+    "MULTIPLE_USER_TURN": {
+      "episodes": 28,
+      "similarity": 0.6311396101438607,
+      "milestone_similarity": 0.6311396101438607,
+      "minefield_similarity": 0.0,
+      "turn_count": 14.607142857142858,
+      "timed_episodes": 28,
+      "mean_solve_seconds": 44.11267857142827
+    },
+    "NO_DISTRACTION_TOOLS": {
+      "episodes": 129,
+      "similarity": 0.6663401174938333,
+      "milestone_similarity": 0.8213788771837558,
+      "minefield_similarity": 0.15503875968992248,
+      "turn_count": 12.426356589147288,
+      "timed_episodes": 129,
+      "mean_solve_seconds": 39.784046511627906
+    },
+    "SINGLE_TOOL_CALL": {
+      "episodes": 19,
+      "similarity": 0.8748528139319666,
+      "milestone_similarity": 0.8748528139319666,
+      "minefield_similarity": 0.0,
+      "turn_count": 5.2631578947368425,
+      "timed_episodes": 19,
+      "mean_solve_seconds": 21.306105263157452
+    },
+    "SINGLE_USER_TURN": {
+      "episodes": 73,
+      "similarity": 0.8369163217099459,
+      "milestone_similarity": 0.8369163217099459,
+      "minefield_similarity": 0.0,
+      "turn_count": 11.602739726027398,
+      "timed_episodes": 73,
+      "mean_solve_seconds": 33.565561643835515
+    },
+    "STATE_DEPENDENCY": {
+      "episodes": 24,
+      "similarity": 0.8698736577007061,
+      "milestone_similarity": 0.8698736577007061,
+      "minefield_similarity": 0.0,
+      "turn_count": 19.875,
+      "timed_episodes": 24,
+      "mean_solve_seconds": 43.640083333333074
+    }
+  },
+  "mean_executor_steps": 3.4728682170542635,
+  "mean_tool_calls": 5.434108527131783,
+  "role_dispatches": {
+    "transactional_action_executor": 87,
+    "outcome_verifier": 83,
+    "clarification_specialist": 45,
+    "world_information_retriever": 111,
+    "device_state_recovery_specialist": 45,
+    "personal_context_retriever": 77
+  },
+  "termination_reasons": {
+    "policy_stop": 127,
+    "executor_budget": 2
+  }
+}

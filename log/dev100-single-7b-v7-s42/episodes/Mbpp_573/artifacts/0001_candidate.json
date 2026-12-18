@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "1a1500b2ee057303c2d3990dd78c2a1150cf9f4708336986b574ce3005ca6576",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "564540db71cd632fe6fdc9553d43cfca50fe52381ceb126e1af7fb33c555620b",
+    "source": "def unique_product(numbers):\n    unique_numbers = set(numbers)\n    product = 1\n    for num in unique_numbers:\n        product *= num\n    return product\n\n# Test the function\nassert unique_product([10, 20, 30, 40, 20, 50, 60, 40]) == 720000000"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "564540db71cd632fe6fdc9553d43cfca50fe52381ceb126e1af7fb33c555620b"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "f5c2817c72170738c8fdf53967f1547885c411ea261a78d81aa21d56d92344c4",
+  "version": 1,
+  "visibility": "public"
+}

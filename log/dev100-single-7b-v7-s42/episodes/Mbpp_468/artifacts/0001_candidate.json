@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "30c5ea0d60f2135343fcf1231d1b55566c4370d2095c439fd642491492ee982b",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "5ac0401809b6602fd45ba90f56cd5127c17fb0e3644965742946b7f1516af0cb",
+    "source": "def max_product(arr):\n    n = len(arr)\n    if n == 0:\n        return 0\n    if n == 1:\n        return arr[0]\n    \n    dp = [0] * n\n    dp[0] = arr[0]\n    max_product = arr[0]\n    \n    for i in range(1, n):\n        dp[i] = arr[i]\n        for j in range(i):\n            if arr[i] % arr[j] == 0 and dp[i] < dp[j] * arr[i]:\n                dp[i] = dp[j] * arr[i]\n        max_product = max(max_product, dp[i])\n    \n    return max_product"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "5ac0401809b6602fd45ba90f56cd5127c17fb0e3644965742946b7f1516af0cb"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "d6ab54d54df6bc7ce861f96a1a653cc2a0f5e9b89a737a6f27f59e77e90855b9",
+  "version": 1,
+  "visibility": "public"
+}

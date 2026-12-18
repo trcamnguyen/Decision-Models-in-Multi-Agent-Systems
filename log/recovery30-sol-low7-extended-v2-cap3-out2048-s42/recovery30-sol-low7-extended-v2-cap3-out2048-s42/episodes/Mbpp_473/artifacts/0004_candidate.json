@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0004_candidate",
+  "content": {
+    "presentation_fingerprint": "fe2969c7fc887b10a0e7a7f51414084e1d6612c32cb101aadaf51a49bdfefc43",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "1911ea0a523a99ec4df7cd298ff869e9a945e191abfd668c277000a93685381e",
+    "source": "def tuple_intersection(list1, list2):\n    set1 = set(tuple(sorted(t)) for t in list1)\n    set2 = set(tuple(sorted(t)) for t in list2)\n    intersection = set1.intersection(set2)\n    return intersection\n\n# Test the function\nassert tuple_intersection([(3, 4), (5, 6), (9, 10), (4, 5)], [(5, 4), (3, 4), (6, 5), (9, 11)]) == {(4, 5), (3, 4), (5, 6)}"
+  },
+  "created_at_event": 11,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "1911ea0a523a99ec4df7cd298ff869e9a945e191abfd668c277000a93685381e"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 4,
+  "scope": "candidate",
+  "sha256": "ac26e96038639163b5c112852ef3d5ff6c910827217c94972a2d8707a06ea8c1",
+  "version": 2,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "60f04978efb2995a8db6bc961e8a100edb75c52e9d01d43e0ecf34787c4d38e9",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "564992ffe714df1f02c14bd49aac2dd41ae4ec783094e31524eed208e1204f65",
+    "source": "def get_median(arr1, arr2, n):\n    if n == 0:\n        return 0\n    if n == 1:\n        return (arr1[0] + arr2[0]) / 2\n    if n == 2:\n        return (max(arr1[0], arr2[0]) + min(arr1[1], arr2[1])) / 2\n\n    mid1 = arr1[n // 2]\n    mid2 = arr2[n // 2]\n\n    if mid1 == mid2:\n        return mid1\n\n    if mid1 < mid2:\n        if n % 2 == 0:\n            return (max(mid1, arr2[n // 2 - 1]) + min(mid2, arr1[n // 2])) / 2\n        else:\n            return max(mid1, arr2[n // 2 - 1])\n    else:\n        if n % 2 == 0:\n            return (max(mid2, arr1[n // 2 - 1]) + min(mid1, arr2[n // 2])) / 2\n        else:\n            return max(mid2, arr1[n // 2 - 1])"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "564992ffe714df1f02c14bd49aac2dd41ae4ec783094e31524eed208e1204f65"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "6a526c726c6b730a4c007074d763e4bf654b10b901f400899189bcd3b919caf4",
+  "version": 1,
+  "visibility": "public"
+}

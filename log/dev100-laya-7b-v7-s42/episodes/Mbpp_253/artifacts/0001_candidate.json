@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "cca632737ecc0920862deefaa299bfe013277b31988b21daf89e9d5fbcce1cae",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "5ebbb1f91de353eea08f42b1cecd01ed16f2ca32fd2e83d752ba7356fd6efe78",
+    "source": "def count_integer(lst):\n    return sum(isinstance(x, int) for x in lst)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "5ebbb1f91de353eea08f42b1cecd01ed16f2ca32fd2e83d752ba7356fd6efe78"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "a02e6efff72e8993c4954acc4c0a4b62dea2a2a204efcef611e212b3039df610",
+  "version": 1,
+  "visibility": "public"
+}

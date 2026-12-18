@@ -1,0 +1,62 @@
+{
+  "run_name": "mbpp_e3_gpt6_sol_hf_qwen25_coder_7b_v6_extended_cap3_2048",
+  "output_dir": "runs",
+  "dataset": {
+    "name": "mbpp",
+    "version": "default",
+    "manifest": "manifests\\mbpp_plus_qwen7b_initial_base_fail30_v6_s42.json",
+    "limit": null,
+    "seed": 42
+  },
+  "expert_model": {
+    "backend": "openai_compatible",
+    "checkpoint": "Qwen/Qwen2.5-Coder-7B-Instruct:featherless",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_output_tokens": 2048,
+    "context_limit": 32768,
+    "device": "auto",
+    "dtype": "auto",
+    "base_url": "https://router.huggingface.co/v1",
+    "base_url_env": null,
+    "api_key_env": "HF_TOKEN",
+    "response_format": null,
+    "reasoning_effort": null
+  },
+  "budget": {
+    "max_steps": 7,
+    "max_base_executions": 20,
+    "max_wall_time_seconds": 900
+  },
+  "workflow": {
+    "method": "e3",
+    "fixed_rounds": 2,
+    "router": "model"
+  },
+  "router_model": {
+    "backend": "openai_compatible",
+    "checkpoint": "openai/gpt-6-sol",
+    "temperature": null,
+    "top_p": null,
+    "max_output_tokens": 512,
+    "context_limit": 1050000,
+    "device": "auto",
+    "dtype": "auto",
+    "base_url": "https://openrouter.ai/api/v1",
+    "base_url_env": null,
+    "api_key_env": "OPENROUTER_API_KEY",
+    "response_format": "json_object",
+    "reasoning_effort": "low"
+  },
+  "prompt_version": "v6-extended-findings-v2-cap3-out2048",
+  "protocol": {
+    "version": "v6",
+    "feedback_policy": "sanitized_diagnostic_v2",
+    "finding_schema": "extended_v2",
+    "framing_reserve_tokens": 256,
+    "router_code_preview_chars": 4000,
+    "recent_event_limit": 8,
+    "max_delivered_findings": 3,
+    "max_finding_chars": 400
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0005_candidate",
+  "content": {
+    "presentation_fingerprint": "dbf6c648aaa6fd6dbd64eba2aafc7f6c0949214579b7e92418ac0f0b6db289ba",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "dee1ff4eb3237903b0816d7ff6fa2a7eed8a50fab3e6f4546ba61ce9cfdc4df4",
+    "source": "def filter_data(students, min_height, min_weight):\n    filtered_students = {}\n    for name, data in students.items():\n        height, weight = data\n        if isinstance(height, (int, float)) and isinstance(weight, (int, float)):\n            if height > min_height and weight > min_weight:\n                filtered_students[name] = data\n    return filtered_students"
+  },
+  "created_at_event": 17,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "dee1ff4eb3237903b0816d7ff6fa2a7eed8a50fab3e6f4546ba61ce9cfdc4df4"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "repair_agent",
+  "producer_step": 6,
+  "scope": "candidate",
+  "sha256": "e9a3940c45894a09eec8fdd400889b4911fbac5a533db6f7badd006d9c1e3d2c",
+  "version": 2,
+  "visibility": "public"
+}

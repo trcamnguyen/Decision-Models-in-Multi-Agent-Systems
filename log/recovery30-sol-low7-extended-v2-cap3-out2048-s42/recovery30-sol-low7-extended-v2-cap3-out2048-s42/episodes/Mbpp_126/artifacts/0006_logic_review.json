@@ -1,0 +1,32 @@
+{
+  "artifact_id": "0006_logic_review",
+  "content": [
+    {
+      "category": "logic",
+      "claim": "The function should return the sum of common divisors of two given numbers.",
+      "code_span": null,
+      "confidence": "high",
+      "expected_behavior": "The function should return the sum of common divisors of two given numbers.",
+      "finding_id": "logic-1",
+      "observation": "The current candidate is missing.",
+      "repair_constraint": "The function must correctly compute the sum of common divisors.",
+      "severity": "blocking",
+      "trigger_condition": "The task requires a function named 'sum' that calculates the sum of common divisors of two numbers."
+    }
+  ],
+  "created_at_event": 17,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "fac663b2db16c589acf58118003a0971ab0021a156b9b9dc2a30ae344167a74f"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 6,
+  "scope": "candidate",
+  "sha256": "f5da0b6dbdcd6c969b126aa9be24d8d30f78013922f4387bedec30a793d63240",
+  "version": 2,
+  "visibility": "public"
+}

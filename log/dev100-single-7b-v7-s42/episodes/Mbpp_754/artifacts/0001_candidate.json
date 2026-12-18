@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "16141619a3c4dec3d15478ab2d525b8338f576b7671a9d42fc3bd04512fedfff",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "411a4a1e4dc75a7d5a08b610b1cccefbf89b0918b7fc5873e3eb1a5f42cc503f",
+    "source": "def extract_index_list(l1, l2, l3):\n    return [x for x, y, z in zip(l1, l2, l3) if x == y == z]"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "411a4a1e4dc75a7d5a08b610b1cccefbf89b0918b7fc5873e3eb1a5f42cc503f"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "0334ed162fb6612e9be8f743967c50db2a6aef584bb1a9d1ef898fd36c073547",
+  "version": 1,
+  "visibility": "public"
+}

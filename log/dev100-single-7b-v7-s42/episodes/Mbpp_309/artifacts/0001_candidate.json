@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "47a61c36831aa5b6027489b89d62824369d869ba1daee59de1c97c3ed6e296c9",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "825b038450890af8f041964071c480c4f149ebd6aada9d788da24532271f0cfb",
+    "source": "def maximum(a, b):\n    return max(a, b)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "825b038450890af8f041964071c480c4f149ebd6aada9d788da24532271f0cfb"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "a723f30612c38a2e8a1551cfe0944df97e061b193c601b57396e253037db009d",
+  "version": 1,
+  "visibility": "public"
+}

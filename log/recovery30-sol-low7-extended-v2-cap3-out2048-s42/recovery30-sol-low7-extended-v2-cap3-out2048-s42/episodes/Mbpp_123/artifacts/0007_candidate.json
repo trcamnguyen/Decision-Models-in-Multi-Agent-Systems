@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0007_candidate",
+  "content": {
+    "presentation_fingerprint": "188f1c77649ef990b4b6e15bd5625e751575888d463cbf5fec5fe74b01884893",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "c507e363d8e53f3ae95f7e1e9148bd683f5226bce78b209dbb44aabac6c8a692",
+    "source": "def amicable_numbers_sum(limit):\n    def sum_of_divisors(n):\n        return sum(i for i in range(1, n) if n % i == 0)\n\n    amicable_sum = 0\n    for a in range(2, limit + 1):\n        b = sum_of_divisors(a)\n        if a != b and sum_of_divisors(b) == a:\n            amicable_sum += a + b\n    return amicable_sum\n\nassert amicable_numbers_sum(999) == 504"
+  },
+  "created_at_event": 21,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "c507e363d8e53f3ae95f7e1e9148bd683f5226bce78b209dbb44aabac6c8a692"
+  },
+  "input_versions": {
+    "candidate": 3
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 7,
+  "scope": "candidate",
+  "sha256": "adc1c9af8687138ccb83db28a57528474775801627f3a9d13b7096dc4346c145",
+  "version": 3,
+  "visibility": "public"
+}

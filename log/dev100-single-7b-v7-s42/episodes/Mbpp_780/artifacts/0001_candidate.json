@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "6828ecaf22c301a931662b423bfe79159a4c66ec2eabc0e684bb5a3f5fb145ff",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "29b7090528810bac0b3ab8603347a4694caf0496be9f6cfe4c3b96253e18344c",
+    "source": "def find_combinations(tuples):\n    result = []\n    for i in range(len(tuples)):\n        for j in range(i + 1, len(tuples)):\n            result.append((tuples[i][0] + tuples[j][0], tuples[i][1] + tuples[j][1]))\n            result.append((tuples[i][0] + tuples[j][1], tuples[i][1] + tuples[j][0]))\n            result.append((tuples[i][1] + tuples[j][0], tuples[i][0] + tuples[j][1]))\n            result.append((tuples[i][1] + tuples[j][1], tuples[i][0] + tuples[j][0]))\n    return result"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "29b7090528810bac0b3ab8603347a4694caf0496be9f6cfe4c3b96253e18344c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "3c9f9d363d856de7b6e5270ec2ea810e53ae62ef3eadbce68c32e9c722fdec79",
+  "version": 1,
+  "visibility": "public"
+}

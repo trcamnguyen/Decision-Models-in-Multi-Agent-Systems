@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0003_candidate",
+  "content": {
+    "presentation_fingerprint": "1b9681459853e554a7c8b536158d78ed1b209f637eaaa79e53db0e3674c1efc6",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "f1c3ef3d5cb6132fb2ef03c5aff82be43f93a338202fe48f9d54fb703dde4ccc",
+    "source": "def capital_words_spaces(s):\n    return ' '.join(word for word in s.split(' ') if word[0].isupper())\n\n# Test the function\nassert capital_words_spaces(\"Python\") == 'Python'"
+  },
+  "created_at_event": 5,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "f1c3ef3d5cb6132fb2ef03c5aff82be43f93a338202fe48f9d54fb703dde4ccc"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "repair_agent",
+  "producer_step": 2,
+  "scope": "candidate",
+  "sha256": "55ee6d264f271e03ff1ce0171ad46a51128b4e822e0f64c15e6eca5a84895a7a",
+  "version": 2,
+  "visibility": "public"
+}

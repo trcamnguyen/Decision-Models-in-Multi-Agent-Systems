@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0004_candidate",
+  "content": {
+    "presentation_fingerprint": "571f88b512ccc6398257bb8283ea729b274b95da61e03b2688db44fc2c430f70",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "8475a7790a3c36f47e7bdc4fdc3af4273cf78fa3562b21cadf7684e3235a2e4f",
+    "source": "def remove_kth_element(lst, k):\n    if k < 0 or k >= len(lst):\n        return lst\n    return lst[:k] + lst[k+1:]"
+  },
+  "created_at_event": 11,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "8475a7790a3c36f47e7bdc4fdc3af4273cf78fa3562b21cadf7684e3235a2e4f"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 4,
+  "scope": "candidate",
+  "sha256": "f86d2df787cc1f51f132d12ee36f9100bc4cf6d599ec88613a6cee2b17438bb0",
+  "version": 2,
+  "visibility": "public"
+}

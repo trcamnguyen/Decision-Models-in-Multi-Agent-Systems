@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "cf32925458b3122e14ff10bba8ccc9309015e73617471a25562e70b241c7f9d1",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "d280de8af97b31a776f77897756602662b54a57395fe60d6b124e7a2eb33d8ed",
+    "source": "def add_pairwise(tup):\n    return tuple(x + y for x, y in zip(tup, tup[1:]))"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d280de8af97b31a776f77897756602662b54a57395fe60d6b124e7a2eb33d8ed"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "92cf8df591690007541e0452305908d218339dde70c8028a2855ffbf89ce8465",
+  "version": 1,
+  "visibility": "public"
+}

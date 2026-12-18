@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "1ac51aeda643707230601bd269b20d84c810a660514b071c64905986efff6080",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "28407f35c960d69958f9fbd4825bdb36b959a2fb323e3ff1208134e12cc14a9f",
+    "source": "def list_tuple(lst):\n    return tuple(lst)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "28407f35c960d69958f9fbd4825bdb36b959a2fb323e3ff1208134e12cc14a9f"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "e44d572bc5b7377eb2ac5d4a34374654f6c5c97286ca2e1ffafd04ef6f1e9949",
+  "version": 1,
+  "visibility": "public"
+}

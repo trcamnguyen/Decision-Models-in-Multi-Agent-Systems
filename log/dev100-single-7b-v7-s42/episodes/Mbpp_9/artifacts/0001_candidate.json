@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "3be5f2c627563b4cf22f3ccaf179a8438014ddacbc5edeba6c2ec3cb9b84fbe4",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "4417e57db26512703b527b4e649e746f10e04a187874836d433d238bab5afff7",
+    "source": "def find_Rotations(s):\n    n = len(s)\n    for i in range(1, n):\n        if s[i:] + s[:i] == s:\n            return i\n    return n"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "4417e57db26512703b527b4e649e746f10e04a187874836d433d238bab5afff7"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "99f9e4a64c3ba8397c0caa73dadf9d74526613fa2a93bbb8aafab928e6a8ed78",
+  "version": 1,
+  "visibility": "public"
+}

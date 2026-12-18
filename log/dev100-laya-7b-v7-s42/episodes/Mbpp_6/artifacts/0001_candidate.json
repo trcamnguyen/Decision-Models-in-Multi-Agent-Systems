@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "8c312829d5a4965af1a0ae0c770b821e982a61c11c1f401a7c161885ef22deff",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "7bb3d4b1a0d04fc23e99aa307193c18902da883aa92c1b42e76bc580635f986c",
+    "source": "def differ_At_One_Bit_Pos(a, b):\n    return (a ^ b) & ((a ^ b) - 1) == 0"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "7bb3d4b1a0d04fc23e99aa307193c18902da883aa92c1b42e76bc580635f986c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "dc080917d645db8be599bd43c751b8afb8d4256d6a1982f843ca5b607562eec7",
+  "version": 1,
+  "visibility": "public"
+}

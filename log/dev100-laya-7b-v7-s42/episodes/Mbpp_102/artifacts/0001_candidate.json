@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "e0a0bf26d333c1b5d7e4f098143a01fb1e797684bd7ff971163f904f1f37d890",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "89fbaec45882a1baf7be0bbd18a9aff50412b384f3673b0c5635309d27de7c1a",
+    "source": "def snake_to_camel(snake_str):\n    return ''.join(word.capitalize() for word in snake_str.split('_'))"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "89fbaec45882a1baf7be0bbd18a9aff50412b384f3673b0c5635309d27de7c1a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "0eee0a4146d01bc1f92b4c0ccf6ba9d41e7b2e50c74a836ded3474c39e02a4b0",
+  "version": 1,
+  "visibility": "public"
+}

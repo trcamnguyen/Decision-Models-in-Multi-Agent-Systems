@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "ba2846f1dd2ce573ae8e7e6d131e28b0f25212c3c02f31a5291608f17a82f8fb",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "af93760a2487fdc565ce08e793b2d40da3dd3dd9781d441a6ea2ce3b850e55fc",
+    "source": "def and_tuples(t1, t2):\n    return tuple(x ^ y for x, y in zip(t1, t2))"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "af93760a2487fdc565ce08e793b2d40da3dd3dd9781d441a6ea2ce3b850e55fc"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "e6e5b9ae6e58b7bef6b525ec5417378808af853ecbb6b3ed49beed93d30a6cd9",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "5f10992f68125a9720ce8ff121302952b7cc24e3d6eae68091a47752efff230f",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "bf9734ec40511e7abf4f5683a06947e8ea90cd64ed458c9a7afcee4133f4f94d",
+    "source": "def cummulative_sum(tuple_list):\n    return sum(sum(sub_tuple) for sub_tuple in tuple_list)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "bf9734ec40511e7abf4f5683a06947e8ea90cd64ed458c9a7afcee4133f4f94d"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "3952136038752da1c649b9f4f5f6182363b3e720ade9b03fde0efc6d4d12c129",
+  "version": 1,
+  "visibility": "public"
+}

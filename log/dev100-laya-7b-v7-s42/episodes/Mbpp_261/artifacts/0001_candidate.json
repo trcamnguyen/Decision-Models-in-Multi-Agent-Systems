@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "37d7f0987c86bd8160a92158b0a643f19c94093623be97e22041cb0e89198132",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "390cb1f9119b7dc9b71628b1248e6d09989731f2de00bb5e000f932103deabe3",
+    "source": "def division_elements(tup1, tup2):\n    return tuple(a / b for a, b in zip(tup1, tup2))"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "390cb1f9119b7dc9b71628b1248e6d09989731f2de00bb5e000f932103deabe3"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "e2003da3f4240068fab4d1926c004baff0c539f7c30f6460e076e191d791343b",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "bf34d7fe31d01c29336114a66b03b3ae2d1406376bd35c27e4664c9d282891ee",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "bc2ad482899ab88c7f03f931895b13c34199c62c3f0f8c0df2e3417b881a573c",
+    "source": "def average_tuple(tuples):\n    return [sum(tup) / len(tup) for tup in tuples]"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "bc2ad482899ab88c7f03f931895b13c34199c62c3f0f8c0df2e3417b881a573c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "eae9009b88455ba01e715e824c122ad0543f04b8cf30b7990ba31a100d079c68",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "b4cfd3e7b0f3c006c7fd56ef976423f6fd32ea445e489c8fe97b0141c3e5f3b0",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "95192b96b0daa1b16c3cf6814e1335e525e2e843b52ed975475f8ce0e7e2c75e",
+    "source": "def move_num(s):\n    nums = ''.join(filter(str.isdigit, s))\n    non_nums = ''.join(filter(lambda x: not x.isdigit(), s))\n    return non_nums + nums"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "95192b96b0daa1b16c3cf6814e1335e525e2e843b52ed975475f8ce0e7e2c75e"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "1804aeb5e4d71d009259dfb30e0cc5d16100db07850d9f169cbe73ddb7dbf2d8",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{"event_index": 0, "event": "router_decision", "code_version": 0, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 1, "event": "candidate_registered", "code_version": 1, "role": "coder", "source_changed": true, "candidate_changed": true}
+{"event_index": 2, "event": "base_execution", "code_version": 1, "status": "fail", "passed": false, "passed_tests": 0, "total_tests": 3}
+{"event_index": 3, "event": "role_result", "code_version": 1, "role": "coder", "status": "ok_artifact", "semantic_delta": true, "artifact_ids": ["0001_candidate", "0002_base_execution"], "addressed_finding_count": 0}
+{"event_index": 4, "event": "router_decision", "code_version": 1, "action": "repair_agent", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 5, "event": "candidate_registered", "code_version": 2, "role": "repair_agent", "source_changed": true, "candidate_changed": true}
+{"event_index": 6, "event": "base_execution", "code_version": 2, "status": "fail", "passed": false, "passed_tests": 0, "total_tests": 3}
+{"event_index": 7, "event": "role_result", "code_version": 2, "role": "repair_agent", "status": "ok_artifact", "semantic_delta": true, "artifact_ids": ["0003_candidate", "0004_base_execution"], "addressed_finding_count": 0}
+{"event_index": 8, "event": "router_decision", "code_version": 2, "action": "logic_reviewer", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 9, "event": "evidence_created", "code_version": 2, "role": "logic_reviewer", "kind": "logic_review", "finding_count": 1, "scope": "candidate"}
+{"event_index": 10, "event": "role_result", "code_version": 2, "role": "logic_reviewer", "status": "ok_artifact", "semantic_delta": true, "artifact_ids": ["0005_logic_review"], "addressed_finding_count": 0}
+{"event_index": 11, "event": "router_decision", "code_version": 2, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 12, "event": "duplicate_candidate", "code_version": 2, "role": "coder", "presentation_duplicate": true}
+{"event_index": 13, "event": "role_result", "code_version": 2, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 14, "event": "router_decision", "code_version": 2, "action": "repair_agent", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 15, "event": "duplicate_candidate", "code_version": 2, "role": "repair_agent", "presentation_duplicate": true}
+{"event_index": 16, "event": "role_result", "code_version": 2, "role": "repair_agent", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 17, "event": "router_decision", "code_version": 2, "action": "coder", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 18, "event": "duplicate_candidate", "code_version": 2, "role": "coder", "presentation_duplicate": true}
+{"event_index": 19, "event": "role_result", "code_version": 2, "role": "coder", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 20, "event": "router_decision", "code_version": 2, "action": "repair_agent", "valid": true, "executable": true, "non_execution_reason": null}
+{"event_index": 21, "event": "duplicate_candidate", "code_version": 2, "role": "repair_agent", "presentation_duplicate": true}
+{"event_index": 22, "event": "role_result", "code_version": 2, "role": "repair_agent", "status": "ok_no_change", "semantic_delta": false, "artifact_ids": [], "addressed_finding_count": 0}
+{"event_index": 23, "event": "router_decision", "code_version": 2, "action": "STOP", "valid": true, "executable": true, "non_execution_reason": null}

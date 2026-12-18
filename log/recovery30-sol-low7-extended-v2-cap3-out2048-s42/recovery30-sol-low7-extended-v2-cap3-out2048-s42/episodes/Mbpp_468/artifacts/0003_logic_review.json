@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns 3000 for the input [3, 100, 4, 5, 150, 6], which is incorrect.",
+      "category": "logic",
+      "claim": "The function does not correctly compute the maximum product of an increasing subsequence.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the maximum product of an increasing subsequence of the input array.",
+      "finding_id": "logic-1",
+      "input_class": "[3, 100, 4, 5, 150, 6]",
+      "observation": "The current implementation does not correctly compute the maximum product of an increasing subsequence.",
+      "repair_constraint": "The function must correctly compute the maximum product of an increasing subsequence.",
+      "severity": "blocking",
+      "trigger_condition": "Input array [3, 100, 4, 5, 150, 6]"
+    }
+  ],
+  "created_at_event": 5,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "89d17dc5059cbbd85f48780047752f0b11b5b42bd9cfb928e9b45272b5e73a7d"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 2,
+  "scope": "candidate",
+  "sha256": "f77d8a28856b77cc23ed0bc36e8256d7918be4e92d64fb0e5b62cb5eca985fd1",
+  "version": 1,
+  "visibility": "public"
+}

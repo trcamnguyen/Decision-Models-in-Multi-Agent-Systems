@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "3f04adf825650eb84fb50601c8c360666d1655a598532143267973d129a3e6ab",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "6707382ee500386603d3a8b14be832b707015b6019daffacf31fdc4ce0c17f93",
+    "source": "def change_date_format(date_str):\n    return date_str[8:10] + '-' + date_str[5:7] + '-' + date_str[:4]"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "6707382ee500386603d3a8b14be832b707015b6019daffacf31fdc4ce0c17f93"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "4616cdb78630916b6df965359486f1e1cac4d71c94e9dfebacdd5026e9d175e3",
+  "version": 1,
+  "visibility": "public"
+}

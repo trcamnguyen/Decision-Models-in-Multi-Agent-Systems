@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0006_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns 0 for empty tuples.",
+      "category": "logic",
+      "claim": "The function does not handle empty tuples correctly.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the average of the non-empty tuples.",
+      "finding_id": "logic-1",
+      "input_class": "((10, 10, 10, 12), (), (30, 45, 56, 45), (81, 80, 39, 32), (1, 2, 3, 4))",
+      "observation": "The function returns 0 for empty tuples, which is not the expected behavior.",
+      "repair_constraint": "The function must handle empty tuples without returning 0.",
+      "severity": "blocking",
+      "trigger_condition": "Input containing empty tuples."
+    }
+  ],
+  "created_at_event": 18,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "6cc16d6e663aed6add038dfe8da807567240656a1f16959af579ad45ff8d1855"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 6,
+  "scope": "candidate",
+  "sha256": "4fd736e0557f963450f71d0093ddb3d1126f1c3f1a803461c2c2f27bf80c3ee7",
+  "version": 2,
+  "visibility": "public"
+}

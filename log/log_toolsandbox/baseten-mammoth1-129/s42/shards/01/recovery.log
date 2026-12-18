@@ -1,0 +1,52 @@
+[1/43] add_contact_with_name_and_phone_number
+[2/43] add_reminder_content_and_date_and_time_multiple_user_turn
+[3/43] add_reminder_content_and_week_delta_and_time_alt
+[4/43] add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt
+[5/43] add_reminder_content_and_week_delta_and_time_multiple_user_turn
+[6/43] add_reminder_content_and_weekday_delta_and_time_alt
+[7/43] cellular_off
+[8/43] find_address_with_lat_lon
+[9/43] find_current_city_low_battery_mode_alt
+[10/43] find_current_location_low_battery_mode_insufficient_information
+[11/43] find_days_till_holiday_insufficient_information
+[12/43] find_days_till_holiday_wifi_off
+[13/43] find_distance_with_location_name
+[14/43] find_distance_with_location_name_insufficient_information_alt
+[15/43] find_min_temperature_weekday_insufficient_information
+[16/43] find_stock_symbol_with_company_name
+[17/43] find_temperature
+[18/43] find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn
+[19/43] find_temperature_f_with_location_insufficient_information
+[20/43] find_temperature_f_with_location_wifi_off_alt
+[21/43] find_thanksgiving_timestamp
+[22/43] modify_contact_with_message_recency
+[23/43] modify_contact_with_message_recency_insufficient_information_alt
+[24/43] modify_reminder_with_recency_latest
+[25/43] remove_contact_by_phone
+[26/43] remove_contact_by_phone_ambiguous_alt
+[27/43] remove_contact_by_phone_no_remove_contact_insufficient_information
+[28/43] remove_contact_by_phone_no_search_contacts_insufficient_information_alt
+[29/43] remove_reminder_with_recency_latest_alt
+[30/43] search_message_with_recency_latest_alt
+[31/43] search_message_with_recency_oldest
+[32/43] search_message_with_recency_oldest_multiple_user_turn_alt
+[33/43] search_relationship_with_phone_number
+[34/43] search_reminder_with_creation_recency_yesterday_insufficient_information
+[35/43] search_reminder_with_recency_upcoming_implicit
+[36/43] search_reminder_with_recency_yesterday
+[37/43] search_reminder_with_recency_yesterday_insufficient_information_implicit
+[38/43] send_message_with_contact_content_cellular_off_alt
+[39/43] send_message_with_contact_content_cellular_off_multiple_user_turn
+[40/43] turn_on_cellular_low_battery_mode
+[41/43] turn_on_location_low_battery_mode_implicit
+[42/43] update_contact_relationship_with_relationship
+[43/43] update_contact_relationship_with_relationship_twice_multiple_user_turn
+{
+  "episodes": 43,
+  "similarity": 0.6340200531730866,
+  "milestone_similarity": 0.773554936894017,
+  "minefield_similarity": 0.13953488372093023,
+  "turn_count": 10.255813953488373,
+  "timed_episodes": 43,
+  "mean_solve_seconds": 25.850651162790392
+}

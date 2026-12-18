@@ -1,0 +1,71 @@
+{
+  "artifact_id": "0004_edge_case_analysis",
+  "content": [
+    {
+      "actual_behavior": "null",
+      "category": "edge_case",
+      "claim": "The function does not handle empty input correctly.",
+      "code_span": {
+        "end_line": 5,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return an empty list if the input list is empty.",
+      "finding_id": "edge-1",
+      "input_class": "Empty list of tuples.",
+      "observation": "The function does not check if the input list is empty and returns an empty list instead of raising an error.",
+      "repair_constraint": "The function must handle empty input gracefully.",
+      "severity": "major",
+      "trigger_condition": "Input list is empty."
+    },
+    {
+      "actual_behavior": "null",
+      "category": "edge_case",
+      "claim": "The function does not handle single-element input correctly.",
+      "code_span": {
+        "end_line": 5,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return an empty list if the input list contains only one tuple.",
+      "finding_id": "edge-2",
+      "input_class": "List of a single tuple.",
+      "observation": "The function does not handle the case where there is only one tuple in the input list and returns an empty list instead of raising an error.",
+      "repair_constraint": "The function must handle single-element input gracefully.",
+      "severity": "major",
+      "trigger_condition": "Input list contains only one tuple."
+    },
+    {
+      "actual_behavior": "null",
+      "category": "edge_case",
+      "claim": "The function does not handle negative numbers correctly.",
+      "code_span": {
+        "end_line": 5,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should correctly handle tuples with negative numbers and produce the expected combinations of sums.",
+      "finding_id": "edge-3",
+      "input_class": "List of tuples with negative numbers.",
+      "observation": "The function does not handle tuples with negative numbers and may produce incorrect results.",
+      "repair_constraint": "The function must correctly handle tuples with negative numbers.",
+      "severity": "major",
+      "trigger_condition": "Input list contains tuples with negative numbers."
+    }
+  ],
+  "created_at_event": 11,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "c4fe465beb34b983607fbe40ca372c0919ae75bfffdd0692a76f2f1c7cc27c47"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "edge_case_analysis",
+  "producer_action": "edge_case_analyst",
+  "producer_step": 4,
+  "scope": "candidate",
+  "sha256": "2d33cd37e33d030277f37631644a2988390d892e91451fc6714dd2bc411b50de",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "a6aa4c1f1caefdaf9ee8eb82be81cd33d0274d0931f63449d2299ae44c07c792",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "be35c7de910623b74bf48dc13387fca347dd313e2f20c23bcf24b92ba60fef54",
+    "source": "def last_Digit_Factorial(n):\n    if n == 0 or n == 1:\n        return 1\n    last_digit = 1\n    for i in range(2, n + 1):\n        last_digit = (last_digit * (i % 10)) % 10\n    return last_digit"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "be35c7de910623b74bf48dc13387fca347dd313e2f20c23bcf24b92ba60fef54"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "a8188253ea800c63a4adfb3428e2be96c5de99538880b41d75cf6710df70058c",
+  "version": 1,
+  "visibility": "public"
+}

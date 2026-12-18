@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "e8390246e83adffbe03e0d26da3996f76b63d65b7f07f7c0fced7d28e0a6c877",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "5b50db84866f7f996819790c9c457941dacf0b7f61a680192df624f440993d07",
+    "source": "def substract_elements(tuple1, tuple2):\n    return tuple(a - b for a, b in zip(tuple1, tuple2))"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "5b50db84866f7f996819790c9c457941dacf0b7f61a680192df624f440993d07"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "72764aa3bf407fc8c4204a07333bc8765ff26353915527d09a1350d4fa6c7386",
+  "version": 1,
+  "visibility": "public"
+}

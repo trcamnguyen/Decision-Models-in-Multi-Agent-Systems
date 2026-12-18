@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "fcc476af5c79a58ab8d21766a9ce735052a5dcd833923630a7ad00e11361d1a5",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "4d4dc2c78844875e12845d6c01e07dae49195aaab31f78c8080dfceba9d6ac5c",
+    "source": "def cube_Sum(n):\n    return sum((2 * i) ** 3 for i in range(1, n + 1))"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "4d4dc2c78844875e12845d6c01e07dae49195aaab31f78c8080dfceba9d6ac5c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "f60bf27c78ce4be95c98a4157ee2cf9bc1f96f8a65e9ffe3923a28c29a48fbba",
+  "version": 1,
+  "visibility": "public"
+}

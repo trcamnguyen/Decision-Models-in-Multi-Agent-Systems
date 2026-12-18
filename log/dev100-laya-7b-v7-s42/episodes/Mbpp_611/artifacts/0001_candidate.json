@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "b56c3201b0c708b0c7e3d6402fe6e2141f2ec1cec97df5a8616341c621d8ed2d",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "cf5aad359698433d4886ab355eed7c3856e95434e6f1ff429fac569dd30c1a4b",
+    "source": "def max_of_nth(matrix, n):\n    return max(row[n] for row in matrix)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "cf5aad359698433d4886ab355eed7c3856e95434e6f1ff429fac569dd30c1a4b"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "9e4b36f6f6c8a01ac80b12475e2c1e1cac3f2fbf8bd9b5d1c868298536342a3c",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "a1dce00d6dc39859c1949542f8303d154451447d629a663530634ecd58e2ee27",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "d11e5611126622d7122acdaa645ec9f6bff97ece797d664fe3ebc786a8e29f66",
+    "source": "def highest_Power_of_2(n):\n    power = 0\n    while (1 << power) <= n:\n        power += 1\n    return (1 << (power - 1))"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d11e5611126622d7122acdaa645ec9f6bff97ece797d664fe3ebc786a8e29f66"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "33e361b01e6724c9161b32e87f2159403bf544ef77195c7343166f5058ae00ac",
+  "version": 1,
+  "visibility": "public"
+}

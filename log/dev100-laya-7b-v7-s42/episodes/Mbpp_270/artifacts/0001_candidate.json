@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "74a7d783c5e239e980f0059f01afed8627d23072266c8aeb6afcd5d1748454a5",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "43c965cf43b4e24c8e438c6bc6862d223f4e8e08a9e542be6a758ac2f4e42027",
+    "source": "def sum_even_and_even_index(lst):\n    return sum(x for i, x in enumerate(lst) if i % 2 == 0 and x % 2 == 0)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "43c965cf43b4e24c8e438c6bc6862d223f4e8e08a9e542be6a758ac2f4e42027"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "b40240ebb88622da27610b944aceb3ca32049d5aaf5cf6ae5314dd9bd2d59d41",
+  "version": 1,
+  "visibility": "public"
+}

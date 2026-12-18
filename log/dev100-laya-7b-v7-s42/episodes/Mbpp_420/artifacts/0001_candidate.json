@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "bb2f3a38b474e1fa94b7e2a6c96a30c15dc8c69bc9eabc2a30a6c8374d1e352b",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "7296c0b3c4ae8cfeea1d4733d59f8685ddf16225b866250fdef567a330a0b433",
+    "source": "def cube_Sum(n):\n    return sum((2 * i) ** 3 for i in range(1, n + 1))\n\n# Test the function\nassert cube_Sum(2) == 72"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "7296c0b3c4ae8cfeea1d4733d59f8685ddf16225b866250fdef567a330a0b433"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "75ef752740dfa971ed11a57e12a2cfdf1b4bbe96104bad14a6e1966e0f8ac20c",
+  "version": 1,
+  "visibility": "public"
+}

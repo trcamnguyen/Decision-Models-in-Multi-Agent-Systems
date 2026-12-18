@@ -1,0 +1,36 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "category": "logic",
+      "claim": "The function does not handle the case when the real part is zero.",
+      "code_span": {
+        "end_line": 3,
+        "start_line": 3
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return `pi/2` when the real part is zero and the imaginary part is positive, and `-pi/2` when the real part is zero and the imaginary part is negative.",
+      "finding_id": "logic-1",
+      "input_class": "complex number with real part zero",
+      "observation": "The function uses `math.atan2(imag, real)` which returns `nan` when `real` is zero.",
+      "repair_constraint": "The function must handle the case when the real part is zero.",
+      "severity": "blocking",
+      "trigger_condition": "Input with real part zero and non-zero imaginary part."
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "618834e74c04f1d111d73465842ee409fdbbf650ef2b2c5c69a4ed711ce68869"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "568c9a34769ee79b321622bcf4ae5d9c85286743840412e962bafd1b2c36010b",
+  "version": 1,
+  "visibility": "public"
+}

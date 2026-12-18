@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "c5ff8d1b485b98907bf39f5f30b1267ca15f150f5b1ecd1690380df6548fa678",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "344c82822f5d41ce909d54b2b02be2b97406e9af8c62165c0f99179117cb8124",
+    "source": "def extract_values(input_string):\n    import re\n    return re.findall(r'\"([^\"]+)\"', input_string)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "344c82822f5d41ce909d54b2b02be2b97406e9af8c62165c0f99179117cb8124"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "9a3e7dad73dffdfc7077623942add2819ee97f0f5692afda88fcc3575baa8ea2",
+  "version": 1,
+  "visibility": "public"
+}

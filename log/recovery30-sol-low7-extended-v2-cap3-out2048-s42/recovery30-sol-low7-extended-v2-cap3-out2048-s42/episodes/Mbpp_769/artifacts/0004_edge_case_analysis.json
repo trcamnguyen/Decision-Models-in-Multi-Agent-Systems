@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0004_edge_case_analysis",
+  "content": [
+    {
+      "actual_behavior": "The function returns an empty list when both input lists are empty.",
+      "category": "edge_case",
+      "claim": "The function does not handle the case where the input lists are empty.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return an empty list when both input lists are empty.",
+      "finding_id": "edge-1",
+      "input_class": "Empty lists",
+      "observation": "The function returns an empty list when both input lists are empty.",
+      "repair_constraint": "The function must handle empty input lists correctly.",
+      "severity": "blocking",
+      "trigger_condition": "Both input lists are empty."
+    }
+  ],
+  "created_at_event": 14,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "d0b94ef320e6b5a433c5676e96d3f3e21ac3093f1a8b83cbd67cf6d159a9ff73"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "edge_case_analysis",
+  "producer_action": "edge_case_analyst",
+  "producer_step": 5,
+  "scope": "candidate",
+  "sha256": "16a78f9517823a6db37694292234421ae6423c8622b10e567d4fd68b5adb446a",
+  "version": 1,
+  "visibility": "public"
+}

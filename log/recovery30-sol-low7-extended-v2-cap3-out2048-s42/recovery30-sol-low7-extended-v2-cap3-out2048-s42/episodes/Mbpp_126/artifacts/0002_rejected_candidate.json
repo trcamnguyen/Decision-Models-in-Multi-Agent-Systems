@@ -1,0 +1,23 @@
+{
+  "artifact_id": "0002_rejected_candidate",
+  "content": {
+    "reason": "missing_entry_point",
+    "source": "def sum_common_divisors(a, b):\n    def gcd(x, y):\n        while y:\n            x, y = y, x % y\n        return x\n    \n    common_divisors_sum = 0\n    for i in range(1, gcd(a, b) + 1):\n        if a % i == 0 and b % i == 0:\n            common_divisors_sum += i\n    return common_divisors_sum\n\nassert sum_common_divisors(10, 15) == 6",
+    "source_sha256": "309e9de52c60dc0639269c049fac64d5e8f98f2a72b090165d0b27d388c20d4a"
+  },
+  "created_at_event": 4,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": ""
+  },
+  "input_versions": {
+    "candidate": 0
+  },
+  "kind": "rejected_candidate",
+  "producer_action": "coder",
+  "producer_step": 2,
+  "scope": "candidate",
+  "sha256": "b650e9b232f04ae6188d4d6291f737ae7d26843a3c2bb04d4cb57b5e68664a76",
+  "version": 2,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "33fb6495f580cf48d1e74c35456078b4893952aac61eb83ef9c72a0e706bfa97",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "bcd4e247b067326f203b6a849b50653ae4f4f1506389ccfadcb9399d97f2ce39",
+    "source": "from itertools import combinations\n\ndef combinations_list(lst):\n    result = []\n    for i in range(len(lst) + 1):\n        for combo in combinations(lst, i):\n            result.append(list(combo))\n    return result"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "bcd4e247b067326f203b6a849b50653ae4f4f1506389ccfadcb9399d97f2ce39"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "42934056fa466c948f1e3e4752698a56d22390f5053b0aabf0134a64701d0636",
+  "version": 1,
+  "visibility": "public"
+}

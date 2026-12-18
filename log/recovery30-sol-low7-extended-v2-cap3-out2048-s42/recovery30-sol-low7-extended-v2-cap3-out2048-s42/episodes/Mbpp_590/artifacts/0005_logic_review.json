@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0005_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns real parts for both x and y, but the imaginary part for y is not handled correctly.",
+      "category": "logic",
+      "claim": "The function does not correctly handle the conversion from polar to rectangular coordinates.",
+      "code_span": {
+        "end_line": 5,
+        "start_line": 3
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return a tuple of two tuples, where the first tuple contains the real and imaginary parts of the x-coordinate, and the second tuple contains the real and imaginary parts of the y-coordinate.",
+      "finding_id": "logic-1",
+      "input_class": "Any input values (r, theta) that result in a non-zero imaginary part for the y-coordinate.",
+      "observation": "The function returns real parts for both x and y, but the imaginary part for y is not handled correctly.",
+      "repair_constraint": "Preserve the correctness of the conversion from polar to rectangular coordinates.",
+      "severity": "blocking",
+      "trigger_condition": "Input values (r, theta) that result in a non-zero imaginary part for the y-coordinate."
+    }
+  ],
+  "created_at_event": 9,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "f49b6a478df5abe1dc5ab415887ef33fb5d92649ea5f8713c7f5efdde3da7048"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "0d0a075b4202bd41a1b79c611826b8553469972434768577c96ef19b86698115",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "e7a52f6eb83933304930c21b6ae12b67f5f907a88adef44a24ccb83fe8e6eed4",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "c3e389f70d9ecc95b462407055122ff09e1dc059533361e4c958e7ec2e9a9477",
+    "source": "import cmath\n\ndef polar_rect(r, theta):\n    x = r * cmath.cos(theta)\n    y = r * cmath.sin(theta)\n    return (x.real, y.real), (x.imag, y.imag)\n\n# Test the function\nassert polar_rect(3, 4) == ((5.0, 0.9272952180016122), (-2+2.4492935982947064e-16j))"
+  },
+  "created_at_event": 1,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "c3e389f70d9ecc95b462407055122ff09e1dc059533361e4c958e7ec2e9a9477"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "260609db80a6fae7c422dc621cad746ee0e36f15817a51c632cce478a67aad5d",
+  "version": 1,
+  "visibility": "public"
+}

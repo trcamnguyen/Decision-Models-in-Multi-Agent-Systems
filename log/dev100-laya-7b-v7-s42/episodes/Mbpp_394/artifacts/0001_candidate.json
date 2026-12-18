@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "df0b1247801eea6b0d3183aec7a6a18b9ca8b846c5691e99a196d17bb97d0ef9",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "e3cee30f0b6fab558fdfff401a9a8c8ee167de99ac7ddda24f2a1bb3451b067c",
+    "source": "def check_distinct(tup):\n    return len(tup) == len(set(tup))"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "e3cee30f0b6fab558fdfff401a9a8c8ee167de99ac7ddda24f2a1bb3451b067c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "34fb245c9a07f1b02f2b196ff6f7763c76338fe38827d8c85ac52dac469c0836",
+  "version": 1,
+  "visibility": "public"
+}

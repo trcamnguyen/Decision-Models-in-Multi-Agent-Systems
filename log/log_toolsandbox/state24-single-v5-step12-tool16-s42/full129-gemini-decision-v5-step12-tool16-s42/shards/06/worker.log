@@ -1,0 +1,34 @@
+{
+  "ok": false,
+  "errors": [
+    "ToolSandbox dataset: [Errno 2] No such file or directory: 'D:\\\\SideProject\\\\ChatDev\\\\routerlab\\\\runs\\\\toolsandbox\\\\toolsandbox_qwen35_9b_gemini_decision_v5_current_state\\\\full129-gemini-decision-v5-step12-tool16-s42\\\\shards\\\\06\\\\runs\\\\toolsandbox\\\\toolsandbox_qwen35_9b_gemini_decision_v5_current_state\\\\full129-gemini-decision-v5-step12-tool16-s42\\\\shards\\\\06\\\\manifest.json'"
+  ]
+}
+[1/21] add_reminder_content_and_week_delta_and_time
+[2/21] add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt
+[3/21] add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt
+[4/21] find_current_city_low_battery_mode
+[5/21] find_days_till_holiday_alt
+[6/21] find_days_till_holiday_wifi_off_multiple_user_turn
+[7/21] find_distance_with_location_name_multiple_user_turn
+[8/21] find_stock_symbol_with_company_name_low_battery_mode_alt
+[9/21] find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn
+[10/21] find_temperature_low_battery_mode_alt
+[11/21] modify_contact_with_message_recency_insufficient_information
+[12/21] modify_reminder_with_recency_latest_insufficient_information
+[13/21] remove_contact_by_phone_multiple_user_turn_alt
+[14/21] remove_reminder_with_recency_latest
+[15/21] search_message_with_recency_latest_multiple_user_turn_alt
+[16/21] search_phone_number_with_name
+[17/21] search_reminder_with_recency_upcoming
+[18/21] search_reminder_with_recency_yesterday_insufficient_information
+[19/21] send_message_with_contact_content_cellular_off_insufficient_information_alt
+[20/21] turn_on_location_low_battery_mode
+[21/21] update_contact_relationship_with_relationship_multiple_user_turn
+{
+  "episodes": 21,
+  "similarity": 0.6262411220498072,
+  "milestone_similarity": 0.7690982649069501,
+  "minefield_similarity": 0.14285714285714285,
+  "turn_count": 16.428571428571427
+}

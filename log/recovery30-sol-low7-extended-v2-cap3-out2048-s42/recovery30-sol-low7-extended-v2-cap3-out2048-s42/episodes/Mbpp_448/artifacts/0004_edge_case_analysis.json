@@ -1,0 +1,68 @@
+{
+  "artifact_id": "0004_edge_case_analysis",
+  "content": [
+    {
+      "category": "edge_case",
+      "claim": "The function does not handle negative input values correctly.",
+      "code_span": {
+        "end_line": 15,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return 0 for negative input values.",
+      "finding_id": "edge-1",
+      "input_class": "integer n",
+      "observation": "The function returns 0 for cal_sum(-1).",
+      "repair_constraint": "Preserve the correctness of the function for negative input values.",
+      "severity": "blocking",
+      "trigger_condition": "cal_sum(-1)"
+    },
+    {
+      "category": "edge_case",
+      "claim": "The function does not handle large input values efficiently.",
+      "code_span": {
+        "end_line": 15,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should compute the sum of the first n Perrin numbers efficiently.",
+      "finding_id": "edge-2",
+      "input_class": "integer n",
+      "observation": "The function takes a significant amount of time to compute cal_sum(100).",
+      "repair_constraint": "Preserve the correctness of the function while improving efficiency for large input values.",
+      "severity": "major",
+      "trigger_condition": "cal_sum(100)"
+    },
+    {
+      "category": "edge_case",
+      "claim": "The function does not handle very large input values correctly.",
+      "code_span": {
+        "end_line": 15,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the correct sum of the first n Perrin numbers.",
+      "finding_id": "edge-3",
+      "input_class": "integer n",
+      "observation": "The function returns an incorrect result for cal_sum(1000).",
+      "repair_constraint": "Preserve the correctness of the function for very large input values.",
+      "severity": "major",
+      "trigger_condition": "cal_sum(1000)"
+    }
+  ],
+  "created_at_event": 14,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d33dee0c4d79048ef3dd4674d5df07a607937e04b70a3c40fafbf8179092666a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "edge_case_analysis",
+  "producer_action": "edge_case_analyst",
+  "producer_step": 5,
+  "scope": "candidate",
+  "sha256": "9ab18adf930483d90f2fd4058f2c21030658ec4cc03dd55452cca40274c40cf9",
+  "version": 1,
+  "visibility": "public"
+}

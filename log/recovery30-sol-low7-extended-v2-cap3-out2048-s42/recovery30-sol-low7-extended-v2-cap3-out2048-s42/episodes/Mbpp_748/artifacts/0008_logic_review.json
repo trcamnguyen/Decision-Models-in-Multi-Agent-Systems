@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0008_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns 'Python Is Fun' for the input 'Python Is Fun'.",
+      "category": "logic",
+      "claim": "The function does not correctly handle strings with multiple words starting with capital letters.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return 'Python Is Fun' for the input 'Python Is Fun'.",
+      "finding_id": "logic-1",
+      "input_class": "String with multiple words starting with capital letters",
+      "observation": "The function returns 'Python Is Fun' for the input 'Python Is Fun', which is correct.",
+      "repair_constraint": "Preserve the function's ability to handle strings with multiple words starting with capital letters.",
+      "severity": "major",
+      "trigger_condition": "Input string 'Python Is Fun'"
+    }
+  ],
+  "created_at_event": 19,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "bbd7c4e68ba10d782bcbcdc3a13de2b2e494de39d3c128f411185dbd2695fb14"
+  },
+  "input_versions": {
+    "candidate": 3
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 6,
+  "scope": "candidate",
+  "sha256": "4f23a401959d8edb58c0052ed1308f54e0377bcaf87f47377dc359c3621a0765",
+  "version": 2,
+  "visibility": "public"
+}

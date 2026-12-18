@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "d1e3ac97fb54f52f77982a43d2805f5325113d954f3730ea7b970139f8ede903",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "eda353e0ba982f20a5e41b9e959be71ec1561dccd1e531af0e68e7af1e856c2d",
+    "source": "def square_Sum(n):\n    return sum((2*i + 1)**2 for i in range(n))"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "eda353e0ba982f20a5e41b9e959be71ec1561dccd1e531af0e68e7af1e856c2d"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "c140971997fcbcab827e9ae73cae5d71966f9f93b644a9a4624287ebab732e96",
+  "version": 1,
+  "visibility": "public"
+}

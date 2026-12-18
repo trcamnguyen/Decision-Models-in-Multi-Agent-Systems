@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "93c2b5b664d75895d4c7ff9808b340f03a30bdc89ca24f7343d2aec2a0e2108e",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "801ae6a8d132b1ea5494370fc66cd38d3e1a573441eb036b5f535f6b3265be01",
+    "source": "def count_binary_seq(n):\n    from math import comb\n    count = 0\n    for i in range(n + 1):\n        count += comb(n, i) ** 2\n    return count"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "801ae6a8d132b1ea5494370fc66cd38d3e1a573441eb036b5f535f6b3265be01"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "702fe490aca0bd628dad8d9295c7f0bb715dea8366bb39620397e3a0536ef46c",
+  "version": 1,
+  "visibility": "public"
+}

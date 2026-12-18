@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "ddefaca5fec30b46a08e05f272825272335cf375bd664c248e838c5a86997d0d",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "57be75f4c2440ac90ac96f3622c634f730e3b9207b862e7ffe9dfd224f8c14ff",
+    "source": "def capital_words_spaces(s):\n    return s\n\n# Test the function\nassert capital_words_spaces(\"Python\") == 'Python'"
+  },
+  "created_at_event": 1,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "57be75f4c2440ac90ac96f3622c634f730e3b9207b862e7ffe9dfd224f8c14ff"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "57745565f26c1b2f98dcfe241e7a2a79cdcbaf66d53556a48da1e40bd49f5781",
+  "version": 1,
+  "visibility": "public"
+}

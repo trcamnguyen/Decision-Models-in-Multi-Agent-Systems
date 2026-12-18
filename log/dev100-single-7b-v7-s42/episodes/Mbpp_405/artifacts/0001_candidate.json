@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "4253be654650f2e11a7d2b54dc79ba46d7a54bdc0b683c5fce3e600af9ea1dd9",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "cac7af20636e4233631ee03eebbdcdb0727fc53ff114143ff8ecafb12b58e8d9",
+    "source": "def check_tuplex(tuplex, element):\n    return element in tuplex"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "cac7af20636e4233631ee03eebbdcdb0727fc53ff114143ff8ecafb12b58e8d9"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "3c03ea5dc40d153131dd0e4ee2f614a21ba8884d399559da964d00c15dbd3be8",
+  "version": 1,
+  "visibility": "public"
+}

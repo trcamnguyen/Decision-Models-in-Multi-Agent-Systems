@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "0b0309e16c01e9b4e600c1d7f52fec22dbdfa73268d2591bc6b57eb88ef4ee79",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "e2a18a2c958fe523ae8743d3091815dd078a54010bc0ec587dea625ac96d41c8",
+    "source": "def insert_element(lst, element):\n    return [item for el in lst for item in (element, el)]"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "e2a18a2c958fe523ae8743d3091815dd078a54010bc0ec587dea625ac96d41c8"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "05d6174a69f7e6c5f93d9738313149a9eafde83ef5a6de268c663b8419a9bb14",
+  "version": 1,
+  "visibility": "public"
+}

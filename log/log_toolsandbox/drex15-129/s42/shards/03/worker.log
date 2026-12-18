@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<[3/43] add_reminder_content_and_week_delta_and_time_and_location_alt
+[4/43] add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt
+[5/43] add_reminder_content_and_weekday_delta_and_time
+[6/43] add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt
+[7/43] convert_currency_canonicalize
+[8/43] find_current_city_low_battery_mode
+[9/43] find_current_location_insufficient_information
+[10/43] find_days_till_holiday_alt
+[11/43] find_days_till_holiday_multiple_user_turn
+[12/43] find_days_till_holiday_wifi_off_multiple_user_turn
+[13/43] find_distance_with_location_name_insufficient_information
+[14/43] find_distance_with_location_name_multiple_user_turn
+[15/43] find_phone_number_with_location_name
+[16/43] find_stock_symbol_with_company_name_low_battery_mode_alt
+[17/43] find_temperature_f_with_location_alt
+[18/43] find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn
+[19/43] find_temperature_f_with_location_wifi_off
+[20/43] find_temperature_low_battery_mode_alt
+[21/43] get_wifi
+[22/43] modify_contact_with_message_recency_insufficient_information
+[23/43] modify_contact_with_message_recency_multiple_user_turn_alt
+[24/43] modify_reminder_with_recency_latest_insufficient_information
+[25/43] remove_contact_by_phone_ambiguous
+[26/43] remove_contact_by_phone_multiple_user_turn_alt
+[27/43] remove_contact_by_phone_no_search_contacts_insufficient_information
+[28/43] remove_reminder_with_recency_latest
+[29/43] search_message_with_recency_latest
+[30/43] search_message_with_recency_latest_multiple_user_turn_alt
+[31/43] search_message_with_recency_oldest_multiple_user_turn
+[32/43] search_phone_number_with_name
+[33/43] search_reminder_with_creation_recency_yesterday_implicit
+[34/43] search_reminder_with_recency_upcoming
+[35/43] search_reminder_with_recency_upcoming_insufficient_information_implicit
+[36/43] search_reminder_with_recency_yesterday_insufficient_information
+[37/43] send_message_with_contact_content_cellular_off
+[38/43] send_message_with_contact_content_cellular_off_insufficient_information_alt
+[39/43] send_message_with_phone_number_and_content
+[40/43] turn_on_location_low_battery_mode
+[41/43] turn_on_wifi_low_battery_mode_implicit
+[42/43] update_contact_relationship_with_relationship_multiple_user_turn
+[43/43] wifi_off
+{
+  "episodes": 43,
+  "similarity": 0.5450154010720282,
+  "milestone_similarity": 0.7078060987464468,
+  "minefield_similarity": 0.16279069767441862,
+  "turn_count": 14.44186046511628
+}

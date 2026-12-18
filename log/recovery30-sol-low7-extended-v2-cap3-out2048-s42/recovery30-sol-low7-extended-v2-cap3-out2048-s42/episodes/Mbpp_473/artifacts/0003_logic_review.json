@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns {(4, 5), (3, 4), (5, 6)}",
+      "category": "logic",
+      "claim": "The function does not correctly handle the intersection of tuples.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the intersection of tuples, ignoring the order of elements within the tuples.",
+      "finding_id": "logic-1",
+      "input_class": "[(3, 4), (5, 6), (9, 10), (4, 5)], [(5, 4), (3, 4), (6, 5), (9, 11)]",
+      "observation": "The function returns {(4, 5), (3, 4), (5, 6)} instead of {(4, 5), (3, 4)}",
+      "repair_constraint": "The repair must preserve the logic of finding the intersection of tuples, ignoring the order of elements within the tuples.",
+      "severity": "blocking",
+      "trigger_condition": "The input lists contain tuples with the same elements in different orders."
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "fa470e20179afd7540043841455185a782f52713961beb8bae1b117dba8d9b58"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "fd014733115634a51bce276e05e3c3e5e1bf634906a959c6f739113f9134594b",
+  "version": 1,
+  "visibility": "public"
+}

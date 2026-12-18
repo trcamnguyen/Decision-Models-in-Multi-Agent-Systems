@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "a61f355a7f4c7bceb8589e796f203610de5aa0d7d40cbc94e2886646929b72ab",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "d6afde3c95a7e95d24596b138b4bd5c699a1acd1cee44f3007cb7467bdf2c16a",
+    "source": "def number_of_substrings(s):\n    n = len(s)\n    return n * (n + 1) // 2"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d6afde3c95a7e95d24596b138b4bd5c699a1acd1cee44f3007cb7467bdf2c16a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "d727e3de6dcc3056e27db52e77c695db3b886a01a4079d98d578fdec29b1e706",
+  "version": 1,
+  "visibility": "public"
+}

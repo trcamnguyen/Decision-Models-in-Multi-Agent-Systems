@@ -1,0 +1,36 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "category": "logic",
+      "claim": "The function does not correctly calculate the directrix of a parabola.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the correct directrix of a parabola given coefficients a, b, and c.",
+      "finding_id": "logic-1",
+      "input_class": "parabola_directrix(5, 3, 2)",
+      "observation": "The function returns `c - (b**2) / (4 * a)`, which is not the correct formula for the directrix of a parabola.",
+      "repair_constraint": "Preserve the mathematical correctness of the function.",
+      "severity": "blocking",
+      "trigger_condition": "The input `(5, 3, 2)`"
+    }
+  ],
+  "created_at_event": 5,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "ec053518edea226016eb13ac347142a5ae70621044ff4588142ff9ea903990f1"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 2,
+  "scope": "candidate",
+  "sha256": "cb7b8b4b8323fe808f28fb5fab96433a684e75527ae5b60c5db8d58549657003",
+  "version": 1,
+  "visibility": "public"
+}

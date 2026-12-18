@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "0befe63a5fdd45a22bdb84d13f3230c476438c4b225912561603387113ea3fca",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "660b9dfbe5dfc24205a4e205bfb6da0a7e266bff773bc0d23edcbcfd6451333d",
+    "source": "def find_remainder(arr, n):\n    product = 1\n    for num in arr:\n        product = (product * num) % n\n    return product"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "660b9dfbe5dfc24205a4e205bfb6da0a7e266bff773bc0d23edcbcfd6451333d"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "e3184d964e6abd901001eafe487e43b2021a60aa107eca5a0f862280b69678c7",
+  "version": 1,
+  "visibility": "public"
+}

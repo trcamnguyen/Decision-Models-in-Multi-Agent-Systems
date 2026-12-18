@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "3796c17994699f993ce056cf30a2823cb279fd3c40f4fcaac6c8868f57f0efba",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "d0b94ef320e6b5a433c5676e96d3f3e21ac3093f1a8b83cbd67cf6d159a9ff73",
+    "source": "def Diff(list1, list2):\n    return list(set(list1) - set(list2))"
+  },
+  "created_at_event": 1,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "d0b94ef320e6b5a433c5676e96d3f3e21ac3093f1a8b83cbd67cf6d159a9ff73"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "f7c70563ac7443a9ae012cc32ca810d6ebe7415512e49ed71366e59d64fc72cc",
+  "version": 1,
+  "visibility": "public"
+}

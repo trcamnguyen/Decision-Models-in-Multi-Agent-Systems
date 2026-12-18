@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "cd13a5693a0a94617ec22584fdc0465fdcd64e00c65f044312d92e1ae4865add",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "b9d141c7a5b1b109e6e30802bc4b649136f08458c4c2f924e4d8811f4ea3b8c9",
+    "source": "def merge_sorted_list(list1, list2, list3):\n    return sorted(list1 + list2 + list3)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "b9d141c7a5b1b109e6e30802bc4b649136f08458c4c2f924e4d8811f4ea3b8c9"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "8bcd3fc309639bafbd8bf289076807a3d71438dbd83d22c205ed4278231db487",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "d39fdd0d2d3c33102b1faaf3fb7acb40efd7eae7db06f7a637a34108744d4a18",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "1463d8e17373bdbb27cf4848e9b6b09f405613ba5183b44c400665a0ff38ea94",
+    "source": "def right_insertion(arr, value):\n    left, right = 0, len(arr)\n    while left < right:\n        mid = (left + right) // 2\n        if arr[mid] < value:\n            left = mid + 1\n        else:\n            right = mid\n    return left"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "1463d8e17373bdbb27cf4848e9b6b09f405613ba5183b44c400665a0ff38ea94"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "cd9800d1bbe8fbec3416e0473d3acca3858c1fc8fad5b5ffb96a971f666a47d6",
+  "version": 1,
+  "visibility": "public"
+}

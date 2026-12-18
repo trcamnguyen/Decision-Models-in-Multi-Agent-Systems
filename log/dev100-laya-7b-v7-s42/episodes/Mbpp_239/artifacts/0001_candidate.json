@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "4bde593176dd0f4f4c9327189b39f84fdbab303d18dd0d853c12095bf6761a0d",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "83140e3749880f704a97c35206326c8f330d24c0b58eb653542af7284f300377",
+    "source": "def get_total_number_of_sequences(m, n):\n    if n == 0:\n        return 1\n    if m < 2:\n        return 0\n    \n    dp = [[0] * (n + 1) for _ in range(m + 1)]\n    \n    for i in range(1, m + 1):\n        dp[i][1] = i\n    \n    for i in range(1, m + 1):\n        for j in range(2, n + 1):\n            dp[i][j] = sum(dp[k][j - 1] for k in range(1, i // 2 + 1))\n    \n    return dp[m][n]"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "83140e3749880f704a97c35206326c8f330d24c0b58eb653542af7284f300377"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "3395290cecd4ad45a87d8a08e7ff2b98b8385a6cae10e1655f4c52a1bdf5d5ed",
+  "version": 1,
+  "visibility": "public"
+}

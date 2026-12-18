@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "789fec08fc6f17adf34738f77bbef05401a0393143f7ff54256979dbd52ef14a",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "b929b0c438c69b2ac8aef38b553a1cde44b3a99c5d0e5974707e0b8dab929941",
+    "source": "def find_Odd_Pair(arr, n):\n    count = 0\n    for i in range(n):\n        for j in range(i + 1, n):\n            if (arr[i] ^ arr[j]) % 2 != 0:\n                count += 1\n    return count"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "b929b0c438c69b2ac8aef38b553a1cde44b3a99c5d0e5974707e0b8dab929941"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "fa2202abf72ae0402931d80d18681a89424a166b80da2b0549b5a68f71f3cb68",
+  "version": 1,
+  "visibility": "public"
+}

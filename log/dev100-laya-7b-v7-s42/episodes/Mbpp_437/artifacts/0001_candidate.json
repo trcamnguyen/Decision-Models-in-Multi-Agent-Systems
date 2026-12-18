@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "9b7e0fe72f77a91232bce96f18edc4e41ce2a1c708cfeb4e2233b6dfddcbb70e",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "c691e4d080f532835cc332d039d2848b88fbb9d533b73aee388e02374a91eaaf",
+    "source": "def remove_odd(s):\n    return ''.join(c for c in s if ord(c) % 2 == 0)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "c691e4d080f532835cc332d039d2848b88fbb9d533b73aee388e02374a91eaaf"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "918617bb464b63324bcf66d59be0d364ac860f478524d752f5ea9a5ad42ed804",
+  "version": 1,
+  "visibility": "public"
+}

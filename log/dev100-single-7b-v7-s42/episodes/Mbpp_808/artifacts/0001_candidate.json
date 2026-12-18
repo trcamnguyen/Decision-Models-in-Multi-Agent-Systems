@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "b9fa80737e36232f50d1349ecea6501be6a00f45c3c01a39779ded2d09ea9222",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "1311dbde5323da945dc08dae66dde84ead973cce49609b90c86865fe5239546e",
+    "source": "def check_K(tuples, k):\n    return k in tuples"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "1311dbde5323da945dc08dae66dde84ead973cce49609b90c86865fe5239546e"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "7cba7298c899a49291edf0ad262d1b6cdad3e28a32bdeefbc7071155a56a91fe",
+  "version": 1,
+  "visibility": "public"
+}

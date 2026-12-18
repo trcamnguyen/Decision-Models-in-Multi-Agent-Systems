@@ -1,0 +1,24 @@
+{
+  "single_agent": {
+    "action_rejections": 0,
+    "calls": 2,
+    "consecutive_no_progress": 0,
+    "duplicate_candidates": 0,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [
+        "0003_candidate",
+        "0004_base_execution"
+      ],
+      "candidate_changed": true,
+      "duplicate_candidate": false,
+      "failure_reason": null,
+      "input_candidate_version": 1,
+      "output_candidate_version": 2,
+      "semantic_delta": true,
+      "source_changed": true,
+      "status": "ok_artifact"
+    }
+  }
+}

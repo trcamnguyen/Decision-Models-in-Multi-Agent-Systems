@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "acaf0f9393085d9c639ede68515393523ee01e26967a1283065d91648dc2559c",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "393252147daa4793026aea918e0b0ab9671e9f369b54a6dafc08dd614bd26d7f",
+    "source": "def sub_list(list1, list2):\n    return [a - b for a, b in zip(list1, list2)]"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "393252147daa4793026aea918e0b0ab9671e9f369b54a6dafc08dd614bd26d7f"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "6891aba411a7047ffd100d22e280248510f96d09be96647b07a339c1f90bfc38",
+  "version": 1,
+  "visibility": "public"
+}

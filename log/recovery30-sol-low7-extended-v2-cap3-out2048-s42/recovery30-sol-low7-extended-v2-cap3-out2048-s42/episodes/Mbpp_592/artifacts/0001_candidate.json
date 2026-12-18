@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "498fed8d0ea94e283a36df284a1c76d00f68b3b169b92986b7cd4adf7e1d3b4a",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "575b08b818edbde352e78ff7e65a78150a419185b79b00bed3746ff57932f48c",
+    "source": "def sum_Of_product(n):\n    from math import comb\n    total_sum = 0\n    for i in range(1, n):\n        total_sum += comb(n, i) * comb(n, i - 1)\n    return total_sum\n\n# Test the function\nassert sum_Of_product(3) == 15"
+  },
+  "created_at_event": 1,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "575b08b818edbde352e78ff7e65a78150a419185b79b00bed3746ff57932f48c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "5a1cf8800a34beb434ee34837752c5a90539500501ce45984cd40031cd807e4b",
+  "version": 1,
+  "visibility": "public"
+}

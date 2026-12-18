@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function does not handle strings with underscores correctly.",
+      "category": "logic",
+      "claim": "The function does not correctly replace spaces with underscores and vice versa.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should replace spaces with underscores and vice versa, preserving the original characters.",
+      "finding_id": "logic-1",
+      "input_class": "String containing spaces and/or underscores",
+      "observation": "The function replaces spaces with underscores and underscores with spaces, but it does not handle the case where the string already contains underscores.",
+      "repair_constraint": "Preserve the original characters while swapping spaces and underscores.",
+      "severity": "blocking",
+      "trigger_condition": "Input string containing underscores, e.g., 'Jumanji_The_Jungle'"
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "07b5f16ab9d9c0ecaad65e0df99a4a947333669e9c239fd31c6996c37c2ea598"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "bb260287472f5793516afc4aa632101e7bfc6eea2b3ee3849ac580a4b0767f65",
+  "version": 1,
+  "visibility": "public"
+}

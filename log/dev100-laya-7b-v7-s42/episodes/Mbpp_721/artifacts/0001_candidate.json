@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "0af2a084d05e41881736222a4a417d94e5ef114de257fa8ab15203eefe9ef1b6",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "2870d169b0cc203790a50fa168522195d36a6d4345483b56b7a00fca22afdb8e",
+    "source": "def maxAverageOfPath(matrix):\n    N = len(matrix)\n    dp = [[0] * N for _ in range(N)]\n    \n    for i in range(N):\n        for j in range(N):\n            if i == 0 and j == 0:\n                dp[i][j] = matrix[i][j]\n            elif i == 0:\n                dp[i][j] = dp[i][j-1] + matrix[i][j]\n            elif j == 0:\n                dp[i][j] = dp[i-1][j] + matrix[i][j]\n            else:\n                dp[i][j] = max(dp[i-1][j], dp[i][j-1]) + matrix[i][j]\n    \n    max_cost = dp[N-1][N-1]\n    max_cells = N + N - 1\n    max_average = max_cost / max_cells\n    \n    return max_average"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "2870d169b0cc203790a50fa168522195d36a6d4345483b56b7a00fca22afdb8e"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "2c6e9f276b962810e29b1ce71604162814a831e27f9a4cf0c533391966750ce4",
+  "version": 1,
+  "visibility": "public"
+}

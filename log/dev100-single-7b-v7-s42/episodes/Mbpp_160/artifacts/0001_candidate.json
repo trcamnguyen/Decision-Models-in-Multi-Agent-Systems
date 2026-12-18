@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "63d8613db20b981592e0e2230638f2cbb3cd4d25fc11f23241b0e2b066ae57f8",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "055548951a41b99c94cf63c4bd7943e0421801e3ddd1e3a3dae3cfbe814e15a7",
+    "source": "def find_solution(a, b, n):\n    for x in range(n // a + 1):\n        if (n - a * x) % b == 0:\n            y = (n - a * x) // b\n            return (x, y)\n    return None"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "055548951a41b99c94cf63c4bd7943e0421801e3ddd1e3a3dae3cfbe814e15a7"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "21e53feac09fbf901b9a4722b63c539fcf0af5b75710ce1c1ce488c53e6aa39e",
+  "version": 1,
+  "visibility": "public"
+}

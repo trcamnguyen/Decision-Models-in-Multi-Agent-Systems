@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "cf3ed919eec6c55e06fe28305b2313ae5866aa8735c0fbc7c0d162e59bafa043",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "573c63f742a1814965cd022451730c3e9748d04cfbffd4c59d99f2760d80b192",
+    "source": "def extract_even(nested_tuple):\n    def is_even(x):\n        return x % 2 == 0\n\n    def filter_even(t):\n        if isinstance(t, tuple):\n            return tuple(filter_even(item) for item in t if is_even(item))\n        return t\n\n    return filter_even(nested_tuple)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "573c63f742a1814965cd022451730c3e9748d04cfbffd4c59d99f2760d80b192"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "f57c65bf7894a1c6c399cf56d1c2afb05da59aff2e6d597922c98a7bf92073c0",
+  "version": 1,
+  "visibility": "public"
+}

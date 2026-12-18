@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "b5d0803cddd0bda5d61e54b86281916e6e0be4505c2d1f6f4baaccc2a332b147",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "30bbf91535e5df8851227e3051f92c02ae776d49b6eae91f13d859905c989a21",
+    "source": "def concatenate_tuple(tup, delimiter='-'):\n    return delimiter.join(str(element) for element in tup)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "30bbf91535e5df8851227e3051f92c02ae776d49b6eae91f13d859905c989a21"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "347cff17a84a19a2164bd162b9367d47116e636a27d012f4467c85f583801da1",
+  "version": 1,
+  "visibility": "public"
+}

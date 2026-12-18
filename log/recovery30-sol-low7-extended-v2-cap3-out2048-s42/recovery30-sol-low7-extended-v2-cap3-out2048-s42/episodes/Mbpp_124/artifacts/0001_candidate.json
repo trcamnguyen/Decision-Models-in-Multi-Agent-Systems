@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "7aa73ad1e352981b56fc60491c73e61ceb426ee18d5b6398ccb520092c0e4d4d",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "618834e74c04f1d111d73465842ee409fdbbf650ef2b2c5c69a4ed711ce68869",
+    "source": "import math\n\ndef angle_complex(real, imag):\n    return math.atan2(imag, real)"
+  },
+  "created_at_event": 1,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "618834e74c04f1d111d73465842ee409fdbbf650ef2b2c5c69a4ed711ce68869"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "5976b9be9328cdf7c90f4b61551e9f35f6cd9bf68eca312ca1053418e7ce6976",
+  "version": 1,
+  "visibility": "public"
+}

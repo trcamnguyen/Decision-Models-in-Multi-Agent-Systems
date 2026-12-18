@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "abed85e36c5f4b0848f82d5e9d205599b11d33e85a3cf932485305da4b94e6ee",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "538591de17f4e56cde986f9e48186bd0093fea550200784f6cffb7767a933d18",
+    "source": "def find_length(binary_string):\n    max_diff = 0\n    current_diff = 0\n    for char in binary_string:\n        if char == '0':\n            current_diff += 1\n        else:\n            current_diff -= 1\n        if current_diff < 0:\n            current_diff = 0\n        max_diff = max(max_diff, current_diff)\n    return max_diff"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "538591de17f4e56cde986f9e48186bd0093fea550200784f6cffb7767a933d18"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "811e62394e1dc5482e2392b687d15de15f1abba9ac5d5b62b8a04ba7717b121b",
+  "version": 1,
+  "visibility": "public"
+}

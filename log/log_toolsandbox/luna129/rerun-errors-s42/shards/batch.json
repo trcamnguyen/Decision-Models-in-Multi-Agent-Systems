@@ -1,0 +1,107 @@
+{
+  "harness_digest": "f52902a4fa7f1d5e2a26d39e86450ad8c88f57603bbe07be8738c70cb3427463",
+  "original_config": {
+    "run_name": "luna129",
+    "output_dir": "runs",
+    "dataset": {
+      "manifest": "D:\\SideProject\\ChatDev\\routerlab\\runs\\freeze-ts-20261214\\runs\\router129\\luna_error_tasks_s42.json",
+      "seed": 42
+    },
+    "budget": {
+      "max_executor_steps": 12,
+      "max_tool_calls": 16,
+      "max_tool_calls_per_dispatch": 7,
+      "wall_time_seconds": 600
+    },
+    "retry": {
+      "max_episode_retries": 1,
+      "termination_reasons": [
+        "executor_error"
+      ]
+    },
+    "output_caps": {
+      "user_simulator": 512
+    },
+    "models": {
+      "qwen35_9b": {
+        "checkpoint": "qwen/qwen3.5-9b",
+        "base_url": "https://openrouter.ai/api/v1",
+        "api_key_env": "OPENROUTER_API_KEY",
+        "context_limit": 32768,
+        "temperature": 0,
+        "top_p": 1,
+        "extra_body": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "structured_artifacts": true
+      },
+      "qwen35_9b_user_simulator": {
+        "checkpoint": "qwen/qwen3.5-9b",
+        "base_url": "https://openrouter.ai/api/v1",
+        "api_key_env": "OPENROUTER_API_KEY",
+        "context_limit": 32768,
+        "temperature": 0,
+        "top_p": 1,
+        "extra_body": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "reasoning": {
+            "enabled": false
+          }
+        },
+        "structured_artifacts": true
+      }
+    },
+    "user_simulator_model": "qwen35_9b_user_simulator",
+    "expert_pool": {
+      "clarification_specialist": "qwen35_9b",
+      "personal_context_retriever": "qwen35_9b",
+      "world_information_retriever": "qwen35_9b",
+      "device_state_recovery_specialist": "qwen35_9b",
+      "transactional_action_executor": "qwen35_9b",
+      "outcome_verifier": "qwen35_9b",
+      "single_agent": "qwen35_9b"
+    },
+    "workflow": {
+      "method": "e3",
+      "router": "decision_model",
+      "router_state": "evidence_only",
+      "state_contract": "current_state_v1",
+      "routing_streaks": true
+    },
+    "router_model": {
+      "name": "openai_decisions",
+      "provider": "openrouter",
+      "context_limit": 32768,
+      "timeout_seconds": 45
+    }
+  },
+  "dataset": {
+    "seed": 42,
+    "manifest": "D:\\SideProject\\ChatDev\\routerlab\\runs\\freeze-ts-20261214\\runs\\router129\\luna_error_tasks_s42.json"
+  },
+  "task_ids": [
+    "add_reminder_content_and_date_and_time_multiple_user_turn",
+    "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt",
+    "add_reminder_content_and_weekday_delta_and_time",
+    "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+    "convert_currency_canonicalize",
+    "find_current_city_low_battery_mode",
+    "find_days_till_holiday_wifi_off_alt",
+    "find_distance_with_location_name_insufficient_information_alt",
+    "find_temperature_f_with_location_insufficient_information",
+    "find_temperature_f_with_location_insufficient_information_alt",
+    "find_temperature_low_battery_mode",
+    "find_temperature_low_battery_mode_alt",
+    "remove_contact_by_phone_alt",
+    "remove_reminder_with_recency_latest",
+    "search_message_with_recency_latest_multiple_user_turn",
+    "turn_on_location_low_battery_mode_implicit",
+    "turn_on_wifi_low_battery_mode",
+    "update_contact_with_id_and_phone_number"
+  ],
+  "workers": 3
+}

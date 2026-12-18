@@ -1,0 +1,44 @@
+{
+  "task_count": 378,
+  "quality": {
+    "initial_base_pass_rate": 0.7592592592592593,
+    "final_base_pass_rate": 0.7777777777777778,
+    "initial_plus_pass_rate": null,
+    "final_plus_pass_rate": 0.6613756613756614,
+    "absolute_plus_improvement": null,
+    "normalized_plus_improvement": null,
+    "repair_recovery_rate": null
+  },
+  "efficiency": {
+    "mean_executor_steps": 2.8386243386243386,
+    "mean_model_calls": 6.677248677248677,
+    "mean_total_tokens": 4174.243386243386,
+    "mean_base_executions": 2.105820105820106,
+    "mean_wall_time_ms": 18958.298243120207,
+    "total_cost_usd": 0.10932150000000004,
+    "cost_per_solved_task_usd": 0.00043728600000000016
+  },
+  "routing": {
+    "executor_utilization": {
+      "coder": 877,
+      "edge_case_analyst": 105,
+      "logic_reviewer": 81,
+      "repair_agent": 10
+    },
+    "router_decisions": 1451,
+    "invalid_router_decisions": 0,
+    "invalid_router_rate": 0.0,
+    "budget_violation_decisions": 85,
+    "budget_violation_rate": 0.0585802894555479,
+    "no_op_actions": 0,
+    "no_op_action_rate": 0.0,
+    "no_submission_rate": 0.0,
+    "premature_stop_rate": 0.0,
+    "mean_routing_steps_to_first_code": 1,
+    "mean_model_calls_to_first_code": 2
+  },
+  "termination_reasons": {
+    "executor_selected_with_zero_steps": 85,
+    "router_stop": 293
+  }
+}

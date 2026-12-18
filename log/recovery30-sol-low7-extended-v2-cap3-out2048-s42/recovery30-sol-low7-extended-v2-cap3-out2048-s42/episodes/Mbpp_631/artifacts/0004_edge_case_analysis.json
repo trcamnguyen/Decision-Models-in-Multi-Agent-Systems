@@ -1,0 +1,36 @@
+{
+  "artifact_id": "0004_edge_case_analysis",
+  "content": [
+    {
+      "category": "edge_case",
+      "claim": "Function does not handle strings with underscores correctly.",
+      "code_span": {
+        "end_line": 1,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should replace spaces with underscores and vice versa, preserving the original characters.",
+      "finding_id": "edge-1",
+      "input_class": "String containing spaces and/or underscores",
+      "observation": "The function replaces spaces with underscores and underscores with spaces, but it does not handle the case where the string already contains underscores.",
+      "repair_constraint": "Preserve the original characters while swapping spaces and underscores.",
+      "severity": "blocking",
+      "trigger_condition": "Input string containing underscores, e.g., 'Jumanji_The_Jungle'"
+    }
+  ],
+  "created_at_event": 17,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "07b5f16ab9d9c0ecaad65e0df99a4a947333669e9c239fd31c6996c37c2ea598"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "edge_case_analysis",
+  "producer_action": "edge_case_analyst",
+  "producer_step": 6,
+  "scope": "candidate",
+  "sha256": "fe1018a813f0d73df920677c7c44590cd0306181c95a63e29db8b7f27c95df41",
+  "version": 1,
+  "visibility": "public"
+}

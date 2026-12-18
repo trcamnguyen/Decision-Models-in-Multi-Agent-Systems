@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "f6b671087902640d26a8b23e5d5737041004716d63fe532cb91b7ed38c628f2a",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "c131502617af761ba29afe6eb9f0201d21960ecbb911a34f2e2c92f947525b48",
+    "source": "def common_in_nested_lists(nested_lists):\n    return list(set.intersection(*map(set, nested_lists)))"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "c131502617af761ba29afe6eb9f0201d21960ecbb911a34f2e2c92f947525b48"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "0dc7560e9bfafe26976f51057c41c2fc8f44bc5d149f0ba386e6bd9559a09344",
+  "version": 1,
+  "visibility": "public"
+}

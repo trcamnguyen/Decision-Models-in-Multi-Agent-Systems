@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0005_candidate",
+  "content": {
+    "presentation_fingerprint": "c29047e2373e0ff5221c75eaab2af56aa61c20767a07169b336825fcbfa59578",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "d0c412a5bf1ecc85882f2ffab339241d021e331dbca37741a6d747bc7a061240",
+    "source": "from itertools import combinations\n\ndef combinations_list(lst):\n    result = []\n    for i in range(len(lst) + 1):\n        for combo in combinations(lst, i):\n            result.append(list(combo))\n    return result\n\n# Handle empty input correctly\nif not lst:\n    return [[]]"
+  },
+  "created_at_event": 20,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d0c412a5bf1ecc85882f2ffab339241d021e331dbca37741a6d747bc7a061240"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "repair_agent",
+  "producer_step": 7,
+  "scope": "candidate",
+  "sha256": "36a3e12ba70d064902d73b85ff34c3453706072573e4566ba77eef24d348e18a",
+  "version": 2,
+  "visibility": "public"
+}

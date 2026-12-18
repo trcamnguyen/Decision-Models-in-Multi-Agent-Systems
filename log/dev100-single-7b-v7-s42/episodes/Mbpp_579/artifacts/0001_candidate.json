@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "b6a50c75c25ca9d345a535271432146382675da3b74a767f0ac552de276aa2ef",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "f65e03211a78c32c0a150b54f44a57b66efa0a1af19ccc02d10272771858f40c",
+    "source": "def find_dissimilar(t1, t2):\n    return tuple(set(t1) ^ set(t2))"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "f65e03211a78c32c0a150b54f44a57b66efa0a1af19ccc02d10272771858f40c"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "799754e36269b2d76cc2adb54298cf2410750aa2570155ab2cba62c94944443e",
+  "version": 1,
+  "visibility": "public"
+}

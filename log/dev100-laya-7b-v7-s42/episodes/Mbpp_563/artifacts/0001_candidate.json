@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "c19b3c2586d3660aa17ad5753a8a3122a1b361b8426f8a561eb7dbdec06b1c4e",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "b9d91968559a1b8c81f96612f0b4b3123ff7303c6a092efee53d289ec550e899",
+    "source": "import re\n\ndef extract_values(input_string):\n    pattern = r'\"([^\"]+)\"'\n    matches = re.findall(pattern, input_string)\n    return matches"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "b9d91968559a1b8c81f96612f0b4b3123ff7303c6a092efee53d289ec550e899"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "0795842d939fcd98063680f3cc49bebb01f3abe9bf338aec8d143d7d752eb783",
+  "version": 1,
+  "visibility": "public"
+}

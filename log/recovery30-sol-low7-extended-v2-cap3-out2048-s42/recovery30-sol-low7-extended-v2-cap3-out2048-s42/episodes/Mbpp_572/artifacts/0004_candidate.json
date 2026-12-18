@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0004_candidate",
+  "content": {
+    "presentation_fingerprint": "e01f8d5a62a7891cc6bae874a0b449b89df0e831759d3bbb945361bf80c242a7",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "249bd24da74622a6b9a7e5971862e51d8199d36045f8581312a24f8a5e4d1fee",
+    "source": "def two_unique_nums(nums):\n    return list(set(sum(nums, [])))"
+  },
+  "created_at_event": 11,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "249bd24da74622a6b9a7e5971862e51d8199d36045f8581312a24f8a5e4d1fee"
+  },
+  "input_versions": {
+    "candidate": 2
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 4,
+  "scope": "candidate",
+  "sha256": "f90c6401e53e36c8e16e7f06b0e2e0263f8af350aaf3a9be7c5ec961b773013a",
+  "version": 2,
+  "visibility": "public"
+}

@@ -1,0 +1,24 @@
+{
+  "coder": {
+    "action_rejections": 0,
+    "calls": 1,
+    "consecutive_no_progress": 0,
+    "duplicate_candidates": 0,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [
+        "0001_candidate",
+        "0002_base_execution"
+      ],
+      "candidate_changed": true,
+      "duplicate_candidate": false,
+      "failure_reason": null,
+      "input_candidate_version": 0,
+      "output_candidate_version": 1,
+      "semantic_delta": true,
+      "source_changed": true,
+      "status": "ok_artifact"
+    }
+  }
+}

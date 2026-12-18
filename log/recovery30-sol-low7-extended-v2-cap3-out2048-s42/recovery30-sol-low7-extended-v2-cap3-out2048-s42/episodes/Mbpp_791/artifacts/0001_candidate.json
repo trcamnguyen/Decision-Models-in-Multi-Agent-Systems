@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "d191faa73bee18f78cc37e5c8456916a1465cb3360b4786b6aaed73145ef0243",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "b4d2293947600c79af625bdb8d9c1e509cdc9cf82b65ddeef10ad5f9892e7b0e",
+    "source": "def remove_nested(tup):\n    return tuple(item for item in tup if not isinstance(item, tuple))"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "b4d2293947600c79af625bdb8d9c1e509cdc9cf82b65ddeef10ad5f9892e7b0e"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "640b804ac9157521181ba597583c48e35a3767047cb5246dfce56f7049559635",
+  "version": 1,
+  "visibility": "public"
+}

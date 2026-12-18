@@ -1,0 +1,23 @@
+{
+  "artifact_id": "0001_rejected_candidate",
+  "content": {
+    "reason": "missing_entry_point",
+    "source": "def sum_common_divisors(a, b):\n    def divisors(n):\n        return set(i for i in range(1, n + 1) if n % i == 0)\n    \n    return sum(divisors(a) & divisors(b))\n\n# Test the function\nassert sum_common_divisors(10, 15) == 6",
+    "source_sha256": "0f1e0ebe5ac5642ffe736c3c65f1c6b40fd7031321177f15e8397d38af82eaa9"
+  },
+  "created_at_event": 1,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": ""
+  },
+  "input_versions": {
+    "candidate": 0
+  },
+  "kind": "rejected_candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "ab12cae25a0cfe01282907118caa2c82f29bcb121898ec4545206154a4a72f6c",
+  "version": 1,
+  "visibility": "public"
+}

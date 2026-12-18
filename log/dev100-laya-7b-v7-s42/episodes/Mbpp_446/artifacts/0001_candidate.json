@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "bde09048f42cd046f9510188c6c64f1ea9e44081cc5b116313f1b1bac75c0119",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "d88e04db60960cf8e74b14272f8deb5ed753172e403d4b877c220d155c118604",
+    "source": "def count_Occurrence(tup, lst):\n    count = 0\n    for item in tup:\n        if item in lst:\n            count += 1\n    return count\n\n# Test the function\nassert count_Occurrence(('a', 'a', 'c', 'b', 'd'), ['a', 'b']) == 3"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d88e04db60960cf8e74b14272f8deb5ed753172e403d4b877c220d155c118604"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "69ea09e27a161f1209277d5ed7ecdff1270e40869a6730e8e84ba021647c2822",
+  "version": 1,
+  "visibility": "public"
+}

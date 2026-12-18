@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "5373f5e61e881d34f43ad33d24dc0e69c6199ff2a504772fc39be9845896c61d",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "64eab251a5ab2536222a9f7c63e085c4d9aa306553b88bcaee5906f9a2f5b811",
+    "source": "def find_first_occurrence(arr, target):\n    left, right = 0, len(arr) - 1\n    result = -1\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            result = mid\n            right = mid - 1\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return result"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "64eab251a5ab2536222a9f7c63e085c4d9aa306553b88bcaee5906f9a2f5b811"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "43749c9a21b6c3028622ca6fa5d8de435d2ce8c0f1b8a6d02205a0062abcc319",
+  "version": 1,
+  "visibility": "public"
+}

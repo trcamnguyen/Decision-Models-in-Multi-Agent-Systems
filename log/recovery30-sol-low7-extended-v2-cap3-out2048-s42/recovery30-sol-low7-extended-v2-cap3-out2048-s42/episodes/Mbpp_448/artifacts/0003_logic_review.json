@@ -1,0 +1,37 @@
+{
+  "artifact_id": "0003_logic_review",
+  "content": [
+    {
+      "actual_behavior": "The function returns 49 for cal_sum(9).",
+      "category": "logic",
+      "claim": "The function does not correctly calculate the sum of Perrin numbers.",
+      "code_span": {
+        "end_line": 15,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return the sum of the first n Perrin numbers.",
+      "finding_id": "logic-1",
+      "input_class": "integer n",
+      "observation": "The function returns 49 for cal_sum(9), but the correct sum is 47.",
+      "repair_constraint": "Preserve the correctness of the Perrin number sequence and the sum calculation.",
+      "severity": "blocking",
+      "trigger_condition": "cal_sum(9)"
+    }
+  ],
+  "created_at_event": 8,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "d33dee0c4d79048ef3dd4674d5df07a607937e04b70a3c40fafbf8179092666a"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "logic_review",
+  "producer_action": "logic_reviewer",
+  "producer_step": 3,
+  "scope": "candidate",
+  "sha256": "6ff9cce50b6c8115e50b668d99076259482da2340b2f0d869eba9404fd28c240",
+  "version": 1,
+  "visibility": "public"
+}

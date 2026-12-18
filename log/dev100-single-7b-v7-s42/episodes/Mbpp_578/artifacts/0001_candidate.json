@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "948d86ef577f73a5831d5524339c9ae7c57acb30c0fdec62db95447a32db553a",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "536bcbe19c46f91305d412a39b7d71fb2074840056fd20ae7fa43bac03d60437",
+    "source": "def interleave_lists(list1, list2, list3):\n    return [item for sublist in zip(list1, list2, list3) for item in sublist]"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "536bcbe19c46f91305d412a39b7d71fb2074840056fd20ae7fa43bac03d60437"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "0c99cf065d12bd76554eb8052c4903130cb8b56e3fb73e94f119c4a0ad38ccbd",
+  "version": 1,
+  "visibility": "public"
+}

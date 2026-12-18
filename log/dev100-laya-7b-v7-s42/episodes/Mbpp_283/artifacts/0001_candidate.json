@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "9acc826d5604ad6e669cae29f7f4f3d9a1488342a6d8f73dff81e7466099a826",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "bfb7dc294c8181e82f00a5879fd05df841d3601b1ad101c0d6a6370d15b66c61",
+    "source": "def validate(n):\n    digit_count = [0] * 10\n    while n > 0:\n        digit = n % 10\n        digit_count[digit] += 1\n        if digit_count[digit] > digit:\n            return False\n        n //= 10\n    return True"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "bfb7dc294c8181e82f00a5879fd05df841d3601b1ad101c0d6a6370d15b66c61"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "c02290f22dbf7616d73c2dc7283f69c40f16f6a2cd0f8b97f3279446ef5a3406",
+  "version": 1,
+  "visibility": "public"
+}

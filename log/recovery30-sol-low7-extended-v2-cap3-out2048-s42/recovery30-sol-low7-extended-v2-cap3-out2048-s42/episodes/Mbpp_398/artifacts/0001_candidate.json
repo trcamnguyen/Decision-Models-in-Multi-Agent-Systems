@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "d9a4fa98830afc4ef23f91df9d3bf68a709f2be4af3dec776563b23ad32b4aad",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "b44c153d0a43ded18343f725c4ade3801d786797f786679cfe3ba16bf949ac10",
+    "source": "def sum_of_digits(numbers):\n    return sum(sum(int(digit) for digit in str(abs(number))) for number in numbers)\n\n# Test the function\nassert sum_of_digits([10, 2, 56]) == 14"
+  },
+  "created_at_event": 1,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "b44c153d0a43ded18343f725c4ade3801d786797f786679cfe3ba16bf949ac10"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "914582682706afcfc1171625263e0f8cab12eee24284aeba0aa1a32afbc85e5d",
+  "version": 1,
+  "visibility": "public"
+}

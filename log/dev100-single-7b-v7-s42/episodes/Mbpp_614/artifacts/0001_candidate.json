@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "80cf147a37318b97bc03a4883d92c66eaebccb18084127cd515bd9a5bb6e759e",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "bfe9260b982ebbc6db4ca4468918b6938b5082b04f672c93463d8d7683ee7ce4",
+    "source": "def cummulative_sum(tuples):\n    return sum(sum(t) for t in tuples)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "bfe9260b982ebbc6db4ca4468918b6938b5082b04f672c93463d8d7683ee7ce4"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "5e9b17c768204921f406ef0d4de794ea156b76454d55b5bc6d4a978c06bad3ad",
+  "version": 1,
+  "visibility": "public"
+}

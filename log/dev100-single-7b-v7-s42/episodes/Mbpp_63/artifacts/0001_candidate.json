@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "ae82812570b1b5097448caabf6f6abbc1ba05c1e61b1fd15f3a5f8cd62cffc82",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "f2af6293afece42c2145d7848242727774cb0b8cfe606246f4d2e645a377f129",
+    "source": "def max_difference(pairs):\n    return max(abs(a - b) for a, b in pairs)"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "f2af6293afece42c2145d7848242727774cb0b8cfe606246f4d2e645a377f129"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "b4a2e5ff5f151bd33976bfe310ed49160cdd611def0e22ceaa883957c481b123",
+  "version": 1,
+  "visibility": "public"
+}

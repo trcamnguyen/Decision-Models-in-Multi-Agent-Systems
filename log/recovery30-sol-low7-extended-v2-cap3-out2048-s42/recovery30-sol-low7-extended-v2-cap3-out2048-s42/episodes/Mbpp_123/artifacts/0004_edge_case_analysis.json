@@ -1,0 +1,36 @@
+{
+  "artifact_id": "0004_edge_case_analysis",
+  "content": [
+    {
+      "category": "edge_case",
+      "claim": "The function does not correctly identify amicable numbers.",
+      "code_span": {
+        "end_line": 10,
+        "start_line": 1
+      },
+      "confidence": "high",
+      "expected_behavior": "The function should return 31626 for the input 999.",
+      "finding_id": "edge-1",
+      "input_class": "int",
+      "observation": "The function returns 504 for the input 999, which is incorrect.",
+      "repair_constraint": "The function must correctly identify and sum all amicable numbers up to the specified limit.",
+      "severity": "blocking",
+      "trigger_condition": "Input 999"
+    }
+  ],
+  "created_at_event": 14,
+  "fresh": false,
+  "input_refs": {
+    "candidate_sha256": "c507e363d8e53f3ae95f7e1e9148bd683f5226bce78b209dbb44aabac6c8a692"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "edge_case_analysis",
+  "producer_action": "edge_case_analyst",
+  "producer_step": 5,
+  "scope": "candidate",
+  "sha256": "18db1fba8be85b021ad5ee262c1202a233e67da50c12fcc32f2fd16a88c4aa51",
+  "version": 1,
+  "visibility": "public"
+}

@@ -1,0 +1,85 @@
+{
+  "coder": {
+    "action_rejections": 0,
+    "calls": 4,
+    "consecutive_no_progress": 0,
+    "duplicate_candidates": 1,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [
+        "0007_candidate",
+        "0008_base_execution"
+      ],
+      "candidate_changed": true,
+      "duplicate_candidate": false,
+      "failure_reason": null,
+      "input_candidate_version": 2,
+      "output_candidate_version": 3,
+      "semantic_delta": true,
+      "source_changed": true,
+      "status": "ok_artifact"
+    }
+  },
+  "edge_case_analyst": {
+    "action_rejections": 0,
+    "calls": 1,
+    "consecutive_no_progress": 0,
+    "duplicate_candidates": 0,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [
+        "0004_edge_case_analysis"
+      ],
+      "candidate_changed": false,
+      "duplicate_candidate": false,
+      "failure_reason": null,
+      "input_candidate_version": 1,
+      "output_candidate_version": 1,
+      "semantic_delta": true,
+      "source_changed": false,
+      "status": "ok_artifact"
+    }
+  },
+  "logic_reviewer": {
+    "action_rejections": 0,
+    "calls": 1,
+    "consecutive_no_progress": 0,
+    "duplicate_candidates": 0,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [
+        "0003_logic_review"
+      ],
+      "candidate_changed": false,
+      "duplicate_candidate": false,
+      "failure_reason": null,
+      "input_candidate_version": 1,
+      "output_candidate_version": 1,
+      "semantic_delta": true,
+      "source_changed": false,
+      "status": "ok_artifact"
+    }
+  },
+  "repair_agent": {
+    "action_rejections": 0,
+    "calls": 1,
+    "consecutive_no_progress": 1,
+    "duplicate_candidates": 1,
+    "generation_failures": 0,
+    "last_result": {
+      "addressed_findings": [],
+      "artifact_ids": [],
+      "candidate_changed": false,
+      "duplicate_candidate": true,
+      "failure_reason": null,
+      "input_candidate_version": 1,
+      "output_candidate_version": 1,
+      "semantic_delta": false,
+      "source_changed": false,
+      "status": "ok_no_change"
+    }
+  }
+}

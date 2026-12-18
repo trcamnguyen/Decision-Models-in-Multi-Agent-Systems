@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "21dffa104d746e9d59bbcf8466b9cc6d8e897a64b80dd1d0af10a75d81d69d0c",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "2f08b0a185e11bca0532a58010a4b0a6f1a7cc5fdf30a483b61a00d120f971cc",
+    "source": "def max_run_uppercase(s):\n    max_run = 0\n    current_run = 0\n    for char in s:\n        if char.isupper():\n            current_run += 1\n            max_run = max(max_run, current_run)\n        else:\n            current_run = 0\n    return max_run"
+  },
+  "created_at_event": 0,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "2f08b0a185e11bca0532a58010a4b0a6f1a7cc5fdf30a483b61a00d120f971cc"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "single_agent",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "36eafe94fe2878a2d871c08c49600b1ff5870558555754d835de1ab45063282e",
+  "version": 1,
+  "visibility": "public"
+}

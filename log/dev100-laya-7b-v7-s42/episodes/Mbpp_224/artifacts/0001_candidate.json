@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "e77975a0377e36a75eb1ce4bab7dec64b3e3e4f8c028fbb7ea8ea422ad2c64dd",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "c3bdd6e5747f4d506b856c626bee6fcc0e74c93d60b582f7b8212b7ac7bb556d",
+    "source": "def count_Set_Bits(n):\n    return bin(n).count('1')"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "c3bdd6e5747f4d506b856c626bee6fcc0e74c93d60b582f7b8212b7ac7bb556d"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "a9fa7b048cb9e030a9b2ae4dde199f1e51c39ee5819a68f45d0e707e83b667d6",
+  "version": 1,
+  "visibility": "public"
+}

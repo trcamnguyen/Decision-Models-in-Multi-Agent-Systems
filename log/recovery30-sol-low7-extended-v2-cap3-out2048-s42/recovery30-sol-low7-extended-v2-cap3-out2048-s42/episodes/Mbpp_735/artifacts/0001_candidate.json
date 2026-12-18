@@ -1,0 +1,24 @@
+{
+  "artifact_id": "0001_candidate",
+  "content": {
+    "presentation_fingerprint": "9ce9d67a30978e67e48792177b615fef32050178d60e59f5204a363c128483f8",
+    "presentation_method": "python_ast_v1",
+    "raw_sha256": "63dd97a975fd252ec688f4138ebb8fc9ab5ca7e7e3ee02ea691ad13dba9e4c31",
+    "source": "def toggle_middle_bits(n):\n    # Convert the number to binary and remove the '0b' prefix\n    binary = bin(n)[2:]\n    \n    # Calculate the length of the binary representation\n    length = len(binary)\n    \n    # If the length is less than 3, there are no middle bits to toggle\n    if length < 3:\n        return n\n    \n    # Create a new binary string with the middle bits toggled\n    new_binary = binary[0] + ''.join('1' if bit == '0' else '0' for bit in binary[1:-1]) + binary[-1]\n    \n    # Convert the new binary string back to an integer\n    return int(new_binary, 2)"
+  },
+  "created_at_event": 1,
+  "fresh": true,
+  "input_refs": {
+    "candidate_sha256": "63dd97a975fd252ec688f4138ebb8fc9ab5ca7e7e3ee02ea691ad13dba9e4c31"
+  },
+  "input_versions": {
+    "candidate": 1
+  },
+  "kind": "candidate",
+  "producer_action": "coder",
+  "producer_step": 1,
+  "scope": "candidate",
+  "sha256": "c70734f0573797fdaa321896e86649eb4bf840e1058bbc4f5043989702e311f5",
+  "version": 1,
+  "visibility": "public"
+}
