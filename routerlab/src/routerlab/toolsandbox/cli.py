@@ -13,6 +13,7 @@ from .config import config_digest, load_config
 from .contracts import ACTIONS, ROUTED_ROLES, EpisodeState
 from .current_state import CURRENT_STATE_CONTRACT, CURRENT_STATE_CONTRACTS, current_payload, uses_exact_tools
 from .evaluator import aggregate
+from .litemas import LiteMASPolicy
 from .maps import maps_provider
 from .official import (
     RAPID_API_TOOLS,
@@ -104,15 +105,23 @@ def _preflight(config: dict, *, require_credentials: bool = True) -> dict:
                 errors.append(f"{alias}: missing environment variable {api_key_env or 'api_key_env'}")
             if settings.get("context_limit", 0) < 16384:
                 errors.append(f"{alias}: context_limit must be >= 16384")
+        typed_models = {}
         if config["workflow"].get("router") == "decision_model":
+            typed_models["typed_router"] = config["router_model"]
+        if "litemas" in config:
+            typed_models["screener"] = config["litemas"]["screener_model"]
+            key = config["litemas"]["reviewer_model"].get("api_key_env")
+            if not key or not os.getenv(key):
+                errors.append(f"reviewer: missing environment variable {key or 'api_key_env'}")
+        for label, settings in typed_models.items():
             try:
                 from ..config import DecisionModelConfig
                 from ..decision_models import resolve_decision_model
-                resolved = resolve_decision_model(DecisionModelConfig(**config["router_model"]))
+                resolved = resolve_decision_model(DecisionModelConfig(**settings))
                 if resolved.api_key_env and not os.getenv(resolved.api_key_env):
-                    errors.append(f"typed_router: missing environment variable {resolved.api_key_env}")
+                    errors.append(f"{label}: missing environment variable {resolved.api_key_env}")
             except Exception as exc:
-                errors.append(f"typed_router: {exc}")
+                errors.append(f"{label}: {exc}")
     return {
         "ok": not errors,
         "errors": errors,
@@ -225,6 +234,8 @@ def run_command(args) -> int:
         policy = BaselinePolicy("fixed", config["workflow"].get("fixed_sequence"))
     elif method == "e3" and router == "heuristic":
         policy = BaselinePolicy("heuristic")
+    elif "litemas" in config:
+        policy = LiteMASPolicy(config)
     elif method == "e3" and router == "decision_model":
         policy = TypedPolicy(config)
     elif method == "e3":

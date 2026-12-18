@@ -50,7 +50,8 @@ def load_config(path: str | Path) -> dict:
     if not isinstance(data, dict):
         raise ValueError("ToolSandbox configuration must be a mapping")
     allowed = set(DEFAULTS) | {
-        "run_name", "models", "expert_pool", "workflow", "router_model", "user_simulator_model"
+        "run_name", "models", "expert_pool", "workflow", "router_model", "user_simulator_model",
+        "litemas",
     }
     unknown = set(data) - allowed
     if unknown:
@@ -148,10 +149,13 @@ def validate(config: dict) -> None:
     if not isinstance(retry_count, int) or isinstance(retry_count, bool) or retry_count < 0:
         raise ValueError("retry.max_episode_retries must be a non-negative integer")
     retry_reasons = config["retry"].get("termination_reasons")
-    if not isinstance(retry_reasons, list) or any(
-        reason != "executor_error" for reason in retry_reasons
-    ):
-        raise ValueError("retry.termination_reasons may only contain executor_error")
+    retryable = ("executor_error", "review_error") if "litemas" in config else ("executor_error",)
+    if not isinstance(retry_reasons, list) or any(reason not in retryable for reason in retry_reasons):
+        raise ValueError(f"retry.termination_reasons may only contain {', '.join(retryable)}")
+    if "litemas" in config:
+        from .litemas import validate_litemas
+
+        validate_litemas(config)
 
 
 def config_digest(value: object) -> str:

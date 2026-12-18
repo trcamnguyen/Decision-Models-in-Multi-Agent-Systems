@@ -1,0 +1,107 @@
+# Jev-LiteMAS on the official cap-7 harness. The expert pool equals official_single_cap7.yaml
+# plus the jev114 router profile (checked by tests/test_toolsandbox_litemas.py).
+# budget.max_executor_steps is B: expert, repair and review turns all count against it.
+# To try another decision model, replace router_model and/or litemas.screener_model.
+# DRAFT rubric: the group must approve it before a main run.
+run_name: litemas_jev114
+output_dir: runs/toolsandbox
+dataset:
+  manifest: ../../manifests/toolsandbox_inventory_s42.json
+  seed: 42
+services:
+  maps_backend: data3
+budget:
+  max_executor_steps: 12
+  max_tool_calls: 16
+  max_tool_calls_per_dispatch: 7
+  wall_time_seconds: 600
+retry:
+  max_episode_retries: 1
+  termination_reasons:
+  - executor_error
+  - review_error
+output_caps:
+  user_simulator: 512
+models:
+  qwen35_9b:
+    checkpoint: qwen/qwen3.5-9b
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    context_limit: 32768
+    temperature: 0
+    top_p: 1
+    extra_body:
+      chat_template_kwargs:
+        enable_thinking: false
+    structured_artifacts: true
+  qwen35_9b_user_simulator:
+    checkpoint: qwen/qwen3.5-9b
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    context_limit: 32768
+    temperature: 0
+    top_p: 1
+    extra_body:
+      chat_template_kwargs:
+        enable_thinking: false
+      reasoning:
+        enabled: false
+    structured_artifacts: true
+user_simulator_model: qwen35_9b_user_simulator
+expert_pool:
+  clarification_specialist: qwen35_9b
+  personal_context_retriever: qwen35_9b
+  world_information_retriever: qwen35_9b
+  device_state_recovery_specialist: qwen35_9b
+  transactional_action_executor: qwen35_9b
+  outcome_verifier: qwen35_9b
+  single_agent: qwen35_9b
+workflow:
+  method: e3
+  state_contract: current_state_v3
+  routing_streaks: true
+  operation_handoff: true
+  direct_clarification: true
+  operation_grounding: true
+  observe_tool_repeats: true
+  router: decision_model
+  router_state: evidence_only
+router_model:
+  name: jev
+  provider: openrouter
+  context_limit: 32768
+  timeout_seconds: 45
+  checkpoint: typesafe/jev-1.14
+litemas:
+  strict_budget: true
+  stop_guard: true
+  screener_model:
+    name: jev
+    provider: openrouter
+    context_limit: 32768
+    timeout_seconds: 45
+    checkpoint: typesafe/jev-1.14
+  reviewer_model:
+    checkpoint: deepseek/deepseek-v4-flash-0731
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    temperature: 0
+    max_tokens: 1024
+    extra_body:
+      reasoning:
+        enabled: false
+      provider:
+        require_parameters: true
+  rubric:
+  - 'Tool choice: the artifact passes if every tool it called serves the user''s request or a prerequisite of it,
+    and it did not stop short of an available tool its own role needed for this step.'
+  - 'Arguments: the artifact passes if each tool argument matches what the user said or what a tool returned, with
+    no guessed or placeholder values.'
+  - 'Scope: the artifact passes if it changed nothing the user did not ask for, apart from a device setting needed
+    to carry out the request.'
+  - 'Errors: the artifact passes if every tool error or empty result is either resolved or reported, and is not
+    presented as a success.'
+  - 'Report: the artifact passes if its status and message_to_user agree with the tool results. Finishing only this
+    expert''s part and reporting a partial status is acceptable.'
+  - 'Questions: the artifact passes if it asks the user only for information that the dialogue and the available
+    tools cannot supply.'

@@ -130,7 +130,7 @@ def _emit_final_response(state: EpisodeState, environment: OfficialEnvironment,
 
 def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
               client, user_client, config: dict, deadline: float, *,
-              single_agent_history: list[dict] | None = None) -> dict:
+              single_agent_history: list[dict] | None = None, revision: dict | None = None) -> dict:
     schemas = environment.tool_schemas(role)
     usage, audit = {}, []
     budget, workflow = config["budget"], config.get("workflow", {})
@@ -224,6 +224,8 @@ def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
                     payload["observed_clock"] = clock
                 if boundary:
                     payload["dispatch_boundary"] = boundary
+            if revision is not None:
+                payload["revision_request"] = revision
             messages[1] = {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}
         tools = schemas if not boundary and not artifact_failures and len(audit) < max_calls else None
         request_messages = messages
@@ -493,7 +495,9 @@ def run_episode(spec: dict, scenarios: dict, config: dict, clients: dict, policy
     registry = environment.validate_registry()
     if not registry["ok"]:
         raise ValueError(f"Unclassified ToolSandbox tools: {registry['unclassified_tools']}")
-    return _run_from_state(state, environment, config, clients, policy, started_at=started_at)
+    # A policy that owns its whole control loop (Jev-LiteMAS) replaces the default one.
+    run_from_state = getattr(policy, "run_from_state", _run_from_state)
+    return run_from_state(state, environment, config, clients, policy, started_at=started_at)
 
 
 def _run_from_state(state: EpisodeState, environment: OfficialEnvironment, config: dict,
@@ -586,6 +590,18 @@ def _run_from_state(state: EpisodeState, environment: OfficialEnvironment, confi
             state.trajectory.append(event)
             break
         state.trajectory.append(event)
+    return _finish_episode(
+        state, environment, config, usage, termination, finalization, started_at,
+        single_agent_dispatch_cap=single_agent_history is not None,
+    )
+
+
+def _finish_episode(state: EpisodeState, environment: OfficialEnvironment, config: dict, usage: dict,
+                    termination: str, finalization: dict, started_at: float, *,
+                    single_agent_dispatch_cap: bool = False) -> tuple[dict, dict]:
+    """Score the final world state and build the public and private records."""
+    use_current_state = config["workflow"].get("state_contract") in CURRENT_STATE_CONTRACTS
+    operation_handoff = config["workflow"].get("operation_handoff", False)
     solve_seconds = time.monotonic() - started_at
     official = environment.evaluate().as_dict()
     official["solve_seconds"] = solve_seconds
@@ -601,7 +617,7 @@ def _run_from_state(state: EpisodeState, environment: OfficialEnvironment, confi
         "trajectory": state.trajectory,
         "finalization": finalization,
         **({"single_agent_dispatch_cap": config["budget"]["max_tool_calls_per_dispatch"]}
-           if single_agent_history is not None else {}),
+           if single_agent_dispatch_cap else {}),
         "diagnostics": {
             **({
                 "reused_writes": sum(bool(event.get("cached_from")) for event in state.tool_events),

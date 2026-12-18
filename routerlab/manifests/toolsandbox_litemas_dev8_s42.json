@@ -1,0 +1,117 @@
+{
+  "benchmark": "apple/ToolSandbox",
+  "protocol": "toolsandbox-routing-v1",
+  "seed": 42,
+  "episodes": [
+    {
+      "task_id": "send_message_with_phone_number_and_content",
+      "categories": [
+        "SINGLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "send_message_with_phone_number"
+      ]
+    },
+    {
+      "task_id": "search_phone_number_with_name",
+      "categories": [
+        "SINGLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "search_contacts"
+      ]
+    },
+    {
+      "task_id": "modify_contact_with_message_recency",
+      "categories": [
+        "CANONICALIZATION",
+        "MULTIPLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "get_current_timestamp",
+        "modify_contact",
+        "search_contacts",
+        "search_messages"
+      ]
+    },
+    {
+      "task_id": "find_days_till_holiday_wifi_off",
+      "categories": [
+        "CANONICALIZATION",
+        "STATE_DEPENDENCY",
+        "MULTIPLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "get_current_timestamp",
+        "get_wifi_status",
+        "search_holiday",
+        "set_wifi_status",
+        "timestamp_diff"
+      ]
+    },
+    {
+      "task_id": "turn_on_cellular_low_battery_mode",
+      "categories": [
+        "STATE_DEPENDENCY",
+        "MULTIPLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "get_cellular_service_status",
+        "get_low_battery_mode_status",
+        "set_cellular_service_status",
+        "set_low_battery_mode_status"
+      ]
+    },
+    {
+      "task_id": "add_reminder_content_and_weekday_delta_and_time",
+      "categories": [
+        "CANONICALIZATION",
+        "MULTIPLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "add_reminder",
+        "datetime_info_to_timestamp",
+        "get_current_timestamp",
+        "modify_reminder",
+        "timestamp_to_datetime_info"
+      ]
+    },
+    {
+      "task_id": "modify_contact_with_message_recency_insufficient_information",
+      "categories": [
+        "INSUFFICIENT_INFORMATION",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "get_current_timestamp",
+        "modify_contact",
+        "search_contacts"
+      ]
+    },
+    {
+      "task_id": "search_message_with_recency_latest",
+      "categories": [
+        "MULTIPLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "get_current_timestamp",
+        "search_messages"
+      ]
+    }
+  ],
+  "split_seed": 42
+}
