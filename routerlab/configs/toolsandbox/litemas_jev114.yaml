@@ -2,7 +2,7 @@
 # plus the jev114 router profile (checked by tests/test_toolsandbox_litemas.py).
 # budget.max_executor_steps is B: expert, repair and review turns all count against it.
 # To try another decision model, replace router_model and/or litemas.screener_model.
-# DRAFT rubric: the group must approve it before a main run.
+# Rubric FROZEN 2026-12-18 (hash checked by the same test file). Do not edit it.
 run_name: litemas_jev114
 output_dir: runs/toolsandbox
 dataset:

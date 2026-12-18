@@ -37,6 +37,7 @@ flowchart TD
 | State router | Payload cap-7 cộng `expert_outputs`: đầu ra mọi lượt, kết quả screen và review. Không cắt thêm |
 | Lượt đầu | Router chọn, không có STOP |
 | Đầu vào screener và reviewer | Giống hệt nhau: hội thoại, rubric, artifact của lượt, và đầu ra các lượt trước làm ngữ cảnh. Thay mục 10.3 của đặc tả, quyết định ngày 18/12/2026 |
+| Rubric | 6 tiêu chí và 1 quy tắc chung, đóng băng ngày 18/12/2026, hash `63fa284a3d3a…`, có test khóa. Screener và reviewer dùng chung |
 | Người sửa, điểm review | Expert vừa làm lượt đó; mọi lượt |
 
 ## Khác Algorithm 1

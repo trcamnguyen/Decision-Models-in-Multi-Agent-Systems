@@ -13,13 +13,15 @@ import yaml
 
 from routerlab.toolsandbox.config import load_config, validate
 from routerlab.toolsandbox.contracts import ROUTED_ROLES
-from routerlab.toolsandbox.litemas import LiteMASPolicy, parse_review, pool_fingerprint, reached_environment
+from routerlab.toolsandbox.litemas import LiteMASPolicy, digest, parse_review, pool_fingerprint, reached_environment
 from routerlab.toolsandbox.workflow import run_episode_with_retry
 
 
 CONFIGS = Path(__file__).resolve().parents[1] / "configs/toolsandbox"
 # Computed from the sources and the jev114 profile of commit 781c4bb (official cap-7 runs).
 OFFICIAL_POOL = "0b475dcbc587665b41f9bad33b5196db0f7bae68cbe9183942280927ba00b484"
+# Rubric approved and frozen on 2026-12-18.
+FROZEN_RUBRIC = "63fa284a3d3ae6e50c286599defa3fa0655aedd9a19264e21978bfbe4b4918e5"
 CONTACT, SEND = "personal_context_retriever", "transactional_action_executor"
 TOOLS = {CONTACT: ["search_contacts"], SEND: ["send_message_with_phone_number"]}
 
@@ -27,6 +29,10 @@ TOOLS = {CONTACT: ["search_contacts"], SEND: ["send_message_with_phone_number"]}
 @pytest.fixture
 def config():
     return load_config(CONFIGS / "litemas_jev114.yaml")
+
+
+def test_rubric_is_the_frozen_one(config):
+    assert digest(config["litemas"]["rubric"]) == FROZEN_RUBRIC
 
 
 def test_expert_pool_is_the_official_one(config):
