@@ -8,33 +8,25 @@ import pytest
 
 from routerlab import litemas
 from routerlab.decision_models import DecisionContract, DecisionHTTPError
-from routerlab.litemas import EXECUTE, REVISE, STOP, WITHDRAW, DecisionModel, EpisodeEnded, Progress
+from routerlab.litemas import STOP, DecisionModel, EpisodeEnded, Progress
 
 
 class Script:
-    """Each expert turn proposes ``writes`` writes (default 1) and repairs whatever is returned."""
-
     experts = ("domain", "ml", "method")
 
-    def __init__(self, routes, screens=(), reviews=(), *, writes=(), stop_vetoes=()):
+    def __init__(self, routes, screens=(), reviews=(), *, review_points=True, stop_vetoes=()):
         self.routes, self.screens, self.reviews = deque(routes), deque(screens), deque(reviews)
-        self.writes, self.vetoes = deque(writes), deque(stop_vetoes)
-        self.outcomes, self.seen_by_router, self.feedback = [], [], []
+        self.review_points, self.vetoes = review_points, deque(stop_vetoes)
+        self.outputs, self.seen_by_router, self.seen_by_experts = [], [], []
 
     def route(self, progress, legal, rejected_stop):
-        self.seen_by_router.append((legal, progress.version, rejected_stop, progress.gen_calls))
+        self.seen_by_router.append((legal, list(self.outputs), rejected_stop, progress.gen_calls))
         return self.routes.popleft()
 
-    def run_expert(self, expert, progress):
-        for _ in range(self.writes.popleft() if self.writes else 1):
-            while True:
-                outcome = litemas.review_proposal(self, progress, **self.options)
-                self.outcomes.append(outcome)
-                if outcome != REVISE:
-                    break
-                self.feedback.append(progress.feedback)
-            if outcome == WITHDRAW:
-                break
+    def run_expert(self, expert, progress, feedback):
+        previous = self.outputs[-1] if self.outputs else None
+        self.seen_by_experts.append((expert, previous, feedback and dict(feedback)))
+        self.outputs.append(f"y{len(self.outputs) + 1}")
 
     def screen(self, progress):
         return self.screens.popleft()
@@ -42,14 +34,19 @@ class Script:
     def review(self, progress):
         return self.reviews.popleft()
 
+    def review_point(self, progress):
+        return self.review_points
+
+    def repair_expert(self, progress):
+        return progress.author
+
     def stop_rejection(self, progress):
         return self.vetoes.popleft() if self.vetoes else None
 
 
-def run(script, budget=12, max_revisions=2, strict_budget=True):
+def run(script, budget=12, **options):
     progress = Progress()
-    script.options = {"budget": budget, "max_revisions": max_revisions, "strict_budget": strict_budget}
-    return litemas.run(script, progress, budget=budget), progress
+    return litemas.run(script, progress, budget=budget, **options), progress
 
 
 def test_t1_paper_figure_2b():
@@ -60,50 +57,39 @@ def test_t1_paper_figure_2b():
         ("route", "domain", 0),
         ("expert", "domain", 1), ("screen", "pass", 1), ("route", "ml", 1),
         ("expert", "ml", 2), ("screen", "escalate", 2), ("review", "revise", 2),
-        ("repair", "ml", 2), ("screen", "pass", 2), ("route", STOP, 2),
+        ("repair", "ml", 3), ("screen", "pass", 3), ("route", STOP, 3),
     ]
     assert progress.gen_calls == 4
-    assert script.outcomes == [EXECUTE, REVISE, EXECUTE]
-    assert script.feedback == ["c2"] and progress.feedback is None
+    assert script.seen_by_experts[-1] == ("ml", "y2", {"verdict": "revise", "text": "c2", "for_version": 2})
+    assert script.seen_by_router[1][1] == ["y1"]
+    assert not progress.revision_pending
 
 
 def test_t2_accept_overrules_the_screen_without_repair():
-    script = Script(["ml", STOP], ["escalate"], [("accept", "")])
+    ending, progress = run(Script(["ml", STOP], ["escalate"], [("accept", "")]))
+    assert (ending, progress.gen_calls, progress.repair_turns) == ("stop", 2, 0)
+    assert [event[0] for event in progress.events] == ["route", "expert", "screen", "review", "route"]
+
+
+def test_t3_every_repair_is_screened_again():
+    script = Script(["ml", STOP], ["escalate", "escalate", "pass"], [("revise", "a"), ("revise", "b")])
     ending, progress = run(script)
-    assert (ending, progress.gen_calls, progress.repair_turns, script.outcomes) == ("stop", 2, 0, [EXECUTE])
+    assert (ending, progress.gen_calls, progress.version) == ("stop", 5, 3)
+    assert [event[2] for event in progress.events if event[0] == "screen"] == [1, 2, 3]
 
 
-def test_t3_every_repair_is_screened_again_until_the_revision_limit():
-    script = Script(["ml", STOP], ["escalate"] * 3, [("revise", x) for x in "abc"])
-    ending, progress = run(script)
-    assert script.outcomes == [REVISE, REVISE, WITHDRAW]
-    assert (ending, progress.repair_turns, progress.review_turns, progress.gen_calls) == ("stop", 2, 3, 6)
-    assert progress.events[-2] == ("withdraw", "max_revisions", 1)
-    assert progress.feedback == "c"
+def test_t4_pass_does_not_finish_the_task_and_budget_ends_before_screen_or_route():
+    script = Script(["domain", "ml"], ["pass"])
+    ending, progress = run(script, budget=2)
+    assert (ending, progress.gen_calls) == ("budget_exhausted", 2)
+    assert progress.events[-1] == ("expert", "ml", 2)
 
 
-def test_an_approved_write_restarts_the_revision_count():
-    script = Script(["ml", STOP], ["escalate", "pass", "escalate", "pass"], [("revise", "a"), ("revise", "b")],
-                    writes=[2])
-    run(script, max_revisions=1)
-    assert script.outcomes == [REVISE, EXECUTE, REVISE, EXECUTE]
-
-
-def test_t4_the_last_budgeted_turn_may_run_a_passed_write_but_never_an_unreviewed_one():
-    passed = Script(["domain", "ml"], ["pass", "pass"])
-    ending, progress = run(passed, budget=2)
-    assert (ending, progress.gen_calls, passed.outcomes) == ("budget_exhausted", 2, [EXECUTE, EXECUTE])
-    flagged = Script(["ml"], ["escalate"])
-    ending, progress = run(flagged, budget=1)
-    assert (ending, progress.gen_calls, flagged.outcomes) == ("budget_exhausted", 1, [WITHDRAW])
-    assert progress.feedback is None
-
-
-@pytest.mark.parametrize("strict, calls, outcomes", [(True, 2, [WITHDRAW]), (False, 3, [REVISE, EXECUTE])])
-def test_t5_strict_budget_blocks_the_extra_repair(strict, calls, outcomes):
-    script = Script(["ml"], ["escalate", "pass"], [("revise", "c")])
-    ending, progress = run(script, budget=2, strict_budget=strict)
-    assert (ending, progress.gen_calls, script.outcomes) == ("budget_exhausted", calls, outcomes)
+@pytest.mark.parametrize("strict, calls, repairs", [(True, 2, 0), (False, 3, 1)])
+def test_t5_strict_budget_blocks_the_extra_repair(strict, calls, repairs):
+    ending, progress = run(Script(["ml"], ["escalate"], [("revise", "c")]), budget=2, strict_budget=strict)
+    assert (ending, progress.gen_calls, progress.repair_turns) == ("budget_exhausted", calls, repairs)
+    assert progress.revision_pending is strict
 
 
 @pytest.mark.parametrize("script, reason", [
@@ -117,8 +103,8 @@ def test_t6_invalid_outputs_are_errors_and_never_replaced(script, reason):
     assert caught.value.reason == reason
 
 
-def test_t7_a_turn_without_writes_goes_straight_to_routing():
-    ending, progress = run(Script(["domain", "ml", STOP], writes=[0, 0]))
+def test_t7_no_review_point_goes_straight_to_routing():
+    ending, progress = run(Script(["domain", "ml", STOP], review_points=False))
     assert (ending, progress.gen_calls) == ("stop", 2)
     assert {event[0] for event in progress.events} == {"route", "expert"}
 
@@ -126,7 +112,7 @@ def test_t7_a_turn_without_writes_goes_straight_to_routing():
 def test_t8_first_route_sees_an_empty_state_without_stop_and_costs_nothing():
     script = Script(["domain", "domain", STOP], ["pass", "pass"])
     _, progress = run(script)
-    assert script.seen_by_router[0] == (Script.experts, 0, None, 0)
+    assert script.seen_by_router[0] == (Script.experts, [], None, 0)
     assert script.seen_by_router[1][0] == (*Script.experts, STOP)  # reselection stays legal
     assert progress.events[0] == ("route", "domain", 0)
     with pytest.raises(EpisodeEnded, match="invalid_router_output"):
