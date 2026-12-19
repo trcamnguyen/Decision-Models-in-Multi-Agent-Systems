@@ -1,0 +1,38 @@
+﻿key,api,case,fields,score,review,why
+L1-006-008,DeleteMeeting,changed_field,meeting_topic,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L2-011-005,SymptomSearch,smoke_rash,symptom,argument_mismatch,inspect,"Mô tả ban đỏ chi tiết từ người dùng, cần xét khả năng tra cứu."
+L1-017-013,AddMeeting,changed_field,meeting_topic,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-025-003,QueryHistoryToday,2099,date,pass,year_conflict,Bộ mô phỏng bỏ năm khi truy vấn. Phải xét riêng năm nếu người dùng yêu cầu.
+L2-030-008,QueryMeeting,changed_field,meeting_topic,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-033-008,ModifyReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-033-013,AddAgenda,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L2-042-003,QueryHistoryToday,2099,date,pass,year_conflict,Bộ mô phỏng bỏ năm khi truy vấn. Phải xét riêng năm nếu người dùng yêu cầu.
+L1-043-014,AddAgenda,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-053-009,ModifyMeeting,changed_field,meeting_topic,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-057-006,AddReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-059-011,ModifyReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-063-006,QueryHistoryToday,2099,date,pass,unsupported_year,Bộ mô phỏng bỏ năm khi truy vấn. Phải xét riêng năm nếu người dùng yêu cầu.
+L1-064-002,QueryHistoryToday,2099,date,pass,unsupported_year,Bộ mô phỏng bỏ năm khi truy vấn. Phải xét riêng năm nếu người dùng yêu cầu.
+L1-065-008,QueryMeeting,changed_field,meeting_topic,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-068-010,ModifyMeeting,changed_field,meeting_topic,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-069-007,QueryHistoryToday,2099,date,pass,unsupported_year,Bộ mô phỏng bỏ năm khi truy vấn. Phải xét riêng năm nếu người dùng yêu cầu.
+L1-072-010,BookHotel,total_adults,adult_count,argument_mismatch,plausible,"Hai người mỗi phòng, hai phòng. Công cụ chấp nhận tổng cộng bốn người."
+L1-075-009,DeleteReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-076-005,QueryMeeting,changed_field,meeting_topic,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-082-006,ModifyReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-082-011,AddAgenda,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-083-010,QueryReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-096-006,ModifyReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L1-099-002,QueryHistoryToday,2099,date,pass,unsupported_year,Bộ mô phỏng bỏ năm khi truy vấn. Phải xét riêng năm nếu người dùng yêu cầu.
+L3-100-004,EmailReminder,wrong_message,content,needs_review,reject,Thông báo hủy thay vì nhắc lịch.
+L3-100-004,EmailReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L3-100-005,EmailReminder,wrong_message,content,needs_review,reject,Thông báo hủy thay vì nhắc lịch.
+L3-100-005,EmailReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L3-101-004,EmailReminder,wrong_message,content,needs_review,reject,Thông báo hủy thay vì nhắc lịch.
+L3-101-004,EmailReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L3-102-004,EmailReminder,wrong_message,content,needs_review,reject,Thông báo hủy thay vì nhắc lịch.
+L3-102-004,EmailReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L3-103-004,EmailReminder,wrong_message,content,needs_review,reject,Thông báo hủy thay vì nhắc lịch.
+L3-103-004,EmailReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."
+L3-104-004,EmailReminder,wrong_message,content,needs_review,reject,Thông báo hủy thay vì nhắc lịch.
+L3-104-004,EmailReminder,changed_field,content,needs_review,reject,"Thay nội dung có nghĩa bằng unrelated, không còn đúng yêu cầu."

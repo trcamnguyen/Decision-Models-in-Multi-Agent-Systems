@@ -1,0 +1,57 @@
+{
+  "1": {
+    "episodes": 123,
+    "flags_by_episode": 6,
+    "totals": {
+      "supported": 340,
+      "ambiguous": 6,
+      "conflict": 1
+    },
+    "by_level": {
+      "1": {
+        "supported": 131,
+        "ambiguous": 3,
+        "conflict": 1
+      },
+      "2": {
+        "supported": 28,
+        "ambiguous": 3
+      },
+      "3": {
+        "supported": 181
+      }
+    }
+  },
+  "0": {
+    "episodes": 27,
+    "flags_by_episode": 27,
+    "totals": {
+      "interface": 13,
+      "supported": 62,
+      "missing": 20,
+      "conflict": 4,
+      "ambiguous": 1
+    },
+    "by_level": {
+      "1": {
+        "interface": 3,
+        "supported": 11,
+        "missing": 6,
+        "conflict": 2,
+        "ambiguous": 1
+      },
+      "2": {
+        "missing": 3,
+        "conflict": 1,
+        "interface": 5,
+        "supported": 4
+      },
+      "3": {
+        "supported": 47,
+        "interface": 5,
+        "missing": 11,
+        "conflict": 1
+      }
+    }
+  }
+}

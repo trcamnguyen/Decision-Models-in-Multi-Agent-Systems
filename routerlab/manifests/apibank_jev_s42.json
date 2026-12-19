@@ -1,0 +1,909 @@
+{
+  "seed": 42,
+  "revision": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+  "hf": "12e8158b7628c168f07e8f31fbbe3445e99f44cf",
+  "minilm": "4ca70771034acceecb2e72475f72050fcdde4ddc",
+  "eligible_l12": 253,
+  "episodes": [
+    {
+      "id": "L1-000",
+      "source": "level-1-given-desc/QueryScene-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "90caf8f2e47daa82ed678ce7a28e6e3b7b231f8f97d88d9798e4894824ab8739"
+    },
+    {
+      "id": "L1-001",
+      "source": "level-1-given-desc/CancelRegistration-RecordHealthData-level-2-2.jsonl",
+      "points": 2,
+      "sha256": "8ad65a2c5c064a45e480c54bb774f18e94458c6619281a401611dcf52fa01f00"
+    },
+    {
+      "id": "L1-002",
+      "source": "level-1-given-desc/AddAlarm-GetReminder-ModifyAgenda-GetUserToken-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "8f0bf43fbec255744cdedf583d80d7eacc0cfb57540c763c87daca61dbddea8c"
+    },
+    {
+      "id": "L1-003",
+      "source": "level-1-given-desc/RegisterUser-ForgotPassword-level-2-2.jsonl",
+      "points": 1,
+      "sha256": "690ac07ee09098e317a76ad3bdb6647e45cb5a061ed8e1e6d1062b4ec56304cb"
+    },
+    {
+      "id": "L1-004",
+      "source": "level-1-given-desc/EmergencyKnowledge-level-1-2.jsonl",
+      "points": 1,
+      "sha256": "4b8e828fcbaf5408184a351eb3e19ac192a5b6e4b040cefd0835e8ef944b33d1"
+    },
+    {
+      "id": "L1-005",
+      "source": "level-1-given-desc/DocumentQA-level-1-1.jsonl",
+      "points": 3,
+      "sha256": "6d2124aef09e137a2d3e48e795d2a9c1c26d912a22a1ef901fe9e3d0ec2dfef3"
+    },
+    {
+      "id": "L1-006",
+      "source": "level-1-given-desc/DeleteMeeting-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "8e1979ef88ffb81223a3d674bbca924914939cdaea30f11edbba335701047175"
+    },
+    {
+      "id": "L1-007",
+      "source": "level-1-given-desc/CancelTimedSwitch-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "6f89e04cf6f8668ef0321d60ed7167a52bd49f312b54c9b9cc7f3efb1d67a858"
+    },
+    {
+      "id": "L1-008",
+      "source": "level-1-given-desc/RegisterUser-ForgotPassword-level-2-1.jsonl",
+      "points": 1,
+      "sha256": "3ae46a1f4e0d973e9181ee8777ef345ff24bbf15d3b914f1a703e85303c79a6a"
+    },
+    {
+      "id": "L1-009",
+      "source": "level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-2.jsonl",
+      "points": 3,
+      "sha256": "d16f1617cde41c8c202322fbb29b54e8c64ee944caf6018c7e4862a73ee0d2ed"
+    },
+    {
+      "id": "L1-010",
+      "source": "level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-2.jsonl",
+      "points": 4,
+      "sha256": "08b764660addb9239327ffb9746b95feeba95d6e4d8a8a71a3743c20bc85eab5"
+    },
+    {
+      "id": "L2-011",
+      "source": "level-2-toolsearcher/SymptomSearch-level-3-2.jsonl",
+      "points": 2,
+      "sha256": "acf94433f47f0c909a98bfbf2b80498f6b2067f1d5192282d1a7041d15c2ac35"
+    },
+    {
+      "id": "L2-012",
+      "source": "level-2-toolsearcher/ModifyAgenda-level-3-1.jsonl",
+      "points": 3,
+      "sha256": "18542287413a8d1caf0b9484f85e3eae0f804cdd895f76e3d8a780a15a093bac"
+    },
+    {
+      "id": "L1-013",
+      "source": "level-1-given-desc/QueryHealthData-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "643536e207e118116c9c0c42ebaa0c615530837218c9bb7b4dcf9098951af1ed"
+    },
+    {
+      "id": "L1-014",
+      "source": "level-1-given-desc/Calculator-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "9247bf1ae69ff623f33295f513e32126ec89a3a0ce7e275386060035f2bddd72"
+    },
+    {
+      "id": "L1-015",
+      "source": "level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-2.jsonl",
+      "points": 2,
+      "sha256": "6e5740a2df89a9b475cacaf3f4f4c545259380796da72440469cefaffcb9c1cd"
+    },
+    {
+      "id": "L1-016",
+      "source": "level-1-given-desc/ModifyRegistration-level-1-2.jsonl",
+      "points": 1,
+      "sha256": "487f6767edd2815c7aed39e4db7f9bc8e4070b98adba12877243eac78b23ee4d"
+    },
+    {
+      "id": "L1-017",
+      "source": "level-1-given-desc/AddMeeting-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "11591af91a869314c682115783fb085bbe5bc258ce612992259e1d73cd34bd23"
+    },
+    {
+      "id": "L1-018",
+      "source": "level-1-given-desc/AddAlarm-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "057a7b52f23d55619fc97cc845f4f444286800dd4faf6e351129374356ee4d84"
+    },
+    {
+      "id": "L1-019",
+      "source": "level-1-given-desc/Calculator-level-1-2.jsonl",
+      "points": 1,
+      "sha256": "1adf144a3a276a3ac2da1cdb1f163ac76211a7f0e1ef606907b8cd87ddd4233b"
+    },
+    {
+      "id": "L1-020",
+      "source": "level-1-given-desc/DeleteAlarm-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "a7a005714488ca415bea104dfd6f223d9daa1a6b158d3ec209c6cee721a43412"
+    },
+    {
+      "id": "L1-021",
+      "source": "level-1-given-desc/DeleteScene-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "0ca63c3ffdd4eb88d86a5128d8f5a8d1aa40d5f9cb8edfa6a63b92020c2e4c95"
+    },
+    {
+      "id": "L1-022",
+      "source": "level-1-given-desc/PlayMusic-level-1-2.jsonl",
+      "points": 1,
+      "sha256": "dbd6c971335fc99ab6046548d2fcc282b91c928fe47a17a17b34c6ee63a89be6"
+    },
+    {
+      "id": "L1-023",
+      "source": "level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-1.jsonl",
+      "points": 3,
+      "sha256": "e5afe750f78451774bb457ed5861936e53e1c9413d737f667aba80421b29056a"
+    },
+    {
+      "id": "L2-024",
+      "source": "level-2-toolsearcher/SymptomSearch-level-3-3.jsonl",
+      "points": 2,
+      "sha256": "fd0d74951fe567c5a9ea0806baf4b2d50718e2221dcd46dd58c8fb9a45411200"
+    },
+    {
+      "id": "L1-025",
+      "source": "level-1-given-desc/QueryHistoryToday-Calculator-level-2-3.jsonl",
+      "points": 2,
+      "sha256": "938c4ac20111d08322de05bfea7e0111359c84a5c30bd6cb8ba9a2ba79bd71d0"
+    },
+    {
+      "id": "L1-026",
+      "source": "level-1-given-desc/DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "a53383bb50e74759845d4ce5eafa51f7d8b73cb4578ed27c3bd7184e8a1e20c3"
+    },
+    {
+      "id": "L1-027",
+      "source": "level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-5.jsonl",
+      "points": 3,
+      "sha256": "4241651068cb7c5cb087b17c417ae1ebae335a257114a9b7e2bf8af4519614d7"
+    },
+    {
+      "id": "L1-028",
+      "source": "level-1-given-desc/QueryScene-level-1-4.jsonl",
+      "points": 1,
+      "sha256": "5981414718ab3f318087cf30b3da73314b2cbbe90e78bdce5c6d8cdbf5311e23"
+    },
+    {
+      "id": "L1-029",
+      "source": "level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-1.jsonl",
+      "points": 3,
+      "sha256": "ef6671a17c3c5c941c3870d97751961a6d74e6a785f3a783b76ad6561a9a571f"
+    },
+    {
+      "id": "L2-030",
+      "source": "level-2-toolsearcher/QueryMeeting-level-3-2.jsonl",
+      "points": 3,
+      "sha256": "0a58ff2834968a4d3a442deff8fba8081d72ca39457952a22bc29c94a6729c43"
+    },
+    {
+      "id": "L1-031",
+      "source": "level-1-given-desc/ModifyRegistration-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "697fc46839236e8d5210b298316c0db80b33b074255df3283b9ec7dd66fd9dee"
+    },
+    {
+      "id": "L1-032",
+      "source": "level-1-given-desc/DeleteAlarm-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "afd70a1a90470f4fe808e1a675f20e9c69f05862a5a3d7aa96508b278bc6626e"
+    },
+    {
+      "id": "L1-033",
+      "source": "level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-1.jsonl",
+      "points": 3,
+      "sha256": "683e795be7e768a159c935c8954c288903dad139bf9dcddf73ec797aa2fb79c2"
+    },
+    {
+      "id": "L1-034",
+      "source": "level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "31854636eee0ee6778002647c280c2e031612f9f8a8be4302fa6c95c1557a1af"
+    },
+    {
+      "id": "L1-035",
+      "source": "level-1-given-desc/ForgotPassword-ModifyPassword-GetUserToken-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "fb43fbdfb03f8e78d09528d05b0a802512079dd2a2179171dadea236cf01581f"
+    },
+    {
+      "id": "L2-036",
+      "source": "level-2-toolsearcher/AddAlarm-level-3-2.jsonl",
+      "points": 3,
+      "sha256": "b24909d6bc7f1ef806c52ba8cb78aa77ed5535829b2f598b00513a4b644a1824"
+    },
+    {
+      "id": "L1-037",
+      "source": "level-1-given-desc/AddAgenda-AddMeeting-GetUserToken-level-2-2.jsonl",
+      "points": 2,
+      "sha256": "04045d264ce422034fce79f0427ce997e45250e45c9a93d3f7662dca787b89c4"
+    },
+    {
+      "id": "L1-038",
+      "source": "level-1-given-desc/SearchEngine-level-1-2.jsonl",
+      "points": 1,
+      "sha256": "32f07384f5a2ba8528cfbc53c80b9f798a1ae59e3dcc5eebd7edc582a751c486"
+    },
+    {
+      "id": "L2-039",
+      "source": "level-2-toolsearcher/AddAlarm-level-3-1.jsonl",
+      "points": 3,
+      "sha256": "fe8a707ac23eef23d2b195a761cf23e983de84dca29efe770402ce1a9207c790"
+    },
+    {
+      "id": "L1-040",
+      "source": "level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "19ea4c36a04a6f2bcf6777f9917adc9d5c2c85829fa3f11b03abdfa4ede3dc23"
+    },
+    {
+      "id": "L1-041",
+      "source": "level-1-given-desc/QueryStock-level-1-5.jsonl",
+      "points": 1,
+      "sha256": "d30dae28bec87b90d1ad422d510e13f1b78b8aad3825b6a170d86b7f830946a2"
+    },
+    {
+      "id": "L2-042",
+      "source": "level-2-toolsearcher/QueryHistoryToday-level-3-2.jsonl",
+      "points": 2,
+      "sha256": "0697d3476bc3095c7365cff9fd112ce8a5e7bbae4c78f416a4cddde1a0280018"
+    },
+    {
+      "id": "L1-043",
+      "source": "level-1-given-desc/ModifyAlarm-AddAgenda-GetUserToken-level-2-1.jsonl",
+      "points": 3,
+      "sha256": "3c06bb85b0512cbcad1786ace94b238ec8a1b9d070df3a05113db896ed4980d7"
+    },
+    {
+      "id": "L2-044",
+      "source": "level-2-toolsearcher/DeleteAccount-level-3-1.jsonl",
+      "points": 3,
+      "sha256": "32923c2600a43cf8ce38c24457ce24c6a7040d9d1141896d75c7b83f9a5aa862"
+    },
+    {
+      "id": "L1-045",
+      "source": "level-1-given-desc/CancelTimedSwitch-level-1-5.jsonl",
+      "points": 1,
+      "sha256": "fa4f7eaf3cba786eb5a7fd18868702d7c2ec5d779e897a598336728979d97ceb"
+    },
+    {
+      "id": "L2-046",
+      "source": "level-2-toolsearcher/QueryAlarm-level-3-1.jsonl",
+      "points": 3,
+      "sha256": "dba5b50ea71fa5178b4dd8dc72aa43e8cdb74275cc8019db72ee9346b3b800f7"
+    },
+    {
+      "id": "L1-047",
+      "source": "level-1-given-desc/SendEmail-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "7133b8a3db7d5443e0b79ddc333df29668454afadd90c59a90a2eeb98434c3b7"
+    },
+    {
+      "id": "L1-048",
+      "source": "level-1-given-desc/ModifyAgenda-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "070cc9474559bf8f91da083c676850993f2ecc2f48cc88fb0057e0dd0a0242b2"
+    },
+    {
+      "id": "L2-049",
+      "source": "level-2-toolsearcher/QueryReminder-level-3-2.jsonl",
+      "points": 2,
+      "sha256": "9bf34b8d01c04d34c0ad2e718a7952444d7eda158a4f1db9deda7262dd118a30"
+    },
+    {
+      "id": "L2-050",
+      "source": "level-2-toolsearcher/QueryBalance-level-3-1.jsonl",
+      "points": 2,
+      "sha256": "acc2992ea2aeccc9f05e8b70ca3a34a2938635fffe3e478ea395410e8d5e71dd"
+    },
+    {
+      "id": "L1-051",
+      "source": "level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-4.jsonl",
+      "points": 2,
+      "sha256": "2a4027fef8063d1327e41d2cacbfca7a16d5a8a06fe6266986700bca8fdf4348"
+    },
+    {
+      "id": "L1-052",
+      "source": "level-1-given-desc/Calculator-level-1-3.jsonl",
+      "points": 2,
+      "sha256": "81263ca82a6f718ebb9456350f19e4bc2bf6ffb355574df56ca31d9fff656855"
+    },
+    {
+      "id": "L1-053",
+      "source": "level-1-given-desc/ModifyMeeting-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "194ec20bae0dc9b55bd953c902e4169ed68211bf80bfaee6a2a00e7c62976d42"
+    },
+    {
+      "id": "L1-054",
+      "source": "level-1-given-desc/ModifyAlarm-AddAgenda-GetUserToken-level-2-2.jsonl",
+      "points": 2,
+      "sha256": "6a33ab0f09e00fd4c737586f36417318a17982669199444595cb115afc76616c"
+    },
+    {
+      "id": "L2-055",
+      "source": "level-2-toolsearcher/ModifyMeeting-level-3-1.jsonl",
+      "points": 3,
+      "sha256": "455d2b39a7b43ae70670f7ff36b0d07f9f8d4cd301ed55d6a3821d3bdf790e80"
+    },
+    {
+      "id": "L1-056",
+      "source": "level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-2.jsonl",
+      "points": 3,
+      "sha256": "bbf25c8f424112999a6571c2ff2bf9f42165f276a9d4c59ce384f7d167172892"
+    },
+    {
+      "id": "L1-057",
+      "source": "level-1-given-desc/AddReminder-level-1-3.jsonl",
+      "points": 2,
+      "sha256": "6640e7e93e42051172b6046d867eb8b51cd721c4066dea66d9b85b2b2359e00c"
+    },
+    {
+      "id": "L1-058",
+      "source": "level-1-given-desc/RecordHealthData-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "e4b2dbb2617cb5c0d9f294cd6cfbcad6149b355eba7751490f7e77470a1eb742"
+    },
+    {
+      "id": "L1-059",
+      "source": "level-1-given-desc/ModifyReminder-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "c659c9fb89f35f1c440b71c12714310d2df1f21c35e0868ca0e434fe831c4f87"
+    },
+    {
+      "id": "L1-060",
+      "source": "level-1-given-desc/QueryBalance-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "3aa56179e6a8a58c399b551d8b45b832dcd5124b8732d1c8ff33ed140308db0c"
+    },
+    {
+      "id": "L1-061",
+      "source": "level-1-given-desc/CancelRegistration-RecordHealthData-level-2-5.jsonl",
+      "points": 1,
+      "sha256": "996b0ca84fb2693cb070a62a88a2d4161929e6892c3eb741cef9aad8a681bf5d"
+    },
+    {
+      "id": "L1-062",
+      "source": "level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-3.jsonl",
+      "points": 4,
+      "sha256": "26af5d7531628d63c3aa166111b1e6284c8cb01fc1aa0594bcfd71a09b7ed625"
+    },
+    {
+      "id": "L1-063",
+      "source": "level-1-given-desc/Calculator-QueryHistoryToday-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "bcd01b74c4a699ebb1dd60c179c1c75d28242f2a76d963a8fd4c286596698035"
+    },
+    {
+      "id": "L1-064",
+      "source": "level-1-given-desc/QueryHistoryToday-Calculator-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "6a8bbb925a36562d9362e10d206126bd382b7b1a8a3c8eb9c44056a87ab859f3"
+    },
+    {
+      "id": "L1-065",
+      "source": "level-1-given-desc/GetMeeting-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "f7bf42992ed2507d2fd80d2c09007581223057137dadcde8f4f07d7ff3a71e4e"
+    },
+    {
+      "id": "L1-066",
+      "source": "level-1-given-desc/QueryRegistration-level-1-5.jsonl",
+      "points": 1,
+      "sha256": "961fbc7e91a24e7968a6a797603130a042a703fa2efe505930f9891d2efdb24a"
+    },
+    {
+      "id": "L1-067",
+      "source": "level-1-given-desc/QueryRegistration-level-1-3.jsonl",
+      "points": 1,
+      "sha256": "387d607f91c28c53b97ca6d656f5e7c254c8e04c1e0d3d1f16ffebbad068a003"
+    },
+    {
+      "id": "L1-068",
+      "source": "level-1-given-desc/ModifyMeeting-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "c140aba960d2898a4f0c548933181a60d39b7a53d73b82aa8e750396db1c80aa"
+    },
+    {
+      "id": "L1-069",
+      "source": "level-1-given-desc/QueryHistoryToday-level-1-3.jsonl",
+      "points": 1,
+      "sha256": "abaed0fe1ab9dbd16141df568a446d220f63b5016298a89f660feeea144ce386"
+    },
+    {
+      "id": "L1-070",
+      "source": "level-1-given-desc/DeleteAccount-level-1-3.jsonl",
+      "points": 2,
+      "sha256": "0429a6329cf50da621d7c01bc7330f48d1641b94809d2e151fdbceb3428f3cef"
+    },
+    {
+      "id": "L1-071",
+      "source": "level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-2.jsonl",
+      "points": 3,
+      "sha256": "316c971c5929a62a6d95546a6a931a3d173e63233b4cb1db8a6803807624642d"
+    },
+    {
+      "id": "L1-072",
+      "source": "level-1-given-desc/BookHotel-level-1-3.jsonl",
+      "points": 1,
+      "sha256": "7b715732c8174af3089528201d457b4bed4bbeb0b5bb3ee3f9322c956fb39f5d"
+    },
+    {
+      "id": "L2-073",
+      "source": "level-2-toolsearcher/AddAgenda-level-3-2.jsonl",
+      "points": 3,
+      "sha256": "8ab141af7f9c1c112ee306da911e62ae6d767cb9570a0c3fae28a086248a756d"
+    },
+    {
+      "id": "L1-074",
+      "source": "level-1-given-desc/QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-2.jsonl",
+      "points": 4,
+      "sha256": "c712d58de8a29178983962e1627d8736a5c9b773ffcefa33cdedc4be6851eac1"
+    },
+    {
+      "id": "L1-075",
+      "source": "level-1-given-desc/DeleteReminder-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "419739dd80f55eb3f61db5774326b925de2a85a2300206e4c6d877f242e2990e"
+    },
+    {
+      "id": "L1-076",
+      "source": "level-1-given-desc/GetMeeting-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "f4f44a3058be958857294d693a618e025f5cc92febe8dff976bf40f526d6510e"
+    },
+    {
+      "id": "L2-077",
+      "source": "level-2-toolsearcher/QueryRegistration-level-3-2.jsonl",
+      "points": 2,
+      "sha256": "2e1664261a02e3ae79ef82a8c78acd7a1b68229a54b83d43d937f31e08349062"
+    },
+    {
+      "id": "L2-078",
+      "source": "level-2-toolsearcher/ModifyReminder-level-3-1.jsonl",
+      "points": 3,
+      "sha256": "f16f129687b7b8a084f68213647fdd36121fcfc8cd2182f288b9d8c25ba67bbe"
+    },
+    {
+      "id": "L1-079",
+      "source": "level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-1.jsonl",
+      "points": 3,
+      "sha256": "a355955c6fd21aee0523e1a4fc7b78118a5b083ff4891323b4a863478eaab7da"
+    },
+    {
+      "id": "L1-080",
+      "source": "level-1-given-desc/TimedSwitch-level-1-2.jsonl",
+      "points": 1,
+      "sha256": "803594be4a9c43c0520e0e431bfd89b44976409fd2ad5440f89db2b67017f8a8"
+    },
+    {
+      "id": "L2-081",
+      "source": "level-2-toolsearcher/AddMeeting-level-3-1.jsonl",
+      "points": 3,
+      "sha256": "dd56401df8a14a12fb2a45cf8eb202f4acd40d143edaea051e5dc59a87a0ed69"
+    },
+    {
+      "id": "L1-082",
+      "source": "level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-3.jsonl",
+      "points": 3,
+      "sha256": "0641c1de30e807ca7f99f64eedbd2b36e2fe03aa4868646f0442d05ff5d3b218"
+    },
+    {
+      "id": "L1-083",
+      "source": "level-1-given-desc/QueryReminder-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "ac4c422e83f41841558cda5995a7c02415b03e2c92c4bd44df5bccef60542df0"
+    },
+    {
+      "id": "L1-084",
+      "source": "level-1-given-desc/ModifyMeeting-level-1-3.jsonl",
+      "points": 2,
+      "sha256": "ef0ae873778d4775953aae23070041f367603f262e3c7b5b8b5ddd6da52ac6bf"
+    },
+    {
+      "id": "L1-085",
+      "source": "level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-2.jsonl",
+      "points": 2,
+      "sha256": "6ff6931a2087663ec2dee421a2529a23d3b2a8c7ddcedb6384a38c8deb885ce1"
+    },
+    {
+      "id": "L1-086",
+      "source": "level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "59b3eefb47b539941e2071abe8a65b5dc51be209b68a08994bd883563b84773b"
+    },
+    {
+      "id": "L1-087",
+      "source": "level-1-given-desc/ModifyAlarm-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "f8ac28cf98d3d9fc33a9d8bee26db1109fc8a132ba4a4317841be2eaf1206a2a"
+    },
+    {
+      "id": "L1-088",
+      "source": "level-1-given-desc/DeleteAlarm-AddAgenda-GetUserToken-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "e5985bc96403f5ca332730500be6ddc560083a9bec5743a4c433b30fb8299b54"
+    },
+    {
+      "id": "L1-089",
+      "source": "level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-3.jsonl",
+      "points": 3,
+      "sha256": "0aa408997e17f9c90590fcd7e9d9765a6722a7ce5f9f54f8ef17577b9e6a9726"
+    },
+    {
+      "id": "L1-090",
+      "source": "level-1-given-desc/BookHotel-level-1-4.jsonl",
+      "points": 1,
+      "sha256": "10778bc849e329390b4e63b4e324d4498817045cb496d24d9971842db0aa1950"
+    },
+    {
+      "id": "L1-091",
+      "source": "level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-2.jsonl",
+      "points": 3,
+      "sha256": "9a9f0836e0e50a64b819ea64e62a6535f8585785587dd6ba69f366e8c0a54bcb"
+    },
+    {
+      "id": "L1-092",
+      "source": "level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-4.jsonl",
+      "points": 2,
+      "sha256": "f2261e530f87933e46f05232e83b54b50e0c59e18f7bdf56f19b5e4aeac9706b"
+    },
+    {
+      "id": "L1-093",
+      "source": "level-1-given-desc/QueryBalance-level-1-1.jsonl",
+      "points": 2,
+      "sha256": "72557938426020fadca71332be36096456fdc99012f33b97621823dfde976188"
+    },
+    {
+      "id": "L2-094",
+      "source": "level-2-toolsearcher/RecordHealthData-level-3-3.jsonl",
+      "points": 2,
+      "sha256": "4b71d6ac44370809609481a7c949368edf31ab654d7ebfb2dcccb71dfac470bc"
+    },
+    {
+      "id": "L1-095",
+      "source": "level-1-given-desc/QueryScene-level-1-5.jsonl",
+      "points": 1,
+      "sha256": "4df690f6aabcdcd7f5449a40249eed66afb6c15fbfc8661354bee1bc80e887ca"
+    },
+    {
+      "id": "L1-096",
+      "source": "level-1-given-desc/ModifyReminder-level-1-2.jsonl",
+      "points": 2,
+      "sha256": "61953139295f0efb2e1652ee119613c77d6401b32f0167211fcd56cebdc28fd5"
+    },
+    {
+      "id": "L1-097",
+      "source": "level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-1.jsonl",
+      "points": 2,
+      "sha256": "a1e63085f4c80a8f654ab94632ee428deb3ccdbdbd6c96e3f95844e67511e42c"
+    },
+    {
+      "id": "L1-098",
+      "source": "level-1-given-desc/EmergencyKnowledge-level-1-1.jsonl",
+      "points": 1,
+      "sha256": "0454c672bc935f5095df68329ebd9b8143a7d965d99b8858355a939503fa03a6"
+    },
+    {
+      "id": "L1-099",
+      "source": "level-1-given-desc/QueryHistoryToday-Calculator-level-2-2.jsonl",
+      "points": 2,
+      "sha256": "c8a8fc6e1387c7bbbaf9726e9f7fed0e010b064f22963c5750e0499eb12f242b"
+    },
+    {
+      "id": "L3-100",
+      "source": "level-3.json#0",
+      "points": 5,
+      "sha256": "d39eb8bd0cf55e62a15e66c1d26156d9365f02f9f9f535d69cfe510f15468dc4"
+    },
+    {
+      "id": "L3-101",
+      "source": "level-3.json#1",
+      "points": 4,
+      "sha256": "f01efaa6013f7ac0acc250405d2bb8becc0878b2c3670bad87a3b53b19a13543"
+    },
+    {
+      "id": "L3-102",
+      "source": "level-3.json#2",
+      "points": 4,
+      "sha256": "de039cb9525687f6c3eb5dfc73e0045f6af74a28453abddbfc5431d1584bc04f"
+    },
+    {
+      "id": "L3-103",
+      "source": "level-3.json#3",
+      "points": 4,
+      "sha256": "58ab5ca9914066c939ada0b2d391d357136d8998d2fdae7f9060e18fb4959295"
+    },
+    {
+      "id": "L3-104",
+      "source": "level-3.json#4",
+      "points": 4,
+      "sha256": "0e30a5b8a57948bb1e16189e45d2048c7191fbbed96dd20ffa3ceaba7d9f01b0"
+    },
+    {
+      "id": "L3-105",
+      "source": "level-3.json#5",
+      "points": 4,
+      "sha256": "e558007babe723af5b3bf22548645a8e2674028afc38093fc1cb2bc0c1cb577f"
+    },
+    {
+      "id": "L3-106",
+      "source": "level-3.json#6",
+      "points": 4,
+      "sha256": "47377151257e72560ed1fc7c6a82d1b826ae000867fcd7e4046906843fb6e3a0"
+    },
+    {
+      "id": "L3-107",
+      "source": "level-3.json#7",
+      "points": 4,
+      "sha256": "6bb428c9f0ff73838a2c9b42287cbd744116d387384e5a51440a39850dd0270c"
+    },
+    {
+      "id": "L3-108",
+      "source": "level-3.json#8",
+      "points": 4,
+      "sha256": "a021bbb913747573454f78a25337f574a796f85508007f637961f540abd911cc"
+    },
+    {
+      "id": "L3-109",
+      "source": "level-3.json#9",
+      "points": 4,
+      "sha256": "9f31925bab97c01e97b223e91f0ae7a3014069e2b32cb4fbe6c3baf4527c379b"
+    },
+    {
+      "id": "L3-110",
+      "source": "level-3.json#10",
+      "points": 8,
+      "sha256": "126c295df3d94cbd77ae0097051f3d5e56b4bade90870f63b3e68fca0637e154"
+    },
+    {
+      "id": "L3-111",
+      "source": "level-3.json#11",
+      "points": 7,
+      "sha256": "2a5f8a867e11c78a73a41957c90350f6b2637e391059eb3f0adc6d9666121aa9"
+    },
+    {
+      "id": "L3-112",
+      "source": "level-3.json#12",
+      "points": 7,
+      "sha256": "0425c95a3be9817b7e67f64eb4b11aa90a3401a3e97af335cc2a406e41001419"
+    },
+    {
+      "id": "L3-113",
+      "source": "level-3.json#13",
+      "points": 7,
+      "sha256": "cd3b173b59a134195d984485fc0d755b943e869cc4c85bef9a580f0a1b20281d"
+    },
+    {
+      "id": "L3-114",
+      "source": "level-3.json#14",
+      "points": 7,
+      "sha256": "296c567df17deab7c6d0f0f2b2f0406efb39ca06311ee26a3eb78c941b3eff52"
+    },
+    {
+      "id": "L3-115",
+      "source": "level-3.json#15",
+      "points": 4,
+      "sha256": "3898906f7705d8defc79be238e0387be638fc91ca61ff25af90f91de993cf8ee"
+    },
+    {
+      "id": "L3-116",
+      "source": "level-3.json#16",
+      "points": 4,
+      "sha256": "dcbe45b176eac2704b39cb54dd990d2e92af6bd92fff525264f179f083876b00"
+    },
+    {
+      "id": "L3-117",
+      "source": "level-3.json#17",
+      "points": 4,
+      "sha256": "629c05ad8b1cc408de495471e82afb893113383dbafb8ae9ce4d8bd0c984cc45"
+    },
+    {
+      "id": "L3-118",
+      "source": "level-3.json#18",
+      "points": 4,
+      "sha256": "75299e28b02a2f217c0c9b6bf7ece6118eda718dbfab62e68d1e0d300f3d2bdb"
+    },
+    {
+      "id": "L3-119",
+      "source": "level-3.json#19",
+      "points": 4,
+      "sha256": "e12bdaf188c8d90f5633c24c626a30a30f4fee81000e5d01d35baa0559823fdc"
+    },
+    {
+      "id": "L3-120",
+      "source": "level-3.json#20",
+      "points": 6,
+      "sha256": "124515de603aef526679b7407cae204a0dd85c927adfe9fbc72926f916b484bd"
+    },
+    {
+      "id": "L3-121",
+      "source": "level-3.json#21",
+      "points": 6,
+      "sha256": "a1a2fd53555092c31a61c22ec01ee48b7facbd8d1111b01575ca7be44d58b14f"
+    },
+    {
+      "id": "L3-122",
+      "source": "level-3.json#22",
+      "points": 6,
+      "sha256": "17774dced70706c66e2af9c25d3ee7e482f4081f40d8807aa0fbe237074f6311"
+    },
+    {
+      "id": "L3-123",
+      "source": "level-3.json#23",
+      "points": 6,
+      "sha256": "fc3dd9ed9f91a854b0d4f8b1462b6c8087bf4eb516bdb052a004823cf00a66fb"
+    },
+    {
+      "id": "L3-124",
+      "source": "level-3.json#24",
+      "points": 6,
+      "sha256": "aec0034180a4abce1ee6c56c497c015ff1c92432152c901f94b7f110ad7b7638"
+    },
+    {
+      "id": "L3-125",
+      "source": "level-3.json#25",
+      "points": 8,
+      "sha256": "c82b8070c4cb445b42838e37183572149c0e3a355d789a84898dcbc6d3866490"
+    },
+    {
+      "id": "L3-126",
+      "source": "level-3.json#26",
+      "points": 8,
+      "sha256": "d6395afd62119dee186cfe136655ce078d8d854b8d0c68bea1a0e8c5efaa2129"
+    },
+    {
+      "id": "L3-127",
+      "source": "level-3.json#27",
+      "points": 8,
+      "sha256": "d09476b9b70e0cf8ef958239f58e8343ec0601c4fa95edf304db177fd0c5903c"
+    },
+    {
+      "id": "L3-128",
+      "source": "level-3.json#28",
+      "points": 6,
+      "sha256": "90dfd44862f7480806dfbf495335286b76466d0d338a31e52f6bda0c8133d728"
+    },
+    {
+      "id": "L3-129",
+      "source": "level-3.json#29",
+      "points": 8,
+      "sha256": "0bc6eabce4895b51170d8675f800da596c83a31bd83efbc38e2548d0840979fc"
+    },
+    {
+      "id": "L3-130",
+      "source": "level-3.json#30",
+      "points": 4,
+      "sha256": "45299773675f0bc1ebfd5725afbf5e7846d989705165fbfebc7cae3ad8780404"
+    },
+    {
+      "id": "L3-131",
+      "source": "level-3.json#31",
+      "points": 4,
+      "sha256": "eaee2563715abbf33474ff85cd5b0305199598988adce38f7dee9c91f7695c85"
+    },
+    {
+      "id": "L3-132",
+      "source": "level-3.json#32",
+      "points": 4,
+      "sha256": "b415248898c74864577a8bbd37f01062c4e071305d951f6c219695a46c832246"
+    },
+    {
+      "id": "L3-133",
+      "source": "level-3.json#33",
+      "points": 4,
+      "sha256": "ab40292251f6eb583ff564f7c88a4691306defab08d8342b0ace580df46abe93"
+    },
+    {
+      "id": "L3-134",
+      "source": "level-3.json#34",
+      "points": 4,
+      "sha256": "7bd92f880d74de92f9cc07e9df3e6f4b0f6d57c0c48aa4479b182550dfc2a237"
+    },
+    {
+      "id": "L3-135",
+      "source": "level-3.json#35",
+      "points": 4,
+      "sha256": "53dc3152696222052e1982be2b950c2ccaaa951175f7a6f2d75142645788e1a2"
+    },
+    {
+      "id": "L3-136",
+      "source": "level-3.json#36",
+      "points": 4,
+      "sha256": "f8df4931e2bef4c38b7c6e3b598f785706e7fa7b8d5235b2b1fbf384c0173ee9"
+    },
+    {
+      "id": "L3-137",
+      "source": "level-3.json#37",
+      "points": 4,
+      "sha256": "6b7533de16e48eb2ab4e9b73e3839f846f2ef90c96b14801aad478bfb6b28ca7"
+    },
+    {
+      "id": "L3-138",
+      "source": "level-3.json#38",
+      "points": 4,
+      "sha256": "644e140b3820999347c674c976c025cd258335327091efefce525c45d1d1aab1"
+    },
+    {
+      "id": "L3-139",
+      "source": "level-3.json#39",
+      "points": 4,
+      "sha256": "d48fcb4b01d917c86b337c02e4ef7b1038379aeabc8f63dae23da185621ec34b"
+    },
+    {
+      "id": "L3-140",
+      "source": "level-3.json#40",
+      "points": 4,
+      "sha256": "14b42931282611df686966848e2bcb6a4b6577e5695f6b6bf39259e650abb107"
+    },
+    {
+      "id": "L3-141",
+      "source": "level-3.json#41",
+      "points": 4,
+      "sha256": "599515674193aed60df52269f49c003bab8530bc7c3213cfa657d1c4e000553b"
+    },
+    {
+      "id": "L3-142",
+      "source": "level-3.json#42",
+      "points": 4,
+      "sha256": "7cec5844392e36cc861e5f8ac5009f1ecb40e8328886c7d51f13c8e8de539534"
+    },
+    {
+      "id": "L3-143",
+      "source": "level-3.json#43",
+      "points": 4,
+      "sha256": "3aa70ee74cc25e6f8d0567cdce1d3e095ac86c6f91aa3b6a249a7e28559830b4"
+    },
+    {
+      "id": "L3-144",
+      "source": "level-3.json#44",
+      "points": 4,
+      "sha256": "479831159e7571101bef4d2eac32ed6627b8b5382472fd26a256f6038f08cf45"
+    },
+    {
+      "id": "L3-145",
+      "source": "level-3.json#45",
+      "points": 4,
+      "sha256": "9e5d548ec3b1b48006b612865e9b8782c076cebe4d76623276151434dcb31d44"
+    },
+    {
+      "id": "L3-146",
+      "source": "level-3.json#46",
+      "points": 4,
+      "sha256": "d3866b4c77eff0cc9f38aae5ea06f781964b40ffb619a687871dfb424a1794f8"
+    },
+    {
+      "id": "L3-147",
+      "source": "level-3.json#47",
+      "points": 4,
+      "sha256": "40c0803f057fe6b074c3f7382c9841599d3624d2c081572493c97319b61d3eb5"
+    },
+    {
+      "id": "L3-148",
+      "source": "level-3.json#48",
+      "points": 4,
+      "sha256": "d0a5c7b9472aacceac83fff85d8e09a0c8a30aee82f9bb65b81bada9a2f350ea"
+    },
+    {
+      "id": "L3-149",
+      "source": "level-3.json#49",
+      "points": 4,
+      "sha256": "ffe4eeb3db0065a768c160c59732b991d5964fb064b3bfb6e3c5bb4876f8eca1"
+    }
+  ]
+}

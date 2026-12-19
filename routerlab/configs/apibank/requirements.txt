@@ -1,0 +1,14 @@
+# API-Bank ETP-242, Python 3.11
+sentence-transformers==6.3.0
+scikit-learn==1.9.1
+rank-bm25==0.2.2
+googletrans==4.0.2
+rouge==1.0.1
+nltk>=3.9
+requests
+tenacity
+tqdm
+PyYAML==6.0.3
+python-dotenv==1.2.4
+numpy==2.4.6
+pytest==9.2.0

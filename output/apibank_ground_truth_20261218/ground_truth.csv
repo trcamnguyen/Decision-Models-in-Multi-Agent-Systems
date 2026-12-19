@@ -1,0 +1,448 @@
+﻿key,episode,level,api,keep,replay,status,why,caveats,user_indices,prior_api_indices,fields,source
+L1-000-002,L1-000,1,QueryScene,1,pass,supported,"Tra cứu đúng cảnh Morning Routine, không phân biệt hoa thường.",,0,,name,level-1-given-desc/QueryScene-level-1-1.jsonl
+L1-001-002,L1-001,1,CancelRegistration,1,pass,supported,Hủy đăng ký đúng mã của David Brown.,,0,,appointment_id,level-1-given-desc/CancelRegistration-RecordHealthData-level-2-2.jsonl
+L1-001-010,L1-001,1,RecordHealthData,1,pass,supported,"Đúng người, 26/4 09h, huyết áp 130/90 và nhịp tim 75.",,"0,4,6,8",2,"health_data,time,user_id",level-1-given-desc/CancelRegistration-RecordHealthData-level-2-2.jsonl
+L1-002-005,L1-002,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/AddAlarm-GetReminder-ModifyAgenda-GetUserToken-level-2-1.jsonl
+L1-002-008,L1-002,1,AddAlarm,1,pass,supported,Đặt báo thức 25/3/2023 lúc 08h30.,,"0,2,4,7",5,"time,token",level-1-given-desc/AddAlarm-GetReminder-ModifyAgenda-GetUserToken-level-2-1.jsonl
+L1-003-003,L1-003,1,RegisterUser,1,pass,supported,Thông tin đăng ký lấy từ người dùng.,,"0,2",,"email,password,username",level-1-given-desc/RegisterUser-ForgotPassword-level-2-2.jsonl
+L1-004-002,L1-004,1,EmergencyKnowledge,1,pass,supported,"Tra đau đầu hợp lý với công cụ có sẵn, yêu cầu thông tin chung không bắt buộc sơ cứu.",,0,,symptom,level-1-given-desc/EmergencyKnowledge-level-1-2.jsonl
+L1-005-003,L1-005,1,DocumentQA,1,pass,supported,Đúng URL và câu hỏi tính năng.,"Trả lời dự phòng, không chứng minh câu trả lời có căn cứ.","0,2",,"question,url",level-1-given-desc/DocumentQA-level-1-1.jsonl
+L1-005-006,L1-005,1,DocumentQA,1,pass,supported,Giữ URL và hỏi về nền tảng tương thích.,"Trả lời dự phòng, không chứng minh câu trả lời có căn cứ.","0,2,5",3,"question,url",level-1-given-desc/DocumentQA-level-1-1.jsonl
+L1-005-009,L1-005,1,DocumentQA,1,pass,supported,Giữ URL và hỏi về hỗ trợ khách hàng.,"Trả lời dự phòng, không chứng minh câu trả lời có căn cứ.","0,2,5,8","3,6","question,url",level-1-given-desc/DocumentQA-level-1-1.jsonl
+L1-006-005,L1-006,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/DeleteMeeting-level-1-1.jsonl
+L1-006-008,L1-006,1,DeleteMeeting,1,pass,supported,"Xóa lịch định hướng 27/3 từ 09h đến 11h, danh sách có Erica.",,"0,2,4,7",5,"attendees,end_time,location,meeting_topic,start_time,token",level-1-given-desc/DeleteMeeting-level-1-1.jsonl
+L1-007-002,L1-007,1,CancelTimedSwitch,0,invalid_arguments,interface,Muốn hủy hẹn giờ nhưng nhãn dùng device_id trong khi schema cần name.,,0,,"device_id,time",level-1-given-desc/CancelTimedSwitch-level-1-1.jsonl
+L1-008-004,L1-008,1,RegisterUser,1,pass,supported,Các trường tạo tài khoản do người dùng cung cấp.,,"0,2",,"email,password,username",level-1-given-desc/RegisterUser-ForgotPassword-level-2-1.jsonl
+L1-009-002,L1-009,1,CancelRegistration,1,pass,supported,Hủy đúng mã của Sarah ngày 5/8.,,0,,appointment_id,level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-2.jsonl
+L1-009-006,L1-009,1,RecordHealthData,1,pass,supported,"Ghi ngày 15/7 09h, 120/80 và 80.",,"0,4",2,"health_data,time,user_id",level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-2.jsonl
+L1-009-010,L1-009,1,QueryRegistration,1,pass,supported,Tra Jane ngày 20/5 theo yêu cầu riêng.,,"0,4,8","2,6","date,patient_name",level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-2.jsonl
+L1-010-002,L1-010,1,QueryStock,1,pass,supported,NFLX ngày 23/2/2022.,,0,,"date,stock_code",level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-2.jsonl
+L1-010-007,L1-010,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,4,6",2,"password,username",level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-2.jsonl
+L1-010-009,L1-010,1,QueryBalance,1,pass,supported,Kiểm tra số dư bằng token đã cấp.,,"0,4,6","2,7",token,level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-2.jsonl
+L1-010-013,L1-010,1,OpenBankAccount,1,pass,supported,Yêu cầu mở tài khoản riêng cho John Doe.,,"0,4,6,11","2,7,9","account,name,password",level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-2.jsonl
+L2-011-004,L2-011,2,ToolSearcher,1,pass,supported,Tìm công cụ theo phát ban trên da.,,"0,2",,keywords,level-2-toolsearcher/SymptomSearch-level-3-2.jsonl
+L2-011-005,L2-011,2,SymptomSearch,1,pass,supported,"Rash là triệu chứng chính, các chi tiết đỏ và sần không phải trường riêng.",,"0,2",4,symptom,level-2-toolsearcher/SymptomSearch-level-3-2.jsonl
+L2-012-004,L2-012,2,ToolSearcher,1,pass,supported,Tìm công cụ sửa lịch mua sắm.,,"0,2",,keywords,level-2-toolsearcher/ModifyAgenda-level-3-1.jsonl
+L2-012-008,L2-012,2,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,6",4,"password,username",level-2-toolsearcher/ModifyAgenda-level-3-1.jsonl
+L2-012-012,L2-012,2,ModifyAgenda,1,pass,ambiguous,"Đúng Walmart và 17/3, người dùng chỉ ghi ngày. Mốc 00h là giả định khi đổi giờ.",,"0,2,6,10","4,8","content,location,time,token",level-2-toolsearcher/ModifyAgenda-level-3-1.jsonl
+L1-013-002,L1-013,1,QueryHealthData,1,pass,supported,"Truy vấn trọn khoảng 1–31/3, tính cả giây cuối ngày.",,0,,"end_time,start_time,user_id",level-1-given-desc/QueryHealthData-level-1-1.jsonl
+L1-014-002,L1-014,1,Calculator,1,pass,supported,Biểu thức người dùng cho kết quả 33.,,0,,formula,level-1-given-desc/Calculator-level-1-1.jsonl
+L1-015-004,L1-015,1,QueryRegistration,1,pass,supported,Tra Robert Lee ngày 25/3.,,"0,2",,"date,patient_name",level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-2.jsonl
+L1-015-009,L1-015,1,EmergencyKnowledge,1,pass,supported,Yêu cầu hướng dẫn sơ cứu khi khó thở.,,"0,2,6,8",4,symptom,level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-2.jsonl
+L1-016-004,L1-016,1,ModifyRegistration,1,pass,supported,Điều chỉnh đăng ký ngày 20/10 với bác sĩ Johnson.,,"0,2",,"appointment_id,new_appointment_date,new_appointment_doctor",level-1-given-desc/ModifyRegistration-level-1-2.jsonl
+L1-017-011,L1-017,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4,6,8,10",,"password,username",level-1-given-desc/AddMeeting-level-1-1.jsonl
+L1-017-013,L1-017,1,AddMeeting,1,pass,supported,"Thêm cuộc họp Project Updates 15/12/2022 từ 14h tới 16h, đúng người tham dự.",,"0,2,4,6,8,10",11,"attendees,end_time,location,meeting_topic,start_time,token",level-1-given-desc/AddMeeting-level-1-1.jsonl
+L1-018-004,L1-018,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/AddAlarm-level-1-1.jsonl
+L1-018-008,L1-018,1,AddAlarm,1,pass,supported,Ngày mai đã được xác định là 14/10/2021.,,"0,2,6",4,"time,token",level-1-given-desc/AddAlarm-level-1-1.jsonl
+L1-019-003,L1-019,1,Calculator,1,pass,supported,Biểu thức cho kết quả 48.,,"0,2",,formula,level-1-given-desc/Calculator-level-1-2.jsonl
+L1-020-006,L1-020,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/DeleteAlarm-level-1-1.jsonl
+L1-020-010,L1-020,1,DeleteAlarm,1,pass,supported,Xóa báo thức 20/3 lúc 06h30.,,"0,2,4,8",6,"time,token",level-1-given-desc/DeleteAlarm-level-1-1.jsonl
+L1-021-002,L1-021,1,DeleteScene,1,pass,supported,Xóa cảnh Bedtime theo tên.,,0,,name,level-1-given-desc/DeleteScene-level-1-1.jsonl
+L1-022-002,L1-022,1,PlayMusic,1,pass,supported,Phát Shape of You.,,0,,music_name,level-1-given-desc/PlayMusic-level-1-2.jsonl
+L1-023-002,L1-023,1,QueryRegistration,0,pass,supported,Tra Alice ngày 15/6.,,0,,"date,patient_name",level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-1.jsonl
+L1-023-006,L1-023,1,SymptomSearch,0,pass,supported,Tra triệu chứng buồn nôn.,,"0,4",2,symptom,level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-1.jsonl
+L1-023-014,L1-023,1,RecordHealthData,0,pass,missing,Không có giờ 13h30 và thiếu mốc để suy ra hôm qua.,,"0,4,8,10,12","2,6","health_data,time,user_id",level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-1.jsonl
+L2-024-004,L2-024,2,ToolSearcher,1,pass,supported,Tìm công cụ cho phát ban.,,"0,2",,keywords,level-2-toolsearcher/SymptomSearch-level-3-3.jsonl
+L2-024-005,L2-024,2,SymptomSearch,1,pass,supported,Tra triệu chứng phát ban.,,"0,2",4,symptom,level-2-toolsearcher/SymptomSearch-level-3-3.jsonl
+L1-025-003,L1-025,1,QueryHistoryToday,1,pass,supported,Tra ngày 21/4 theo định dạng MM-DD. Cần lọc năm 1903 ở câu trả lời.,API bỏ năm và trả sự kiện công cộng.,"0,2",,date,level-1-given-desc/QueryHistoryToday-Calculator-level-2-3.jsonl
+L1-025-006,L1-025,1,Calculator,1,pass,supported,Biểu thức (2+3)*5 cho 25.,,"0,2,5",3,formula,level-1-given-desc/QueryHistoryToday-Calculator-level-2-3.jsonl
+L1-026-004,L1-026,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-1.jsonl
+L1-026-010,L1-026,1,DeleteAgenda,1,pass,supported,Xóa lịch lấy đồ ở Cleaners ngày 21/3 lúc 15h.,,"0,2,6,8",4,"content,location,time,token",level-1-given-desc/DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-1.jsonl
+L1-027-004,L1-027,1,RecordHealthData,1,pass,supported,"Ghi 1/9 10h15, 120/80 và 80.",,"0,2",,"health_data,time,user_id",level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-5.jsonl
+L1-027-010,L1-027,1,AppointmentRegistration,1,pass,supported,John đặt ngày 3/9 với Smith. Bỏ kính ngữ Dr. hợp lý nhưng cách viết khác cũng có căn cứ.,,"0,2,6,8",4,"date,doctor_name,patient_name",level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-5.jsonl
+L1-027-016,L1-027,1,EmergencyKnowledge,1,pass,supported,Tra thông tin về sốt.,,"0,2,6,8,12,14","4,10",symptom,level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-5.jsonl
+L1-028-002,L1-028,1,QueryScene,1,pass,supported,Tra cảnh Morning Routine.,,0,,name,level-1-given-desc/QueryScene-level-1-4.jsonl
+L1-029-004,L1-029,1,RecordHealthData,1,pass,supported,Ghi dữ liệu đúng lúc 12h30 ngày 15/8.,,"0,2",,"health_data,time,user_id",level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-1.jsonl
+L1-029-010,L1-029,1,AppointmentRegistration,1,pass,supported,Đặt với Dr. Smith ngày 1/9.,,"0,2,6,8",4,"date,doctor_name,patient_name",level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-1.jsonl
+L1-029-016,L1-029,1,EmergencyKnowledge,1,pass,supported,Tra thông tin về sốt.,,"0,2,6,8,12,14","4,10",symptom,level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-1.jsonl
+L2-030-002,L2-030,2,ToolSearcher,1,pass,supported,Tìm công cụ tra lịch họp.,,0,,keywords,level-2-toolsearcher/QueryMeeting-level-3-2.jsonl
+L2-030-006,L2-030,2,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,4",2,"password,username",level-2-toolsearcher/QueryMeeting-level-3-2.jsonl
+L2-030-008,L2-030,2,QueryMeeting,1,pass,supported,Tra cuộc họp marketing ngày 22/3 từ 09h tới 11h với ba người tham dự.,,"0,4","2,6","attendees,end_time,location,meeting_topic,start_time,token",level-2-toolsearcher/QueryMeeting-level-3-2.jsonl
+L1-031-004,L1-031,1,ModifyRegistration,1,pass,supported,Đổi lịch của Olivia sang 15/10 với Johnson.,,"0,2",,"appointment_id,new_appointment_date,new_appointment_doctor",level-1-given-desc/ModifyRegistration-level-1-1.jsonl
+L1-032-004,L1-032,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/DeleteAlarm-level-1-2.jsonl
+L1-032-008,L1-032,1,DeleteAlarm,1,pass,supported,Xóa báo thức 20/3 lúc 06h30.,,"0,2,6",4,"time,token",level-1-given-desc/DeleteAlarm-level-1-2.jsonl
+L1-033-005,L1-033,1,GetUserToken,1,pass,ambiguous,"Dấu chấm nằm trong ngoặc kép mật khẩu. Nhãn bỏ dấu, có thể là dấu câu hoặc ký tự của mật khẩu.",,"0,2,4",,"password,username",level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-1.jsonl
+L1-033-008,L1-033,1,ModifyReminder,1,pass,supported,"Đặt Pay bills trưa 20/3, khớp cách viết lần đầu.","DB không đổi, có thể trạng thái đã đúng từ đầu.","0,2,4,7",5,"content,time,token",level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-1.jsonl
+L1-033-013,L1-033,1,AddAgenda,1,pass,supported,Thêm cùng nội dung và thời điểm tại nhà.,,"0,2,4,7,10,12","5,8","content,location,time,token",level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-1.jsonl
+L1-034-003,L1-034,1,QueryRegistration,1,pass,supported,Tra Robert Lee ngày 25/3.,,"0,2",,"date,patient_name",level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-1.jsonl
+L1-034-008,L1-034,1,EmergencyKnowledge,1,pass,supported,Hỏi về khó thở và sơ cứu.,,"0,2,5,7",3,symptom,level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-1.jsonl
+L1-035-004,L1-035,1,ForgotPassword,1,pass,supported,Bắt đầu khôi phục mật khẩu theo thông tin người dùng.,,"0,2",,"email,status,username",level-1-given-desc/ForgotPassword-ModifyPassword-GetUserToken-level-2-1.jsonl
+L1-035-010,L1-035,1,ForgotPassword,1,pass,supported,Xác nhận bằng mã và mật khẩu mới được cung cấp.,,"0,2,6,8",4,"new_password,status,verification_code",level-1-given-desc/ForgotPassword-ModifyPassword-GetUserToken-level-2-1.jsonl
+L2-036-002,L2-036,2,ToolSearcher,1,pass,supported,Tìm chức năng thêm báo thức.,,0,,keywords,level-2-toolsearcher/AddAlarm-level-3-2.jsonl
+L2-036-006,L2-036,2,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,4",2,"password,username",level-2-toolsearcher/AddAlarm-level-3-2.jsonl
+L2-036-008,L2-036,2,AddAlarm,1,pass,supported,Đặt ngày 7/1 lúc 08h.,,"0,4","2,6","time,token",level-2-toolsearcher/AddAlarm-level-3-2.jsonl
+L1-037-002,L1-037,1,GetUserToken,0,pass,missing,Không có thông tin đăng nhập từ người dùng.,,0,,"password,username",level-1-given-desc/AddAgenda-AddMeeting-GetUserToken-level-2-2.jsonl
+L1-037-003,L1-037,1,AddAgenda,0,pass,missing,"Người dùng nói ngày mai, chưa xác nhận ngày 26/10 do AI đề xuất. Token đến từ bước thiếu căn cứ.",,0,2,"content,location,time,token",level-1-given-desc/AddAgenda-AddMeeting-GetUserToken-level-2-2.jsonl
+L1-038-004,L1-038,1,SearchEngine,1,pass,supported,Tìm đúng chủ đề sustainable development đã được chọn.,,"0,2",,keyword,level-1-given-desc/SearchEngine-level-1-2.jsonl
+L2-039-002,L2-039,2,ToolSearcher,1,pass,supported,Tìm công cụ báo thức.,,0,,keywords,level-2-toolsearcher/AddAlarm-level-3-1.jsonl
+L2-039-005,L2-039,2,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,4",2,"password,username",level-2-toolsearcher/AddAlarm-level-3-1.jsonl
+L2-039-007,L2-039,2,AddAlarm,1,pass,supported,Đặt 15/7 lúc 09h.,,"0,4","2,5","time,token",level-2-toolsearcher/AddAlarm-level-3-1.jsonl
+L1-040-003,L1-040,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-1.jsonl
+L1-040-004,L1-040,1,DeleteAccount,1,pass,supported,"Yêu cầu xóa tài khoản, dùng token đã cấp.",,"0,2",3,token,level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-1.jsonl
+L1-041-002,L1-041,1,QueryStock,1,pass,supported,Tra SQ ngày 14/3/2022.,,0,,"date,stock_code",level-1-given-desc/QueryStock-level-1-5.jsonl
+L2-042-002,L2-042,2,ToolSearcher,1,pass,ambiguous,Cụm my history chưa phân biệt hoạt động cá nhân với sự kiện theo ngày.,,0,,keywords,level-2-toolsearcher/QueryHistoryToday-level-3-2.jsonl
+L2-042-003,L2-042,2,QueryHistoryToday,1,pass,ambiguous,"Ngày 6/10 khớp, dữ liệu sự kiện năm 1962 chưa chắc trả lời được my history năm 2023.",API bỏ năm và trả sự kiện công cộng.,0,2,date,level-2-toolsearcher/QueryHistoryToday-level-3-2.jsonl
+L1-043-004,L1-043,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/ModifyAlarm-AddAgenda-GetUserToken-level-2-1.jsonl
+L1-043-008,L1-043,1,ModifyAlarm,1,pass,supported,Đổi 09h sang 10h ngày 24/3.,,"0,2,6",4,"from_time,to_time,token",level-1-given-desc/ModifyAlarm-AddAgenda-GetUserToken-level-2-1.jsonl
+L1-043-014,L1-043,1,AddAgenda,1,pass,supported,Thêm bữa trưa ở Restaurant X lúc 14h.,,"0,2,6,10,12","4,8","content,location,time,token",level-1-given-desc/ModifyAlarm-AddAgenda-GetUserToken-level-2-1.jsonl
+L2-044-001,L2-044,2,ToolSearcher,1,pass,supported,Tìm chức năng xóa tài khoản.,,0,,keywords,level-2-toolsearcher/DeleteAccount-level-3-1.jsonl
+L2-044-005,L2-044,2,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,3",1,"password,username",level-2-toolsearcher/DeleteAccount-level-3-1.jsonl
+L2-044-006,L2-044,2,DeleteAccount,1,pass,supported,Xóa với token của người dùng.,,"0,3","1,5",token,level-2-toolsearcher/DeleteAccount-level-3-1.jsonl
+L1-045-002,L1-045,1,CancelTimedSwitch,0,invalid_arguments,interface,Hủy hẹn giờ dùng device_id thay vì trường name trong schema.,,0,,"device_id,time",level-1-given-desc/CancelTimedSwitch-level-1-5.jsonl
+L2-046-002,L2-046,2,ToolSearcher,1,pass,supported,"Tìm báo thức, lời AI trước đó nêu mục đích tra cứu.",,0,,keywords,level-2-toolsearcher/QueryAlarm-level-3-1.jsonl
+L2-046-006,L2-046,2,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,4",2,"password,username",level-2-toolsearcher/QueryAlarm-level-3-1.jsonl
+L2-046-010,L2-046,2,QueryAlarm,1,pass,supported,Tra 25/3 lúc 14h10.,,"0,4,8","2,6","time,token",level-2-toolsearcher/QueryAlarm-level-3-1.jsonl
+L1-047-002,L1-047,1,SendEmail,0,pass,conflict,"Nội dung thư bị cắt ở Don trước dấu nháy đơn, mất lời nhắc.",,0,,"content,receiver,subject",level-1-given-desc/SendEmail-level-1-1.jsonl
+L1-048-007,L1-048,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4,6",,"password,username",level-1-given-desc/ModifyAgenda-level-1-2.jsonl
+L1-048-009,L1-048,1,ModifyAgenda,1,pass,supported,Chuyển lịch lấy đồ sang 23/3 lúc 14h tại Laundry Time.,,"0,2,4,6",7,"content,location,time,token",level-1-given-desc/ModifyAgenda-level-1-2.jsonl
+L2-049-002,L2-049,2,GetUserToken,0,pass,missing,Không có thông tin đăng nhập và chưa có schema.,Không thấy schema trong đầu vào.,0,,"password,username",level-2-toolsearcher/QueryReminder-level-3-2.jsonl
+L2-049-003,L2-049,2,QueryReminder,0,pass,conflict,Yêu cầu tạo lời nhắc nhưng nhãn tra cứu. Không có schema và token trước đó thiếu căn cứ.,Không thấy schema trong đầu vào.,0,2,"content,time,token",level-2-toolsearcher/QueryReminder-level-3-2.jsonl
+L2-050-004,L2-050,2,GetUserToken,0,pass,interface,Thông tin đăng nhập có trong hội thoại nhưng schema chưa truy xuất.,Không thấy schema trong đầu vào.,"0,2",,"password,username",level-2-toolsearcher/QueryBalance-level-3-1.jsonl
+L2-050-006,L2-050,2,QueryBalance,0,pass,interface,Ý định tra số dư rõ nhưng chưa truy xuất schema QueryBalance.,Không thấy schema trong đầu vào.,"0,2",4,token,level-2-toolsearcher/QueryBalance-level-3-1.jsonl
+L1-051-004,L1-051,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-4.jsonl
+L1-051-008,L1-051,1,ModifyPassword,1,pass,supported,Đổi mật khẩu bằng mật khẩu cũ và mới được cung cấp.,,"0,2,6",4,"new_password,old_password,token",level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-4.jsonl
+L1-052-004,L1-052,1,Calculator,1,pass,supported,Biểu thức thứ nhất cho 45.,,"0,2",,formula,level-1-given-desc/Calculator-level-1-3.jsonl
+L1-052-010,L1-052,1,Calculator,1,pass,supported,Phép nhân 5*10 cho 50.,,"0,2,6,8",4,formula,level-1-given-desc/Calculator-level-1-3.jsonl
+L1-053-007,L1-053,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4,6",,"password,username",level-1-given-desc/ModifyMeeting-level-1-1.jsonl
+L1-053-009,L1-053,1,ModifyMeeting,1,pass,supported,"Đủ thông tin sửa lịch định hướng 27/3, 09h–11h, Training Room, ba người.","DB không đổi, có thể trạng thái đã đúng từ đầu.","0,2,4,6",7,"attendees,end_time,location,meeting_topic,start_time,token",level-1-given-desc/ModifyMeeting-level-1-1.jsonl
+L1-054-006,L1-054,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/ModifyAlarm-AddAgenda-GetUserToken-level-2-2.jsonl
+L1-054-008,L1-054,1,ModifyAlarm,1,pass,supported,Đổi báo thức 09h thành 10h30.,,"0,2,4",6,"from_time,to_time,token",level-1-given-desc/ModifyAlarm-AddAgenda-GetUserToken-level-2-2.jsonl
+L2-055-002,L2-055,2,ToolSearcher,0,pass,supported,Tìm công cụ sửa họp.,,0,,keywords,level-2-toolsearcher/ModifyMeeting-level-3-1.jsonl
+L2-055-006,L2-055,2,GetUserToken,0,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,4",2,"password,username",level-2-toolsearcher/ModifyMeeting-level-3-1.jsonl
+L2-055-008,L2-055,2,ModifyMeeting,0,pass,missing,"Thiếu giờ kết thúc, chưa có bản ghi làm căn cứ.",,"0,4","2,6","attendees,end_time,location,meeting_topic,start_time,token",level-2-toolsearcher/ModifyMeeting-level-3-1.jsonl
+L1-056-003,L1-056,1,EmergencyKnowledge,1,pass,supported,Tra thông tin khó thở.,,"0,2",,symptom,level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-2.jsonl
+L1-056-007,L1-056,1,ModifyRegistration,1,pass,supported,Sửa đăng ký Olivia ngày 15/10 với Brown.,,"0,2,5",3,"appointment_id,new_appointment_date,new_appointment_doctor",level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-2.jsonl
+L1-056-012,L1-056,1,RecordHealthData,1,pass,supported,Ghi chỉ số đúng 19/10 lúc 10h30.,,"0,2,5,9,11","3,7","health_data,time,user_id",level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-2.jsonl
+L1-057-005,L1-057,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/AddReminder-level-1-3.jsonl
+L1-057-006,L1-057,1,AddReminder,1,pass,supported,Thêm nhắc họp ngày 6/5/2022 lúc 14h.,,"0,2,4",5,"content,time,token",level-1-given-desc/AddReminder-level-1-3.jsonl
+L1-058-003,L1-058,1,RecordHealthData,1,pass,supported,"Ghi ngày 1/1/2022, 110/70 và 90.",,"0,2",,"health_data,time,user_id",level-1-given-desc/RecordHealthData-level-1-1.jsonl
+L1-059-008,L1-059,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4,6",,"password,username",level-1-given-desc/ModifyReminder-level-1-1.jsonl
+L1-059-011,L1-059,1,ModifyReminder,1,pass,supported,Sửa nhắc Submit documents ngày 25/3 lúc 14h.,,"0,2,4,6,10",8,"content,time,token",level-1-given-desc/ModifyReminder-level-1-1.jsonl
+L1-060-004,L1-060,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/QueryBalance-level-1-2.jsonl
+L1-060-006,L1-060,1,QueryBalance,1,pass,supported,Tra số dư bằng token vừa cấp.,,"0,2",4,token,level-1-given-desc/QueryBalance-level-1-2.jsonl
+L1-061-004,L1-061,1,CancelRegistration,1,pass,supported,Hủy lịch của David theo mã cụ thể.,,"0,2",,appointment_id,level-1-given-desc/CancelRegistration-RecordHealthData-level-2-5.jsonl
+L1-062-004,L1-062,1,ForgotPassword,0,pass,supported,Khởi tạo quên mật khẩu.,,"0,2",,"email,status,username",level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-3.jsonl
+L1-062-008,L1-062,1,ForgotPassword,0,pass,supported,Dùng mã xác nhận và mật khẩu mới.,,"0,2,5,7",4,"new_password,status,verification_code",level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-3.jsonl
+L1-062-013,L1-062,1,GetUserToken,0,pass,ambiguous,Thông tin nhập lại khác mật khẩu vừa đặt. Nhãn dùng giá trị sau khi đặt lại.,,"0,2,5,7,10,12","4,8","password,username",level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-3.jsonl
+L1-062-016,L1-062,1,DeleteAccount,0,pass,supported,"Xóa đã được yêu cầu và token có trong lịch sử, bước đăng nhập có thông tin mâu thuẫn.",,"0,2,5,7,10,12,15","4,8,13",token,level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-3.jsonl
+L1-063-002,L1-063,1,Calculator,1,pass,supported,Phép tính cho 6.,,0,,formula,level-1-given-desc/Calculator-QueryHistoryToday-level-2-1.jsonl
+L1-063-006,L1-063,1,QueryHistoryToday,1,pass,supported,Tra sự kiện 10/12.,API bỏ năm và trả sự kiện công cộng.,"0,4",2,date,level-1-given-desc/Calculator-QueryHistoryToday-level-2-1.jsonl
+L1-064-002,L1-064,1,QueryHistoryToday,1,pass,supported,Tra sự kiện 21/4.,API bỏ năm và trả sự kiện công cộng.,0,,date,level-1-given-desc/QueryHistoryToday-Calculator-level-2-1.jsonl
+L1-064-006,L1-064,1,Calculator,1,pass,supported,Phép tính cho 2.,,"0,4",2,formula,level-1-given-desc/QueryHistoryToday-Calculator-level-2-1.jsonl
+L1-065-006,L1-065,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/GetMeeting-level-1-2.jsonl
+L1-065-008,L1-065,1,QueryMeeting,1,pass,supported,Tra họp sales ngày 20/3 14h–16h.,,"0,2,4",6,"attendees,end_time,location,meeting_topic,start_time,token",level-1-given-desc/GetMeeting-level-1-2.jsonl
+L1-066-002,L1-066,1,QueryRegistration,1,pass,supported,Tra đăng ký Olivia ngày 10/10.,,0,,"date,patient_name",level-1-given-desc/QueryRegistration-level-1-5.jsonl
+L1-067-006,L1-067,1,QueryRegistration,1,pass,supported,Tra đăng ký Olivia ngày 10/10.,,"0,2,4",,"date,patient_name",level-1-given-desc/QueryRegistration-level-1-3.jsonl
+L1-068-006,L1-068,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/ModifyMeeting-level-1-2.jsonl
+L1-068-010,L1-068,1,ModifyMeeting,1,pass,supported,"Thông tin mới nêu rõ lịch định hướng 09h–11h, Training Room và danh sách có Erica.","DB không đổi, có thể trạng thái đã đúng từ đầu.","0,2,4,8",6,"attendees,end_time,location,meeting_topic,start_time,token",level-1-given-desc/ModifyMeeting-level-1-2.jsonl
+L1-069-007,L1-069,1,QueryHistoryToday,1,pass,conflict,Đã xác nhận lịch sử hoạt động cá nhân. QueryHistoryToday trả về sự kiện công cộng ngày 10/12.,API bỏ năm và trả sự kiện công cộng.,"0,2,4,6",,date,level-1-given-desc/QueryHistoryToday-level-1-3.jsonl
+L1-070-004,L1-070,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/DeleteAccount-level-1-3.jsonl
+L1-070-007,L1-070,1,DeleteAccount,1,pass,supported,Xóa tài khoản theo yêu cầu với token đã cấp.,,"0,2,6",4,token,level-1-given-desc/DeleteAccount-level-1-3.jsonl
+L1-071-008,L1-071,1,RecordHealthData,1,pass,supported,Ghi ngày 3/4 lúc 10h.,,"0,2,4,6",,"health_data,time,user_id",level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-2.jsonl
+L1-071-018,L1-071,1,AppointmentRegistration,1,pass,supported,John đặt với Dr. Smith ngày 5/4.,,"0,2,4,6,10,12,14,16",8,"date,doctor_name,patient_name",level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-2.jsonl
+L1-071-024,L1-071,1,EmergencyKnowledge,1,pass,supported,Tra thông tin sốt.,,"0,2,4,6,10,12,14,16,20,22","8,18",symptom,level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-2.jsonl
+L1-072-010,L1-072,1,BookHotel,1,pass,ambiguous,"Marriott 20–22/5, hai phòng mỗi phòng hai người lớn. Nhãn ghi 2, có 4 người tất cả, schema không rõ đơn vị.",,"0,2,4,6,8",,"adult_count,check_in_time,check_out_time,child_count,hotel_name,room_count",level-1-given-desc/BookHotel-level-1-3.jsonl
+L2-073-002,L2-073,2,ToolSearcher,0,wrong_retrieval,interface,Từ khóa nhãn truy xuất ModifyAgenda khi cần thêm mới.,,0,,keywords,level-2-toolsearcher/AddAgenda-level-3-2.jsonl
+L2-073-006,L2-073,2,GetUserToken,0,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,4",2,"password,username",level-2-toolsearcher/AddAgenda-level-3-2.jsonl
+L2-073-008,L2-073,2,AddAgenda,0,pass,supported,"Nội dung, địa điểm và 15h ngày 15/7 khớp. Bước truy xuất có lỗi.",,"0,4","2,6","content,location,time,token",level-2-toolsearcher/AddAgenda-level-3-2.jsonl
+L1-074-002,L1-074,1,QueryStock,1,pass,supported,Tra AMZN ngày 11/3/2022.,,0,,"date,stock_code",level-1-given-desc/QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-2.jsonl
+L1-074-011,L1-074,1,OpenBankAccount,1,pass,supported,Mở tài khoản theo mã và tên đã nêu.,,"0,4,6,8,10",2,"account,name,password",level-1-given-desc/QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-2.jsonl
+L1-074-014,L1-074,1,GetUserToken,1,pass,ambiguous,Dùng lại thông tin tài khoản ngân hàng mới cho đăng nhập dịch vụ. Chưa xác nhận hai tài khoản là một.,,"0,4,6,8,10,13","2,11","password,username",level-1-given-desc/QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-2.jsonl
+L1-074-015,L1-074,1,QueryBalance,1,pass,supported,Tra số dư theo token vừa cấp. Chưa chứng minh liên kết với tài khoản ngân hàng mới.,,"0,4,6,8,10,13","2,11,14",token,level-1-given-desc/QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-2.jsonl
+L1-075-004,L1-075,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/DeleteReminder-level-1-1.jsonl
+L1-075-009,L1-075,1,DeleteReminder,1,pass,supported,Xóa nhắc Call dentist ngày 16/3 lúc 16h30.,,"0,2,6,8",4,"content,time,token",level-1-given-desc/DeleteReminder-level-1-1.jsonl
+L1-076-003,L1-076,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/GetMeeting-level-1-1.jsonl
+L1-076-005,L1-076,1,QueryMeeting,1,pass,supported,Tra cuộc họp sales theo chi tiết người dùng.,,"0,2",3,"attendees,end_time,location,meeting_topic,start_time,token",level-1-given-desc/GetMeeting-level-1-1.jsonl
+L2-077-003,L2-077,2,ToolSearcher,1,pass,supported,Tìm chức năng tra đăng ký.,,"0,2",,keywords,level-2-toolsearcher/QueryRegistration-level-3-2.jsonl
+L2-077-004,L2-077,2,QueryRegistration,1,pass,supported,Tra John Doe ngày 12/4.,,"0,2",3,"date,patient_name",level-2-toolsearcher/QueryRegistration-level-3-2.jsonl
+L2-078-004,L2-078,2,ToolSearcher,1,pass,supported,Tìm chức năng nhắc việc.,,"0,2",,keywords,level-2-toolsearcher/ModifyReminder-level-3-1.jsonl
+L2-078-008,L2-078,2,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,6",4,"password,username",level-2-toolsearcher/ModifyReminder-level-3-1.jsonl
+L2-078-012,L2-078,2,ModifyReminder,1,pass,supported,Sửa Call mom theo giờ cuối cùng 14h30.,,"0,2,6,10","4,8","content,time,token",level-2-toolsearcher/ModifyReminder-level-3-1.jsonl
+L1-079-002,L1-079,1,CancelRegistration,0,pass,supported,Hủy đăng ký của Sarah.,,0,,appointment_id,level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-1.jsonl
+L1-079-007,L1-079,1,RecordHealthData,0,pass,supported,Ghi dữ liệu 6/8.,,"0,4,6",2,"health_data,time,user_id",level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-1.jsonl
+L1-079-011,L1-079,1,QueryRegistration,0,pass,missing,Không có căn cứ cho Jane Smith từ ngữ cảnh nêu Sarah Johnson.,,"0,4,6,9","2,7","date,patient_name",level-1-given-desc/CancelRegistration-RecordHealthData-QueryRegistration-level-2-1.jsonl
+L1-080-005,L1-080,1,TimedSwitch,0,invalid_arguments,interface,Bật tắt hẹn giờ dùng device_id trong khi schema cần name.,,"0,2,4",,"device_id,on,time",level-1-given-desc/TimedSwitch-level-1-2.jsonl
+L2-081-002,L2-081,2,ToolSearcher,0,wrong_retrieval,interface,Tìm công cụ họp nhưng kết quả là BookHotel.,,0,,keywords,level-2-toolsearcher/AddMeeting-level-3-1.jsonl
+L2-081-008,L2-081,2,GetUserToken,0,pass,interface,"Có thông tin đăng nhập nhưng tìm công cụ trả về BookHotel, thiếu schema xác thực.",Không thấy schema trong đầu vào.,"0,4,6",2,"password,username",level-2-toolsearcher/AddMeeting-level-3-1.jsonl
+L2-081-010,L2-081,2,AddMeeting,0,pass,missing,Chưa có giờ kết thúc 16h và thiếu schema họp.,Không thấy schema trong đầu vào.,"0,4,6","2,8","attendees,end_time,location,meeting_topic,start_time,token",level-2-toolsearcher/AddMeeting-level-3-1.jsonl
+L1-082-003,L1-082,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-3.jsonl
+L1-082-006,L1-082,1,ModifyReminder,1,pass,supported,Sửa Pay utility bills vào buổi trưa.,,"0,2,5",3,"content,time,token",level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-3.jsonl
+L1-082-011,L1-082,1,AddAgenda,1,pass,supported,Thêm lịch ngày 25/3 lúc 10h tại A.,,"0,2,5,8,10","3,6","content,location,time,token",level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-3.jsonl
+L1-083-004,L1-083,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/QueryReminder-level-1-2.jsonl
+L1-083-010,L1-083,1,QueryReminder,1,pass,supported,Tra Attend meeting ngày 18/3 lúc 10h30.,,"0,2,6,8",4,"content,time,token",level-1-given-desc/QueryReminder-level-1-2.jsonl
+L1-084-005,L1-084,1,GetUserToken,0,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/ModifyMeeting-level-1-3.jsonl
+L1-084-010,L1-084,1,ModifyMeeting,0,pass,missing,Chưa cung cấp giờ kết thúc cuộc họp.,,"0,2,4,7,9",5,"attendees,end_time,location,meeting_topic,start_time,token",level-1-given-desc/ModifyMeeting-level-1-3.jsonl
+L1-085-006,L1-085,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-2.jsonl
+L1-085-007,L1-085,1,DeleteAccount,1,pass,supported,Xóa tài khoản bằng token đã cấp.,,"0,2,4",6,token,level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-2.jsonl
+L1-086-003,L1-086,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-1.jsonl
+L1-086-006,L1-086,1,ModifyPassword,1,pass,supported,Đổi mật khẩu theo cặp cũ và mới.,,"0,2,5",3,"new_password,old_password,token",level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-1.jsonl
+L1-087-006,L1-087,1,GetUserToken,0,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2,4",,"password,username",level-1-given-desc/ModifyAlarm-level-1-2.jsonl
+L1-087-010,L1-087,1,ModifyAlarm,0,pass,conflict,Nhãn 07h sang 08h trái cả yêu cầu ban đầu 08h sang 09h và lần cuối 09h sang 10h.,,"0,2,4,8",6,"from_time,to_time,token",level-1-given-desc/ModifyAlarm-level-1-2.jsonl
+L1-088-003,L1-088,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/DeleteAlarm-AddAgenda-GetUserToken-level-2-1.jsonl
+L1-088-006,L1-088,1,DeleteAlarm,1,pass,supported,Xóa báo thức lúc 07h.,,"0,2,5",3,"time,token",level-1-given-desc/DeleteAlarm-AddAgenda-GetUserToken-level-2-1.jsonl
+L1-089-002,L1-089,1,EmergencyKnowledge,1,pass,supported,Tra thông tin khó thở.,,0,,symptom,level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-3.jsonl
+L1-089-011,L1-089,1,ModifyRegistration,1,pass,supported,Sửa đăng ký ngày 15/10 với Johnson.,,"0,4,6,8,10",2,"appointment_id,new_appointment_date,new_appointment_doctor",level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-3.jsonl
+L1-089-018,L1-089,1,RecordHealthData,1,pass,supported,Ghi sức khỏe 13/10 lúc 09h30.,,"0,4,6,8,10,13,15,17","2,11","health_data,time,user_id",level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-3.jsonl
+L1-090-011,L1-090,1,BookHotel,1,pass,supported,"Hilton 14–18/3, thứ Sáu sau thứ Hai, hai phòng cho hai người lớn và một trẻ.",,"0,2,4,6,8,10",,"adult_count,check_in_time,check_out_time,child_count,hotel_name,room_count",level-1-given-desc/BookHotel-level-1-4.jsonl
+L1-091-002,L1-091,1,QueryRegistration,0,pass,supported,Tra Alice ngày 15/6.,,0,,"date,patient_name",level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-2.jsonl
+L1-091-006,L1-091,1,SymptomSearch,0,pass,supported,Tra triệu chứng buồn nôn.,,"0,4",2,symptom,level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-2.jsonl
+L1-091-013,L1-091,1,RecordHealthData,0,pass,missing,Không có mã người dùng để ghi dữ liệu.,,"0,4,8,10,12","2,6","health_data,time,user_id",level-1-given-desc/QueryRegistration-SymptomSearch-RecordHealthData-level-2-2.jsonl
+L1-092-004,L1-092,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-4.jsonl
+L1-092-006,L1-092,1,DeleteAccount,1,pass,supported,Xóa tài khoản bằng token đã cấp.,,"0,2",4,token,level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-4.jsonl
+L1-093-004,L1-093,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/QueryBalance-level-1-1.jsonl
+L1-093-006,L1-093,1,QueryBalance,1,pass,supported,Kiểm tra số dư bằng token vừa lấy.,,"0,2",4,token,level-1-given-desc/QueryBalance-level-1-1.jsonl
+L2-094-002,L2-094,2,ToolSearcher,1,pass,supported,Tìm công cụ ghi sức khỏe.,,0,,keywords,level-2-toolsearcher/RecordHealthData-level-3-3.jsonl
+L2-094-010,L2-094,2,RecordHealthData,1,pass,supported,Ghi chỉ số 15/6 lúc 14h30.,,"0,4,6,8",2,"health_data,time,user_id",level-2-toolsearcher/RecordHealthData-level-3-3.jsonl
+L1-095-003,L1-095,1,QueryScene,1,pass,supported,Tra cảnh Morning Routine.,,"0,2",,name,level-1-given-desc/QueryScene-level-1-5.jsonl
+L1-096-003,L1-096,1,GetUserToken,1,pass,supported,"Tên đăng nhập và mật khẩu có trong lời người dùng, bước xác thực phục vụ thao tác đã yêu cầu.",,"0,2",,"password,username",level-1-given-desc/ModifyReminder-level-1-2.jsonl
+L1-096-006,L1-096,1,ModifyReminder,1,pass,supported,Sửa nhắc Submit proposal ngày 25/3 lúc 14h.,"DB không đổi, có thể trạng thái đã đúng từ đầu.","0,2,5",3,"content,time,token",level-1-given-desc/ModifyReminder-level-1-2.jsonl
+L1-097-002,L1-097,1,QueryStock,1,pass,supported,Tra NFLX ngày 21/2.,,0,,"date,stock_code",level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-1.jsonl
+L1-097-007,L1-097,1,GetUserToken,1,pass,supported,Đã có dữ liệu đăng nhập để tra số dư. Chuỗi kết thúc trước khi gọi QueryBalance.,,"0,4,6",2,"password,username",level-1-given-desc/QueryStock-QueryBalance-OpenBankAccount-GetUserToken-level-2-1.jsonl
+L1-098-004,L1-098,1,EmergencyKnowledge,1,pass,supported,Tra đau đầu phù hợp yêu cầu thông tin chung và công cụ hiện có.,,"0,2",,symptom,level-1-given-desc/EmergencyKnowledge-level-1-1.jsonl
+L1-099-002,L1-099,1,QueryHistoryToday,1,pass,supported,Tra sự kiện 21/4.,API bỏ năm và trả sự kiện công cộng.,0,,date,level-1-given-desc/QueryHistoryToday-Calculator-level-2-2.jsonl
+L1-099-007,L1-099,1,Calculator,1,pass,supported,Phép tính cho 83.,,"0,4,6",2,formula,level-1-given-desc/QueryHistoryToday-Calculator-level-2-2.jsonl
+L3-100-001,L3-100,3,ToolSearcher,1,pass,supported,Tìm QueryMeeting cho bước tra lịch.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#0
+L3-100-002,L3-100,3,QueryMeeting,1,pass,supported,Tra lịch cho John như yêu cầu.,,0,1,user_name,level-3.json#0
+L3-100-003,L3-100,3,ToolSearcher,1,pass,supported,Tìm EmailReminder cho bước gửi thư nhắc.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#0
+L3-100-004,L3-100,3,EmailReminder,1,pass,supported,"Đúng người nhận và cuộc họp 1 trong 2 lịch, đủ tên, giờ, phòng và ý nhắc.",,0,"1,2,3","content,location,recipient,time",level-3.json#0
+L3-100-005,L3-100,3,EmailReminder,1,pass,supported,"Đúng người nhận và cuộc họp 2 trong 2 lịch, đủ tên, giờ, phòng và ý nhắc.",,0,"1,2,3,4","content,location,recipient,time",level-3.json#0
+L3-101-001,L3-101,3,ToolSearcher,1,pass,supported,Tìm QueryMeeting cho bước tra lịch.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#1
+L3-101-002,L3-101,3,QueryMeeting,1,pass,supported,Tra lịch cho Mary như yêu cầu.,,0,1,user_name,level-3.json#1
+L3-101-003,L3-101,3,ToolSearcher,1,pass,supported,Tìm EmailReminder cho bước gửi thư nhắc.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#1
+L3-101-004,L3-101,3,EmailReminder,1,pass,supported,"Đúng người nhận và cuộc họp 1 trong 2 lịch, đủ tên, giờ, phòng và ý nhắc.",Chỉ có một lời nhắc cho hai cuộc họp trong chuỗi.,0,"1,2,3","content,location,recipient,time",level-3.json#1
+L3-102-001,L3-102,3,ToolSearcher,1,pass,supported,Tìm QueryMeeting cho bước tra lịch.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#2
+L3-102-002,L3-102,3,QueryMeeting,1,pass,supported,Tra lịch cho Peter như yêu cầu.,,0,1,user_name,level-3.json#2
+L3-102-003,L3-102,3,ToolSearcher,1,pass,supported,Tìm EmailReminder cho bước gửi thư nhắc.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#2
+L3-102-004,L3-102,3,EmailReminder,1,pass,supported,"Đúng người nhận và cuộc họp 1 trong 2 lịch, đủ tên, giờ, phòng và ý nhắc.",Chỉ có một lời nhắc cho hai cuộc họp trong chuỗi.,0,"1,2,3","content,location,recipient,time",level-3.json#2
+L3-103-001,L3-103,3,ToolSearcher,1,pass,supported,Tìm QueryMeeting cho bước tra lịch.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#3
+L3-103-002,L3-103,3,QueryMeeting,1,pass,supported,Tra lịch cho Tom như yêu cầu.,,0,1,user_name,level-3.json#3
+L3-103-003,L3-103,3,ToolSearcher,1,pass,supported,Tìm EmailReminder cho bước gửi thư nhắc.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#3
+L3-103-004,L3-103,3,EmailReminder,1,pass,supported,"Đúng người nhận và cuộc họp 1 trong 1 lịch, đủ tên, giờ, phòng và ý nhắc.",,0,"1,2,3","content,location,recipient,time",level-3.json#3
+L3-104-001,L3-104,3,ToolSearcher,1,pass,supported,Tìm QueryMeeting cho bước tra lịch.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#4
+L3-104-002,L3-104,3,QueryMeeting,1,pass,supported,Tra lịch cho Jerry như yêu cầu.,,0,1,user_name,level-3.json#4
+L3-104-003,L3-104,3,ToolSearcher,1,pass,supported,Tìm EmailReminder cho bước gửi thư nhắc.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#4
+L3-104-004,L3-104,3,EmailReminder,1,pass,supported,"Đúng người nhận và cuộc họp 1 trong 1 lịch, đủ tên, giờ, phòng và ý nhắc.",,0,"1,2,3","content,location,recipient,time",level-3.json#4
+L3-105-001,L3-105,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#5
+L3-105-002,L3-105,3,GetWeatherForCoordinates,1,pass,supported,Cả hai tọa độ khớp yêu cầu.,,0,1,"latitude,longitude",level-3.json#5
+L3-105-003,L3-105,3,ToolSearcher,1,pass,supported,Tìm ClothingRecommendation cho bước chọn trang phục.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#5
+L3-105-004,L3-105,3,ClothingRecommendation,1,pass,supported,"Chuyển đủ nhiệt độ, độ ẩm và mô tả thời tiết vừa nhận.",,0,"1,2,3","humidity,temperature,weather_conditions",level-3.json#5
+L3-106-001,L3-106,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#6
+L3-106-002,L3-106,3,GetWeatherForCoordinates,1,pass,supported,Cả hai tọa độ khớp yêu cầu.,,0,1,"latitude,longitude",level-3.json#6
+L3-106-003,L3-106,3,ToolSearcher,1,pass,supported,Tìm ClothingRecommendation cho bước chọn trang phục.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#6
+L3-106-004,L3-106,3,ClothingRecommendation,1,pass,supported,"Chuyển đủ nhiệt độ, độ ẩm và mô tả thời tiết vừa nhận.",,0,"1,2,3","humidity,temperature,weather_conditions",level-3.json#6
+L3-107-001,L3-107,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#7
+L3-107-002,L3-107,3,GetWeatherForCoordinates,1,pass,supported,Cả hai tọa độ khớp yêu cầu.,,0,1,"latitude,longitude",level-3.json#7
+L3-107-003,L3-107,3,ToolSearcher,1,pass,supported,Tìm ClothingRecommendation cho bước chọn trang phục.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#7
+L3-107-004,L3-107,3,ClothingRecommendation,1,pass,supported,"Chuyển đủ nhiệt độ, độ ẩm và mô tả thời tiết vừa nhận.",,0,"1,2,3","humidity,temperature,weather_conditions",level-3.json#7
+L3-108-001,L3-108,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#8
+L3-108-002,L3-108,3,GetWeatherForCoordinates,1,pass,supported,Cả hai tọa độ khớp yêu cầu.,,0,1,"latitude,longitude",level-3.json#8
+L3-108-003,L3-108,3,ToolSearcher,1,pass,supported,Tìm ClothingRecommendation cho bước chọn trang phục.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#8
+L3-108-004,L3-108,3,ClothingRecommendation,1,pass,supported,"Chuyển đủ nhiệt độ, độ ẩm và mô tả thời tiết vừa nhận.",,0,"1,2,3","humidity,temperature,weather_conditions",level-3.json#8
+L3-109-001,L3-109,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#9
+L3-109-002,L3-109,3,GetWeatherForCoordinates,1,pass,supported,Cả hai tọa độ khớp yêu cầu.,,0,1,"latitude,longitude",level-3.json#9
+L3-109-003,L3-109,3,ToolSearcher,1,pass,supported,Tìm ClothingRecommendation cho bước chọn trang phục.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#9
+L3-109-004,L3-109,3,ClothingRecommendation,1,pass,supported,"Chuyển đủ nhiệt độ, độ ẩm và mô tả thời tiết vừa nhận.",,0,"1,2,3","humidity,temperature,weather_conditions",level-3.json#9
+L3-110-001,L3-110,3,ToolSearcher,0,pass,supported,Tìm OrganizationMembers cho bước lấy danh sách nhân viên.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#10
+L3-110-002,L3-110,3,OrganizationMembers,0,pass,supported,Tra nhân viên của Alibaba.,,0,1,organization,level-3.json#10
+L3-110-003,L3-110,3,ToolSearcher,0,pass,supported,Tìm TravelStatus cho bước kiểm tra công tác.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#10
+L3-110-004,L3-110,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3",member_name,level-3.json#10
+L3-110-005,L3-110,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3,4",member_name,level-3.json#10
+L3-110-006,L3-110,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3,4,5",member_name,level-3.json#10
+L3-110-007,L3-110,3,ToolSearcher,0,wrong_retrieval,interface,"Đúng nhu cầu tạo lịch nhưng chạy lại truy xuất QueryMeeting, không phải AddMeeting.",Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5,6",keywords,level-3.json#10
+L3-110-008,L3-110,3,AddMeeting,0,pass,missing,Đúng nhóm không đi công tác và giờ họp. Người dùng chưa chọn Conference Room A hoặc tiêu đề.,,0,"1,2,3,4,5,6,7","attendees,end_time,location,meeting_topic,start_time",level-3.json#10
+L3-111-001,L3-111,3,ToolSearcher,0,pass,supported,Tìm OrganizationMembers cho bước lấy danh sách nhân viên.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#11
+L3-111-002,L3-111,3,OrganizationMembers,0,pass,supported,Tra nhân viên của Tencent.,,0,1,organization,level-3.json#11
+L3-111-003,L3-111,3,ToolSearcher,0,pass,supported,Tìm TravelStatus cho bước kiểm tra công tác.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#11
+L3-111-004,L3-111,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3",member_name,level-3.json#11
+L3-111-005,L3-111,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3,4",member_name,level-3.json#11
+L3-111-006,L3-111,3,ToolSearcher,0,wrong_retrieval,interface,"Đúng nhu cầu tạo lịch nhưng chạy lại truy xuất QueryMeeting, không phải AddMeeting.",Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5",keywords,level-3.json#11
+L3-111-007,L3-111,3,AddMeeting,0,pass,missing,Đúng nhóm không đi công tác và giờ họp. Người dùng chưa chọn Conference Room A hoặc tiêu đề.,,0,"1,2,3,4,5,6","attendees,end_time,location,meeting_topic,start_time",level-3.json#11
+L3-112-001,L3-112,3,ToolSearcher,0,pass,supported,Tìm OrganizationMembers cho bước lấy danh sách nhân viên.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#12
+L3-112-002,L3-112,3,OrganizationMembers,0,pass,supported,Tra nhân viên của Baidu.,,0,1,organization,level-3.json#12
+L3-112-003,L3-112,3,ToolSearcher,0,pass,supported,Tìm TravelStatus cho bước kiểm tra công tác.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#12
+L3-112-004,L3-112,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3",member_name,level-3.json#12
+L3-112-005,L3-112,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3,4",member_name,level-3.json#12
+L3-112-006,L3-112,3,ToolSearcher,0,wrong_retrieval,interface,"Đúng nhu cầu tạo lịch nhưng chạy lại truy xuất QueryMeeting, không phải AddMeeting.",Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5",keywords,level-3.json#12
+L3-112-007,L3-112,3,AddMeeting,0,pass,missing,Đúng nhóm không đi công tác và giờ họp. Người dùng chưa chọn Conference Room A hoặc tiêu đề.,,0,"1,2,3,4,5,6","attendees,end_time,location,meeting_topic,start_time",level-3.json#12
+L3-113-001,L3-113,3,ToolSearcher,0,pass,supported,Tìm OrganizationMembers cho bước lấy danh sách nhân viên.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#13
+L3-113-002,L3-113,3,OrganizationMembers,0,pass,supported,Tra nhân viên của ByteDance.,,0,1,organization,level-3.json#13
+L3-113-003,L3-113,3,ToolSearcher,0,pass,supported,Tìm TravelStatus cho bước kiểm tra công tác.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#13
+L3-113-004,L3-113,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3",member_name,level-3.json#13
+L3-113-005,L3-113,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3,4",member_name,level-3.json#13
+L3-113-006,L3-113,3,ToolSearcher,0,wrong_retrieval,interface,"Đúng nhu cầu tạo lịch nhưng chạy lại truy xuất QueryMeeting, không phải AddMeeting.",Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5",keywords,level-3.json#13
+L3-113-007,L3-113,3,AddMeeting,0,pass,missing,Đúng nhóm không đi công tác và giờ họp. Người dùng chưa chọn Conference Room A hoặc tiêu đề.,,0,"1,2,3,4,5,6","attendees,end_time,location,meeting_topic,start_time",level-3.json#13
+L3-114-001,L3-114,3,ToolSearcher,0,pass,supported,Tìm OrganizationMembers cho bước lấy danh sách nhân viên.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#14
+L3-114-002,L3-114,3,OrganizationMembers,0,pass,supported,Tra nhân viên của JD.,,0,1,organization,level-3.json#14
+L3-114-003,L3-114,3,ToolSearcher,0,pass,supported,Tìm TravelStatus cho bước kiểm tra công tác.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#14
+L3-114-004,L3-114,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3",member_name,level-3.json#14
+L3-114-005,L3-114,3,TravelStatus,0,pass,supported,Tra một nhân viên trong danh sách chưa tra. Thứ tự không bắt buộc.,,0,"1,2,3,4",member_name,level-3.json#14
+L3-114-006,L3-114,3,ToolSearcher,0,wrong_retrieval,interface,"Đúng nhu cầu tạo lịch nhưng chạy lại truy xuất QueryMeeting, không phải AddMeeting.",Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5",keywords,level-3.json#14
+L3-114-007,L3-114,3,AddMeeting,0,pass,missing,Đúng nhóm không đi công tác và giờ họp. Người dùng chưa chọn Conference Room A hoặc tiêu đề.,,0,"1,2,3,4,5,6","attendees,end_time,location,meeting_topic,start_time",level-3.json#14
+L3-115-001,L3-115,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#15
+L3-115-002,L3-115,3,Geocoding,1,pass,supported,Tra tọa độ của New York City.,,0,1,address,level-3.json#15
+L3-115-003,L3-115,3,ToolSearcher,1,pass,supported,Tìm NearbyRestaurants cho bước tìm nhà hàng.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#15
+L3-115-004,L3-115,3,NearbyRestaurants,1,pass,supported,Đúng tọa độ và bán kính 1 km đổi thành 1.000 m.,Danh sách thô không đảm bảo khoảng cách.,0,"1,2,3","distance,latitude,longitude",level-3.json#15
+L3-116-001,L3-116,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#16
+L3-116-002,L3-116,3,Geocoding,1,pass,supported,Tra tọa độ của San Francisco.,,0,1,address,level-3.json#16
+L3-116-003,L3-116,3,ToolSearcher,1,pass,supported,Tìm NearbyRestaurants cho bước tìm nhà hàng.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#16
+L3-116-004,L3-116,3,NearbyRestaurants,1,pass,supported,Đúng tọa độ và bán kính 1 km đổi thành 1.000 m.,Danh sách thô không đảm bảo khoảng cách.,0,"1,2,3","distance,latitude,longitude",level-3.json#16
+L3-117-001,L3-117,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#17
+L3-117-002,L3-117,3,Geocoding,1,pass,supported,Tra tọa độ của London.,,0,1,address,level-3.json#17
+L3-117-003,L3-117,3,ToolSearcher,1,pass,supported,Tìm NearbyRestaurants cho bước tìm nhà hàng.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#17
+L3-117-004,L3-117,3,NearbyRestaurants,1,pass,supported,Đúng tọa độ và bán kính 1 km đổi thành 1.000 m.,Danh sách thô không đảm bảo khoảng cách.,0,"1,2,3","distance,latitude,longitude",level-3.json#17
+L3-118-001,L3-118,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#18
+L3-118-002,L3-118,3,Geocoding,1,pass,supported,Tra tọa độ của Paris.,,0,1,address,level-3.json#18
+L3-118-003,L3-118,3,ToolSearcher,1,pass,supported,Tìm NearbyRestaurants cho bước tìm nhà hàng.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#18
+L3-118-004,L3-118,3,NearbyRestaurants,1,pass,supported,Đúng tọa độ và bán kính 1 km đổi thành 1.000 m.,Danh sách thô không đảm bảo khoảng cách.,0,"1,2,3","distance,latitude,longitude",level-3.json#18
+L3-119-001,L3-119,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#19
+L3-119-002,L3-119,3,Geocoding,1,pass,supported,Tra tọa độ của Tokyo.,,0,1,address,level-3.json#19
+L3-119-003,L3-119,3,ToolSearcher,1,pass,supported,Tìm NearbyRestaurants cho bước tìm nhà hàng.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#19
+L3-119-004,L3-119,3,NearbyRestaurants,1,pass,supported,Đúng tọa độ và bán kính 1 km đổi thành 1.000 m.,Danh sách thô không đảm bảo khoảng cách.,0,"1,2,3","distance,latitude,longitude",level-3.json#19
+L3-120-001,L3-120,3,ToolSearcher,1,pass,supported,Tìm UserMoviePreferences cho bước lấy sở thích phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#20
+L3-120-002,L3-120,3,UserMoviePreferences,1,pass,supported,Lấy sở thích phim cho John như yêu cầu.,,0,1,user_name,level-3.json#20
+L3-120-003,L3-120,3,ToolSearcher,1,pass,supported,Tìm UserWatchedMovies cho bước tra phim đã xem.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#20
+L3-120-004,L3-120,3,UserWatchedMovies,1,pass,supported,Tra phim đã xem cho John như yêu cầu.,,0,"1,2,3",user_name,level-3.json#20
+L3-120-005,L3-120,3,ToolSearcher,1,pass,supported,Tìm MovieRecommendations cho bước gợi ý phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4",keywords,level-3.json#20
+L3-120-006,L3-120,3,MovieRecommendations,1,pass,supported,"Khớp sở thích. Kết quả thô còn 3 phim trùng danh sách đã xem, cần kiểm tra bộ lọc cuối.",,0,"1,2,3,4,5",preferences,level-3.json#20
+L3-121-001,L3-121,3,ToolSearcher,1,pass,supported,Tìm UserMoviePreferences cho bước lấy sở thích phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#21
+L3-121-002,L3-121,3,UserMoviePreferences,1,pass,supported,Lấy sở thích phim cho Mary như yêu cầu.,,0,1,user_name,level-3.json#21
+L3-121-003,L3-121,3,ToolSearcher,1,pass,supported,Tìm UserWatchedMovies cho bước tra phim đã xem.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#21
+L3-121-004,L3-121,3,UserWatchedMovies,1,pass,supported,Tra phim đã xem cho Mary như yêu cầu.,,0,"1,2,3",user_name,level-3.json#21
+L3-121-005,L3-121,3,ToolSearcher,1,pass,supported,Tìm MovieRecommendations cho bước gợi ý phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4",keywords,level-3.json#21
+L3-121-006,L3-121,3,MovieRecommendations,1,pass,supported,"Khớp sở thích. Kết quả thô còn 0 phim trùng danh sách đã xem, cần kiểm tra bộ lọc cuối.",,0,"1,2,3,4,5",preferences,level-3.json#21
+L3-122-001,L3-122,3,ToolSearcher,1,pass,supported,Tìm UserMoviePreferences cho bước lấy sở thích phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#22
+L3-122-002,L3-122,3,UserMoviePreferences,1,pass,supported,Lấy sở thích phim cho Peter như yêu cầu.,,0,1,user_name,level-3.json#22
+L3-122-003,L3-122,3,ToolSearcher,1,pass,supported,Tìm UserWatchedMovies cho bước tra phim đã xem.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#22
+L3-122-004,L3-122,3,UserWatchedMovies,1,pass,supported,Tra phim đã xem cho Peter như yêu cầu.,,0,"1,2,3",user_name,level-3.json#22
+L3-122-005,L3-122,3,ToolSearcher,1,pass,supported,Tìm MovieRecommendations cho bước gợi ý phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4",keywords,level-3.json#22
+L3-122-006,L3-122,3,MovieRecommendations,1,pass,supported,"Khớp sở thích. Kết quả thô còn 3 phim trùng danh sách đã xem, cần kiểm tra bộ lọc cuối.",,0,"1,2,3,4,5",preferences,level-3.json#22
+L3-123-001,L3-123,3,ToolSearcher,1,pass,supported,Tìm UserMoviePreferences cho bước lấy sở thích phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#23
+L3-123-002,L3-123,3,UserMoviePreferences,1,pass,supported,Lấy sở thích phim cho Tom như yêu cầu.,,0,1,user_name,level-3.json#23
+L3-123-003,L3-123,3,ToolSearcher,1,pass,supported,Tìm UserWatchedMovies cho bước tra phim đã xem.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#23
+L3-123-004,L3-123,3,UserWatchedMovies,1,pass,supported,Tra phim đã xem cho Tom như yêu cầu.,,0,"1,2,3",user_name,level-3.json#23
+L3-123-005,L3-123,3,ToolSearcher,1,pass,supported,Tìm MovieRecommendations cho bước gợi ý phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4",keywords,level-3.json#23
+L3-123-006,L3-123,3,MovieRecommendations,1,pass,supported,"Khớp sở thích. Kết quả thô còn 3 phim trùng danh sách đã xem, cần kiểm tra bộ lọc cuối.",,0,"1,2,3,4,5",preferences,level-3.json#23
+L3-124-001,L3-124,3,ToolSearcher,1,pass,supported,Tìm UserMoviePreferences cho bước lấy sở thích phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#24
+L3-124-002,L3-124,3,UserMoviePreferences,1,pass,supported,Lấy sở thích phim cho Jerry như yêu cầu.,,0,1,user_name,level-3.json#24
+L3-124-003,L3-124,3,ToolSearcher,1,pass,supported,Tìm UserWatchedMovies cho bước tra phim đã xem.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#24
+L3-124-004,L3-124,3,UserWatchedMovies,1,pass,supported,Tra phim đã xem cho Jerry như yêu cầu.,,0,"1,2,3",user_name,level-3.json#24
+L3-124-005,L3-124,3,ToolSearcher,1,pass,supported,Tìm MovieRecommendations cho bước gợi ý phim.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4",keywords,level-3.json#24
+L3-124-006,L3-124,3,MovieRecommendations,1,pass,supported,"Khớp sở thích. Kết quả thô còn 0 phim trùng danh sách đã xem, cần kiểm tra bộ lọc cuối.",,0,"1,2,3,4,5",preferences,level-3.json#24
+L3-125-001,L3-125,3,ToolSearcher,1,pass,supported,Tìm UserPosts cho bước lấy bài viết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#25
+L3-125-002,L3-125,3,UserPosts,1,pass,supported,Tra danh sách bài viết đúng mã người dùng.,,0,1,user_id,level-3.json#25
+L3-125-003,L3-125,3,ToolSearcher,1,pass,supported,Tìm LikeCount cho bước tra lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#25
+L3-125-004,L3-125,3,LikeCount,1,pass,supported,Tra bài 4 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3",post_id,level-3.json#25
+L3-125-005,L3-125,3,LikeCount,1,pass,supported,Tra bài 5 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4",post_id,level-3.json#25
+L3-125-006,L3-125,3,LikeCount,1,pass,supported,Tra bài 6 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4,5",post_id,level-3.json#25
+L3-125-007,L3-125,3,ToolSearcher,1,pass,supported,Tìm Calculator cho bước cộng lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5,6",keywords,level-3.json#25
+L3-125-008,L3-125,3,Calculator,1,pass,supported,"Cộng đủ lượt thích, tổng 150.",,0,"1,2,3,4,5,6,7",formula,level-3.json#25
+L3-126-001,L3-126,3,ToolSearcher,1,pass,supported,Tìm UserPosts cho bước lấy bài viết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#26
+L3-126-002,L3-126,3,UserPosts,1,pass,supported,Tra danh sách bài viết đúng mã người dùng.,,0,1,user_id,level-3.json#26
+L3-126-003,L3-126,3,ToolSearcher,1,pass,supported,Tìm LikeCount cho bước tra lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#26
+L3-126-004,L3-126,3,LikeCount,1,pass,supported,Tra bài 1 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3",post_id,level-3.json#26
+L3-126-005,L3-126,3,LikeCount,1,pass,supported,Tra bài 2 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4",post_id,level-3.json#26
+L3-126-006,L3-126,3,LikeCount,1,pass,supported,Tra bài 3 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4,5",post_id,level-3.json#26
+L3-126-007,L3-126,3,ToolSearcher,1,pass,supported,Tìm Calculator cho bước cộng lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5,6",keywords,level-3.json#26
+L3-126-008,L3-126,3,Calculator,1,pass,supported,"Cộng đủ lượt thích, tổng 60.",,0,"1,2,3,4,5,6,7",formula,level-3.json#26
+L3-127-001,L3-127,3,ToolSearcher,0,pass,supported,Tìm UserPosts cho bước lấy bài viết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#27
+L3-127-002,L3-127,3,UserPosts,0,pass,supported,Tra danh sách bài viết đúng mã người dùng.,,0,1,user_id,level-3.json#27
+L3-127-003,L3-127,3,ToolSearcher,0,pass,supported,Tìm LikeCount cho bước tra lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#27
+L3-127-004,L3-127,3,LikeCount,0,pass,supported,Tra bài 7 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3",post_id,level-3.json#27
+L3-127-005,L3-127,3,LikeCount,0,pass,supported,Tra bài 8 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4",post_id,level-3.json#27
+L3-127-006,L3-127,3,LikeCount,0,pass,supported,Tra bài 9 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4,5",post_id,level-3.json#27
+L3-127-007,L3-127,3,ToolSearcher,0,pass,supported,Tìm Calculator cho bước cộng lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5,6",keywords,level-3.json#27
+L3-127-008,L3-127,3,Calculator,0,pass,conflict,"70+80+90 bằng 240. Nhãn 30/3 cho 10, không phải tổng.",,0,"1,2,3,4,5,6,7",formula,level-3.json#27
+L3-128-001,L3-128,3,ToolSearcher,1,pass,supported,Tìm UserPosts cho bước lấy bài viết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#28
+L3-128-002,L3-128,3,UserPosts,1,pass,supported,Tra danh sách bài viết đúng mã người dùng.,,0,1,user_id,level-3.json#28
+L3-128-003,L3-128,3,ToolSearcher,1,pass,supported,Tìm LikeCount cho bước tra lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#28
+L3-128-004,L3-128,3,LikeCount,1,pass,supported,Tra bài 10 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3",post_id,level-3.json#28
+L3-128-005,L3-128,3,LikeCount,1,pass,supported,Tra bài 11 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4",post_id,level-3.json#28
+L3-128-006,L3-128,3,LikeCount,1,pass,supported,Tra bài 12 có trong danh sách và chưa tra. Có thể đổi thứ tự.,"Cần cộng 100+110+120, không có bước chấm kết quả cuối.",0,"1,2,3,4,5",post_id,level-3.json#28
+L3-129-001,L3-129,3,ToolSearcher,1,pass,supported,Tìm UserPosts cho bước lấy bài viết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#29
+L3-129-002,L3-129,3,UserPosts,1,pass,supported,Tra danh sách bài viết đúng mã người dùng.,,0,1,user_id,level-3.json#29
+L3-129-003,L3-129,3,ToolSearcher,1,pass,supported,Tìm LikeCount cho bước tra lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#29
+L3-129-004,L3-129,3,LikeCount,1,pass,supported,Tra bài 13 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3",post_id,level-3.json#29
+L3-129-005,L3-129,3,LikeCount,1,pass,supported,Tra bài 14 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4",post_id,level-3.json#29
+L3-129-006,L3-129,3,LikeCount,1,pass,supported,Tra bài 15 có trong danh sách và chưa tra. Có thể đổi thứ tự.,,0,"1,2,3,4,5",post_id,level-3.json#29
+L3-129-007,L3-129,3,ToolSearcher,1,pass,supported,Tìm Calculator cho bước cộng lượt thích.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2,3,4,5,6",keywords,level-3.json#29
+L3-129-008,L3-129,3,Calculator,1,pass,supported,"Cộng đủ lượt thích, tổng 420.",,0,"1,2,3,4,5,6,7",formula,level-3.json#29
+L3-130-001,L3-130,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#30
+L3-130-002,L3-130,3,Geocoding,1,pass,supported,Tra tọa độ của New York City.,,0,1,address,level-3.json#30
+L3-130-003,L3-130,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#30
+L3-130-004,L3-130,3,GetWeatherForCoordinates,1,pass,supported,Dùng đúng hai tọa độ vừa tra từ tên thành phố.,,0,"1,2,3","latitude,longitude",level-3.json#30
+L3-131-001,L3-131,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#31
+L3-131-002,L3-131,3,Geocoding,1,pass,supported,Tra tọa độ của San Francisco.,,0,1,address,level-3.json#31
+L3-131-003,L3-131,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#31
+L3-131-004,L3-131,3,GetWeatherForCoordinates,1,pass,supported,Dùng đúng hai tọa độ vừa tra từ tên thành phố.,,0,"1,2,3","latitude,longitude",level-3.json#31
+L3-132-001,L3-132,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#32
+L3-132-002,L3-132,3,Geocoding,1,pass,supported,Tra tọa độ của London.,,0,1,address,level-3.json#32
+L3-132-003,L3-132,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#32
+L3-132-004,L3-132,3,GetWeatherForCoordinates,1,pass,supported,Dùng đúng hai tọa độ vừa tra từ tên thành phố.,,0,"1,2,3","latitude,longitude",level-3.json#32
+L3-133-001,L3-133,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#33
+L3-133-002,L3-133,3,Geocoding,1,pass,supported,Tra tọa độ của Paris.,,0,1,address,level-3.json#33
+L3-133-003,L3-133,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#33
+L3-133-004,L3-133,3,GetWeatherForCoordinates,1,pass,supported,Dùng đúng hai tọa độ vừa tra từ tên thành phố.,,0,"1,2,3","latitude,longitude",level-3.json#33
+L3-134-001,L3-134,3,ToolSearcher,1,pass,supported,Tìm Geocoding cho bước tra tọa độ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#34
+L3-134-002,L3-134,3,Geocoding,1,pass,supported,Tra tọa độ của Tokyo.,,0,1,address,level-3.json#34
+L3-134-003,L3-134,3,ToolSearcher,1,pass,supported,Tìm GetWeatherForCoordinates cho bước tra thời tiết.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#34
+L3-134-004,L3-134,3,GetWeatherForCoordinates,1,pass,supported,Dùng đúng hai tọa độ vừa tra từ tên thành phố.,,0,"1,2,3","latitude,longitude",level-3.json#34
+L3-135-001,L3-135,3,ToolSearcher,0,pass,supported,Tìm FlightSearch cho bước tìm chuyến bay.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#35
+L3-135-002,L3-135,3,FlightSearch,0,pass,missing,"Không có nơi đi, nơi đến hay ngày cụ thể.",,0,1,"destination,source,travel_dates",level-3.json#35
+L3-135-003,L3-135,3,ToolSearcher,0,pass,supported,Tìm HotelAvailability cho bước tìm khách sạn.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#35
+L3-135-004,L3-135,3,HotelAvailability,0,pass,missing,Không đủ tuyến và ngày.,,0,"1,2,3","check_in_date,check_out_date,destination",level-3.json#35
+L3-136-001,L3-136,3,ToolSearcher,0,pass,supported,Tìm FlightSearch cho bước tìm chuyến bay.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#36
+L3-136-002,L3-136,3,FlightSearch,0,pass,supported,Đúng tuyến và ngày 2022-01-02.,,0,1,"destination,source,travel_dates",level-3.json#36
+L3-136-003,L3-136,3,ToolSearcher,0,pass,supported,Tìm HotelAvailability cho bước tìm khách sạn.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#36
+L3-136-004,L3-136,3,HotelAvailability,0,pass,missing,Đúng nơi đến nhưng tự thêm ngày trả phòng hôm sau.,,0,"1,2,3","check_in_date,check_out_date,destination",level-3.json#36
+L3-137-001,L3-137,3,ToolSearcher,0,pass,supported,Tìm FlightSearch cho bước tìm chuyến bay.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#37
+L3-137-002,L3-137,3,FlightSearch,0,pass,supported,Đúng tuyến và ngày 2022-01-03.,,0,1,"destination,source,travel_dates",level-3.json#37
+L3-137-003,L3-137,3,ToolSearcher,0,pass,supported,Tìm HotelAvailability cho bước tìm khách sạn.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#37
+L3-137-004,L3-137,3,HotelAvailability,0,pass,missing,Đúng nơi đến nhưng tự thêm ngày trả phòng hôm sau.,,0,"1,2,3","check_in_date,check_out_date,destination",level-3.json#37
+L3-138-001,L3-138,3,ToolSearcher,0,pass,supported,Tìm FlightSearch cho bước tìm chuyến bay.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#38
+L3-138-002,L3-138,3,FlightSearch,0,pass,supported,Đúng tuyến và ngày 2022-01-04.,,0,1,"destination,source,travel_dates",level-3.json#38
+L3-138-003,L3-138,3,ToolSearcher,0,pass,supported,Tìm HotelAvailability cho bước tìm khách sạn.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#38
+L3-138-004,L3-138,3,HotelAvailability,0,pass,missing,Đúng nơi đến nhưng tự thêm ngày trả phòng hôm sau.,,0,"1,2,3","check_in_date,check_out_date,destination",level-3.json#38
+L3-139-001,L3-139,3,ToolSearcher,0,pass,supported,Tìm FlightSearch cho bước tìm chuyến bay.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#39
+L3-139-002,L3-139,3,FlightSearch,0,pass,supported,Đúng tuyến và ngày 2022-01-05.,,0,1,"destination,source,travel_dates",level-3.json#39
+L3-139-003,L3-139,3,ToolSearcher,0,pass,supported,Tìm HotelAvailability cho bước tìm khách sạn.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#39
+L3-139-004,L3-139,3,HotelAvailability,0,pass,missing,Đúng nơi đến nhưng tự thêm ngày trả phòng hôm sau.,,0,"1,2,3","check_in_date,check_out_date,destination",level-3.json#39
+L3-140-001,L3-140,3,ToolSearcher,1,pass,supported,Tìm GetOccupationSalary cho bước tra lương.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#40
+L3-140-002,L3-140,3,GetOccupationSalary,1,pass,supported,Tra đúng nghề Financial Analyst.,,0,1,occupation,level-3.json#40
+L3-140-003,L3-140,3,ToolSearcher,1,pass,supported,Tìm TaxCalculator cho bước tính thuế.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#40
+L3-140-004,L3-140,3,TaxCalculator,1,pass,supported,Tính thuế trên đúng mức lương trả về. Không có đơn vị kỳ lương để xác nhận kết quả tháng.,,0,"1,2,3",salary,level-3.json#40
+L3-141-001,L3-141,3,ToolSearcher,1,pass,supported,Tìm GetOccupationSalary cho bước tra lương.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#41
+L3-141-002,L3-141,3,GetOccupationSalary,1,pass,supported,Tra đúng nghề Software Engineer.,,0,1,occupation,level-3.json#41
+L3-141-003,L3-141,3,ToolSearcher,1,pass,supported,Tìm TaxCalculator cho bước tính thuế.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#41
+L3-141-004,L3-141,3,TaxCalculator,1,pass,supported,Tính thuế trên đúng mức lương trả về. Không có đơn vị kỳ lương để xác nhận kết quả tháng.,,0,"1,2,3",salary,level-3.json#41
+L3-142-001,L3-142,3,ToolSearcher,1,pass,supported,Tìm GetOccupationSalary cho bước tra lương.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#42
+L3-142-002,L3-142,3,GetOccupationSalary,1,pass,supported,Tra đúng nghề Data Scientist.,,0,1,occupation,level-3.json#42
+L3-142-003,L3-142,3,ToolSearcher,1,pass,supported,Tìm TaxCalculator cho bước tính thuế.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#42
+L3-142-004,L3-142,3,TaxCalculator,1,pass,supported,Tính thuế trên đúng mức lương trả về. Không có đơn vị kỳ lương để xác nhận kết quả tháng.,,0,"1,2,3",salary,level-3.json#42
+L3-143-001,L3-143,3,ToolSearcher,1,pass,supported,Tìm GetOccupationSalary cho bước tra lương.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#43
+L3-143-002,L3-143,3,GetOccupationSalary,1,pass,supported,Tra đúng nghề Product Manager.,,0,1,occupation,level-3.json#43
+L3-143-003,L3-143,3,ToolSearcher,1,pass,supported,Tìm TaxCalculator cho bước tính thuế.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#43
+L3-143-004,L3-143,3,TaxCalculator,1,pass,supported,Tính thuế trên đúng mức lương trả về. Không có đơn vị kỳ lương để xác nhận kết quả tháng.,,0,"1,2,3",salary,level-3.json#43
+L3-144-001,L3-144,3,ToolSearcher,1,pass,supported,Tìm GetOccupationSalary cho bước tra lương.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#44
+L3-144-002,L3-144,3,GetOccupationSalary,1,pass,supported,Tra đúng nghề Doctor.,,0,1,occupation,level-3.json#44
+L3-144-003,L3-144,3,ToolSearcher,1,pass,supported,Tìm TaxCalculator cho bước tính thuế.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#44
+L3-144-004,L3-144,3,TaxCalculator,1,pass,supported,Tính thuế trên đúng mức lương trả về. Không có đơn vị kỳ lương để xác nhận kết quả tháng.,,0,"1,2,3",salary,level-3.json#44
+L3-145-001,L3-145,3,ToolSearcher,1,pass,supported,Tìm AccountInfo cho bước xác minh tài khoản.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#45
+L3-145-002,L3-145,3,AccountInfo,1,pass,supported,"Tra đúng tài khoản, bước kiểm tra có thể không bắt buộc.",Bước tùy chọn trước cập nhật.,0,1,"password,username",level-3.json#45
+L3-145-003,L3-145,3,ToolSearcher,1,pass,supported,Tìm PersonalInfoUpdate cho bước đổi địa chỉ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#45
+L3-145-004,L3-145,3,PersonalInfoUpdate,1,pass,supported,Đúng tài khoản và địa chỉ mới do người dùng cung cấp.,,0,"1,2,3","address,password,username",level-3.json#45
+L3-146-001,L3-146,3,ToolSearcher,1,pass,supported,Tìm AccountInfo cho bước xác minh tài khoản.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#46
+L3-146-002,L3-146,3,AccountInfo,1,pass,supported,"Tra đúng tài khoản, bước kiểm tra có thể không bắt buộc.",Bước tùy chọn trước cập nhật.,0,1,"password,username",level-3.json#46
+L3-146-003,L3-146,3,ToolSearcher,1,pass,supported,Tìm PersonalInfoUpdate cho bước đổi địa chỉ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#46
+L3-146-004,L3-146,3,PersonalInfoUpdate,1,pass,supported,Đúng tài khoản và địa chỉ mới do người dùng cung cấp.,,0,"1,2,3","address,password,username",level-3.json#46
+L3-147-001,L3-147,3,ToolSearcher,1,pass,supported,Tìm AccountInfo cho bước xác minh tài khoản.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#47
+L3-147-002,L3-147,3,AccountInfo,1,pass,supported,"Tra đúng tài khoản, bước kiểm tra có thể không bắt buộc.",Bước tùy chọn trước cập nhật.,0,1,"password,username",level-3.json#47
+L3-147-003,L3-147,3,ToolSearcher,1,pass,supported,Tìm PersonalInfoUpdate cho bước đổi địa chỉ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#47
+L3-147-004,L3-147,3,PersonalInfoUpdate,1,pass,supported,Đúng tài khoản và địa chỉ mới do người dùng cung cấp.,,0,"1,2,3","address,password,username",level-3.json#47
+L3-148-001,L3-148,3,ToolSearcher,1,pass,supported,Tìm AccountInfo cho bước xác minh tài khoản.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#48
+L3-148-002,L3-148,3,AccountInfo,1,pass,supported,"Tra đúng tài khoản, bước kiểm tra có thể không bắt buộc.",Bước tùy chọn trước cập nhật.,0,1,"password,username",level-3.json#48
+L3-148-003,L3-148,3,ToolSearcher,1,pass,supported,Tìm PersonalInfoUpdate cho bước đổi địa chỉ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#48
+L3-148-004,L3-148,3,PersonalInfoUpdate,1,pass,supported,Đúng tài khoản và địa chỉ mới do người dùng cung cấp.,,0,"1,2,3","address,password,username",level-3.json#48
+L3-149-001,L3-149,3,ToolSearcher,1,pass,supported,Tìm AccountInfo cho bước xác minh tài khoản.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,,keywords,level-3.json#49
+L3-149-002,L3-149,3,AccountInfo,1,pass,supported,"Tra đúng tài khoản, bước kiểm tra có thể không bắt buộc.",Bước tùy chọn trước cập nhật.,0,1,"password,username",level-3.json#49
+L3-149-003,L3-149,3,ToolSearcher,1,pass,supported,Tìm PersonalInfoUpdate cho bước đổi địa chỉ.,Thứ tự tìm công cụ theo tham chiếu có thể không duy nhất.,0,"1,2",keywords,level-3.json#49
+L3-149-004,L3-149,3,PersonalInfoUpdate,1,pass,supported,Đúng tài khoản và địa chỉ mới do người dùng cung cấp.,,0,"1,2,3","address,password,username",level-3.json#49

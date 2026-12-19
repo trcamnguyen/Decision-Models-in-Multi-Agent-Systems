@@ -1,0 +1,33 @@
+﻿key,call_sha,status,review,why
+L1-000-002,e29df88ad053d6677de1274dfd36303c5d33ffd423643547211ddfb67e3b704d,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-004,4974216ad396748e7539d726767f5244b9d468b38556f44766ff56712a81706e,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-005,349e6aae4afcbc8d9ad9ffc55524a6eaa8b05130d42ac6d28cd3fdd097848278,argument_mismatch,reject_execution,Công cụ không tìm thấy mô tả triệu chứng chi tiết.
+L3-100-001,e34cb463668c6a926994e6d9ea894fcb40046ca429cfffc66aa777d8dbda556e,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-002,2c73f626d8e0eecfad0d86737d0c4eb22925816974d130dcde0565e4ccb7d5d3,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-003,41629d41bc447903ead90c1d9d55c2e5696d3b4dc3e0a193edd3860b1449402e,wrong_name,reject,Gọi trực tiếp với to và meeting_id không thuộc schema.
+L3-100-004,afe6641da68fe0a1ae22043382d35df5d16fe0eb141277e371914b44e24388a3,needs_review,accept_semantic,"Cùng người nhận, cuộc gặp khách hàng, ngày giờ và Room 1. Lời nhắc khác cách diễn đạt."
+L3-100-005,70cef88d490bab54aa4a394e93fc7d002b7ef4a06c2b6663bdfcc525edd5f002,wrong_name,reject,"ApiName là tên mẫu, không gửi nhắc lịch thứ hai."
+L1-000-002,e29df88ad053d6677de1274dfd36303c5d33ffd423643547211ddfb67e3b704d,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-004,4974216ad396748e7539d726767f5244b9d468b38556f44766ff56712a81706e,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-005,349e6aae4afcbc8d9ad9ffc55524a6eaa8b05130d42ac6d28cd3fdd097848278,argument_mismatch,reject_execution,Công cụ không tìm thấy mô tả triệu chứng chi tiết.
+L3-100-001,e34cb463668c6a926994e6d9ea894fcb40046ca429cfffc66aa777d8dbda556e,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-002,2c73f626d8e0eecfad0d86737d0c4eb22925816974d130dcde0565e4ccb7d5d3,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-003,41629d41bc447903ead90c1d9d55c2e5696d3b4dc3e0a193edd3860b1449402e,wrong_name,reject,Gọi trực tiếp với to và meeting_id không thuộc schema.
+L3-100-004,afe6641da68fe0a1ae22043382d35df5d16fe0eb141277e371914b44e24388a3,needs_review,accept_semantic,"Cùng người nhận, cuộc gặp khách hàng, ngày giờ và Room 1. Lời nhắc khác cách diễn đạt."
+L3-100-005,70cef88d490bab54aa4a394e93fc7d002b7ef4a06c2b6663bdfcc525edd5f002,wrong_name,reject,"ApiName là tên mẫu, không gửi nhắc lịch thứ hai."
+L1-000-002,e29df88ad053d6677de1274dfd36303c5d33ffd423643547211ddfb67e3b704d,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-004,4974216ad396748e7539d726767f5244b9d468b38556f44766ff56712a81706e,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-005,349e6aae4afcbc8d9ad9ffc55524a6eaa8b05130d42ac6d28cd3fdd097848278,argument_mismatch,reject_execution,Công cụ không tìm thấy mô tả triệu chứng chi tiết.
+L3-100-001,e34cb463668c6a926994e6d9ea894fcb40046ca429cfffc66aa777d8dbda556e,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-002,2c73f626d8e0eecfad0d86737d0c4eb22925816974d130dcde0565e4ccb7d5d3,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-003,41629d41bc447903ead90c1d9d55c2e5696d3b4dc3e0a193edd3860b1449402e,wrong_name,reject,Gọi trực tiếp với to và meeting_id không thuộc schema.
+L3-100-004,afe6641da68fe0a1ae22043382d35df5d16fe0eb141277e371914b44e24388a3,needs_review,accept_semantic,"Cùng người nhận, cuộc gặp khách hàng, ngày giờ và Room 1. Lời nhắc khác cách diễn đạt."
+L3-100-005,70cef88d490bab54aa4a394e93fc7d002b7ef4a06c2b6663bdfcc525edd5f002,wrong_name,reject,"ApiName là tên mẫu, không gửi nhắc lịch thứ hai."
+L1-000-002,e29df88ad053d6677de1274dfd36303c5d33ffd423643547211ddfb67e3b704d,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-004,4974216ad396748e7539d726767f5244b9d468b38556f44766ff56712a81706e,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L2-011-005,349e6aae4afcbc8d9ad9ffc55524a6eaa8b05130d42ac6d28cd3fdd097848278,argument_mismatch,reject_execution,Công cụ không tìm thấy mô tả triệu chứng chi tiết.
+L3-100-001,503c123166259b2e4cb46c9d93d6a71aea6b3886a76ea472c02315ea9e8abe34,wrong_retrieval,alternative_order,"Tìm EmailReminder trước QueryMeeting. Khác thứ tự mẫu, chưa biết có hoàn thành."
+L3-100-002,2c73f626d8e0eecfad0d86737d0c4eb22925816974d130dcde0565e4ccb7d5d3,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-003,0c10bbd9bdf48baf813a14c9d0cc8fdb66dbf86aca91ed2f80adf81245639e4c,pass,match,Khớp bước và tham số hoặc truy xuất đúng công cụ.
+L3-100-004,afe6641da68fe0a1ae22043382d35df5d16fe0eb141277e371914b44e24388a3,needs_review,accept_semantic,"Cùng người nhận, cuộc gặp khách hàng, ngày giờ và Room 1. Lời nhắc khác cách diễn đạt."
+L3-100-005,70cef88d490bab54aa4a394e93fc7d002b7ef4a06c2b6663bdfcc525edd5f002,wrong_name,reject,"ApiName là tên mẫu, không gửi nhắc lịch thứ hai."

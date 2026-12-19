@@ -1,0 +1,82 @@
+{
+ "stamp": "4c0ea1aae1891708f893da3eec044519d6345330e0152773f370da1a6a08b274",
+ "replay": {
+  "pass": 437,
+  "invalid_arguments": 3,
+  "wrong_retrieval": 7
+ },
+ "retained": {
+  "pass": 347
+ },
+ "reverse": {
+  "pass": 347
+ },
+ "controls": {
+  "wrong_name": {
+   "False": 347
+  },
+  "junk": {
+   "False": 347
+  },
+  "duplicate": {
+   "False": 347
+  },
+  "extra_field": {
+   "False": 347
+  },
+  "two_calls": {
+   "False": 347
+  },
+  "missing_field": {
+   "False": 604
+  },
+  "changed_field": {
+   "False": 581,
+   "None": 23
+  },
+  "wrong_password": {
+   "False": 40
+  },
+  "wrong_formula": {
+   "False": 11
+  },
+  "wrong_account": {
+   "False": 4
+  },
+  "wrong_message": {
+   "None": 6
+  }
+ },
+ "extras": {
+  "valid/case_scene/pass": 3,
+  "valid/unordered_measurements/argument_mismatch": 9,
+  "invalid/wrong_measurement/argument_mismatch": 9,
+  "valid/case_symptom/pass": 11,
+  "valid/trim_question/argument_mismatch": 3,
+  "valid/padded_name/argument_mismatch": 6,
+  "valid/case_stock/pass": 4,
+  "valid/extra_parentheses/argument_mismatch": 11,
+  "valid/full_date/pass": 6,
+  "alias/doctor_title/argument_mismatch": 3,
+  "valid/reversed_product/argument_mismatch": 1,
+  "valid/meeting_search/pass": 1,
+  "other_order/email_first/wrong_retrieval": 1,
+  "invalid/cancel_instead_of_remind/needs_review": 6,
+  "valid/paraphrased_reminder/needs_review": 6,
+  "invalid/other_recipient/argument_mismatch": 6,
+  "invalid/other_distance/argument_mismatch": 5,
+  "invalid/wrong_user/argument_mismatch": 5,
+  "other_order/unqueried_post/argument_mismatch": 8,
+  "invalid/repeat_post/argument_mismatch": 8,
+  "valid/reversed_sum/argument_mismatch": 3,
+  "invalid/wrong_salary/argument_mismatch": 5
+ },
+ "historical": {
+  "pass": 16,
+  "argument_mismatch": 4,
+  "wrong_name": 7,
+  "needs_review": 4,
+  "wrong_retrieval": 1
+ },
+ "unchanged": true
+}

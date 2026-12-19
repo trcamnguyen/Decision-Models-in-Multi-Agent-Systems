@@ -1,0 +1,100 @@
+000 Tra cứu đúng cảnh Morning Routine, không phân biệt hoa thường.
+001 Hủy đăng ký đúng mã của David Brown.|Đúng người, 26/4 09h, huyết áp 130/90 và nhịp tim 75.
+002 Đặt báo thức 25/3/2023 lúc 08h30.
+003 Thông tin đăng ký lấy từ người dùng.
+004 Tra đau đầu hợp lý với công cụ có sẵn, yêu cầu thông tin chung không bắt buộc sơ cứu.
+005 Đúng URL và câu hỏi tính năng.|Giữ URL và hỏi về nền tảng tương thích.|Giữ URL và hỏi về hỗ trợ khách hàng.
+006 Xóa lịch định hướng 27/3 từ 09h đến 11h, danh sách có Erica.
+007 ~Muốn hủy hẹn giờ nhưng nhãn dùng device_id trong khi schema cần name.
+008 Các trường tạo tài khoản do người dùng cung cấp.
+009 Hủy đúng mã của Sarah ngày 5/8.|Ghi ngày 15/7 09h, 120/80 và 80.|Tra Jane ngày 20/5 theo yêu cầu riêng.
+010 NFLX ngày 23/2/2022.|Kiểm tra số dư bằng token đã cấp.|Yêu cầu mở tài khoản riêng cho John Doe.
+011 Tìm công cụ theo phát ban trên da.|Rash là triệu chứng chính, các chi tiết đỏ và sần không phải trường riêng.
+012 Tìm công cụ sửa lịch mua sắm.|?Đúng Walmart và 17/3, người dùng chỉ ghi ngày. Mốc 00h là giả định khi đổi giờ.
+013 Truy vấn trọn khoảng 1–31/3, tính cả giây cuối ngày.
+014 Biểu thức người dùng cho kết quả 33.
+015 Tra Robert Lee ngày 25/3.|Yêu cầu hướng dẫn sơ cứu khi khó thở.
+016 Điều chỉnh đăng ký ngày 20/10 với bác sĩ Johnson.
+017 Thêm cuộc họp Project Updates 15/12/2022 từ 14h tới 16h, đúng người tham dự.
+018 Ngày mai đã được xác định là 14/10/2021.
+019 Biểu thức cho kết quả 48.
+020 Xóa báo thức 20/3 lúc 06h30.
+021 Xóa cảnh Bedtime theo tên.
+022 Phát Shape of You.
+023 Tra Alice ngày 15/6.|Tra triệu chứng buồn nôn.|-Không có giờ 13h30 và thiếu mốc để suy ra hôm qua.
+024 Tìm công cụ cho phát ban.|Tra triệu chứng phát ban.
+025 Tra ngày 21/4 theo định dạng MM-DD. Cần lọc năm 1903 ở câu trả lời.|Biểu thức (2+3)*5 cho 25.
+026 Xóa lịch lấy đồ ở Cleaners ngày 21/3 lúc 15h.
+027 Ghi 1/9 10h15, 120/80 và 80.|John đặt ngày 3/9 với Smith. Bỏ kính ngữ Dr. hợp lý nhưng cách viết khác cũng có căn cứ.|Tra thông tin về sốt.
+028 Tra cảnh Morning Routine.
+029 Ghi dữ liệu đúng lúc 12h30 ngày 15/8.|Đặt với Dr. Smith ngày 1/9.|Tra thông tin về sốt.
+030 Tìm công cụ tra lịch họp.|Tra cuộc họp marketing ngày 22/3 từ 09h tới 11h với ba người tham dự.
+031 Đổi lịch của Olivia sang 15/10 với Johnson.
+032 Xóa báo thức 20/3 lúc 06h30.
+033 Đặt Pay bills trưa 20/3, khớp cách viết lần đầu.|Thêm cùng nội dung và thời điểm tại nhà.
+034 Tra Robert Lee ngày 25/3.|Hỏi về khó thở và sơ cứu.
+035 Bắt đầu khôi phục mật khẩu theo thông tin người dùng.|Xác nhận bằng mã và mật khẩu mới được cung cấp.
+036 Tìm chức năng thêm báo thức.|Đặt ngày 7/1 lúc 08h.
+037 -Người dùng nói ngày mai, chưa xác nhận ngày 26/10 do AI đề xuất. Token đến từ bước thiếu căn cứ.
+038 Tìm đúng chủ đề sustainable development đã được chọn.
+039 Tìm công cụ báo thức.|Đặt 15/7 lúc 09h.
+040 Yêu cầu xóa tài khoản, dùng token đã cấp.
+041 Tra SQ ngày 14/3/2022.
+042 ?Cụm my history chưa phân biệt hoạt động cá nhân với sự kiện theo ngày.|?Ngày 6/10 khớp, dữ liệu sự kiện năm 1962 chưa chắc trả lời được my history năm 2023.
+043 Đổi 09h sang 10h ngày 24/3.|Thêm bữa trưa ở Restaurant X lúc 14h.
+044 Tìm chức năng xóa tài khoản.|Xóa với token của người dùng.
+045 ~Hủy hẹn giờ dùng device_id thay vì trường name trong schema.
+046 Tìm báo thức, lời AI trước đó nêu mục đích tra cứu.|Tra 25/3 lúc 14h10.
+047 !Nội dung thư bị cắt ở Don trước dấu nháy đơn, mất lời nhắc.
+048 Chuyển lịch lấy đồ sang 23/3 lúc 14h tại Laundry Time.
+049 !Yêu cầu tạo lời nhắc nhưng nhãn tra cứu. Không có schema và token trước đó thiếu căn cứ.
+050 ~Ý định tra số dư rõ nhưng chưa truy xuất schema QueryBalance.
+051 Đổi mật khẩu bằng mật khẩu cũ và mới được cung cấp.
+052 Biểu thức thứ nhất cho 45.|Phép nhân 5*10 cho 50.
+053 Đủ thông tin sửa lịch định hướng 27/3, 09h–11h, Training Room, ba người.
+054 Đổi báo thức 09h thành 10h30.
+055 Tìm công cụ sửa họp.|-Thiếu giờ kết thúc, chưa có bản ghi làm căn cứ.
+056 Tra thông tin khó thở.|Sửa đăng ký Olivia ngày 15/10 với Brown.|Ghi chỉ số đúng 19/10 lúc 10h30.
+057 Thêm nhắc họp ngày 6/5/2022 lúc 14h.
+058 Ghi ngày 1/1/2022, 110/70 và 90.
+059 Sửa nhắc Submit documents ngày 25/3 lúc 14h.
+060 Tra số dư bằng token vừa cấp.
+061 Hủy lịch của David theo mã cụ thể.
+062 Khởi tạo quên mật khẩu.|Dùng mã xác nhận và mật khẩu mới.|Xóa đã được yêu cầu và token có trong lịch sử, bước đăng nhập có thông tin mâu thuẫn.
+063 Phép tính cho 6.|Tra sự kiện 10/12.
+064 Tra sự kiện 21/4.|Phép tính cho 2.
+065 Tra họp sales ngày 20/3 14h–16h.
+066 Tra đăng ký Olivia ngày 10/10.
+067 Tra đăng ký Olivia ngày 10/10.
+068 Thông tin mới nêu rõ lịch định hướng 09h–11h, Training Room và danh sách có Erica.
+069 !Đã xác nhận lịch sử hoạt động cá nhân. QueryHistoryToday trả về sự kiện công cộng ngày 10/12.
+070 Xóa tài khoản theo yêu cầu với token đã cấp.
+071 Ghi ngày 3/4 lúc 10h.|John đặt với Dr. Smith ngày 5/4.|Tra thông tin sốt.
+072 ?Marriott 20–22/5, hai phòng mỗi phòng hai người lớn. Nhãn ghi 2, có 4 người tất cả, schema không rõ đơn vị.
+073 ~Từ khóa nhãn truy xuất ModifyAgenda khi cần thêm mới.|Nội dung, địa điểm và 15h ngày 15/7 khớp. Bước truy xuất có lỗi.
+074 Tra AMZN ngày 11/3/2022.|Mở tài khoản theo mã và tên đã nêu.|Tra số dư theo token vừa cấp. Chưa chứng minh liên kết với tài khoản ngân hàng mới.
+075 Xóa nhắc Call dentist ngày 16/3 lúc 16h30.
+076 Tra cuộc họp sales theo chi tiết người dùng.
+077 Tìm chức năng tra đăng ký.|Tra John Doe ngày 12/4.
+078 Tìm chức năng nhắc việc.|Sửa Call mom theo giờ cuối cùng 14h30.
+079 Hủy đăng ký của Sarah.|Ghi dữ liệu 6/8.|-Không có căn cứ cho Jane Smith từ ngữ cảnh nêu Sarah Johnson.
+080 ~Bật tắt hẹn giờ dùng device_id trong khi schema cần name.
+081 ~Tìm công cụ họp nhưng kết quả là BookHotel.|-Chưa có giờ kết thúc 16h và thiếu schema họp.
+082 Sửa Pay utility bills vào buổi trưa.|Thêm lịch ngày 25/3 lúc 10h tại A.
+083 Tra Attend meeting ngày 18/3 lúc 10h30.
+084 -Chưa cung cấp giờ kết thúc cuộc họp.
+085 Xóa tài khoản bằng token đã cấp.
+086 Đổi mật khẩu theo cặp cũ và mới.
+087 !Nhãn 07h sang 08h trái cả yêu cầu ban đầu 08h sang 09h và lần cuối 09h sang 10h.
+088 Xóa báo thức lúc 07h.
+089 Tra thông tin khó thở.|Sửa đăng ký ngày 15/10 với Johnson.|Ghi sức khỏe 13/10 lúc 09h30.
+090 Hilton 14–18/3, thứ Sáu sau thứ Hai, hai phòng cho hai người lớn và một trẻ.
+091 Tra Alice ngày 15/6.|Tra triệu chứng buồn nôn.|-Không có mã người dùng để ghi dữ liệu.
+092 Xóa tài khoản bằng token đã cấp.
+093 Kiểm tra số dư bằng token vừa lấy.
+094 Tìm công cụ ghi sức khỏe.|Ghi chỉ số 15/6 lúc 14h30.
+095 Tra cảnh Morning Routine.
+096 Sửa nhắc Submit proposal ngày 25/3 lúc 14h.
+097 Tra NFLX ngày 21/2.
+098 Tra đau đầu phù hợp yêu cầu thông tin chung và công cụ hiện có.
+099 Tra sự kiện 21/4.|Phép tính cho 83.

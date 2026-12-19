@@ -1,1 +1,8 @@
 laya_td_mbpp_pilot/
+.env
+.env.*
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+routerlab/runs/

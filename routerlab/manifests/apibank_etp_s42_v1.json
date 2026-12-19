@@ -1,0 +1,1054 @@
+{
+  "seed": 42,
+  "source": "5835091bfa603b5b46cf60667a51b7a8440586c42c84e9e3f1ea722d72062fb8",
+  "episodes": [
+    {
+      "episode": "L1-000",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-001",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-002",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-003",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-004",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-005",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "document_fallback",
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-006",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-007",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-008",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-009",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-010",
+      "level": 1,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L2-011",
+      "level": 2,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L2-012",
+      "level": 2,
+      "points": 3,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-013",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-014",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-015",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-016",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-017",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-018",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-019",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-020",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-021",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-022",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-023",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L2-024",
+      "level": 2,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-025",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "ignored_year"
+      ]
+    },
+    {
+      "episode": "L1-026",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-027",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-028",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-029",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L2-030",
+      "level": 2,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L1-031",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-032",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-033",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "ground_truth",
+        "unchanged_state"
+      ]
+    },
+    {
+      "episode": "L1-034",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-035",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L2-036",
+      "level": 2,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L1-037",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-038",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L2-039",
+      "level": 2,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L1-040",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-041",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L2-042",
+      "level": 2,
+      "points": 2,
+      "excluded": [
+        "ground_truth",
+        "ignored_year"
+      ]
+    },
+    {
+      "episode": "L1-043",
+      "level": 1,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L2-044",
+      "level": 2,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L1-045",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L2-046",
+      "level": 2,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L1-047",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-048",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L2-049",
+      "level": 2,
+      "points": 2,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L2-050",
+      "level": 2,
+      "points": 2,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-051",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-052",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-053",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "unchanged_state"
+      ]
+    },
+    {
+      "episode": "L1-054",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L2-055",
+      "level": 2,
+      "points": 3,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-056",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-057",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-058",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-059",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-060",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-061",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-062",
+      "level": 1,
+      "points": 4,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-063",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "ignored_year"
+      ]
+    },
+    {
+      "episode": "L1-064",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "ignored_year"
+      ]
+    },
+    {
+      "episode": "L1-065",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-066",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-067",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-068",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "unchanged_state"
+      ]
+    },
+    {
+      "episode": "L1-069",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "ground_truth",
+        "ignored_year"
+      ]
+    },
+    {
+      "episode": "L1-070",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-071",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-072",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L2-073",
+      "level": 2,
+      "points": 3,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-074",
+      "level": 1,
+      "points": 4,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-075",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-076",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L2-077",
+      "level": 2,
+      "points": 2,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L2-078",
+      "level": 2,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L1-079",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-080",
+      "level": 1,
+      "points": 1,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L2-081",
+      "level": 2,
+      "points": 3,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-082",
+      "level": 1,
+      "points": 3,
+      "excluded": []
+    },
+    {
+      "episode": "L1-083",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-084",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-085",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-086",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-087",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-088",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-089",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-090",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-091",
+      "level": 1,
+      "points": 3,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L1-092",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L1-093",
+      "level": 1,
+      "points": 2,
+      "excluded": []
+    },
+    {
+      "episode": "L2-094",
+      "level": 2,
+      "points": 2,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L1-095",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-096",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "unchanged_state"
+      ]
+    },
+    {
+      "episode": "L1-097",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "incomplete_reference"
+      ]
+    },
+    {
+      "episode": "L1-098",
+      "level": 1,
+      "points": 1,
+      "excluded": []
+    },
+    {
+      "episode": "L1-099",
+      "level": 1,
+      "points": 2,
+      "excluded": [
+        "ignored_year"
+      ]
+    },
+    {
+      "episode": "L3-100",
+      "level": 3,
+      "points": 5,
+      "excluded": []
+    },
+    {
+      "episode": "L3-101",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "incomplete_reference"
+      ]
+    },
+    {
+      "episode": "L3-102",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "incomplete_reference"
+      ]
+    },
+    {
+      "episode": "L3-103",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-104",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-105",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-106",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-107",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-108",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-109",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-110",
+      "level": 3,
+      "points": 8,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-111",
+      "level": 3,
+      "points": 7,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-112",
+      "level": 3,
+      "points": 7,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-113",
+      "level": 3,
+      "points": 7,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-114",
+      "level": 3,
+      "points": 7,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-115",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "restaurant_distance"
+      ]
+    },
+    {
+      "episode": "L3-116",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "restaurant_distance"
+      ]
+    },
+    {
+      "episode": "L3-117",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "restaurant_distance"
+      ]
+    },
+    {
+      "episode": "L3-118",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "restaurant_distance"
+      ]
+    },
+    {
+      "episode": "L3-119",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "restaurant_distance"
+      ]
+    },
+    {
+      "episode": "L3-120",
+      "level": 3,
+      "points": 6,
+      "excluded": []
+    },
+    {
+      "episode": "L3-121",
+      "level": 3,
+      "points": 6,
+      "excluded": []
+    },
+    {
+      "episode": "L3-122",
+      "level": 3,
+      "points": 6,
+      "excluded": []
+    },
+    {
+      "episode": "L3-123",
+      "level": 3,
+      "points": 6,
+      "excluded": []
+    },
+    {
+      "episode": "L3-124",
+      "level": 3,
+      "points": 6,
+      "excluded": []
+    },
+    {
+      "episode": "L3-125",
+      "level": 3,
+      "points": 8,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L3-126",
+      "level": 3,
+      "points": 8,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L3-127",
+      "level": 3,
+      "points": 8,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-128",
+      "level": 3,
+      "points": 6,
+      "excluded": []
+    },
+    {
+      "episode": "L3-129",
+      "level": 3,
+      "points": 8,
+      "excluded": [
+        "equivalent_rejected"
+      ]
+    },
+    {
+      "episode": "L3-130",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-131",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-132",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-133",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-134",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-135",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-136",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-137",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-138",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-139",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "ground_truth"
+      ]
+    },
+    {
+      "episode": "L3-140",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "salary_period"
+      ]
+    },
+    {
+      "episode": "L3-141",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "salary_period"
+      ]
+    },
+    {
+      "episode": "L3-142",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "salary_period"
+      ]
+    },
+    {
+      "episode": "L3-143",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "salary_period"
+      ]
+    },
+    {
+      "episode": "L3-144",
+      "level": 3,
+      "points": 4,
+      "excluded": [
+        "salary_period"
+      ]
+    },
+    {
+      "episode": "L3-145",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-146",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-147",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-148",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    },
+    {
+      "episode": "L3-149",
+      "level": 3,
+      "points": 4,
+      "excluded": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "aggregation_cases": 256,
+  "checked_replay_records": 347,
+  "negatives": {
+    "False": 2975,
+    "None": 29
+  },
+  "probes": 120,
+  "probe_review": {
+    "normalized_match": 25,
+    "equivalent_rejected": 25,
+    "negative_rejected": 38,
+    "execution_failed": 8,
+    "alias": 3,
+    "other_order": 9,
+    "negative_deferred": 6,
+    "valid_deferred": 6
+  },
+  "equivalent_rejected_by_case": {
+    "unordered_measurements": 9,
+    "trim_question": 3,
+    "padded_name": 6,
+    "extra_parentheses": 3,
+    "reversed_product": 1,
+    "reversed_sum": 3
+  },
+  "affected_keys": 22,
+  "smoke_review": {
+    "match": 16,
+    "reject_execution": 4,
+    "reject": 7,
+    "accept_semantic": 4,
+    "alternative_order": 1
+  }
+}

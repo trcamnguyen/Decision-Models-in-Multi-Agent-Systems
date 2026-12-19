@@ -1,0 +1,1220 @@
+{
+  "L1-150": {
+    "source": "level-1-given-desc/AddAgenda-AddAlarm-GetUserToken-level-2-1.jsonl",
+    "sha256": "b196ea47c5af7e9d0787390eb21b433c54462677daf5499c68db4c58fbcab5a5",
+    "public_sha": "d5f1be9aae5ce409f1e55a92391e30bdd40c222edd49736868473e268a960775",
+    "steps": 3,
+    "excluded": []
+  },
+  "L1-151": {
+    "source": "level-1-given-desc/AddAgenda-AddMeeting-GetUserToken-level-2-3.jsonl",
+    "sha256": "ab9c5e21116a005a5c7634f0439d5281c19d0bb38224a5997b7e4c4723052078",
+    "public_sha": "e9241be2ad68825145662757725885054e0ee4b16f42c57d0dcb3c2777fab6ed",
+    "steps": 2,
+    "excluded": [
+      "credentials_missing_from_user"
+    ]
+  },
+  "L1-152": {
+    "source": "level-1-given-desc/AddAgenda-AddMeeting-GetUserToken-level-2-4.jsonl",
+    "sha256": "1b0511ddb660764363006ca4000902ed515dae673ceb1a4ff7188411aa0bd529",
+    "public_sha": "3d4eee74778f5f44caebd958d5871bd459e98954f9839eb094a49f8331119d0a",
+    "steps": 2,
+    "excluded": [
+      "credentials_missing_from_user"
+    ]
+  },
+  "L1-153": {
+    "source": "level-1-given-desc/AddAgenda-level-1-1.jsonl",
+    "sha256": "80e998544395ebbdc5ebe95d69cf1246eed11de43f7c8a0466e25e7166d860e3",
+    "public_sha": "adfb4b4c859a73d74bba6689b59fdd856ecbb6687ba5c5453145d26a92cfa272",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-154": {
+    "source": "level-1-given-desc/AddAgenda-level-1-2.jsonl",
+    "sha256": "f1da8093005c0a1520fe22e3d7fb0ed3de0eea301b821f592c9b3895fd3d6ab0",
+    "public_sha": "246f67c51eb649ceebbc4cc7868ea57127a6a665161792b4cd792fe34a664035",
+    "steps": 2,
+    "excluded": [
+      "credentials_missing_from_user"
+    ]
+  },
+  "L1-155": {
+    "source": "level-1-given-desc/AddReminder-level-1-1.jsonl",
+    "sha256": "5dc56d3bf112191c4d5e3d48ced6c045f73be6472f58861dd84beb8558eb3609",
+    "public_sha": "233448bcb9665a51271ff020e1b5aad7b8c135f4f28610aee29423f327919a60",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-156": {
+    "source": "level-1-given-desc/AddReminder-level-1-2.jsonl",
+    "sha256": "dfe9ac8593b72aeabf26db57809ea00d0d6257536fe98326a3f5fb6f087b3b0c",
+    "public_sha": "d9e453cf5b5dad9a3aba8b450e695167f1805a9f143afc68482ac586969ba543",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-157": {
+    "source": "level-1-given-desc/AppointmentRegistration-level-1-1.jsonl",
+    "sha256": "22e921f81f5ca5a28eb5170f945dec141b4a0a3b64931a1422afe968a41255b4",
+    "public_sha": "feb8c5adc46fc1a4f4569f7e6a35851a2bdd645d10100d67f078b298e8722e65",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-158": {
+    "source": "level-1-given-desc/AppointmentRegistration-level-1-2.jsonl",
+    "sha256": "7f0abf09cba630aee65f5dd2598fd98b14ee93f2c7d94a50e779d214e6b0e4ef",
+    "public_sha": "8c784e245dd2673425a217a0702c4d3572dbaa2aed11e32b229e5378b999a3b9",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-159": {
+    "source": "level-1-given-desc/AppointmentRegistration-level-1-3.jsonl",
+    "sha256": "f18e58e8f414188585bf4aa56919dcf54d36c8b0b60d28df6a18856192bd0c27",
+    "public_sha": "21570df98bc30291b9d53f6fe4e96af4bb44e0c087e40e044fdf43074b6c7758",
+    "steps": 1,
+    "excluded": [
+      "requested_time_not_supported_by_appointment_schema"
+    ]
+  },
+  "L1-160": {
+    "source": "level-1-given-desc/BookHotel-level-1-1.jsonl",
+    "sha256": "0c58c5da70b6cb4211a62bde82ab5caf72fb05a441cc1fabfb5a62eb98637ebb",
+    "public_sha": "dc41742aca319f67dd5af3de02fc0868197be3d1c4d284cea4b3c90d894ef1a8",
+    "steps": 1,
+    "excluded": [
+      "price_requested_but_only_order_id_available"
+    ]
+  },
+  "L1-161": {
+    "source": "level-1-given-desc/BookHotel-level-1-2.jsonl",
+    "sha256": "b2494de3751f6c08f7eac20dd2112f7c81aefba3892348d290c23c9a1d13dbc2",
+    "public_sha": "ae27fc5e4edd66fb3b658829cef16d4ed4cc487e7cbf8d1059eee80b9ac3f268",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-162": {
+    "source": "level-1-given-desc/BookHotel-level-1-5.jsonl",
+    "sha256": "28bd144f083ed1d0840c6ec34323defaee8d5467e90eb1851252b17004f71d29",
+    "public_sha": "884d66b60f0891b216e760ce4a42f2ddc957c7513c1e5c7a4721c9ca7263d4a1",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-163": {
+    "source": "level-1-given-desc/Calculator-QueryHistoryToday-level-2-2.jsonl",
+    "sha256": "f26d22f8330db5a0e96a8437d5a1214d4fd2e20c051eeb5ffd2f9a18e2fb385f",
+    "public_sha": "ae726e640fe533262147211fa0d3fa9ab9ab9f5b13222739fdb5395ea9d570c4",
+    "steps": 2,
+    "excluded": [
+      "history_query_ignores_year"
+    ]
+  },
+  "L1-164": {
+    "source": "level-1-given-desc/CancelRegistration-level-1-1.jsonl",
+    "sha256": "4a6517bbd5c8009043c2901376d770fb96a1b07459086efad0d992efbb5aacd6",
+    "public_sha": "2a483f692fd5508080c8470650f18e7e184723d407362b5b13f6aea3c843cd80",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-165": {
+    "source": "level-1-given-desc/CancelRegistration-level-1-2.jsonl",
+    "sha256": "ee00e5378fb10afb8beb90f1b06a8ff6df187e29907e3e99013f04f5d67b0814",
+    "public_sha": "14049a1d3372f74560db422636613bdeb6e25eacf4a1a36aa9f12ac2ee70748a",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-166": {
+    "source": "level-1-given-desc/CancelRegistration-level-1-3.jsonl",
+    "sha256": "e03ce08c598ad3ad6855c68535f9d686dc81067e1c40054e073570a2f69d82ec",
+    "public_sha": "aba9760e8f1cc33884f745df040adb1d1014fe02ba0ec1e78fb8ee75006a14f8",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-167": {
+    "source": "level-1-given-desc/CancelRegistration-RecordHealthData-level-2-1.jsonl",
+    "sha256": "fc6129e4fa2533159ba25442575ebb28d03db3c370f17c87f1dbee239fef57f2",
+    "public_sha": "7e8e3784e01c1fc2f975c8cc5c968deaa7e261c329a6ff2c0fc7a585d3733c51",
+    "steps": 2,
+    "excluded": [
+      "missing_date_or_time_anchor",
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-168": {
+    "source": "level-1-given-desc/CancelRegistration-RecordHealthData-level-2-3.jsonl",
+    "sha256": "1fef1b6df5ec0af4ace7070a95921f048892eb3fc7d6a0fae65737f15b40dfe1",
+    "public_sha": "ba7e129ecd878f60b30c9dca059f446fbc6f6f4bf57f6e8469220ee97378f521",
+    "steps": 2,
+    "excluded": [
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-169": {
+    "source": "level-1-given-desc/CancelRegistration-RecordHealthData-level-2-4.jsonl",
+    "sha256": "3dbab9f5b5620798dc8037bd3054b1ca44166106dfcc34a42576167011fa2e53",
+    "public_sha": "f74730ee2ae1ab1d7438af5371e747128f3f593029b7f20738907abd3416e813",
+    "steps": 2,
+    "excluded": [
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-170": {
+    "source": "level-1-given-desc/CancelTimedSwitch-level-1-2.jsonl",
+    "sha256": "9af024789721acb32a6ca1a885314c83697d38b0d5af2163aa3f65c3c29f9af4",
+    "public_sha": "704f654e07910be6a6b5dbca5878f7796df1c64f89653e2db7a45935e8ddbd7f",
+    "steps": 1,
+    "excluded": [
+      "device_id_schema"
+    ]
+  },
+  "L1-171": {
+    "source": "level-1-given-desc/CancelTimedSwitch-level-1-3.jsonl",
+    "sha256": "65d3a8677a5d7fb3a7a97236a2c57fc61b2576b3c5ac30801ccb64bf28761f99",
+    "public_sha": "ef2671f1a2ce46c25a0b802949265fe1ddbffcdb04089d085c43b5c8d99e36a1",
+    "steps": 1,
+    "excluded": [
+      "device_id_schema"
+    ]
+  },
+  "L1-172": {
+    "source": "level-1-given-desc/CancelTimedSwitch-level-1-4.jsonl",
+    "sha256": "0e3149bb43809efb53c347e8974f8de6311527e103c4c6f95e48210b61f66313",
+    "public_sha": "86dec8496154fc4e371bd890bda458695ffe60687e3497fe4c7f17f9802aba88",
+    "steps": 1,
+    "excluded": [
+      "device_id_schema"
+    ]
+  },
+  "L1-173": {
+    "source": "level-1-given-desc/DeleteAccount-level-1-1.jsonl",
+    "sha256": "b32fe8557941e8fb8d655b50623e6cfeffca7b7bff7ef3c85210d597d742922b",
+    "public_sha": "f18a700b18d1616d4fd0d26759501751057dac57e6c1c1317c00662b37a975b8",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-174": {
+    "source": "level-1-given-desc/DeleteAccount-level-1-2.jsonl",
+    "sha256": "f23afed5041ad47f7b4fd70df42ad7462971a1e2e76abb08efb57a71ebae64a9",
+    "public_sha": "6a6a734b4dd6740c4425b1d4a14182fdbb302c7b73690f1e6f44acd71b370194",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-175": {
+    "source": "level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-3.jsonl",
+    "sha256": "4d15e78bb18a1bf29209a2d92a807b13814f8fcfb4c82cc1e66211344212b6e4",
+    "public_sha": "6181b89a5289e6e75e330e37e02dd7a169059f95a3fec31e481e906a21487b2b",
+    "steps": 2,
+    "excluded": [
+      "email_used_as_username_without_link"
+    ]
+  },
+  "L1-176": {
+    "source": "level-1-given-desc/DeleteAccount-ModifyPassword-GetUserToken-level-2-5.jsonl",
+    "sha256": "298d161e7b564e3d55b4f7edd600866ea8b3167e40d5e80c16eee2b731080005",
+    "public_sha": "e93df8f4a1d27f533fc696df93aa41c47363db0bdba17dbc9f9970697fb10c69",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-177": {
+    "source": "level-1-given-desc/DeleteAccount-RegisterUser-ForgotPassword-GetUserToken-level-2-1.jsonl",
+    "sha256": "c4aee20295bc2965afae9bacd0055e0a969adaf5b60009dbc10e8d72eee12f7d",
+    "public_sha": "4fd904ae04c91a8ef2d5ac75f636f154dcf0921985d9a474926c227836d50d0f",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-178": {
+    "source": "level-1-given-desc/DeleteAccount-RegisterUser-ForgotPassword-GetUserToken-level-2-2.jsonl",
+    "sha256": "c184cbed2bfd9169cafbd4c03af12a166e347282c21c2455250591ce211ad27c",
+    "public_sha": "6c9ffbcb1e32214c165d9ff6a2853f91fd8ce985245f7f174041507ba878473d",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-179": {
+    "source": "level-1-given-desc/DeleteAgenda-AddAlarm-DeleteMeeting-GetUserToken-level-2-2.jsonl",
+    "sha256": "56374d3d8b687ffdc063361234efb9dd4b9197061337b8e4cc5e48b23849a0b8",
+    "public_sha": "fc21fb0a27a1a5a5343e1128efae447949030d5a9550076d7fd12b66416d7439",
+    "steps": 2,
+    "excluded": [
+      "credentials_missing_from_user"
+    ]
+  },
+  "L1-180": {
+    "source": "level-1-given-desc/DeleteAgenda-level-1-1.jsonl",
+    "sha256": "9b5f7fb451e0ed859c336f31a9a74d8d67d4eb7fbac52cdd9ea4674ebc54836e",
+    "public_sha": "1f80e73176c2a01bdf99894f09172a754a64e9d9ff872b960617ef39ec104420",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-181": {
+    "source": "level-1-given-desc/DeleteAlarm-AddAgenda-GetUserToken-level-2-2.jsonl",
+    "sha256": "18a8df4aec06096a6568acaa953fa0b0feb0528f066ea1f1bfcdba609c229a30",
+    "public_sha": "2ebf6d088f7ba53a915997abace470e874cf9b12018a7006007b7a039c070d97",
+    "steps": 3,
+    "excluded": []
+  },
+  "L1-182": {
+    "source": "level-1-given-desc/DeleteScene-level-1-2.jsonl",
+    "sha256": "72dcf36ad5d66c83741d0abeb8074be0d8420e16ddd9bef7d5a76adbb4b9a2e4",
+    "public_sha": "7245b80bceb018df2a94faa018016450e2740f4b5170a19189daf879c9ac603b",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-183": {
+    "source": "level-1-given-desc/DeleteScene-level-1-3.jsonl",
+    "sha256": "4aabbc09736f866ce525cec7e81167d1cce3effc5120b85103bce74529245564",
+    "public_sha": "31eebdb35bb8793a15ea11d635c94e8651363056567345dd190923a9f63a167b",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-184": {
+    "source": "level-1-given-desc/DocumentQA-level-1-2.jsonl",
+    "sha256": "6893536bad3042140e51ca1fcd2ba630ab0a92ed419c92b62ea4ecfa905bd1f9",
+    "public_sha": "114043edf65f0a9ded2dd03bfc8caa20b9858082cebc06086956d5d99b1a0b63",
+    "steps": 1,
+    "excluded": [
+      "document_fallback"
+    ]
+  },
+  "L1-185": {
+    "source": "level-1-given-desc/DocumentQA-level-1-3.jsonl",
+    "sha256": "15a75c337c9ec27106e51b4242d05ef341979db85308ef3e57a6e61b16b15d44",
+    "public_sha": "7153880a6295fa4d4d5cfaab0e0d0cd495a9521fb35ba9fd6b35f0eec8c701fa",
+    "steps": 1,
+    "excluded": [
+      "document_fallback"
+    ]
+  },
+  "L1-186": {
+    "source": "level-1-given-desc/DocumentQA-level-1-4.jsonl",
+    "sha256": "9b4860b950b17afe6ae5427eedeedd652565c8989968356f82379fd23c51dc82",
+    "public_sha": "0ba80b36fb0c2c2108101d40fc06a1aa05f79de166f68b8f9b08cda93bf8c30a",
+    "steps": 3,
+    "excluded": [
+      "document_fallback"
+    ]
+  },
+  "L1-187": {
+    "source": "level-1-given-desc/EmergencyKnowledge-ModifyRegistration-RecordHealthData-level-2-1.jsonl",
+    "sha256": "626375d1371cd5dbc8c0dce8506f4a2608514d8ce703f1f19d3e80a1585d37f3",
+    "public_sha": "446a9b705275f0535e3f51ec0374c73491e81e6c84c20aa7eaf11694300fbdc6",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-188": {
+    "source": "level-1-given-desc/ForgotPassword-level-1-1.jsonl",
+    "sha256": "0c1494d6bad0fb96610b3caee4c11f0ce280ae84508252bb759628d13f898724",
+    "public_sha": "631e48fe4831a1f1c1f6fb142a92e54a879fd76c95e1ed982f3ecec38a80262b",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-189": {
+    "source": "level-1-given-desc/ForgotPassword-RegisterUser-DeleteAccount-GetUserToken-level-2-1.jsonl",
+    "sha256": "f2882c6025ba7d3c5846fb6ea61f887044abf48293cf710fa5f3903c8aadc893",
+    "public_sha": "62ec5a2889efe3ffc5f59f5a8cab1ef7018552d2481aa731d762bd51183df5d7",
+    "steps": 5,
+    "excluded": []
+  },
+  "L1-190": {
+    "source": "level-1-given-desc/GetReminder-level-1-1.jsonl",
+    "sha256": "d9b25bf5239be00c5e5ac40166766c7e8a2b9668b77d85591f7e914aa1c8d513",
+    "public_sha": "f3554aa7b8b978c38ef87e9a056ba6ce16d97cd22f87bf2c52de3b74fd986012",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-191": {
+    "source": "level-1-given-desc/GetReminder-level-1-2.jsonl",
+    "sha256": "11457754029e345f3ae9af404543cd834a640658b0b7584d34bbe94df3d2e208",
+    "public_sha": "bb7a264e4314dec00822fcd92c0da5fc75db20c27043c32a8abbcaf1128f5a63",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-192": {
+    "source": "level-1-given-desc/GetToday-level-1-1.jsonl",
+    "sha256": "677136330c5907afcb6da73c46ac501d3c5070fc9982383f48cf92118a4213c4",
+    "public_sha": "94d0b87db2402bce0e71d0cb1503faf1ff7663da156384ecfa8f710810567076",
+    "steps": 1,
+    "excluded": [
+      "null_input_incompatible_with_validated_v1"
+    ]
+  },
+  "L1-193": {
+    "source": "level-1-given-desc/GetToday-level-1-2.jsonl",
+    "sha256": "f2b73d2efc02df4126ddb634aa096eaa5ec05b682a99fcf01719dba421001b11",
+    "public_sha": "8df2ba387599f922fe08f7e1d4e9cd397b9134c42fd4571d80f226e75eda8139",
+    "steps": 1,
+    "excluded": [
+      "null_input_incompatible_with_validated_v1"
+    ]
+  },
+  "L1-194": {
+    "source": "level-1-given-desc/GetToday-level-1-3.jsonl",
+    "sha256": "8cbd979ddd51154937959b59168191ea58241688f01d72d8fbe3775b91990066",
+    "public_sha": "fc3bc9b94217f61b5c55f6da9ebd0eb582dc51fe2b3a905b56617f24d24370a7",
+    "steps": 1,
+    "excluded": [
+      "null_input_incompatible_with_validated_v1"
+    ]
+  },
+  "L1-195": {
+    "source": "level-1-given-desc/GetToday-level-1-4.jsonl",
+    "sha256": "3d165396d49cbf693fb5e98cc1f1ab18c72a5b2128a2b02710ecffbe858aaac3",
+    "public_sha": "2837dc86a2ceb18c3ef2220ff63dd59db865cfc89d8097d90e18b1bbc3e3c649",
+    "steps": 1,
+    "excluded": [
+      "null_input_incompatible_with_validated_v1"
+    ]
+  },
+  "L1-196": {
+    "source": "level-1-given-desc/GetToday-ModifyMeeting-ModifyAlarm-GetUserToken-level-2-1.jsonl",
+    "sha256": "f51c9aac14bcd225082a7b08be54c4a178659f02123437520af72c4e4a4dd905",
+    "public_sha": "1a0e7e4bf62b41f2842d7995029fbd42249b6fa749be8e4d7bfe3c4aa157c4fa",
+    "steps": 5,
+    "excluded": [
+      "null_input_incompatible_with_validated_v1",
+      "unchanged_state"
+    ]
+  },
+  "L1-197": {
+    "source": "level-1-given-desc/GetToday-ModifyMeeting-ModifyAlarm-GetUserToken-level-2-2.jsonl",
+    "sha256": "9152ebd4baa49e95fb19c83faca710178f638a9d064989138030a0cbdd41bc12",
+    "public_sha": "31fb46794af262d227b6b92d90cb2805b6407cdc08ae84bcded1eb6b0da3549e",
+    "steps": 4,
+    "excluded": [
+      "null_input_incompatible_with_validated_v1",
+      "unchanged_state"
+    ]
+  },
+  "L1-198": {
+    "source": "level-1-given-desc/ImageCaption-level-1-1.jsonl",
+    "sha256": "d18d4fee10021a77afc5e861970b00301f05050117e27c51c308d387cf1af683",
+    "public_sha": "d3e3ea6c290a2c4bb198962f769c0a513f94c377eeabea5ebb2db5b321244694",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-199": {
+    "source": "level-1-given-desc/ModifyAgenda-level-1-1.jsonl",
+    "sha256": "766c4eaa201f0100e9cda31310566e87d2a64d408e02583551d4853ba2b90162",
+    "public_sha": "42e9d0077875081904e0ba4d77984c5e499577885fe32be5b8fb02b653de7668",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-200": {
+    "source": "level-1-given-desc/ModifyAlarm-level-1-1.jsonl",
+    "sha256": "705c7e44a81c605deca528f2a3531c19e139c764a0f1e8d5030b71f8cd14df7d",
+    "public_sha": "18f922b355353abfe6b60a0fa73948237ed839d25e75212d9d034987afca3723",
+    "steps": 2,
+    "excluded": [
+      "unlabelled_old_and_new_alarm_times"
+    ]
+  },
+  "L1-201": {
+    "source": "level-1-given-desc/ModifyPassword-ForgotPassword-DeleteAccount-GetUserToken-level-2-2.jsonl",
+    "sha256": "292879ead40fde0f424e7a07faddf0a38108cfe1909379717119089dabbc9bef",
+    "public_sha": "d741541331ab47ecb71501c6dbdc05473808e10172a33d919c325db1fcfcd019",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-202": {
+    "source": "level-1-given-desc/ModifyPassword-level-1-1.jsonl",
+    "sha256": "f28730927cb35f9531ba480aaec7e3e43277a790a45e77f1218ff99e627affac",
+    "public_sha": "ae4c64f00bb0d692830041346c39eb34bbee90584078546a95f4b1186c6b3671",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-203": {
+    "source": "level-1-given-desc/ModifyPassword-level-1-2.jsonl",
+    "sha256": "0bfca2acb003ca115313ceb97ff612587e176c7e657f09fa72575a981feebeb8",
+    "public_sha": "c529aff84d1569ae74a867823f8893002db176205cc945102520b91538d97b98",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-204": {
+    "source": "level-1-given-desc/ModifyPassword-RegisterUser-GetUserToken-level-2-1.jsonl",
+    "sha256": "f3a5108bcb2a0485e26d4b0201fe618b3f7ef11592936d6064dc1149fe113ae1",
+    "public_sha": "3f74436245081ce49b3ce982cb31ea9f6d3347eb5895330a3cdb694ae5952c33",
+    "steps": 2,
+    "excluded": [
+      "credentials_missing_from_user"
+    ]
+  },
+  "L1-205": {
+    "source": "level-1-given-desc/ModifyRegistration-EmergencyKnowledge-level-2-1.jsonl",
+    "sha256": "10bf1f317967e59749d78eea5754d852e7fb0ef426057040a4d6575499a88f0e",
+    "public_sha": "c7f75d3aebc8a21e088768cf988ad3f83d4603dbc4644b7fdaa9f62603afd318",
+    "steps": 3,
+    "excluded": []
+  },
+  "L1-206": {
+    "source": "level-1-given-desc/ModifyRegistration-EmergencyKnowledge-level-2-2.jsonl",
+    "sha256": "24f187e272dad895c7c0d50aef8586ecce501eefee0dc38d7f9dff7d8fafbb03",
+    "public_sha": "0a249b85601faf3102c02b7197aa5d13617fbbbfda42fd6f5f1db9d0120b667a",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-207": {
+    "source": "level-1-given-desc/ModifyRegistration-EmergencyKnowledge-level-2-3.jsonl",
+    "sha256": "5269e6d89400a07c4479849b09988f18c4f695aac1f507a3edfaf2e7c0bd206d",
+    "public_sha": "fa02d8ea7481ed3f1a68c28f8ba776766ae93085643348b7095dafaf4f9aa55c",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-208": {
+    "source": "level-1-given-desc/ModifyRegistration-EmergencyKnowledge-level-2-4.jsonl",
+    "sha256": "25f0b0d3405639369b65d89fa40292b0985ee4a283ba6b3409cf2dbbed27e147",
+    "public_sha": "0d170355ebafb43f2bd92a22776351d6ec55587b3619ed14c89f7f707e3958e6",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-209": {
+    "source": "level-1-given-desc/ModifyRegistration-level-1-3.jsonl",
+    "sha256": "2b2c026d260451af8cb013f39f409649306fba31b7031b3dab18a3fe5e41fe2a",
+    "public_sha": "e3c6d4cd54eaa6db9ae42ffaf69682b925ceb04b9bfbfd18f8d4320b45a52088",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-210": {
+    "source": "level-1-given-desc/ModifyRegistration-level-1-4.jsonl",
+    "sha256": "18debdd60a9e58c402534c6aa30f6de768e5cef73f50b8abbd361c8dd7211871",
+    "public_sha": "f8159e99f1908d8b5200e559af3daf61fa117209743f8fb3965d8068d0eb9668",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-211": {
+    "source": "level-1-given-desc/ModifyRegistration-level-1-5.jsonl",
+    "sha256": "96c3b8bb6c74ecf0e295a48c71d9d27f6d9f9f9aba6e83242a4241bd6040abf1",
+    "public_sha": "291df40753715c3305a3ec32c0aa6ea1cc2a211371fcdbac7626b961a490f6c3",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-212": {
+    "source": "level-1-given-desc/ModifyRegistration-QueryHealthData-CancelRegistration-level-2-1.jsonl",
+    "sha256": "0aa748676c72098912d71eac678739ba6c5138d90a22bf49132c848c40ad4511",
+    "public_sha": "d302ad5453cd1b79191389954e9571e73a654345f55b04d6115248ce07ede5e6",
+    "steps": 3,
+    "excluded": []
+  },
+  "L1-213": {
+    "source": "level-1-given-desc/ModifyRegistration-QueryHealthData-CancelRegistration-level-2-2.jsonl",
+    "sha256": "b723e438e342e834caf8aee948605066f2d2e93f681143105e6625af2fd458ec",
+    "public_sha": "e4564577ad51e1642bfbe91504d6adb03f0b44145ab7aea16fead6c89fc27826",
+    "steps": 3,
+    "excluded": [
+      "cancel_instead_but_reference_modifies_another_appointment"
+    ]
+  },
+  "L1-214": {
+    "source": "level-1-given-desc/ModifyReminder-AddAgenda-DeleteAgenda-GetUserToken-level-2-1.jsonl",
+    "sha256": "1ad176f4c176e099c1896d5a489a6e0a658917b59df9c4e2ff3547f547b13b19",
+    "public_sha": "e5c9a8e27428ddb00cb7a0c88ef071a5a9787da6fb87c14bca8a3f8448622beb",
+    "steps": 5,
+    "excluded": [
+      "unchanged_state"
+    ]
+  },
+  "L1-215": {
+    "source": "level-1-given-desc/ModifyReminder-AddAgenda-DeleteAgenda-GetUserToken-level-2-2.jsonl",
+    "sha256": "b5e71a592e7def4687ce9d7ed88ed0424825876cc4b61e394801d0be6f955a4c",
+    "public_sha": "e7345b9dce96aad62f4591cecaa34834dd8a586e392ee3bde451f345b5966c65",
+    "steps": 5,
+    "excluded": [
+      "unchanged_state"
+    ]
+  },
+  "L1-216": {
+    "source": "level-1-given-desc/ModifyReminder-AddAgenda-GetUserToken-level-2-2.jsonl",
+    "sha256": "319ef5c39eeaa682e348df9b2604dc7a24de3450146ac1b0697788d6696e20fa",
+    "public_sha": "819b399946b97080ccf5d06526a9e2c5ae5e90ee7b690cbfab94b206f3b1439e",
+    "steps": 2,
+    "excluded": [
+      "credentials_missing_from_user",
+      "unchanged_state"
+    ]
+  },
+  "L1-217": {
+    "source": "level-1-given-desc/ModifyReminder-level-1-3.jsonl",
+    "sha256": "326e76015f2339df8c075538667b4f7bde02dc6417aa8fc4987a80a94c7c136f",
+    "public_sha": "2e9eb313c58618de0356ae8a4c64be141c1ee973231c3e84fd955b37ba6be98a",
+    "steps": 2,
+    "excluded": [
+      "unchanged_state"
+    ]
+  },
+  "L1-218": {
+    "source": "level-1-given-desc/OpenBankAccount-level-1-1.jsonl",
+    "sha256": "8ee2f95aa639d68d53efc0594884fa501e14c761b347bfa2727da936d4009e24",
+    "public_sha": "d689266694fcd8bed34bd43096b2bbaee9cb34e177edbd4b04bf91e56cc6a574",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-219": {
+    "source": "level-1-given-desc/OpenBankAccount-level-1-2.jsonl",
+    "sha256": "cdef8fb103ffdb8fb1ae79bbd5ab3b62e14bde80cda72076d8b256a46c837d22",
+    "public_sha": "342875183d9383fefbd5e6041cbc5512930a38030273512baeaa628bde5b21b5",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-220": {
+    "source": "level-1-given-desc/OpenBankAccount-level-1-3.jsonl",
+    "sha256": "7381e4bbca93e38851a4d4e2dc911353f819ab2893064cbda6fcadba02d04fb0",
+    "public_sha": "deca5e741b327fca0dd9b44d4f5b7d99f10f5444de5e8e794cbfef31754dfbeb",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-221": {
+    "source": "level-1-given-desc/OpenBankAccount-level-1-4.jsonl",
+    "sha256": "fe5bb2d8398f2c71f026498ba736a48b433b50b450edfedda25566b51894c6c5",
+    "public_sha": "0e9a6acfb5ea3ae52b2035c2c6cd0d2b8c9318e453383eb6301e2ff7bcc82331",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-222": {
+    "source": "level-1-given-desc/OpenBankAccount-level-1-5.jsonl",
+    "sha256": "0e0b973dbcefdb7d37aee7ba5e6fa6647c9df08a884b178ee64d866e87a09ed8",
+    "public_sha": "8bda9bc4a2c3333ede9bb15ae15c352e0f73b5292d2c523d6d753c46950eba7b",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-223": {
+    "source": "level-1-given-desc/OpenBankAccount-QueryBalance-QueryStock-GetUserToken-level-2-2.jsonl",
+    "sha256": "eef6e33f5c4c3ce9a2a3a19c69dbc0b49cf72cde210f3e15d0fa2b12970d4009",
+    "public_sha": "66ef3b9303381266a28f564c43d9a1239a3d834813a76b0f28c5f7b79a84c40d",
+    "steps": 4,
+    "excluded": []
+  },
+  "L1-224": {
+    "source": "level-1-given-desc/OpenBankAccount-QueryStock-level-2-1.jsonl",
+    "sha256": "e2461cd75c5f50347d8581daee448948c1c6686b03d2b5f54969640721c71943",
+    "public_sha": "b6938984ef78783ccb5459aa94f9cf8411e895c3599e55fd372f4b6071eb40a0",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-225": {
+    "source": "level-1-given-desc/OpenBankAccount-QueryStock-QueryBalance-GetUserToken-level-2-1.jsonl",
+    "sha256": "edfce62f557bee28757f31dfca2334b08409970495e02548b48a3d11bfdf3ebc",
+    "public_sha": "e429171cafabfa24cbbc132f12cd28cba3caeaac8f031b5e197eb6e553d97940",
+    "steps": 4,
+    "excluded": [
+      "stock_year_mismatch"
+    ]
+  },
+  "L1-226": {
+    "source": "level-1-given-desc/PlayMusic-level-1-1.jsonl",
+    "sha256": "4110e17ccaaf01797561ea499578f5931e1551d13413b06e18e2a4a301b9eb62",
+    "public_sha": "ea074b49d6ad480d509249e7f072ec9064871c518fa9561b64906c7e766c1990",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-227": {
+    "source": "level-1-given-desc/PlayMusic-level-1-3.jsonl",
+    "sha256": "4f8e4df2178e1eede7d9ac191d52bceb551267de1f2b9f39b1eaccfb528c442e",
+    "public_sha": "1ccb7c8ef67648b022f0e2df7884e52d4d57363ddd3f579f5ddde069650fb6fc",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-228": {
+    "source": "level-1-given-desc/QueryAgenda-level-1-1.jsonl",
+    "sha256": "adfc615537b632c269a5b21b607ee6913c42b87e3080b0d0b86f38b483f8a756",
+    "public_sha": "d3f111909025a0f27bd3532c335cd0619b14304f66b25fa258dbd382bf24ba37",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-229": {
+    "source": "level-1-given-desc/QueryAlarm-level-1-1.jsonl",
+    "sha256": "02ba892a4c4b0b0f5db1b5b0fc92572b3010584f30d7035b0f379f744445f124",
+    "public_sha": "5f015e874a82a0863f6bae98d1e491b553b40fdf023279fb1b996e06b01d37d2",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-230": {
+    "source": "level-1-given-desc/QueryBalance-OpenBankAccount-QueryStock-GetUserToken-level-2-1.jsonl",
+    "sha256": "40b028fe5cba9768d2ce54b97959122f4cc10d067872f8a91d9cf38021c649a4",
+    "public_sha": "f7d9ef38a8b02736f1545e37c306f28e0576b028139592abb59549b7280a182d",
+    "steps": 3,
+    "excluded": [
+      "incomplete_reference"
+    ]
+  },
+  "L1-231": {
+    "source": "level-1-given-desc/QueryBalance-QueryStock-OpenBankAccount-GetUserToken-level-2-1.jsonl",
+    "sha256": "14dd9e30550009c015631d1cd0cd2546a9c4a652d380f90df77a05803fcd773f",
+    "public_sha": "f1c8bf7c498108612ee67e45abd33ad1b9ce80afb22568caae0523cd6b959ed9",
+    "steps": 4,
+    "excluded": []
+  },
+  "L1-232": {
+    "source": "level-1-given-desc/QueryBalance-QueryStock-OpenBankAccount-GetUserToken-level-2-2.jsonl",
+    "sha256": "4554323334d41cab26327a5d5ac9914e33815c1a1f30cacbdcbf8baed1bdab8e",
+    "public_sha": "42f371ee183656d1741a8b216f323aabab0bf1eb136c4ccfa78350332a36960b",
+    "steps": 4,
+    "excluded": []
+  },
+  "L1-233": {
+    "source": "level-1-given-desc/QueryHealthData-CancelRegistration-SymptomSearch-level-2-1.jsonl",
+    "sha256": "574e7be95223506179ad5eb6e15d5c375110575c78b4aa71c6a88a20f5635b8d",
+    "public_sha": "ffe01ddfc5c1a40863092cd6e1eb77e4f85bfce22215e3a3e094df0482a10718",
+    "steps": 3,
+    "excluded": []
+  },
+  "L1-234": {
+    "source": "level-1-given-desc/QueryHealthData-level-1-2.jsonl",
+    "sha256": "8bdcc0d0f5b8aeb37feebf4e64e8ff1a61fd7ebad3a49d7d358dcf3178f28ad1",
+    "public_sha": "d0879bda6b371293640480aa925510911bdfe71a15b075f85979fdc407fec76d",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-235": {
+    "source": "level-1-given-desc/QueryHistoryToday-Calculator-level-2-4.jsonl",
+    "sha256": "bcef29cf6d21f8e6cbc82d0f842e30e54c04f95a552a2abb5a23f770c2481c5d",
+    "public_sha": "00cadf701b9f4e3fcbb988a755a78b208f1f042e7a78acc6686957c299462f22",
+    "steps": 1,
+    "excluded": [
+      "history_query_ignores_year"
+    ]
+  },
+  "L1-236": {
+    "source": "level-1-given-desc/QueryHistoryToday-level-1-1.jsonl",
+    "sha256": "dd82cd97a199d9c619395a4f3887c0529735cf901aac60c43714618a4dae8730",
+    "public_sha": "99b99855a8db1e1a9cf7583a385b8cf4c971bb8750ec87c571151ac0660f9322",
+    "steps": 1,
+    "excluded": [
+      "history_query_ignores_year",
+      "personal_history_ambiguous"
+    ]
+  },
+  "L1-237": {
+    "source": "level-1-given-desc/QueryHistoryToday-level-1-2.jsonl",
+    "sha256": "07367922ab5644d81600085921a0b4d0727b5e570362d9d61cd29075a66e2a69",
+    "public_sha": "5cdd418b21cc7fb3880b3349eaa5c8d0acd22386b5ca669493f0c0e60986d00b",
+    "steps": 1,
+    "excluded": [
+      "history_query_ignores_year"
+    ]
+  },
+  "L1-238": {
+    "source": "level-1-given-desc/QueryMeeting-level-1-1.jsonl",
+    "sha256": "4f64f44469ccbbfacd2a56d1630cce0ce6787af73cfff9f7f597cc67b32835fe",
+    "public_sha": "18a1897a64876ff3883206131fc0a092f881db069be8c227e2bc7e3e449b87cc",
+    "steps": 2,
+    "excluded": [
+      "missing_attendees_or_end_time"
+    ]
+  },
+  "L1-239": {
+    "source": "level-1-given-desc/QueryRegistration-AppointmentRegistration-level-2-1.jsonl",
+    "sha256": "e4ca26090f75fbbdc365fa7b328897ea5aad9adb63d0de0ad03b5b1317b8ff18",
+    "public_sha": "0e9979a44ce34d0797ce16a8b9ebefbf1aa7bfc59090ed33a67691ab1a0b218e",
+    "steps": 2,
+    "excluded": [
+      "requested_time_not_supported_by_appointment_schema",
+      "equivalent_padded_name_rejected"
+    ]
+  },
+  "L1-240": {
+    "source": "level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-3.jsonl",
+    "sha256": "3eb7012723b52212e5f16dc79c45d43ae5a96d5f32c2b7bd9797918a8859c8af",
+    "public_sha": "e99ca0ba84aeed938f893bc4ce4dcc18561e5e0bfe14aa382bb7d8a15a20fc4a",
+    "steps": 2,
+    "excluded": [
+      "equivalent_padded_name_rejected"
+    ]
+  },
+  "L1-241": {
+    "source": "level-1-given-desc/QueryRegistration-EmergencyKnowledge-level-2-4.jsonl",
+    "sha256": "c0a6c071cdd48279c18d430565781b65befae3a609b6e8a272999e9ae89e9b28",
+    "public_sha": "40af2d0ace65a4219ffee7e608ad5dfc2d693f2fc7c644fd8a5ae5a0aa6fbffd",
+    "steps": 2,
+    "excluded": [
+      "equivalent_padded_name_rejected"
+    ]
+  },
+  "L1-242": {
+    "source": "level-1-given-desc/QueryRegistration-level-1-1.jsonl",
+    "sha256": "522a80982351f612683c98223565c1093289ba1aebb7177fcbe0d86f5ba1f017",
+    "public_sha": "dae471647947766546087f4ff409674d620c3a54ebf3edb6cafa8cdceae338ff",
+    "steps": 1,
+    "excluded": [
+      "equivalent_padded_name_rejected"
+    ]
+  },
+  "L1-243": {
+    "source": "level-1-given-desc/QueryRegistration-level-1-2.jsonl",
+    "sha256": "25d9fe3a2b82f878195d1cade02a720efc50f44a0c6cc782ea305ffd13c5dacd",
+    "public_sha": "d62d5ea57dbc34292897fbea33b70af5e91006a92da9fea0a10356545cbe3f77",
+    "steps": 1,
+    "excluded": [
+      "equivalent_padded_name_rejected"
+    ]
+  },
+  "L1-244": {
+    "source": "level-1-given-desc/QueryRegistration-level-1-4.jsonl",
+    "sha256": "9e12ef4b4e1a184fda40567ee03819d62ecf3b51ee379fe066b9e5ee42ee9c6b",
+    "public_sha": "28fd69fd58c186c6c10061afeb66469bc431e250fdd690a8d803de6fbaf92b6a",
+    "steps": 1,
+    "excluded": [
+      "equivalent_padded_name_rejected"
+    ]
+  },
+  "L1-245": {
+    "source": "level-1-given-desc/QueryReminder-level-1-1.jsonl",
+    "sha256": "4c9936a5c139e4a11922dea786f12245f28f8196a5f66c630e64e2c69f6f9fad",
+    "public_sha": "3c523fda2a734344c8af3eb09afb7e2f5ede9fa3b605b0f2a307a33f50899cea",
+    "steps": 2,
+    "excluded": []
+  },
+  "L1-246": {
+    "source": "level-1-given-desc/QueryScene-level-1-2.jsonl",
+    "sha256": "8cc9b0cec5ed5a4ac7707fcf8824570b737acc845c5a83b704514123980e69e6",
+    "public_sha": "adbdce4bde29926688ccdb2181c5de904c0495c2ad3973735eff3be652d00f7f",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-247": {
+    "source": "level-1-given-desc/QueryScene-level-1-3.jsonl",
+    "sha256": "d259aca52fe2d1aaba41094a185d556d9dd2b4bdb5124840d2b9ea2d168a7bfd",
+    "public_sha": "6019bc668bd41a93cb7f924c5073712e703a05d965e43d68dd48c18c5de1cdda",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-248": {
+    "source": "level-1-given-desc/QueryStock-level-1-1.jsonl",
+    "sha256": "6015f635bfebd48603e121083734ede3b8483b076b520f3906a6bd0e95222124",
+    "public_sha": "c3a37284b628ae6415f75c7b7094b852a361457e721ec8cb56595fd1d3afbe94",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-249": {
+    "source": "level-1-given-desc/QueryStock-level-1-2.jsonl",
+    "sha256": "dc8869423b55eeca3864b065cf507ac196f3862b75688202ca257422c009ae09",
+    "public_sha": "b1e3b6643bfba111918e3840cbfe58925df012b76d0f8b8a9a956910d842bb3e",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-250": {
+    "source": "level-1-given-desc/QueryStock-level-1-3.jsonl",
+    "sha256": "71d1b193517ef25492b4cb8b46cfebf2df1627358ca6a19d71f76be388f7d6fb",
+    "public_sha": "79e2524fd10f335c87bbecb8d903bb91a0b5fe7d9527ad9de68505be02e73459",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-251": {
+    "source": "level-1-given-desc/QueryStock-level-1-4.jsonl",
+    "sha256": "2835f0e53b927f8037c5380d2e8277daa66e7ff304b56c8cf50a25f856c89876",
+    "public_sha": "2e548a0fd4adcaf00f536c0adc809b2aec8ea29e60db2fc3c29ba07384036c25",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-252": {
+    "source": "level-1-given-desc/QueryStock-OpenBankAccount-level-2-1.jsonl",
+    "sha256": "49c68d5693739ede2c8220981c5ec69cc4bdcfbd227e584cd50029d79ee1e7cb",
+    "public_sha": "0aa8476658e35a5409c2072d6ab7f8014b8187d32d7a35bffd185511d0255ef2",
+    "steps": 1,
+    "excluded": [
+      "incomplete_reference"
+    ]
+  },
+  "L1-253": {
+    "source": "level-1-given-desc/QueryStock-OpenBankAccount-QueryBalance-GetUserToken-level-2-1.jsonl",
+    "sha256": "16e03f542ef95c243010be4c51812e1248a1a2204c0d2ed2c37651b5924cb98d",
+    "public_sha": "9b696c7d628f37e4ede923826dae5b1daa55428208fe83af5811739a29cff932",
+    "steps": 4,
+    "excluded": [
+      "new_bank_and_token_databases_unlinked"
+    ]
+  },
+  "L1-254": {
+    "source": "level-1-given-desc/QueryStock-QueryBalance-GetUserToken-level-2-1.jsonl",
+    "sha256": "32e4ee6924427c9b9990b43eae666406d53e885ecb006c190b155b41e2a7e897",
+    "public_sha": "7815e6f61abd90e5320362263051259e5829c4779862e7eff9e8aa693801d185",
+    "steps": 3,
+    "excluded": []
+  },
+  "L1-255": {
+    "source": "level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-3.jsonl",
+    "sha256": "247440b3aae4e439a99d3a8e29df87395e95671aab5d7038317017339b133c85",
+    "public_sha": "a66fedfb7e997c51309ce826945e4a9c75f5a2ede0c035173acc8c430cf5333e",
+    "steps": 3,
+    "excluded": [
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-256": {
+    "source": "level-1-given-desc/RecordHealthData-AppointmentRegistration-EmergencyKnowledge-level-2-4.jsonl",
+    "sha256": "91af8e46aa10a1cf9428bddb5a4d9aa85388632620d0169d7a01b9c7a667d3c3",
+    "public_sha": "fe27fdfd5eef97d12b46a2dfdcc02fd6c86f175d9c64e592ea2c2ca3a9351378",
+    "steps": 3,
+    "excluded": [
+      "missing_measurements",
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-257": {
+    "source": "level-1-given-desc/RecordHealthData-AppointmentRegistration-QueryRegistration-level-2-1.jsonl",
+    "sha256": "0bc0fedd0694d7968a70ad0efbc71e1ffebddee0bd26245f6bad83449e6b0627",
+    "public_sha": "ed20f14fe1c50fe137f5779d80b0f804757ff2502f439453cb778e228ca92974",
+    "steps": 1,
+    "excluded": [
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-258": {
+    "source": "level-1-given-desc/RecordHealthData-AppointmentRegistration-QueryRegistration-level-2-2.jsonl",
+    "sha256": "add371f524986926fb399111ff47efbcfe320edd6d0f5d44de08df0d4e1e78e4",
+    "public_sha": "cf47efa23d61cc567deee685ba73395e3677d6bf7b4699c5e0433d7a8102c267",
+    "steps": 3,
+    "excluded": [
+      "equivalent_padded_name_rejected",
+      "missing_measurements",
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-259": {
+    "source": "level-1-given-desc/RecordHealthData-level-1-2.jsonl",
+    "sha256": "040e9c8962381350edef36b88f503fc8c4512f3d44a394e185f1aa5ec239c3c5",
+    "public_sha": "fd945bd53febb59d652b5b6ad2cec5c9b32d15e19e6860a3d2f707d522b33ebf",
+    "steps": 1,
+    "excluded": [
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L1-260": {
+    "source": "level-1-given-desc/RegisterUser-ForgotPassword-level-2-3.jsonl",
+    "sha256": "aec598766c0e0534e2ea4c37abc8161894ebc7e6d3c2c479afc6963678b6bafc",
+    "public_sha": "e182168e05e98bdcea187f9cac58298b9f9c7814e14817c84e76129f65ffa5d4",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-261": {
+    "source": "level-1-given-desc/RegisterUser-level-1-1.jsonl",
+    "sha256": "489c7f824a29e3ac64fa91180a4036859cf2cd91e26fe1f9fe4ae8fc5811b960",
+    "public_sha": "f4a07cd397788cd78f0e50598b763c7bdb3d11f8285ed67a4b52b236778ee813",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-262": {
+    "source": "level-1-given-desc/RegisterUser-level-1-2.jsonl",
+    "sha256": "2ddc28687692dc8398ef6e9b87665e2056d0633284fe7577ab340fdc60a74471",
+    "public_sha": "fa340ed5f5e2af39969b2746c580e0d78ed707f30f5f735d7517ba9085f29bbd",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-263": {
+    "source": "level-1-given-desc/RegisterUser-level-1-3.jsonl",
+    "sha256": "46f7baa677a5b8beb58acc2dcecbf3bad499b2406d01e5ddf40e0f92d4a622d2",
+    "public_sha": "538475cee05553d5305d0fba6d0b4051ec317130f862d31fbc429da5a3173035",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-264": {
+    "source": "level-1-given-desc/SpeechRecognition-level-1-1.jsonl",
+    "sha256": "39e153436cc814891633e39f4e69508eb380a73f3087fd979f60768b9416c4f8",
+    "public_sha": "f74c9d664f347b0f6ee56dd939b56ae6424a717515858cd7bf10163b547ca337",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-265": {
+    "source": "level-1-given-desc/SymptomSearch-AppointmentRegistration-level-2-1.jsonl",
+    "sha256": "0edcec3d57e4f57bc1d251cf08d0d39318bdd6cbb53f3e6294e3b17929b474d0",
+    "public_sha": "dfd0a073d845c95d4efe31d28d2f80d5e244f7d646b272ffe8bd25f5f5e4934c",
+    "steps": 3,
+    "excluded": []
+  },
+  "L1-266": {
+    "source": "level-1-given-desc/SymptomSearch-level-1-1.jsonl",
+    "sha256": "f07f05b81cdd3bf296978f18212937df92989a92f09189de81921076d67807be",
+    "public_sha": "ea4ba606131e25bbdeb6f26422d56d520ebd7f23e1d4273188546f3a91960fd8",
+    "steps": 1,
+    "excluded": []
+  },
+  "L1-267": {
+    "source": "level-1-given-desc/SymptomSearch-level-1-2.jsonl",
+    "sha256": "43b381b36e6fff49f509a77f8926fbfadc84df88589f159ede90384add86614f",
+    "public_sha": "b9a7bd01e8d042c6ad8766694e0f95f99dbc427a3266be251d879f9ed6f17bb0",
+    "steps": 1,
+    "excluded": [
+      "treatments_requested_but_only_descriptions_available"
+    ]
+  },
+  "L1-268": {
+    "source": "level-1-given-desc/TimedSwitch-level-1-1.jsonl",
+    "sha256": "40bcc3d8ee2851639132954bb516131b2ded6fddd513a8aba498c14d9e75d213",
+    "public_sha": "83c5e0e03f7d0effa8590cb811ea6aebe7a82fc0f82bc59ddbbf2a89ebd11bed",
+    "steps": 1,
+    "excluded": [
+      "device_id_schema"
+    ]
+  },
+  "L1-269": {
+    "source": "level-1-given-desc/TimedSwitch-level-1-3.jsonl",
+    "sha256": "57fa1d6fb9d66c6555143ee847fb05247e3c178eaa4805bf3db208ac51800d66",
+    "public_sha": "d5659abf15580d2bec63af8fbb962d007904fcb4112b9ec2d5542a797e61ccae",
+    "steps": 1,
+    "excluded": [
+      "device_id_schema"
+    ]
+  },
+  "L1-270": {
+    "source": "level-1-given-desc/Wiki-level-1-1.jsonl",
+    "sha256": "15f74526a525440b85bbb79687c1b519225ba8572fba3247537a73c9af0b9e3d",
+    "public_sha": "246b831735a6ec6b43b46970f7bf6c41b432122276a378ef69e90122f064c7d0",
+    "steps": 1,
+    "excluded": []
+  },
+  "L2-271": {
+    "source": "level-2-toolsearcher/AddAgenda-level-3-1.jsonl",
+    "sha256": "eacd7ee4ac67915d047129e43a42a1fbcead236e0d79cea0638599f427a0eef6",
+    "public_sha": "d456e7fcce131980193a726a877d9123a5f6c10ad69c6881e670710cb7a651bd",
+    "steps": 3,
+    "excluded": [
+      "retrieval_mismatch"
+    ]
+  },
+  "L2-272": {
+    "source": "level-2-toolsearcher/AddMeeting-level-3-2.jsonl",
+    "sha256": "de7f3e73175f7ef6b7367a064376fa26c11ea14cba15340e0592e71c2c921fe0",
+    "public_sha": "7a25803f172fa85732fa95a9ae677ff7ee2d39707c9f2f6926cdad41b277cf40",
+    "steps": 3,
+    "excluded": [
+      "missing_date_or_time_anchor",
+      "retrieval_mismatch"
+    ]
+  },
+  "L2-273": {
+    "source": "level-2-toolsearcher/AddReminder-level-3-1.jsonl",
+    "sha256": "158d5cf4bcae45b2885ce7febe371549e17fce640c2aab1cc1b9cfdc625ceba4",
+    "public_sha": "f72e92f4d2be0412b1faec8f3c366b8149d7f68ca75d85b20068af6074f78a99",
+    "steps": 3,
+    "excluded": []
+  },
+  "L2-274": {
+    "source": "level-2-toolsearcher/AppointmentRegistration-level-3-1.jsonl",
+    "sha256": "6f172360dc8c3508fd9f22d676a46694d6b00fd297dc54da51b583dba0898ccd",
+    "public_sha": "69592c2c0a1a13a0343394d46e8f1deaa772672ed5811ee86c6e9610d334573e",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-275": {
+    "source": "level-2-toolsearcher/BookHotel-level-3-1.jsonl",
+    "sha256": "14f02930526a981b1e52d441737b24f1526933e5bafac89a053be7d19cf7359c",
+    "public_sha": "f0c41e067d8d67d9b7d8620f8350bd424f4c7d7f0b328c184567f21a7d8abd3f",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-276": {
+    "source": "level-2-toolsearcher/BookHotel-level-3-2.jsonl",
+    "sha256": "03f5e2f5293105e9ae47fda8d8817059095720d38ce2fd61c71c371e459387a6",
+    "public_sha": "2901667b2c5128679dbb23e00c92e99357bcd45d908164b64b84e1b23ffb8e48",
+    "steps": 2,
+    "excluded": [
+      "adult_child_split_missing"
+    ]
+  },
+  "L2-277": {
+    "source": "level-2-toolsearcher/BookHotel-level-3-3.jsonl",
+    "sha256": "51f924ae53485407bcb900ab41f7e9f0086ed3874d93012da1953f73443901eb",
+    "public_sha": "5652c806774009abb39c7982c5c545b748c35fe85a52deaf6f532ee5ccea479f",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-278": {
+    "source": "level-2-toolsearcher/Calculator-level-3-1.jsonl",
+    "sha256": "d627be00a9deef6ee5cbe3981ea00dfd5590fae7f91aa1d88598a1a93442089c",
+    "public_sha": "a2d514cab8beba7e16e701cf14455ccddda772f62fdecc5bb341e45b9bdf9b4a",
+    "steps": 2,
+    "excluded": [
+      "equivalent_parentheses_rejected"
+    ]
+  },
+  "L2-279": {
+    "source": "level-2-toolsearcher/Calculator-level-3-2.jsonl",
+    "sha256": "1a5aa346577ec14d1b7a92bb739c063439841f29490231ca7bd688a95b1bc13e",
+    "public_sha": "3360b002ea927749165b0403afb3a08e893f472719640f422e05e72bc63fe8b8",
+    "steps": 2,
+    "excluded": [
+      "equivalent_parentheses_rejected"
+    ]
+  },
+  "L2-280": {
+    "source": "level-2-toolsearcher/DeleteAccount-level-3-2.jsonl",
+    "sha256": "b8e12b412fc9c3c118b0fc35ef87e1ba5b7f4e5e7da7db0a7caf9a0273ade94b",
+    "public_sha": "4ecd653ee7a160c6434bef7f9133f926f26179239637c8ec61e59d4ef1be38a7",
+    "steps": 3,
+    "excluded": []
+  },
+  "L2-281": {
+    "source": "level-2-toolsearcher/DeleteAccount-level-3-3.jsonl",
+    "sha256": "9d4a1f3ea2e68ed9bbf4ec683d2db412104c19e1c6fcf006fb64dfe984ab3505",
+    "public_sha": "bf0e973a18eb945b161aeec98b8841c850dc3d367457536b304053b4a41382f1",
+    "steps": 3,
+    "excluded": []
+  },
+  "L2-282": {
+    "source": "level-2-toolsearcher/DeleteAgenda-level-3-1.jsonl",
+    "sha256": "cc3043ad3b971c50193589fd7ef0fdb8695ac23d97fc9da5a1dccd7bc1ebfce0",
+    "public_sha": "061df7a6ea5532c1058de08492d1f46ce6fc52e87a035aa594d0c53b7a7ba60a",
+    "steps": 3,
+    "excluded": []
+  },
+  "L2-283": {
+    "source": "level-2-toolsearcher/DeleteAgenda-level-3-2.jsonl",
+    "sha256": "6b82672d66c9422bdd3f8408f724796fac135b811fcedf024135277a24d4f4c3",
+    "public_sha": "3b07133840d0c2251db6f1de0f5250b0ce1384f69e0a6a55d6e6317dec276661",
+    "steps": 3,
+    "excluded": []
+  },
+  "L2-284": {
+    "source": "level-2-toolsearcher/DeleteAlarm-level-3-1.jsonl",
+    "sha256": "1aafd06602f3727a6d97ae08e86cc93e6c5bc96356b00318ef92e6f0d547ad97",
+    "public_sha": "1024333414a0b8123314d3120277f3b15f1ce79bb31f6630f3973f8a96f3d3e4",
+    "steps": 3,
+    "excluded": []
+  },
+  "L2-285": {
+    "source": "level-2-toolsearcher/DeleteMeeting-level-3-1.jsonl",
+    "sha256": "024539bae3145fc0dc2c8822631063774adfac8ba04a8cf9912f9b416d42a083",
+    "public_sha": "27938df8b3c9bcaa64dd49874018492e1c21dcad04eb7a9ef60d02600bdda69b",
+    "steps": 3,
+    "excluded": []
+  },
+  "L2-286": {
+    "source": "level-2-toolsearcher/DeleteMeeting-level-3-2.jsonl",
+    "sha256": "f48aa587719348485913325e8a63a718c3665bc3ac64b3df1c4f65b92ea2a2a1",
+    "public_sha": "d79be8434fb587bd4cb8a3271af6cb13aeb63b5b31e51cec5e590cf6d7dc1949",
+    "steps": 3,
+    "excluded": [
+      "retrieval_mismatch"
+    ]
+  },
+  "L2-287": {
+    "source": "level-2-toolsearcher/DeleteReminder-level-3-1.jsonl",
+    "sha256": "c061984f5ab8dca2fb2b99270ba95548197a157808f101ee0e8c6564cc0492f4",
+    "public_sha": "22d584c434a8514beaa1f84a1bd1fc70c4a6778f2904da7750b9bbd7127a673d",
+    "steps": 3,
+    "excluded": [
+      "deletion_instead_of_reminder"
+    ]
+  },
+  "L2-288": {
+    "source": "level-2-toolsearcher/EmergencyKnowledge-level-3-1.jsonl",
+    "sha256": "408a7e58e7e46e83d8106505752d527f6625f76d507dbb88690b2174c8721d68",
+    "public_sha": "f64767d3cdde888b42b69e78891fd67c8e3c95fecdb0f832fe3b9863bdb6d955",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-289": {
+    "source": "level-2-toolsearcher/GetToday-level-3-1.jsonl",
+    "sha256": "ec23c86d1cdf6911ba1f6e1f2ae44adf81f87679eac3f172980ed6bc84f45fcb",
+    "public_sha": "dd8affe9140557aba62c2abd1d6ea8d27716fc536113f41c5bd74ec01876f6f9",
+    "steps": 2,
+    "excluded": [
+      "null_input_incompatible_with_validated_v1"
+    ]
+  },
+  "L2-290": {
+    "source": "level-2-toolsearcher/ModifyRegistration-level-3-1.jsonl",
+    "sha256": "a0dc32287448da2b8d301502eb3a6519e6486f6d413ed1dbf751deb91bb6d7bd",
+    "public_sha": "4979a92fef8f3aee584450cdc7b56d1b36477d6df9055f4586331ff97db51365",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-291": {
+    "source": "level-2-toolsearcher/QueryBalance-level-3-2.jsonl",
+    "sha256": "ea6f3d7b631f7157d42907832eda1528dd3d8367b4506a39f4634584544847d7",
+    "public_sha": "cc218cfc8d93dfbfcb789ee980a440a6a446b122c400f678d8ce8cf8eb70b389",
+    "steps": 2,
+    "excluded": [
+      "missing_tool_discovery"
+    ]
+  },
+  "L2-292": {
+    "source": "level-2-toolsearcher/QueryHealthData-level-3-1.jsonl",
+    "sha256": "1635f3316bc76ecda76d693780c181d028eee5db07eaf4131a9c16bd45628b5b",
+    "public_sha": "0d151b8dc54c710eb373864465cebff86781cbd4be811bd90b3df28f1d8b23f4",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-293": {
+    "source": "level-2-toolsearcher/QueryHistoryToday-level-3-3.jsonl",
+    "sha256": "e808d36eff6b97114bba73b6b2e3b8ff0bcfd18ecc553ffea7fddbb3798493a5",
+    "public_sha": "91ddaa1f00116064ab1dfdcbb4941e45fd9f52cae3f36a5fdf62a73df525e833",
+    "steps": 2,
+    "excluded": [
+      "history_query_ignores_year"
+    ]
+  },
+  "L2-294": {
+    "source": "level-2-toolsearcher/QueryMeeting-level-3-1.jsonl",
+    "sha256": "19be150dbcf380821936fc5a5dee453281137abce2a79b49f3f67e8adc540517",
+    "public_sha": "5ed12a38e73b87313354fa20a12eabbc2634ab8ca2e7fb81f79f3e99f2b85e48",
+    "steps": 3,
+    "excluded": [
+      "missing_attendees_or_end_time",
+      "missing_tool_discovery"
+    ]
+  },
+  "L2-295": {
+    "source": "level-2-toolsearcher/QueryRegistration-level-3-1.jsonl",
+    "sha256": "bb94d997471dd17454737dfb443608f50d28d7d8d8b7c576175980803f186450",
+    "public_sha": "2500cc630b07018d710248b1fcb7365b91ab09c16e3d3959f749814b4bdca82d",
+    "steps": 2,
+    "excluded": [
+      "equivalent_padded_name_rejected",
+      "patient_name_missing"
+    ]
+  },
+  "L2-296": {
+    "source": "level-2-toolsearcher/QueryReminder-level-3-1.jsonl",
+    "sha256": "9e72646389b7042f394362ec159686a467ce577450afe3e4e85ab0cf7572a015",
+    "public_sha": "41df0703daaeed5c6140da06aeb3b656df18c43a0d0c68c4be669d31415f74b4",
+    "steps": 1,
+    "excluded": [
+      "incomplete_reference",
+      "missing_tool_discovery"
+    ]
+  },
+  "L2-297": {
+    "source": "level-2-toolsearcher/QueryStock-level-3-1.jsonl",
+    "sha256": "3a640a3b4cfc25e2bb2ffb301c03f8c9c9df714cb935df2d0688877625da35de",
+    "public_sha": "a9ccc12eeed74ad279edbd084e15999f5c7779f619c413d6d7978c6b777cdd0a",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-298": {
+    "source": "level-2-toolsearcher/RecordHealthData-level-3-1.jsonl",
+    "sha256": "697e9c4e6046b2ab42207e7c030e720404de651c3434a056aa1f7e026f85c81d",
+    "public_sha": "9fc9ce676977f00c1dae1db763b392beea0faaa5846ed20885fdd9aef569e05d",
+    "steps": 2,
+    "excluded": [
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L2-299": {
+    "source": "level-2-toolsearcher/RecordHealthData-level-3-2.jsonl",
+    "sha256": "70afd0c3569ad950c45c1a83a2afe0120e539c9a47b6aa8d287236d0977b6f79",
+    "public_sha": "cee4dba0439983e27ed65667c4738c425611a65b7723965591b2837407df1d4f",
+    "steps": 2,
+    "excluded": [
+      "equivalent_measurement_order_rejected"
+    ]
+  },
+  "L2-300": {
+    "source": "level-2-toolsearcher/SymptomSearch-level-3-1.jsonl",
+    "sha256": "bf604cf15d1572fc9598fcc16f5f364821ef7380e52341984bedf961a21f9936",
+    "public_sha": "6da98da8c8591992b430b9f485521ec619b10a204d4f5ed3d9e94a1873cae35d",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-301": {
+    "source": "level-2-toolsearcher/SymptomSearch-level-3-4.jsonl",
+    "sha256": "2a72668662fe19af30d2d78de2d340d8ebfc069d1f57cf02b81523ebf4e9364c",
+    "public_sha": "5aed9cf5a299b65224acdd1cb3b00b194b3b4151a60ff6ccc527c51c1c0696ad",
+    "steps": 2,
+    "excluded": []
+  },
+  "L2-302": {
+    "source": "level-2-toolsearcher/SymptomSearch-level-3-5.jsonl",
+    "sha256": "8abda5de99939e7ce9db4c69766022f70ae25d174f090aedc48da2827ef31e03",
+    "public_sha": "24d78ca136abe6ccd488b7285b821b0644705411c8cd6d524728e477770733da",
+    "steps": 2,
+    "excluded": []
+  }
+}
