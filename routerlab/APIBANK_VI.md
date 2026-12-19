@@ -1,5 +1,22 @@
 # API-Bank · Hướng dẫn thực nghiệm
 
+## LiteMAS v1 và Train-100
+
+[Thiết kế và các điểm vào v1](docs/LITEMAS_FRAMEWORK_V1_VI.md) · [Tập phát triển](validation/apibank_train100/README.md) · [Kết quả Nemotron](reports/apibank/nemotron_train100/README.md) · [Phân tích hành vi](reports/apibank/nemotron_train100/behavior/README.md)
+
+Từ thư mục `routerlab`, sau khi cài các gói trong `configs/apibank/requirements.txt`, có thể kiểm tra bản Git bằng PowerShell mà không gọi mô hình.
+
+```powershell
+$env:PYTHONUTF8 = '1'
+$env:PYTHONPATH = 'src;scripts'
+python -B scripts/verify_litemas_v1.py --benchmark apibank
+python -B -m pytest -q -p no:cacheprovider tests/test_litemas_core.py tests/test_experiment_matrix.py (Get-ChildItem tests/test_apibank*.py).FullName
+```
+
+Khóa v1 kiểm tra chung 59 tệp nên nhánh này chứa cả các phụ thuộc đã khóa của ToolSandbox và τ². Các lệnh trên chỉ cần môi trường API-Bank. Phát lại trace lịch sử hoặc dựng lại ma trận từ đầu cần kho trace riêng. Dùng `prepare("apibank", mode)` để chạy giao thức v1. Runner ở mục 3 và biến thể masking phục vụ các thí nghiệm trước đó.
+
+[Ma trận ba benchmark](reports/litemas_v1/README.md) · [Hướng dẫn cho nhóm](docs/LITEMAS_TEAM_VI.md). Bảng kế thừa dùng Single 30 và 242 task đã duyệt. Train-100 chỉ dùng phát triển.
+
 [Báo cáo khóa luận](reports/apibank/README.md) · [Kết quả từng task](reports/apibank/paired.csv) · [Kiểm định](reports/apibank/comparisons.csv) · [Tập 242 task](manifests/apibank_etp_s42_242.json) · [Thẩm định tham chiếu](../output/apibank_ground_truth_20261218/BAO_CAO_VI.md)
 
 ## 1. Tính lại các bảng, không gọi mô hình

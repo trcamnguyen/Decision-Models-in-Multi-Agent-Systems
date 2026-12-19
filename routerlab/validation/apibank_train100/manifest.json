@@ -1,0 +1,33 @@
+{
+  "calls": {
+    "1": 55,
+    "2": 40,
+    "3": 5
+  },
+  "files": {
+    "catalog.json": "07d3b708c473a850afbc36508be79aa704b2c05ee4749426b289215b4115f35f",
+    "fixtures.json": "ab9f50638ae250c108149bdd25bf90a1b0e1d59e15f79d7a7ada7ec3827c52c0",
+    "index.csv": "2be2072c35330761c8e56df115c1ea0445febc20fac980487f02a950af036e85",
+    "tasks.jsonl": "c8a67b4e0c2403c3da98054367b2abfa532fa30aa2b76c3bf76d9a906054a3ed"
+  },
+  "levels": {
+    "1": 66,
+    "2": 17,
+    "3": 17
+  },
+  "max_char_trigram_jaccard": [
+    0.3524590163934426,
+    "T1-4159",
+    "L1-098"
+  ],
+  "normalized_duplicates": 0,
+  "revision": "12e8158b7628c168f07e8f31fbbe3445e99f44cf",
+  "source": "https://huggingface.co/datasets/liminghao1630/API-Bank/tree/12e8158b7628c168f07e8f31fbbe3445e99f44cf/training-data",
+  "source_hashes": [
+    "b2c6b416452636b167ea3671a563c48b26c2d91f9e7d9aff7d967a74b5be1ac7",
+    "e0cca75bb396ac0156990019f1891566b3cd72c34fd9383fe6539382f850f92c",
+    "aa939e699246ad73357b6f9b2dffe84463a75f350796303bdd0a0ae51e8a3964"
+  ],
+  "test_hash": "b31fb08a60addb36c037ea0718c98109e7a2b95f53a8ddca8f2e801119ed45da",
+  "test_size": 242
+}

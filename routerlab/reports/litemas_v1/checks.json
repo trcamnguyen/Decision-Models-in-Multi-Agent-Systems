@@ -1,0 +1,192 @@
+{
+  "locked_files": 59,
+  "apibank": {
+    "Single": {
+      "generation_usd": 0.054081071000000015,
+      "models": {
+        "qwen/qwen3.5-9b": 991
+      },
+      "trace_hashes": 242
+    },
+    "Single 10": {
+      "generation_usd": 0.07703224500000003,
+      "models": {
+        "qwen/qwen3.5-9b": 992
+      },
+      "trace_hashes": 242
+    },
+    "Fixed": {
+      "generation_usd": 0.1692062535199998,
+      "models": {
+        "qwen/qwen3.5-9b": 2060
+      },
+      "trace_hashes": 242
+    },
+    "routing_only": {
+      "generation_usd": 0.3391213963200006,
+      "decision_in": 3724437,
+      "decision_usd": 0.15642635400000018,
+      "decisions": 2939,
+      "replayed": 242,
+      "models": {
+        "qwen/qwen3.5-9b": 3337,
+        "typesafe/jev-1.14-20261014": 2939
+      },
+      "trace_hashes": 242
+    },
+    "litemas": {
+      "generation_usd": 0.33068910208000085,
+      "decision_in": 7446377,
+      "decision_usd": 0.31274783399999995,
+      "decisions": 5729,
+      "replayed": 242,
+      "models": {
+        "qwen/qwen3.5-9b": 3075,
+        "typesafe/jev-1.14-20261014": 5729,
+        "deepseek/deepseek-v4.1-flash-1214": 84
+      },
+      "trace_hashes": 242
+    }
+  },
+  "toolsandbox": {
+    "single_cap7": {
+      "total": 0.24533895131999992,
+      "dispatch": 275,
+      "tools": 856,
+      "episode_retries": 0,
+      "worker_input": 2977262,
+      "models": {},
+      "workers": {
+        "qwen/qwen3.5-9b": 275
+      },
+      "sources": {
+        "official_original": 111,
+        "maps_data3_rerun": 18
+      }
+    },
+    "jev114": {
+      "total": 0.28221997111999986,
+      "dispatch": 421,
+      "tools": 730,
+      "episode_retries": 0,
+      "worker_input": 2418974,
+      "decision_in": 1559816,
+      "decision_usd": 0.06551227200000008,
+      "models": {
+        "typesafe/jev-1.14-20261014": 552
+      },
+      "workers": {
+        "qwen/qwen3.5-9b": 421
+      },
+      "sources": {
+        "official_original": 111,
+        "maps_data3_rerun": 18
+      }
+    },
+    "nemotron": {
+      "total": 0.21812270500000014,
+      "dispatch": 314,
+      "tools": 620,
+      "episode_retries": 0,
+      "worker_input": 1970948,
+      "decision_in": 1076619,
+      "decision_usd": 0.04521799800000004,
+      "models": {
+        "nvidia/nemotron-3.5-decision-8b-20261208": 450
+      },
+      "workers": {
+        "qwen/qwen3.5-9b": 314
+      },
+      "sources": {
+        "nvidia/nemotron-3.5-decision-8b": 129
+      }
+    },
+    "gemini": {
+      "total": 0.30336930232000014,
+      "dispatch": 305,
+      "tools": 707,
+      "episode_retries": 0,
+      "worker_input": 2255992,
+      "decision_in": 994920,
+      "decision_usd": 0.099492,
+      "models": {
+        "google/gemini-decision-1-20261111": 434
+      },
+      "workers": {
+        "qwen/qwen3.5-9b": 305
+      },
+      "sources": {
+        "official_original": 111,
+        "maps_data3_rerun": 18
+      }
+    },
+    "deepseek": {
+      "total": 0.2977319584900001,
+      "dispatch": 290,
+      "tools": 722,
+      "episode_retries": 0,
+      "worker_input": 2273595,
+      "decision_in": 781966,
+      "decision_usd": 0.09670012116999997,
+      "models": {
+        "deepseek/deepseek-v4.1-flash-1017": 419
+      },
+      "workers": {
+        "qwen/qwen3.5-9b": 290
+      },
+      "sources": {
+        "official_original": 111,
+        "maps_data3_rerun": 18
+      }
+    },
+    "magentic": {
+      "total": 5.885370674799998,
+      "dispatch": 441,
+      "tools": 857,
+      "orchestrator": 5.495964075000001,
+      "models": {},
+      "workers": {},
+      "sources": {
+        "magentic-one-full129-maps-data3": 129
+      }
+    },
+    "skill-test": {
+      "total": 1.19727223814,
+      "dispatch": 192,
+      "tools": 248,
+      "orchestrator": 1.1346014999999998,
+      "models": {},
+      "workers": {},
+      "sources": {
+        "skillorchestra": 73
+      }
+    },
+    "training_rollouts_usd": 2.0898681880999996
+  },
+  "tau2": {
+    "single_no_worker": 0,
+    "prerequisite_no_worker": 2,
+    "routing": 3929,
+    "routing_input": 11894250,
+    "screens": 285,
+    "screens_input": 2157688,
+    "same_author_repairs": 64,
+    "models": {
+      "typesafe/jev-1.13-20260917": 4214
+    },
+    "results": 400,
+    "source_hashes": 11
+  },
+  "assumptions": {
+    "usd_per_million_input_equivalent": {
+      "Jev 1.14": 0.04200000000000005,
+      "Nemotron": 0.04200000000000003,
+      "DeepSeek": 0.12366282059578033,
+      "Gemini Decisions": 0.09999999999999999
+    },
+    "progress_multiplier": 1.1847406276945682,
+    "gpu_per_200": 1.35,
+    "seed": 42,
+    "trials": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "historical_tasks": 242,
+  "validation_tasks": 100,
+  "by_request": {
+    "expert": {
+      "calls": 1269.89989774,
+      "input_tokens": 1476296.47076855,
+      "extra_progress_tokens": 0.0,
+      "base_usd": 0.20623248,
+      "progress_usd": 0.20623248,
+      "historical_usd": 0.32183128,
+      "historical_calls": 3075.0,
+      "input_rate_per_million": 0.1326615,
+      "historical_input_fit_mae": 20.28270447
+    },
+    "screen": {
+      "calls": 1269.89989774,
+      "input_tokens": 2326413.06203825,
+      "extra_progress_tokens": 132215.98307162,
+      "base_usd": 0.09770935,
+      "progress_usd": 0.10326242,
+      "historical_usd": 0.16889666,
+      "historical_calls": 3075.0,
+      "input_rate_per_million": 0.042,
+      "historical_input_fit_mae": 17.11411657
+    },
+    "next_action": {
+      "calls": 1095.75949099,
+      "input_tokens": 1991018.04434512,
+      "extra_progress_tokens": 113984.80863058,
+      "base_usd": 0.08362276,
+      "progress_usd": 0.08841012,
+      "historical_usd": 0.14385118,
+      "historical_calls": 2654.0,
+      "input_rate_per_million": 0.042,
+      "historical_input_fit_mae": 15.91399495
+    },
+    "review": {
+      "calls": 35.17735192,
+      "input_tokens": 44926.6027255,
+      "extra_progress_tokens": 0.0,
+      "base_usd": 0.00502398,
+      "progress_usd": 0.00502398,
+      "historical_usd": 0.00885782,
+      "historical_calls": 84.0,
+      "input_rate_per_million": 0.09040882,
+      "historical_input_fit_mae": 16.68994675
+    }
+  },
+  "usd": {
+    "jev": 0.392589,
+    "jev_progress": 0.402929,
+    "jev_progress_mask": 0.402929
+  },
+  "total_usd": 1.198447,
+  "buffer25_usd": 1.498059,
+  "scenario_mask_20pct_fewer_calls_usd": 1.117861,
+  "assumptions": [
+    "Historical rates, output tokens and call counts by level.",
+    "Replace public task view sizes with validation replay sizes.",
+    "Only router inputs receive progress. No assumed masking savings.",
+    "Buffer is a planning scenario, not an upper bound."
+  ]
+}

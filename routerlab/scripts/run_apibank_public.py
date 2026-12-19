@@ -8,19 +8,22 @@ from unittest.mock import patch
 from dotenv import load_dotenv
 import apibank_etp242 as cohort
 import run_apibank_restored as runner
-from routerlab.apibank import episode, etp30
+from routerlab.apibank import episode, etp30, progress
 from routerlab.apibank.data import read, save, digest
 
 base = runner.base
 pilot = base.pilot
 MANIFEST = pilot.BASE / 'manifests'
-METHODS = ('single10','single30','fixed','route_only','jev')
+METHODS = ('single10','single30','fixed','route_only', *progress.METHODS)
 
 
 def batches():
     # Use the frozen eligibility lists, never any old traces or outcome labels.
     for name in ('eligibility','pilot_inputs','extension_inputs'):
-        base.freeze(base.OUT/(name+'.json'), read(MANIFEST/('apibank_'+name+'.json')))
+        frozen = MANIFEST/('apibank_'+name+'.json')
+        existing = base.OUT/(name+'.json')
+        if frozen.exists() or not existing.exists():
+            base.freeze(existing, read(frozen))
     return cohort.cohort()
 
 
@@ -53,7 +56,9 @@ def main():
         if not args.run:
             return
         load_dotenv(pilot.BASE/'.env')
-        base.freeze(folder/'protocol.json',dict(method=args.method,actions=limit,
+        policy = (dict(progress_sha256=digest(Path(progress.__file__).read_bytes()))
+                  if mode in progress.METHODS[1:] else {})
+        base.freeze(folder/'protocol.json',dict(method=args.method,actions=limit,**policy,
                     manifest=digest(cohort.MANIFEST.read_bytes()),expert=pilot.EXPERT,
                     reviewer=pilot.REVIEWER,router=base.MODEL,cap=args.max_usd,floor=pilot.FLOOR))
         if (folder/'meter.json').exists() and read(folder/'meter.json')['inflight']:
@@ -70,7 +75,8 @@ def main():
                 backend = base.Backend114(meter)
                 start = time.monotonic()
                 try:
-                    result = etp30.run_episode(task,batch[ep][0].level,backend,mode)
+                    controller = progress if mode in progress.METHODS else etp30
+                    result = controller.run_episode(task,batch[ep][0].level,backend,mode)
                 except Exception:
                     save(folder/'errors'/f'{ep}-{time.time_ns()}.json',backend.events)
                     raise

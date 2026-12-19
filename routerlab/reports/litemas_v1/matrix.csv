@@ -1,0 +1,52 @@
+﻿benchmark,method,router,planned_checkpoint,n,metric,status,passed,pct,observed_api_usd,remaining_n,remaining_api_usd,remaining_gpu_usd,full_api_usd,full_gpu_usd,basis,source
+apibank,Single,,,242,end_task_pass,inherited,141,58.26,0.05408107,0,0,0,0.054081,0,observed,episodes.csv / single30
+apibank,Fixed,,,242,end_task_pass,inherited,158,65.29,0.16920625,0,0,0,0.169206,0,observed,episodes.csv / fixed
+apibank,Random,,,242,end_task_pass,pending,,,,242,0.423902,0,0.423902,0,worker_proxy,
+apibank,Magentic-One,,,242,end_task_pass,pending,,,,242,10.64938,0,10.64938,0,native_transfer,
+apibank,SkillOrchestra,,,242,end_task_pass,pending,,,,242,4.100403,0,4.100403,0,native_transfer,
+apibank,routing_only,Jev 1.14,typesafe/jev-1.14,242,end_task_pass,inherited,166,68.6,0.49554775,0,0,0,0.495548,0,observed,episodes.csv / route_only
+apibank,routing_only,Nemotron,nvidia/nemotron-3.5-decision-8b,242,end_task_pass,pending,,,,242,0.495548,0,0.495548,0,trace_proxy,
+apibank,routing_only,DeepSeek,deepseek/deepseek-v4.1-flash-1214,242,end_task_pass,pending,,,,242,0.799696,0,0.799696,0,trace_proxy,
+apibank,routing_only,Gemini Decisions,google/gemini-decision-1-20261111,242,end_task_pass,pending,,,,242,0.711565,0,0.711565,0,trace_proxy,
+apibank,litemas,Jev 1.14,typesafe/jev-1.14,242,end_task_pass,inherited,177,73.14,0.64343694,0,0,0,0.643437,0,observed,episodes.csv / jev
+apibank,litemas,Nemotron,nvidia/nemotron-3.5-decision-8b,242,end_task_pass,pending,,,,242,0.643437,0,0.643437,0,trace_proxy,
+apibank,litemas,DeepSeek,deepseek/deepseek-v4.1-flash-1214,242,end_task_pass,pending,,,,242,1.251529,0,1.251529,0,trace_proxy,
+apibank,litemas,Gemini Decisions,google/gemini-decision-1-20261111,242,end_task_pass,pending,,,,242,1.075327,0,1.075327,0,trace_proxy,
+apibank,litemas_progress,Jev 1.14,typesafe/jev-1.14,242,end_task_pass,pending,,,,242,0.762306,0,0.762306,0,progress_proxy,
+apibank,litemas_progress,Nemotron,nvidia/nemotron-3.5-decision-8b,242,end_task_pass,pending,,,,242,0.762306,0,0.762306,0,progress_proxy,
+apibank,litemas_progress,DeepSeek,deepseek/deepseek-v4.1-flash-1214,242,end_task_pass,pending,,,,242,1.482737,0,1.482737,0,progress_proxy,
+apibank,litemas_progress,Gemini Decisions,google/gemini-decision-1-20261111,242,end_task_pass,pending,,,,242,1.273983,0,1.273983,0,progress_proxy,
+toolsandbox,Single,,,129,end_task_pass,inherited,76,58.91,0.24533895,0,0,0,0.245339,0,observed,Maps Data3 / single_cap7
+toolsandbox,Fixed,,,129,end_task_pass,pending,,,,129,0.248288,0,0.248288,0,worker_proxy,
+toolsandbox,Random,,,129,end_task_pass,pending,,,,129,0.248288,0,0.248288,0,worker_proxy,
+toolsandbox,Magentic-One,,,129,end_task_pass,inherited,79,61.24,5.88537067,0,0,0,5.885371,0,observed,Maps Data3 / magentic
+toolsandbox,SkillOrchestra,,,73,end_task_pass,inherited,48,65.75,1.19727224,0,0,0,1.197272,0,observed,Maps Data3 / skill-test
+toolsandbox,routing_only,Jev 1.14,typesafe/jev-1.14,129,end_task_pass,inherited,78,60.47,0.28221997,0,0,0,0.28222,0,observed,Maps Data3 / jev114
+toolsandbox,routing_only,Nemotron,nvidia/nemotron-3.5-decision-8b,129,end_task_pass,inherited,80,62.02,0.21812271,0,0,0,0.218123,0,observed,Maps Data3 / nemotron
+toolsandbox,routing_only,DeepSeek,deepseek/deepseek-v4.1-flash-1214,129,end_task_pass,pending,,,,129,0.297732,0,0.297732,0,trace_proxy,
+toolsandbox,routing_only,Gemini Decisions,google/gemini-decision-1-20261111,129,end_task_pass,inherited,81,62.79,0.3033693,0,0,0,0.303369,0,observed,Maps Data3 / gemini
+toolsandbox,litemas,Jev 1.14,typesafe/jev-1.14,129,end_task_pass,pending,,,,129,0.4976,0,0.4976,0,trace_proxy,
+toolsandbox,litemas,Nemotron,nvidia/nemotron-3.5-decision-8b,129,end_task_pass,pending,,,,129,0.393245,0,0.393245,0,trace_proxy,
+toolsandbox,litemas,DeepSeek,deepseek/deepseek-v4.1-flash-1214,129,end_task_pass,pending,,,,129,0.722704,0,0.722704,0,trace_proxy,
+toolsandbox,litemas,Gemini Decisions,google/gemini-decision-1-20261111,129,end_task_pass,pending,,,,129,0.661432,0,0.661432,0,trace_proxy,
+toolsandbox,litemas_progress,Jev 1.14,typesafe/jev-1.14,129,end_task_pass,pending,,,,129,0.589527,0,0.589527,0,progress_proxy,
+toolsandbox,litemas_progress,Nemotron,nvidia/nemotron-3.5-decision-8b,129,end_task_pass,pending,,,,129,0.465893,0,0.465893,0,progress_proxy,
+toolsandbox,litemas_progress,DeepSeek,deepseek/deepseek-v4.1-flash-1214,129,end_task_pass,pending,,,,129,0.856217,0,0.856217,0,progress_proxy,
+toolsandbox,litemas_progress,Gemini Decisions,google/gemini-decision-1-20261111,129,end_task_pass,pending,,,,129,0.783625,0,0.783625,0,progress_proxy,
+tau2,Single,,,200,native_reward,inherited,142,71.0,0.4185028,0,0,0,0.418503,1.35,observed,Global200 L4 / single
+tau2,Fixed,,,200,native_reward,pending,,,,200,0.523129,1.35,0.523129,1.35,worker_proxy,
+tau2,Random,,,200,native_reward,pending,,,,200,0.523129,1.35,0.523129,1.35,worker_proxy,
+tau2,Magentic-One,,,200,native_reward,pending,,,,200,8.939377,1.35,8.939377,1.35,native_transfer,
+tau2,SkillOrchestra,,,200,native_reward,pending,,,,200,3.527,1.35,3.527,1.35,native_transfer,
+tau2,routing_only,Jev 1.14,typesafe/jev-1.14,200,native_reward,pending,,,,200,0.8056,1.35,0.8056,1.35,trace_proxy,
+tau2,routing_only,Nemotron,nvidia/nemotron-3.5-decision-8b,200,native_reward,pending,,,,200,0.8056,1.35,0.8056,1.35,trace_proxy,
+tau2,routing_only,DeepSeek,deepseek/deepseek-v4.1-flash-1214,200,native_reward,pending,,,,200,1.776918,1.35,1.776918,1.35,trace_proxy,
+tau2,routing_only,Gemini Decisions,google/gemini-decision-1-20261111,200,native_reward,pending,,,,200,1.495466,1.35,1.495466,1.35,trace_proxy,
+tau2,litemas,Jev 1.14,typesafe/jev-1.14,200,native_reward,pending,,,,200,0.933777,1.35,0.933777,1.35,trace_proxy,
+tau2,litemas,Nemotron,nvidia/nemotron-3.5-decision-8b,200,native_reward,pending,,,,200,0.933777,1.35,0.933777,1.35,trace_proxy,
+tau2,litemas,DeepSeek,deepseek/deepseek-v4.1-flash-1214,200,native_reward,pending,,,,200,2.081298,1.35,2.081298,1.35,trace_proxy,
+tau2,litemas,Gemini Decisions,google/gemini-decision-1-20261111,200,native_reward,pending,,,,200,1.748789,1.35,1.748789,1.35,trace_proxy,
+tau2,litemas_progress,Jev 1.14,typesafe/jev-1.14,200,native_reward,pending,,,,200,1.106283,1.35,1.106283,1.35,progress_proxy,
+tau2,litemas_progress,Nemotron,nvidia/nemotron-3.5-decision-8b,200,native_reward,pending,,,,200,1.106283,1.35,1.106283,1.35,progress_proxy,
+tau2,litemas_progress,DeepSeek,deepseek/deepseek-v4.1-flash-1214,200,native_reward,pending,,,,200,2.465798,1.35,2.465798,1.35,progress_proxy,
+tau2,litemas_progress,Gemini Decisions,google/gemini-decision-1-20261111,200,native_reward,pending,,,,200,2.071862,1.35,2.071862,1.35,progress_proxy,

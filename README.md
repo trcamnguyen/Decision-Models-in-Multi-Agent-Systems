@@ -1,5 +1,13 @@
 # API-Bank · Dynamic routing
 
+## LiteMAS v1 và Progress Features
+
+[Hướng dẫn cho nhóm](routerlab/docs/LITEMAS_TEAM_VI.md) · [Ma trận và dự toán](routerlab/reports/litemas_v1/README.md) · [Thiết kế v1](routerlab/docs/LITEMAS_FRAMEWORK_V1_VI.md) · [Kiểm tra ngoại tuyến](routerlab/APIBANK_VI.md)
+
+Xem [Train-100](routerlab/validation/apibank_train100/README.md), [kết quả Nemotron](routerlab/reports/apibank/nemotron_train100/README.md) và [phân tích hành vi theo cặp](routerlab/reports/apibank/nemotron_train100/behavior/README.md). Chỉ số bao phủ trên tập phát triển khác với End Task Pass trên 242 nhiệm vụ. Các ô kế thừa trong ma trận ghi nhận kết quả lịch sử.
+
+## Báo cáo API-Bank 242
+
 [Báo cáo khóa luận](routerlab/reports/apibank/README.md) · [Hướng dẫn chạy](routerlab/APIBANK_VI.md) · [Mã nguồn](routerlab/src/routerlab/apibank) · [Thẩm định ground truth](output/apibank_ground_truth_20261218/BAO_CAO_VI.md)
 
 Nhánh này đánh giá điều phối động với Jev 1.14 và các tác tử Qwen3.5-9B trên cùng 242 nhiệm vụ API-Bank. Hai đối chứng là tác tử đơn và hệ hai tác tử theo thứ tự cố định. Các kết quả được chấm sau thực thi theo End Task Pass.

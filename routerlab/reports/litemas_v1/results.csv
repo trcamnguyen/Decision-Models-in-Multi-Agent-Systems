@@ -1,0 +1,23 @@
+﻿benchmark,method,router,split,n,passed,pct,observed_usd,status,source
+apibank,Single,,242,242,141,58.26,0.05408107,inherited,episodes.csv / single30
+apibank,Single 10,,242,242,138,57.02,0.07703225,reference,episodes.csv / single10
+apibank,Fixed,,242,242,158,65.29,0.16920625,inherited,episodes.csv / fixed
+apibank,routing_only,Jev 1.14,242,242,166,68.6,0.49554775,inherited,episodes.csv / route_only
+apibank,litemas,Jev 1.14,242,242,177,73.14,0.64343694,inherited,episodes.csv / jev
+toolsandbox,Single,,129,129,76,58.91,0.24533895,inherited,Maps Data3 / single_cap7
+toolsandbox,Single,,73,73,47,64.38,0.13106379,inherited,Maps Data3 / single_cap7
+toolsandbox,routing_only,Jev 1.14,129,129,78,60.47,0.28221997,inherited,Maps Data3 / jev114
+toolsandbox,routing_only,Jev 1.14,73,73,48,65.75,0.14045098,inherited,Maps Data3 / jev114
+toolsandbox,routing_only,Nemotron,129,129,80,62.02,0.21812271,inherited,Maps Data3 / nemotron
+toolsandbox,routing_only,Nemotron,73,73,50,68.49,0.12403046,inherited,Maps Data3 / nemotron
+toolsandbox,routing_only,Gemini Decisions,129,129,81,62.79,0.3033693,inherited,Maps Data3 / gemini
+toolsandbox,routing_only,Gemini Decisions,73,73,48,65.75,0.15722169,inherited,Maps Data3 / gemini
+toolsandbox,routing_only,DeepSeek 1017,129,129,82,63.57,0.29773196,reference,Maps Data3 / deepseek
+toolsandbox,routing_only,DeepSeek 1017,73,73,48,65.75,0.14971987,reference,Maps Data3 / deepseek
+toolsandbox,Magentic-One,,129,129,79,61.24,5.88537067,inherited,Maps Data3 / magentic
+toolsandbox,Magentic-One,,73,73,47,64.38,3.30144744,inherited,Maps Data3 / magentic
+toolsandbox,SkillOrchestra,,73,73,48,65.75,1.19727224,inherited,Maps Data3 / skill-test
+toolsandbox,SkillOrchestra,,13,13,8,61.54,0.24683365,reference,Skill validation / Maps Data3
+toolsandbox,SkillOrchestra,,86,86,56,65.12,1.44410588,reference,Skill validation / Maps Data3
+tau2,Single,,200,200,142,71.0,0.4185028,inherited,Global200 L4 / single
+tau2,litemas,Jev 1.13,200,200,156,78.0,0.93377679,reference,Global200 L4 / prerequisite

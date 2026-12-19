@@ -1,0 +1,68 @@
+{
+  "version": "litemas-v1",
+  "modes": [
+    "routing_only",
+    "litemas",
+    "litemas_progress"
+  ],
+  "max_revisions": 2,
+  "fields": [
+    "current_expert",
+    "consecutive_same_drafts",
+    "consecutive_same_expert",
+    "argument_change_count",
+    "schema_valid",
+    "error_type",
+    "previous_execution_failed",
+    "remaining_task_budget",
+    "previous_review_count",
+    "revision_count"
+  ],
+  "screening": [
+    "PASS",
+    "ESCALATE"
+  ],
+  "review": [
+    "ACCEPT",
+    "REVISE"
+  ],
+  "repair": "same_author",
+  "benchmarks": {
+    "apibank": {
+      "checkpoint": "each_draft",
+      "unit": "generation",
+      "budget": {
+        "actions": 10,
+        "per_action": 6,
+        "generations": 30
+      },
+      "metric": "end_task_pass",
+      "cohort": "manifests/apibank_etp_s42_242.json"
+    },
+    "toolsandbox": {
+      "checkpoint": "worker_response_before_dispatch",
+      "unit": "dispatch",
+      "budget": {
+        "max_executor_steps": 12,
+        "max_tool_calls": 16,
+        "max_tool_calls_per_dispatch": 7,
+        "wall_time_seconds": 600
+      },
+      "metric": "end_task_pass",
+      "cohort": "manifests/toolsandbox_inventory_s42.json",
+      "skillorchestra_common_test": 73
+    },
+    "tau2": {
+      "checkpoint": "native_write_batch",
+      "unit": "native_step",
+      "feedback": "prerequisite",
+      "budget": {
+        "max_steps": 150,
+        "max_errors": 10,
+        "seconds": 900
+      },
+      "metric": "native_reward",
+      "cohort": "manifests/tau2_global200_s42.json"
+    }
+  }
+}
