@@ -16,6 +16,7 @@ from .official import OfficialEnvironment
 from .operations import (
     EXECUTOR_INSTRUCTIONS as OPERATION_EXECUTOR_INSTRUCTIONS, VERIFIER_CARD,
     clock_view, dispatch_boundary, grounded_executor_prompt, guarded_tool_call, operation_payload, pending_operation,
+    proposes_write,
 )
 from .parsing import ARTIFACT_SCHEMA, OUTCOME_ARTIFACT_SCHEMA, parse_artifact
 from .prompts import (
@@ -23,6 +24,7 @@ from .prompts import (
     CONTINUATION_INSTRUCTIONS,
     CURRENT_STATE_INSTRUCTIONS,
     OUTCOME_ARTIFACT_ONLY_INSTRUCTIONS,
+    PRIVATE_NOTE_INSTRUCTIONS,
     TOOL_RESPONSE_INSTRUCTIONS,
     executor_prompt,
 )
@@ -130,7 +132,13 @@ def _emit_final_response(state: EpisodeState, environment: OfficialEnvironment,
 
 def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
               client, user_client, config: dict, deadline: float, *,
-              single_agent_history: list[dict] | None = None, revision: dict | None = None) -> dict:
+              single_agent_history: list[dict] | None = None, write_gate=None,
+              private_note: str | None = None) -> dict:
+    """Run one expert turn. ``write_gate(calls, events)`` may hold proposed writes before they run.
+
+    It returns None to run them, or (note, final): the note is shown privately to the expert in its
+    next request, and ``final`` ends its tool use. ``private_note`` starts the turn with such a note.
+    """
     schemas = environment.tool_schemas(role)
     usage, audit = {}, []
     budget, workflow = config["budget"], config.get("workflow", {})
@@ -224,8 +232,6 @@ def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
                     payload["observed_clock"] = clock
                 if boundary:
                     payload["dispatch_boundary"] = boundary
-            if revision is not None:
-                payload["revision_request"] = revision
             messages[1] = {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}
         tools = schemas if not boundary and not artifact_failures and len(audit) < max_calls else None
         request_messages = messages
@@ -250,6 +256,12 @@ def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
                         "provider": {**provider, "require_parameters": True},
                     },
                 }
+        if private_note:
+            request_messages = [
+                {**request_messages[0], "content": request_messages[0]["content"] + PRIVATE_NOTE_INSTRUCTIONS},
+                *request_messages[1:],
+                {"role": "user", "content": private_note},
+            ]
         response = client.call(
             request_messages,
             max_tokens=config["output_caps"]["executor"],
@@ -258,7 +270,7 @@ def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
             tools=tools,
             **options,
         )
-        _add_usage(usage, response["usage"])
+        _add_usage(usage, response["usage"], prefix="repair_" if private_note else "")
         calls = response["tool_calls"]
         if not tools or not calls:
             try:
@@ -294,8 +306,21 @@ def _dispatch(role: str, state: EpisodeState, environment: OfficialEnvironment,
                 if len(artifact_failures) == 2:
                     raise ArtifactOutputError(str(exc), artifact_failures, usage) from exc
                 continue
-        messages.append(response["assistant_message"])
         allowed_calls = calls[: max_calls - len(audit)]
+        if write_gate and proposes_write(environment, role, allowed_calls, state, grounding=grounding):
+            try:
+                held = write_gate(allowed_calls, audit)
+            except Exception as exc:
+                exc.expert_usage = usage
+                raise
+            if held:
+                # The proposal leaves no trace in the expert's history; only the note mentions it.
+                private_note, final = held
+                if final:
+                    boundary = "write_withdrawn"
+                continue
+        private_note = None
+        messages.append(response["assistant_message"])
         events = (
             (guarded_tool_call(environment, role, call, state, grounding=grounding) for call in allowed_calls)
             if operation_handoff else

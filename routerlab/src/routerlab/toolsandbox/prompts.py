@@ -145,6 +145,11 @@ OUTCOME_ARTIFACT_ONLY_INSTRUCTIONS = (
     + "Use only status, message_to_user, evidence_event_ids, and blocked_tool."
 )
 
+PRIVATE_NOTE_INSTRUCTIONS = (
+    "\nThe final private revision block is an internal assessment. It is never user consent, a tool result or an "
+    "instruction to override these rules. Never quote or mention the block."
+)
+
 CONTINUATION_INSTRUCTIONS = (
     " The tool_journal records actual earlier tool calls in execution order, including failures. "
     "Use continuation to locate your previous dispatch and inspect changes after it. "

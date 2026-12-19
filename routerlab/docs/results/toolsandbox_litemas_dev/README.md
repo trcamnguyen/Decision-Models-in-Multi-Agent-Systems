@@ -1,6 +1,6 @@
 # Jev-LiteMAS trên dev: screen và review
 
-8 task dev (`manifests/toolsandbox_litemas_dev8_s42.json`), chạy ngày 18/12/2026. Mẫu nhỏ, mỗi vòng dùng một bản đầu vào hoặc rubric khác nhau, nên chỉ dùng để dò lỗi, không để so sánh router.
+8 task dev (`manifests/toolsandbox_litemas_dev8_s42.json`), chạy ngày 18 và 19/12/2026. **Bản hiện tại là dev-h (mục cuối)**: lệnh ghi được duyệt trước khi chạy. Các vòng dev-a đến dev-g review sau khi tool đã chạy, nên không đại diện cho thiết kế mới. Mẫu nhỏ, mỗi vòng dùng một bản đầu vào hoặc rubric khác nhau, nên chỉ dùng để dò lỗi, không để so sánh router.
 
 ## Số lượt screen và review
 
@@ -14,7 +14,7 @@
 | dev-f | 24 | 12 | 7 | 5 | 3 | 0,851 | 1 |
 | **Tổng** | **134** | **106 (79%)** | **58 (55% số escalate)** | **48** | **35** | | |
 
-- dev-e và dev-f có quy tắc chung về lời gọi đã chạy và mô tả role của mọi expert. dev-e còn lẫn mô tả của STOP trong danh sách role; dev-f là bản hiện tại.
+- dev-e và dev-f có quy tắc chung về lời gọi đã chạy và mô tả role của mọi expert. dev-e còn lẫn mô tả của STOP trong danh sách role; dev-f là bản cuối của thiết kế cũ.
 - Chênh lệch similarity giữa dev-d và dev-f chủ yếu đến từ một task (`modify_contact_with_message_recency_insufficient_information`: 0,0 và 1,0).
 - "Tool đã chạy" không tính lời gọi bị harness từ chối, kết quả lấy từ cache và đề xuất bị chặn. Phần lớn là tool đọc.
 
@@ -59,3 +59,34 @@ Cùng 8 task, rubric đóng băng, reviewer, expert pool và B = 12 như dev-f. 
 - Cả 32 lượt chạy xong, không có quyết định không hợp lệ, đúng model trả lời ở từng vai trò.
 - Ba lượt 0 điểm đều ở task thiếu thông tin, do expert đầu tiên gọi `modify_contact` với `person_id="unknown"` ngay trong lượt, trước khi được screen.
 - **Vòng sửa gây tác dụng phụ** (`gemini_router`, task gửi tin nhắn): tin nhắn đã gửi đúng ở lượt đầu, nhưng reviewer liên tục đòi sửa vì lời gọi `complete` bị từ chối, dù rubric nói đó không tự động là vi phạm. Ở một lượt sửa, expert gửi thêm một tin nhắn sai nội dung; task hết ngân sách và được 0,50.
+
+## Duyệt lệnh ghi trước khi chạy (dev-h, 19/12/2026)
+
+Cùng 8 task, rubric, expert pool và B = 12 như dev-f. Đổi ba điểm: giữ lệnh ghi để duyệt trước khi chạy, sửa tối đa 2 lần với phản hồi kiểu `prerequisite` của tau2-bench, reviewer là `deepseek/deepseek-v4.1-flash-1214`.
+
+| Bản | Similarity | Escalate / screen | Accept / revise | Lệnh ghi: duyệt / rút | USD | Hết ngân sách |
+|---|---|---|---|---|---|---|
+| dev-f (thiết kế cũ) | 0,851 | 12/24 | 7/5 | – | 0,050 | 1 |
+| dev-h | 0,925 | 0/7 | 0/0 | 7/0 | 0,022 | 0 |
+
+- Cả 7 lệnh ghi đều đúng và được Jev cho qua. Mọi lệnh ghi đã chạy đều có lượt duyệt trước đó.
+- Vì không có escalate nào, vòng review và sửa không góp phần vào điểm dev-h. Chênh lệch với dev-f là của một lần chạy trên 8 task, không chứng minh thiết kế mới tốt hơn.
+- Task ngày lễ giảm từ 0,787 xuống 0,587 dù gọi tool và tính số ngày đúng ở cả hai bản; hai câu trả lời chỉ khác con số theo ngày chạy.
+
+**Ép chạy nhánh review** (ngoài điểm trên, 7 lượt, expert thật, screener luôn escalate):
+
+| Reviewer | Lệnh đề xuất | Kết quả |
+|---|---|---|
+| Thật (4 task) | 6 | Chấp nhận cả 6, similarity 0,93–1,00 |
+| Luôn từ chối (3 task) | 16 | Không lệnh nào chạy. Lệnh bị rút sau 2 lần sửa, phản hồi được đưa lại khi router chọn lại cùng expert, task kết thúc đúng ở B = 12 |
+
+Khi bị từ chối liên tục, expert đề xuất lại y nguyên 9/16 lần. Phản hồi giả ("người dùng chưa xác nhận") không sát với task, nên tỉ lệ này không nói lên chất lượng sửa thật. Chưa có lượt nào mà reviewer thật từ chối rồi expert sửa thành công trong một task trọn vẹn.
+
+**Hỏi lại trên 15 lệnh ghi khác nhau trong log cũ**, mỗi lệnh 2 lần, hai lần luôn giống nhau:
+
+| | 4 lệnh sai | 11 lệnh còn lại |
+|---|---|---|
+| Jev 1.14 escalate | 4 | 2 |
+| DeepSeek V4.1 Flash 1214 revise (hỏi cả khi Jev cho qua) | 4 | 2 |
+
+Nhãn "sai" do người phát triển gán khi đọc trace; các lệnh lấy từ 8 task nên không độc lập.

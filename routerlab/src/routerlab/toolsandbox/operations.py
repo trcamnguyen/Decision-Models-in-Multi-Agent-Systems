@@ -9,7 +9,7 @@ import re
 from datetime import datetime, timedelta
 
 from .continuation import DEVICE_READS, DEVICE_WRITES, device_requirement, observed_device_state
-from .contracts import TRANSACTION_TOOLS
+from .contracts import MUTATION_TOOLS, TRANSACTION_TOOLS
 from .current_state import deliverable_response
 
 
@@ -242,8 +242,8 @@ def _reminder_issue(state, tool_name: str, args: dict) -> str | None:
     return None
 
 
-def guarded_tool_call(environment, role: str, call: dict, state, *, grounding: bool = False) -> dict:
-    """Account for duplicate write attempts while reusing the actual observation."""
+def _harness_answer(environment, role: str, call: dict, state, *, grounding: bool = False) -> dict | None:
+    """Answer a duplicate or ungrounded call without the environment; None means it must run."""
     name = call.get("name")
     tool = environment.available_tools(role).get(name)
     args = call.get("arguments")
@@ -294,7 +294,26 @@ def guarded_tool_call(environment, role: str, call: dict, state, *, grounding: b
                 "mutation": False,
                 "cached_from": previous["event_id"],
             }
-    return environment.execute_tool_calls(role, [call], start_index=state.tool_calls)[0]
+    return None
+
+
+def guarded_tool_call(environment, role: str, call: dict, state, *, grounding: bool = False) -> dict:
+    """Account for duplicate write attempts while reusing the actual observation."""
+    answer = _harness_answer(environment, role, call, state, grounding=grounding)
+    return answer or environment.execute_tool_calls(role, [call], start_index=state.tool_calls)[0]
+
+
+def proposes_write(environment, role: str, calls: list[dict], state, *, grounding: bool = False) -> bool:
+    """True if running these calls could change the world state."""
+    for call in calls:
+        tool = environment.available_tools(role).get(call.get("name"))
+        if tool is None or tool.__name__ not in MUTATION_TOOLS:
+            continue
+        answer = _harness_answer(environment, role, call, state, grounding=grounding)
+        # Earlier calls of the same group may resolve what the harness would refuse now.
+        if answer is None or (answer.get("rejected_proposal") and len(calls) > 1):
+            return True
+    return False
 
 
 def dispatch_boundary(event: dict, prior: list[dict], device: dict) -> str | None:
