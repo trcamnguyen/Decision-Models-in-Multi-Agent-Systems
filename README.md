@@ -1,10 +1,21 @@
 # Dynamic Router Lab
 
-## τ²-Bench · Pilot54
+## τ²-Bench · Jev-LiteMAS
 
-[Báo cáo phát triển](routerlab/docs/TAU2_DEVELOPMENT_REPORT_VI.md) · [Cài đặt và kiểm tra](routerlab/docs/TAU2_REPRODUCTION_VI.md) · [Dữ liệu và kết quả](routerlab/reports/tau2/README.md)
+[Kiến trúc chung cho decision model](routerlab/docs/TAU2_DECISION_MODELS_VI.md) · [Các thí nghiệm](routerlab/docs/TAU2_EXPERIMENTS_VI.md) · [Cài đặt](routerlab/docs/TAU2_REPRODUCTION_VI.md)
 
-Nhánh này bổ sung Telecom, Airline và Retail trên nền RouterLab của nhánh `codex/toolsandbox-dynamic-routing`. Chạy `python -B routerlab/scripts/verify_tau2_report.py` từ thư mục gốc để tính lại kết quả Pilot54 mà không cần API.
+Nhánh `codex/tau2-bench` dùng Jev-LiteMAS với feedback `prerequisite` cho các so sánh decision model. JEV là cấu hình tham chiếu. Global Single Dual được giữ cố định. [V4](routerlab/docs/TAU2_V4_RESULTS_VI.md) tạm dừng ở Pilot54.
+
+[Global200](routerlab/docs/TAU2_GLOBAL200_RESULTS_VI.md) ghi nhận 156/200 task đạt với Jev-LiteMAS và 142/200 với Single. Có 36 cặp chỉ MAS đạt và 22 cặp chỉ Single đạt. Khoảng tin cậy 95% cho chênh lệch bao gồm 0. Không thể tách riêng đóng góp của định tuyến lại từng bước từ phép so sánh này.
+
+Kiểm tra số liệu đã công bố bằng Python 3.10 trở lên, không cần API.
+
+```powershell
+python -B routerlab/scripts/verify_tau2_published.py
+python -B routerlab/scripts/verify_tau2_report.py
+```
+
+[Báo cáo Pilot54 ban đầu](routerlab/docs/TAU2_DEVELOPMENT_REPORT_VI.md) · [Bảng kết quả lịch sử](routerlab/reports/tau2/README.md) · [200 cặp theo task](routerlab/docs/TAU2_GLOBAL200_MATCHED.csv)
 
 ## MBPP+ and other RouterLab experiments
 

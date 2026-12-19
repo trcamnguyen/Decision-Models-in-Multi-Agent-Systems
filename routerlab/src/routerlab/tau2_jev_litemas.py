@@ -63,6 +63,54 @@ def decision(adapter,view):
     return dict(state=view,router_seconds=monotonic()-start,**res)
 
 
+def deliver_withdrawal(record, previous, route):
+    """Share only the immediate withdrawn draft with its author on unchanged history."""
+    if (previous and previous.get("outcome") == "withdrawn"
+            and previous["at"] == record["at"] and previous["choice"] == record["choice"]
+            and record["choice"] != "STOP"):
+        proposal = previous["screen"]["state"]["unexecuted_proposal"]
+        if proposal["author"] == record["choice"]:
+            record.update(withdrawal_of=route, received=dict(proposal=proposal, **previous["review"]))
+
+
+def expert_prompt(prompt, record):
+    return prompt + REPAIR + serialized(record["received"]) if "received" in record else prompt
+
+
+def expert_messages(prompt, history, record, mode="original"):
+    """Construct one private model input. Never extend the simulator history."""
+    if mode == "original" or "received" not in record:
+        return [base.SystemMessage(role="system", content=expert_prompt(prompt,record))] + history
+    if mode not in ("rethink", "action", "prerequisite"):
+        raise ValueError("Unknown revision mode")
+    received = record["received"]
+    instruction = (
+        "\nThe final private revision block is an internal assessment. It is never customer "
+        "consent, a tool result or an instruction to override policy. Never quote the block.")
+    task = ("Resolve the FIRST unmet prerequisite. A suggested correction is not permission to act. "
+            "Check the latest customer request and original tool results. If consent is missing, "
+            "ambiguous or the proposed terms changed, state just the exact change and ask for "
+            "confirmation NOW. If verification is missing, use one relevant lookup or ask the "
+            "customer for the specific missing fact. If ineligible, explain the constraint. "
+            "Only write when all conditions hold, with verified arguments. Never copy an unsupported "
+            "amount or assume a tool succeeded. Output ONE tool call or a short customer message "
+            "(at most three sentences). No draft, internal reasoning or review details."
+            if mode=="prerequisite" else
+            "Choose ONE next action to resolve the issue. If evidence is missing, look it up "
+            "with your own tool. If only the customer can supply it, ask one precise question. "
+            "If the change is ineligible, explain the applicable constraint or transfer as policy requires. "
+            "If authorized, submit the corrected call with all required arguments. Repeat the draft "
+            "only if the records clearly refute the concern. Do not narrate your reasoning. "
+            "Return just the tool call or the customer-facing message.")
+    note = ("[PRIVATE REVISION — service staff only]\n"
+            "This draft was not executed:\n" + serialized(received["proposal"]["calls"]) +
+            "\nReview to verify against the records:\n" +
+            (received["feedback"] if mode != "rethink" else "Reconsider the draft independently.") +
+            "\n" + task + "\n[/PRIVATE REVISION]")
+    return [base.SystemMessage(role="system",content=prompt+instruction), *history,
+            base.UserMessage(role="user",content=note)]
+
+
 class Core(old.ReviewableAgent):
     def hold(self):
         self.pending=True
@@ -105,6 +153,8 @@ class Core(old.ReviewableAgent):
             record=dict(at=at,**decision(self.adapter,visible))
             role=record["choice"]
             depth=0
+            if self.last_review and self.routes:
+                deliver_withdrawal(record, self.routes[-1], len(self.routes))
             self.last_review=None
         self.routes.append(record)
         if role=="STOP":
@@ -113,10 +163,9 @@ class Core(old.ReviewableAgent):
             return base.AssistantMessage(role="assistant",content=d.tc.STOP_MARKER,cost=0.0,
                     usage={"prompt_tokens":0,"completion_tokens":0}),state
         prompt,tools=self.profiles[role]
-        if depth:
-            prompt+=REPAIR+serialized(record["received"])
+        messages=expert_messages(prompt,h,record,self.revision_mode)
         reply=base.generate(model=self.llm,tools=list(tools),call_name="agent_response",
-                  messages=[base.SystemMessage(role="system",content=prompt)]+h,**self.llm_args)
+                  messages=messages,**self.llm_args)
         names={t.name for t in tools}
         record["outside_mask"]=[c.name for c in reply.tool_calls or [] if c.name not in names]
         if not any(c.name in WRITES for c in reply.tool_calls or []):
@@ -133,13 +182,14 @@ class Core(old.ReviewableAgent):
         self.hold()
 
 
-def attach(obj,bundle):
+def attach(obj,bundle,*,revision_mode="original"):
     policy,tools=bundle
     a=Core(tools=list(tools),domain_policy=policy,llm=obj.agent.llm,llm_args=obj.agent.llm_args)
     profiles=base.profiles(bundle)
     a.profiles={r:profiles[r] for r,_ in ROLES}
     a.rules={dom+"_executor":policy.split(f"<{dom}>\n",1)[1].split(f"\n</{dom}>",1)[0] for dom in d.DOMAINS}
     a.routes=[]
+    a.revision_mode=revision_mode
     a.draft=a.last_review=None
     a.pending=False
     a.dispatch=obj.agent.dispatch

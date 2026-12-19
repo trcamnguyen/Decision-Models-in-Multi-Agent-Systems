@@ -1,5 +1,7 @@
 # Jev-LiteMAS Core so với Global Single Dual
 
+> Tài liệu theo giai đoạn. Xem [kiến trúc chung Jev-LiteMAS](TAU2_DECISION_MODELS_VI.md) và [kết quả Global200](TAU2_GLOBAL200_RESULTS_VI.md) để biết quyết định hiện tại.
+
 > Bản lưu theo giai đoạn. Các đường dẫn trace nội bộ đã lược bỏ. Xem [báo cáo tổng hợp](TAU2_DEVELOPMENT_REPORT_VI.md) và [hướng dẫn bản công khai](TAU2_REPRODUCTION_VI.md).
 
 **Kết luận trên Pilot54.** Core giảm số task gặp lỗi tool của agent từ 20 xuống 9 và tổng số token phía hệ thống phục vụ từ 19,56 xuống 17,54 triệu. Core đạt 37/54, thấp hơn Single 40/54. Nhánh review đã nhận và trả được feedback trước khi ghi. Chưa có bằng chứng nhánh này giúp thắng Single trên một task. Chưa nên mở rộng quy mô.

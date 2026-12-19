@@ -1,0 +1,1013 @@
+{
+  "seed": 42,
+  "revision": "ac0d50e8897c12788a52b16cf57cc1d148715637",
+  "trials": 1,
+  "counts": {
+    "airline": 35,
+    "retail": 85,
+    "telecom": 80
+  },
+  "selection": "Lowest SHA256(42|domain|canonical_task_id) after excluding Pilot54 and Telecom official50. Episode suffix = 1-based tasks.json position.",
+  "episodes": [
+    {
+      "domain": "airline",
+      "episode_id": "airline-002",
+      "canonical_task_id": "1"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-003",
+      "canonical_task_id": "2"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-007",
+      "canonical_task_id": "6"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-008",
+      "canonical_task_id": "7"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-009",
+      "canonical_task_id": "8"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-011",
+      "canonical_task_id": "10"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-014",
+      "canonical_task_id": "13"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-015",
+      "canonical_task_id": "14"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-016",
+      "canonical_task_id": "15"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-017",
+      "canonical_task_id": "16"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-018",
+      "canonical_task_id": "17"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-019",
+      "canonical_task_id": "18"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-020",
+      "canonical_task_id": "19"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-022",
+      "canonical_task_id": "21"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-023",
+      "canonical_task_id": "22"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-025",
+      "canonical_task_id": "24"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-026",
+      "canonical_task_id": "25"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-027",
+      "canonical_task_id": "26"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-028",
+      "canonical_task_id": "27"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-029",
+      "canonical_task_id": "28"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-030",
+      "canonical_task_id": "29"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-031",
+      "canonical_task_id": "30"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-032",
+      "canonical_task_id": "31"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-033",
+      "canonical_task_id": "32"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-036",
+      "canonical_task_id": "35"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-037",
+      "canonical_task_id": "36"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-038",
+      "canonical_task_id": "37"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-039",
+      "canonical_task_id": "38"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-042",
+      "canonical_task_id": "41"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-043",
+      "canonical_task_id": "42"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-045",
+      "canonical_task_id": "44"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-046",
+      "canonical_task_id": "45"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-047",
+      "canonical_task_id": "46"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-048",
+      "canonical_task_id": "47"
+    },
+    {
+      "domain": "airline",
+      "episode_id": "airline-049",
+      "canonical_task_id": "48"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-001",
+      "canonical_task_id": "0"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-002",
+      "canonical_task_id": "1"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-004",
+      "canonical_task_id": "3"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-006",
+      "canonical_task_id": "5"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-007",
+      "canonical_task_id": "6"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-008",
+      "canonical_task_id": "7"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-009",
+      "canonical_task_id": "8"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-012",
+      "canonical_task_id": "11"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-013",
+      "canonical_task_id": "12"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-014",
+      "canonical_task_id": "13"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-015",
+      "canonical_task_id": "14"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-017",
+      "canonical_task_id": "16"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-018",
+      "canonical_task_id": "17"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-019",
+      "canonical_task_id": "18"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-020",
+      "canonical_task_id": "19"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-022",
+      "canonical_task_id": "21"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-023",
+      "canonical_task_id": "22"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-024",
+      "canonical_task_id": "23"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-025",
+      "canonical_task_id": "24"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-027",
+      "canonical_task_id": "26"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-028",
+      "canonical_task_id": "27"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-029",
+      "canonical_task_id": "28"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-031",
+      "canonical_task_id": "30"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-032",
+      "canonical_task_id": "31"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-033",
+      "canonical_task_id": "32"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-034",
+      "canonical_task_id": "33"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-037",
+      "canonical_task_id": "36"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-039",
+      "canonical_task_id": "38"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-040",
+      "canonical_task_id": "39"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-042",
+      "canonical_task_id": "41"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-043",
+      "canonical_task_id": "42"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-045",
+      "canonical_task_id": "44"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-046",
+      "canonical_task_id": "45"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-048",
+      "canonical_task_id": "47"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-049",
+      "canonical_task_id": "48"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-050",
+      "canonical_task_id": "49"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-051",
+      "canonical_task_id": "50"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-052",
+      "canonical_task_id": "51"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-053",
+      "canonical_task_id": "52"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-054",
+      "canonical_task_id": "53"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-055",
+      "canonical_task_id": "54"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-056",
+      "canonical_task_id": "55"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-058",
+      "canonical_task_id": "57"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-059",
+      "canonical_task_id": "58"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-062",
+      "canonical_task_id": "61"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-063",
+      "canonical_task_id": "62"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-064",
+      "canonical_task_id": "63"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-065",
+      "canonical_task_id": "64"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-066",
+      "canonical_task_id": "65"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-067",
+      "canonical_task_id": "66"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-069",
+      "canonical_task_id": "68"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-070",
+      "canonical_task_id": "69"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-071",
+      "canonical_task_id": "70"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-072",
+      "canonical_task_id": "71"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-075",
+      "canonical_task_id": "74"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-077",
+      "canonical_task_id": "76"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-078",
+      "canonical_task_id": "77"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-079",
+      "canonical_task_id": "78"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-080",
+      "canonical_task_id": "79"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-081",
+      "canonical_task_id": "80"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-083",
+      "canonical_task_id": "82"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-084",
+      "canonical_task_id": "83"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-085",
+      "canonical_task_id": "84"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-086",
+      "canonical_task_id": "85"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-087",
+      "canonical_task_id": "86"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-088",
+      "canonical_task_id": "87"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-089",
+      "canonical_task_id": "88"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-090",
+      "canonical_task_id": "89"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-091",
+      "canonical_task_id": "90"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-093",
+      "canonical_task_id": "92"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-095",
+      "canonical_task_id": "94"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-096",
+      "canonical_task_id": "95"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-097",
+      "canonical_task_id": "96"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-098",
+      "canonical_task_id": "97"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-099",
+      "canonical_task_id": "98"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-100",
+      "canonical_task_id": "99"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-102",
+      "canonical_task_id": "101"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-103",
+      "canonical_task_id": "102"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-105",
+      "canonical_task_id": "104"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-106",
+      "canonical_task_id": "105"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-108",
+      "canonical_task_id": "107"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-109",
+      "canonical_task_id": "108"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-110",
+      "canonical_task_id": "109"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-112",
+      "canonical_task_id": "111"
+    },
+    {
+      "domain": "retail",
+      "episode_id": "retail-113",
+      "canonical_task_id": "112"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-049",
+      "canonical_task_id": "[mobile_data_issue]airplane_mode_on|bad_network_preference|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-062",
+      "canonical_task_id": "[mobile_data_issue]airplane_mode_on|bad_vpn|data_saver_mode_on[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-086",
+      "canonical_task_id": "[mobile_data_issue]bad_vpn|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-097",
+      "canonical_task_id": "[mobile_data_issue]bad_network_preference|data_mode_off|data_saver_mode_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-105",
+      "canonical_task_id": "[mobile_data_issue]bad_vpn|data_saver_mode_on|data_usage_exceeded[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-157",
+      "canonical_task_id": "[mobile_data_issue]bad_network_preference|data_mode_off|data_saver_mode_on|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-179",
+      "canonical_task_id": "[mobile_data_issue]bad_vpn|data_mode_off|data_saver_mode_on|data_usage_exceeded[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-232",
+      "canonical_task_id": "[mobile_data_issue]bad_network_preference|bad_vpn|data_mode_off|data_saver_mode_on|data_usage_exceeded[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-243",
+      "canonical_task_id": "[mobile_data_issue]airplane_mode_on|bad_network_preference|bad_vpn|data_mode_off|data_saver_mode_on|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-302",
+      "canonical_task_id": "[mms_issue]bad_network_preference[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-315",
+      "canonical_task_id": "[mms_issue]bad_wifi_calling|unseat_sim_card[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-361",
+      "canonical_task_id": "[mms_issue]break_apn_mms_setting|break_app_both_permissions[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-403",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-444",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_app_both_permissions|unseat_sim_card[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-478",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_app_sms_permission|data_mode_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-488",
+      "canonical_task_id": "[mms_issue]bad_network_preference|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-507",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_apn_mms_setting|data_usage_exceeded[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-556",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_storage_permission[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-564",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|data_mode_off|unseat_sim_card[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-582",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-636",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_sms_permission|data_mode_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-654",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-783",
+      "canonical_task_id": "[mms_issue]break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded|unseat_sim_card[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-785",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_apn_mms_setting|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-791",
+      "canonical_task_id": "[mms_issue]bad_wifi_calling|break_app_storage_permission|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-882",
+      "canonical_task_id": "[mms_issue]break_apn_mms_setting|break_app_storage_permission|data_mode_off|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-886",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_app_sms_permission|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-893",
+      "canonical_task_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-896",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_mode_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-906",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-924",
+      "canonical_task_id": "[mms_issue]bad_wifi_calling|break_app_sms_permission|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-925",
+      "canonical_task_id": "[mms_issue]bad_wifi_calling|break_app_storage_permission|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-955",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_both_permissions|user_abroad_roaming_enabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-993",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|break_apn_mms_setting|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-995",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|break_app_storage_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1022",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1040",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|data_usage_exceeded|unseat_sim_card[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1067",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|break_app_both_permissions|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1121",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1150",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|break_apn_mms_setting|break_app_both_permissions|data_mode_off|user_abroad_roaming_disabled_on[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1158",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_storage_permission|data_mode_off|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1203",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_app_sms_permission|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1225",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_both_permissions|user_abroad_roaming_enabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1228",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|user_abroad_roaming_enabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1230",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_sms_permission|user_abroad_roaming_disabled_on[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1242",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|user_abroad_roaming_disabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1314",
+      "canonical_task_id": "[mms_issue]bad_wifi_calling|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1320",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|unseat_sim_card[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1335",
+      "canonical_task_id": "[mms_issue]bad_wifi_calling|break_app_storage_permission|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1411",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_app_both_permissions|data_mode_off|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1417",
+      "canonical_task_id": "[mms_issue]break_apn_mms_setting|break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1423",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_app_both_permissions|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1486",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1535",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1573",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|break_app_storage_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1584",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|break_app_sms_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1597",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_mode_off|unseat_sim_card[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1616",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1685",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|break_app_sms_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1725",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1728",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1793",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_usage_exceeded[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1801",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_sms_permission|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1839",
+      "canonical_task_id": "[mms_issue]break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1866",
+      "canonical_task_id": "[mms_issue]bad_network_preference|break_apn_mms_setting|break_app_both_permissions|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1915",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded|unseat_sim_card[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1927",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_enabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-1953",
+      "canonical_task_id": "[mms_issue]bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2021",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_mode_off|data_usage_exceeded|unseat_sim_card[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2034",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2068",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2078",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_both_permissions|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2118",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:None]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2119",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|user_abroad_roaming_disabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2144",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_both_permissions|data_usage_exceeded|user_abroad_roaming_disabled_on[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2149",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2159",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_app_sms_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_on[PERSONA:Hard]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2230",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_disabled_off[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2239",
+      "canonical_task_id": "[mms_issue]airplane_mode_on|bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card[PERSONA:Easy]"
+    },
+    {
+      "domain": "telecom",
+      "episode_id": "telecom-2269",
+      "canonical_task_id": "[mms_issue]bad_network_preference|bad_wifi_calling|break_apn_mms_setting|break_app_storage_permission|data_mode_off|data_usage_exceeded|unseat_sim_card|user_abroad_roaming_enabled_off[PERSONA:Easy]"
+    }
+  ]
+}

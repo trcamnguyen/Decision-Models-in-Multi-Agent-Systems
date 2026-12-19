@@ -1,0 +1,905 @@
+{
+  "all": {
+    "n": 200,
+    "single": {
+      "score": 142,
+      "agent_errors": 221,
+      "with_error": 64,
+      "tools": 1631,
+      "wrong_domain": 114,
+      "invalid": 32,
+      "worker_calls": 4038,
+      "worker_tokens": 81877806,
+      "user_tokens": 19265387,
+      "caller_usd": 0.1483150536,
+      "judge_usd": 0.27018775,
+      "routing": 0,
+      "screens": 0,
+      "drafts": 0,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 0,
+      "elapsed": 33516.95178589996,
+      "router_usd": 0,
+      "router_tokens": 0,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 81877806,
+      "transferred": 41,
+      "mms_checked": 71,
+      "mms_success": 59,
+      "max_steps": 6,
+      "non_domain_errors": 107,
+      "api_usd": 0.41850280360000003,
+      "clean_pass": 117,
+      "consecutive": 137,
+      "chain": 33,
+      "multiple_experts": 0,
+      "reviewed": 0,
+      "revised": 0,
+      "revise": 0,
+      "delivered": 0,
+      "identical": 0,
+      "service_calls": 4038,
+      "caller_calls": 3932,
+      "judge_missing": 0,
+      "median_seconds": 141.32587755000077,
+      "reason": {
+        "user_stop": 183,
+        "too_many_errors": 11,
+        "max_steps": 6
+      }
+    },
+    "prerequisite": {
+      "score": 156,
+      "agent_errors": 55,
+      "with_error": 39,
+      "tools": 1558,
+      "wrong_domain": 6,
+      "invalid": 31,
+      "worker_calls": 3847,
+      "worker_tokens": 35086503,
+      "user_tokens": 17525732,
+      "caller_usd": 0.134179332,
+      "judge_usd": 0.17186200000000001,
+      "routing": 3929,
+      "screens": 285,
+      "drafts": 285,
+      "reviews": 88,
+      "repairs": 64,
+      "stops": 146,
+      "elapsed": 32404.19857839998,
+      "router_usd": 0.4995585,
+      "router_tokens": 12106124,
+      "screen_usd": 0.090622896,
+      "screen_tokens": 2167269,
+      "review_usd": 0.03755406,
+      "review_tokens": 590024,
+      "service_tokens": 49949920,
+      "transferred": 24,
+      "mms_checked": 71,
+      "mms_success": 66,
+      "max_steps": 4,
+      "non_domain_errors": 49,
+      "api_usd": 0.933776788,
+      "clean_pass": 127,
+      "consecutive": 13,
+      "chain": 6,
+      "multiple_experts": 0,
+      "reviewed": 56,
+      "revised": 43,
+      "revise": 66,
+      "delivered": 65,
+      "identical": 5,
+      "service_calls": 8149,
+      "caller_calls": 3697,
+      "judge_missing": 0,
+      "median_seconds": 132.29592020000018,
+      "reason": {
+        "agent_stop": 145,
+        "user_stop": 50,
+        "timeout": 1,
+        "max_steps": 4
+      }
+    },
+    "differences": {
+      "score": {
+        "up": 36,
+        "down": 22,
+        "delta": 0.07,
+        "p_exact": 0.08694889972991099,
+        "ci95": [
+          -0.005,
+          0.14
+        ]
+      },
+      "clean_pass": {
+        "up": 46,
+        "down": 36,
+        "delta": 0.05,
+        "p_exact": 0.32029336363801414,
+        "ci95": [
+          -0.04,
+          0.135
+        ]
+      },
+      "with_error": {
+        "up": 26,
+        "down": 51,
+        "delta": -0.125,
+        "p_exact": 0.005870707889737202,
+        "ci95": [
+          -0.21,
+          -0.04
+        ]
+      },
+      "chain": {
+        "up": 6,
+        "down": 33,
+        "delta": -0.135,
+        "p_exact": 1.429926123819314e-05,
+        "ci95": [
+          -0.19,
+          -0.075
+        ]
+      },
+      "max_steps": {
+        "up": 3,
+        "down": 5,
+        "delta": -0.01,
+        "p_exact": 0.7265625,
+        "ci95": [
+          -0.04,
+          0.02
+        ]
+      },
+      "agent_errors": {
+        "up": 27,
+        "down": 57,
+        "delta": -0.83,
+        "ci95": [
+          -1.2,
+          -0.48
+        ]
+      },
+      "non_domain_errors": {
+        "up": 26,
+        "down": 43,
+        "delta": -0.29,
+        "ci95": [
+          -0.515,
+          -0.08
+        ]
+      },
+      "tools": {
+        "up": 80,
+        "down": 79,
+        "delta": -0.365,
+        "ci95": [
+          -1.23,
+          0.655
+        ]
+      },
+      "service_tokens": {
+        "up": 13,
+        "down": 187,
+        "delta": -159639.43,
+        "ci95": [
+          -186568.56,
+          -131563.32
+        ]
+      },
+      "service_calls": {
+        "up": 186,
+        "down": 12,
+        "delta": 20.555,
+        "ci95": [
+          18.36,
+          22.945
+        ]
+      },
+      "api_usd": {
+        "up": 196,
+        "down": 4,
+        "delta": 0.0025763699219999996,
+        "ci95": [
+          0.0014615928779999998,
+          0.003352963722
+        ]
+      },
+      "elapsed": {
+        "up": 101,
+        "down": 99,
+        "delta": -5.563766037499918,
+        "ci95": [
+          -18.750124012500102,
+          8.759792298500006
+        ]
+      }
+    }
+  },
+  "airline": {
+    "n": 35,
+    "single": {
+      "score": 17,
+      "agent_errors": 107,
+      "with_error": 18,
+      "tools": 401,
+      "wrong_domain": 74,
+      "invalid": 8,
+      "worker_calls": 666,
+      "worker_tokens": 14622681,
+      "user_tokens": 712312,
+      "caller_usd": 0.0143323344,
+      "judge_usd": 0.14923,
+      "routing": 0,
+      "screens": 0,
+      "drafts": 0,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 0,
+      "elapsed": 6700.550620399999,
+      "router_usd": 0,
+      "router_tokens": 0,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 14622681,
+      "transferred": 12,
+      "mms_checked": 0,
+      "mms_success": 0,
+      "max_steps": 0,
+      "non_domain_errors": 33,
+      "api_usd": 0.1635623344,
+      "clean_pass": 11,
+      "consecutive": 79,
+      "chain": 13,
+      "multiple_experts": 0,
+      "reviewed": 0,
+      "revised": 0,
+      "revise": 0,
+      "delivered": 0,
+      "identical": 0,
+      "service_calls": 666,
+      "caller_calls": 300,
+      "judge_missing": 0,
+      "median_seconds": 141.16463360000125,
+      "reason": {
+        "user_stop": 27,
+        "too_many_errors": 8
+      }
+    },
+    "prerequisite": {
+      "score": 23,
+      "agent_errors": 9,
+      "with_error": 2,
+      "tools": 236,
+      "wrong_domain": 6,
+      "invalid": 0,
+      "worker_calls": 496,
+      "worker_tokens": 4519815,
+      "user_tokens": 638955,
+      "caller_usd": 0.0124549368,
+      "judge_usd": 0.059680000000000004,
+      "routing": 499,
+      "screens": 42,
+      "drafts": 42,
+      "reviews": 23,
+      "repairs": 18,
+      "stops": 21,
+      "elapsed": 6227.693507899996,
+      "router_usd": 0.077004228,
+      "router_tokens": 1860338,
+      "screen_usd": 0.013020882000000001,
+      "screen_tokens": 311453,
+      "review_usd": 0.00939684,
+      "review_tokens": 146033,
+      "service_tokens": 6837639,
+      "transferred": 15,
+      "mms_checked": 0,
+      "mms_success": 0,
+      "max_steps": 0,
+      "non_domain_errors": 3,
+      "api_usd": 0.1715568868,
+      "clean_pass": 23,
+      "consecutive": 6,
+      "chain": 2,
+      "multiple_experts": 0,
+      "reviewed": 15,
+      "revised": 13,
+      "revise": 18,
+      "delivered": 18,
+      "identical": 0,
+      "service_calls": 1060,
+      "caller_calls": 277,
+      "judge_missing": 0,
+      "median_seconds": 115.19476049999867,
+      "reason": {
+        "agent_stop": 21,
+        "user_stop": 13,
+        "timeout": 1
+      }
+    },
+    "differences": {
+      "score": {
+        "up": 10,
+        "down": 4,
+        "delta": 0.17142857142857143,
+        "p_exact": 0.1795654296875
+      },
+      "clean_pass": {
+        "up": 15,
+        "down": 3,
+        "delta": 0.34285714285714286,
+        "p_exact": 0.007537841796875
+      },
+      "with_error": {
+        "up": 1,
+        "down": 17,
+        "delta": -0.45714285714285713,
+        "p_exact": 0.00014495849609375
+      },
+      "chain": {
+        "up": 2,
+        "down": 13,
+        "delta": -0.3142857142857143,
+        "p_exact": 0.00738525390625
+      },
+      "max_steps": {
+        "up": 0,
+        "down": 0,
+        "delta": 0.0,
+        "p_exact": 1
+      },
+      "agent_errors": {
+        "up": 2,
+        "down": 17,
+        "delta": -2.8
+      },
+      "non_domain_errors": {
+        "up": 1,
+        "down": 9,
+        "delta": -0.8571428571428571
+      },
+      "tools": {
+        "up": 4,
+        "down": 26,
+        "delta": -4.714285714285714
+      },
+      "service_tokens": {
+        "up": 3,
+        "down": 32,
+        "delta": -222429.77142857143
+      },
+      "service_calls": {
+        "up": 26,
+        "down": 8,
+        "delta": 11.257142857142858
+      },
+      "api_usd": {
+        "up": 34,
+        "down": 1,
+        "delta": 0.00022841578285714252
+      },
+      "elapsed": {
+        "up": 16,
+        "down": 19,
+        "delta": -13.510203214285815
+      }
+    }
+  },
+  "retail": {
+    "n": 85,
+    "single": {
+      "score": 57,
+      "agent_errors": 93,
+      "with_error": 36,
+      "tools": 743,
+      "wrong_domain": 37,
+      "invalid": 6,
+      "worker_calls": 1321,
+      "worker_tokens": 27233588,
+      "user_tokens": 1142081,
+      "caller_usd": 0.0237572928,
+      "judge_usd": 0.12095775,
+      "routing": 0,
+      "screens": 0,
+      "drafts": 0,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 0,
+      "elapsed": 11727.317043999981,
+      "router_usd": 0,
+      "router_tokens": 0,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 27233588,
+      "transferred": 21,
+      "mms_checked": 0,
+      "mms_success": 0,
+      "max_steps": 0,
+      "non_domain_errors": 56,
+      "api_usd": 0.1447150428,
+      "clean_pass": 42,
+      "consecutive": 47,
+      "chain": 11,
+      "multiple_experts": 0,
+      "reviewed": 0,
+      "revised": 0,
+      "revise": 0,
+      "delivered": 0,
+      "identical": 0,
+      "service_calls": 1321,
+      "caller_calls": 663,
+      "judge_missing": 0,
+      "median_seconds": 120.88365590000103,
+      "reason": {
+        "user_stop": 82,
+        "too_many_errors": 3
+      }
+    },
+    "prerequisite": {
+      "score": 58,
+      "agent_errors": 16,
+      "with_error": 15,
+      "tools": 700,
+      "wrong_domain": 0,
+      "invalid": 1,
+      "worker_calls": 1254,
+      "worker_tokens": 10091146,
+      "user_tokens": 971044,
+      "caller_usd": 0.0208849128,
+      "judge_usd": 0.112182,
+      "routing": 1285,
+      "screens": 142,
+      "drafts": 142,
+      "reviews": 35,
+      "repairs": 19,
+      "stops": 50,
+      "elapsed": 10909.210675500011,
+      "router_usd": 0.186599994,
+      "router_tokens": 4512147,
+      "screen_usd": 0.041113506,
+      "screen_tokens": 983649,
+      "review_usd": 0.01212216,
+      "review_tokens": 191041,
+      "service_tokens": 15777983,
+      "transferred": 7,
+      "mms_checked": 0,
+      "mms_success": 0,
+      "max_steps": 1,
+      "non_domain_errors": 16,
+      "api_usd": 0.3729025728,
+      "clean_pass": 48,
+      "consecutive": 1,
+      "chain": 1,
+      "multiple_experts": 0,
+      "reviewed": 27,
+      "revised": 17,
+      "revise": 20,
+      "delivered": 20,
+      "identical": 2,
+      "service_calls": 2716,
+      "caller_calls": 619,
+      "judge_missing": 0,
+      "median_seconds": 119.18748469999991,
+      "reason": {
+        "user_stop": 34,
+        "agent_stop": 50,
+        "max_steps": 1
+      }
+    },
+    "differences": {
+      "score": {
+        "up": 16,
+        "down": 15,
+        "delta": 0.011764705882352941,
+        "p_exact": 1
+      },
+      "clean_pass": {
+        "up": 21,
+        "down": 15,
+        "delta": 0.07058823529411765,
+        "p_exact": 0.40503224614076316
+      },
+      "with_error": {
+        "up": 5,
+        "down": 26,
+        "delta": -0.24705882352941178,
+        "p_exact": 0.00019219517707824707
+      },
+      "chain": {
+        "up": 1,
+        "down": 11,
+        "delta": -0.11764705882352941,
+        "p_exact": 0.00634765625
+      },
+      "max_steps": {
+        "up": 1,
+        "down": 0,
+        "delta": 0.011764705882352941,
+        "p_exact": 1
+      },
+      "agent_errors": {
+        "up": 5,
+        "down": 30,
+        "delta": -0.9058823529411765
+      },
+      "non_domain_errors": {
+        "up": 5,
+        "down": 24,
+        "delta": -0.47058823529411764
+      },
+      "tools": {
+        "up": 15,
+        "down": 41,
+        "delta": -0.5058823529411764
+      },
+      "service_tokens": {
+        "up": 4,
+        "down": 81,
+        "delta": -134771.82352941178
+      },
+      "service_calls": {
+        "up": 80,
+        "down": 4,
+        "delta": 16.41176470588235
+      },
+      "api_usd": {
+        "up": 82,
+        "down": 3,
+        "delta": 0.002684559176470588
+      },
+      "elapsed": {
+        "up": 40,
+        "down": 45,
+        "delta": -9.624780805881999
+      }
+    }
+  },
+  "telecom": {
+    "n": 80,
+    "single": {
+      "score": 68,
+      "agent_errors": 21,
+      "with_error": 10,
+      "tools": 487,
+      "wrong_domain": 3,
+      "invalid": 18,
+      "worker_calls": 2051,
+      "worker_tokens": 40021537,
+      "user_tokens": 17410994,
+      "caller_usd": 0.1102254264,
+      "judge_usd": 0,
+      "routing": 0,
+      "screens": 0,
+      "drafts": 0,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 0,
+      "elapsed": 15089.084121499984,
+      "router_usd": 0,
+      "router_tokens": 0,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 40021537,
+      "transferred": 8,
+      "mms_checked": 71,
+      "mms_success": 59,
+      "max_steps": 6,
+      "non_domain_errors": 18,
+      "api_usd": 0.1102254264,
+      "clean_pass": 64,
+      "consecutive": 11,
+      "chain": 9,
+      "multiple_experts": 0,
+      "reviewed": 0,
+      "revised": 0,
+      "revise": 0,
+      "delivered": 0,
+      "identical": 0,
+      "service_calls": 2051,
+      "caller_calls": 2969,
+      "judge_missing": 0,
+      "median_seconds": 166.38151990000006,
+      "reason": {
+        "user_stop": 74,
+        "max_steps": 6
+      }
+    },
+    "prerequisite": {
+      "score": 75,
+      "agent_errors": 30,
+      "with_error": 22,
+      "tools": 622,
+      "wrong_domain": 0,
+      "invalid": 30,
+      "worker_calls": 2097,
+      "worker_tokens": 20475542,
+      "user_tokens": 15915733,
+      "caller_usd": 0.1008394824,
+      "judge_usd": 0,
+      "routing": 2145,
+      "screens": 101,
+      "drafts": 101,
+      "reviews": 30,
+      "repairs": 27,
+      "stops": 75,
+      "elapsed": 15267.294394999974,
+      "router_usd": 0.235954278,
+      "router_tokens": 5733639,
+      "screen_usd": 0.036488508,
+      "screen_tokens": 872167,
+      "review_usd": 0.01603506,
+      "review_tokens": 252950,
+      "service_tokens": 27334298,
+      "transferred": 2,
+      "mms_checked": 71,
+      "mms_success": 66,
+      "max_steps": 3,
+      "non_domain_errors": 30,
+      "api_usd": 0.3893173284,
+      "clean_pass": 56,
+      "consecutive": 6,
+      "chain": 3,
+      "multiple_experts": 0,
+      "reviewed": 14,
+      "revised": 13,
+      "revise": 28,
+      "delivered": 27,
+      "identical": 3,
+      "service_calls": 4373,
+      "caller_calls": 2801,
+      "judge_missing": 0,
+      "median_seconds": 163.55608269999902,
+      "reason": {
+        "agent_stop": 74,
+        "user_stop": 3,
+        "max_steps": 3
+      }
+    },
+    "differences": {
+      "score": {
+        "up": 10,
+        "down": 3,
+        "delta": 0.0875,
+        "p_exact": 0.09228515625
+      },
+      "clean_pass": {
+        "up": 10,
+        "down": 18,
+        "delta": -0.1,
+        "p_exact": 0.1849333420395851
+      },
+      "with_error": {
+        "up": 20,
+        "down": 8,
+        "delta": 0.15,
+        "p_exact": 0.03569813817739487
+      },
+      "chain": {
+        "up": 3,
+        "down": 9,
+        "delta": -0.075,
+        "p_exact": 0.14599609375
+      },
+      "max_steps": {
+        "up": 2,
+        "down": 5,
+        "delta": -0.0375,
+        "p_exact": 0.453125
+      },
+      "agent_errors": {
+        "up": 20,
+        "down": 10,
+        "delta": 0.1125
+      },
+      "non_domain_errors": {
+        "up": 20,
+        "down": 10,
+        "delta": 0.15
+      },
+      "tools": {
+        "up": 61,
+        "down": 12,
+        "delta": 1.6875
+      },
+      "service_tokens": {
+        "up": 6,
+        "down": 74,
+        "delta": -158590.4875
+      },
+      "service_calls": {
+        "up": 80,
+        "down": 0,
+        "delta": 29.025
+      },
+      "api_usd": {
+        "up": 80,
+        "down": 0,
+        "delta": 0.003488648775
+      },
+      "elapsed": {
+        "up": 45,
+        "down": 35,
+        "delta": 2.227628418749873
+      }
+    }
+  },
+  "both_pass": {
+    "n": 120,
+    "single": {
+      "score": 120,
+      "agent_errors": 51,
+      "with_error": 20,
+      "tools": 779,
+      "wrong_domain": 28,
+      "invalid": 11,
+      "worker_calls": 2234,
+      "worker_tokens": 43650681,
+      "user_tokens": 12519946,
+      "caller_usd": 0.0961907664,
+      "judge_usd": 0.03726275,
+      "routing": 0,
+      "screens": 0,
+      "drafts": 0,
+      "reviews": 0,
+      "repairs": 0,
+      "stops": 0,
+      "elapsed": 17867.005006399995,
+      "router_usd": 0,
+      "router_tokens": 0,
+      "screen_usd": 0,
+      "screen_tokens": 0,
+      "review_usd": 0,
+      "review_tokens": 0,
+      "service_tokens": 43650681,
+      "transferred": 12,
+      "mms_checked": 56,
+      "mms_success": 56,
+      "max_steps": 0,
+      "non_domain_errors": 23,
+      "api_usd": 0.1334535164,
+      "clean_pass": 100,
+      "consecutive": 24,
+      "chain": 10,
+      "multiple_experts": 0,
+      "reviewed": 0,
+      "revised": 0,
+      "revise": 0,
+      "delivered": 0,
+      "identical": 0,
+      "service_calls": 2234,
+      "caller_calls": 2515,
+      "judge_missing": 0,
+      "median_seconds": 124.69273639999938,
+      "reason": {
+        "user_stop": 120
+      }
+    },
+    "prerequisite": {
+      "score": 120,
+      "agent_errors": 30,
+      "with_error": 23,
+      "tools": 854,
+      "wrong_domain": 0,
+      "invalid": 24,
+      "worker_calls": 2308,
+      "worker_tokens": 20746421,
+      "user_tokens": 12398314,
+      "caller_usd": 0.0913405728,
+      "judge_usd": 0.03636275,
+      "routing": 2372,
+      "screens": 156,
+      "drafts": 156,
+      "reviews": 42,
+      "repairs": 30,
+      "stops": 94,
+      "elapsed": 18635.585640199988,
+      "router_usd": 0.262897488,
+      "router_tokens": 6387364,
+      "screen_usd": 0.047653746000000004,
+      "screen_tokens": 1139845,
+      "review_usd": 0.01648716,
+      "review_tokens": 259198,
+      "service_tokens": 28532828,
+      "transferred": 8,
+      "mms_checked": 56,
+      "mms_success": 56,
+      "max_steps": 0,
+      "non_domain_errors": 30,
+      "api_usd": 0.4547417168,
+      "clean_pass": 97,
+      "consecutive": 6,
+      "chain": 3,
+      "multiple_experts": 0,
+      "reviewed": 30,
+      "revised": 23,
+      "revise": 31,
+      "delivered": 31,
+      "identical": 4,
+      "service_calls": 4878,
+      "caller_calls": 2503,
+      "judge_missing": 0,
+      "median_seconds": 130.94334564999917,
+      "reason": {
+        "agent_stop": 94,
+        "user_stop": 26
+      }
+    },
+    "differences": {
+      "score": {
+        "up": 0,
+        "down": 0,
+        "delta": 0.0,
+        "p_exact": 1
+      },
+      "clean_pass": {
+        "up": 16,
+        "down": 19,
+        "delta": -0.025,
+        "p_exact": 0.7358788008568808
+      },
+      "with_error": {
+        "up": 19,
+        "down": 16,
+        "delta": 0.025,
+        "p_exact": 0.7358788008568808
+      },
+      "chain": {
+        "up": 3,
+        "down": 10,
+        "delta": -0.058333333333333334,
+        "p_exact": 0.09228515625
+      },
+      "max_steps": {
+        "up": 0,
+        "down": 0,
+        "delta": 0.0,
+        "p_exact": 1
+      },
+      "agent_errors": {
+        "up": 19,
+        "down": 17,
+        "delta": -0.175
+      },
+      "non_domain_errors": {
+        "up": 19,
+        "down": 10,
+        "delta": 0.058333333333333334
+      },
+      "tools": {
+        "up": 62,
+        "down": 28,
+        "delta": 0.625
+      },
+      "service_tokens": {
+        "up": 5,
+        "down": 115,
+        "delta": -125982.10833333334
+      },
+      "service_calls": {
+        "up": 117,
+        "down": 2,
+        "delta": 22.033333333333335
+      },
+      "api_usd": {
+        "up": 120,
+        "down": 0,
+        "delta": 0.00267740167
+      },
+      "elapsed": {
+        "up": 69,
+        "down": 51,
+        "delta": 6.4048386149999565
+      }
+    }
+  }
+}

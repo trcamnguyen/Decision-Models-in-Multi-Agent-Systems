@@ -1,5 +1,28 @@
 # Dynamic Router Lab
 
+## τ²-Bench
+
+[Jev-LiteMAS with prerequisite feedback](docs/TAU2_DECISION_MODELS_VI.md) is the
+shared architecture for decision-model comparisons. JEV is the reference
+configuration. V4 development is paused after Pilot54. Verify the published
+Global200 and V4 tables with `python -B routerlab/scripts/verify_tau2_published.py`.
+
+The [experiment guide](docs/TAU2_EXPERIMENTS_VI.md) tracks the caller changes,
+the routing baselines, and Jev-LiteMAS. The latest paired run compares Global
+Single Dual (142/200) with Jev-LiteMAS `prerequisite` (156/200) on Airline,
+Retail and Telecom. The 95% paired interval for the difference includes zero.
+See the [Global200 results](docs/TAU2_GLOBAL200_RESULTS_VI.md) and
+[per-task scores](docs/TAU2_GLOBAL200_MATCHED.csv).
+
+- [Telecom](docs/TELECOM_HARNESS_DESIGN_V1_VI.md) uses
+  `python -m routerlab.telecom.cli`. The `modal_*.yaml` files select a
+  DeepSeek caller pinned to Together. The Windows pilot script uses
+  `full50_*.yaml` with the original Qwen caller.
+- [Global200](scripts/run_tau2_global200.py) uses Qwen3.5-2B on Modal L4
+  and DeepSeek V4.1 Flash 1214 via Together for the caller and independent
+  reviewer. Without `--run`, the runner checks the protocol and pending tasks.
+  The [offline audit](scripts/audit_tau2_global200.py) requires local traces.
+
 ToolSandbox sequential routing uses the official stateful tools and Milestone/Minefield
 evaluator at pinned upstream revision `c8571d7`. Setup and commands are in
 [`docs/TOOL_SANDBOX_RUN_GUIDE_VI.md`](docs/TOOL_SANDBOX_RUN_GUIDE_VI.md).

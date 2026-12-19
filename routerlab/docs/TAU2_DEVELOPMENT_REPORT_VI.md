@@ -1,5 +1,7 @@
 # Phát triển τ²-Bench trong RouterLab
 
+> Tài liệu theo giai đoạn. Xem [kiến trúc chung Jev-LiteMAS](TAU2_DECISION_MODELS_VI.md) và [kết quả Global200](TAU2_GLOBAL200_RESULTS_VI.md) để biết quyết định hiện tại.
+
 **Tổng kết đến 18/12/2026** · [Hướng dẫn kiểm tra](TAU2_REPRODUCTION_VI.md) · [Dữ liệu theo task](../reports/tau2/pilot54.csv) · [Danh mục bằng chứng](../reports/tau2/README.md)
 
 ## Kết luận nghiên cứu

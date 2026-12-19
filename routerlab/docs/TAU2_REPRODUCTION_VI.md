@@ -4,6 +4,13 @@ Chạy các lệnh PowerShell từ thư mục gốc nhánh `codex/tau2-bench`. N
 
 ## 1. Kiểm tra kết quả đã công bố
 
+Chạy `python -B routerlab/scripts/verify_tau2_published.py` để đối chiếu [Global200](TAU2_GLOBAL200_RESULTS_VI.md) và [V4 đã tạm dừng](TAU2_V4_RESULTS_VI.md). Kết quả dự kiến là Single 142, Jev-LiteMAS 156 trên 200 task, V4 39 trên Pilot54. Các bước dưới đây giữ nguyên hướng dẫn cho Pilot54 ban đầu. Cấu hình Core của Pilot54 dùng cách chuyển feedback cũ.
+
+Sau bước thiết lập môi trường native ở mục 2, chạy `& $py -B routerlab/scripts/run_tau2_global200.py` để kiểm tra 200 task, 400 lượt theo cặp. Lệnh mặc định không gọi API. Bản công khai dựng protocol từ mã hiện có và manifest khi không có protocol nội bộ. Với `--run`, runner gọi dịch vụ tính phí. Phải thiết lập trước `TAU2_MODAL_WORKSPACE`, `MODAL_PROXY_TOKEN`, `OPENROUTER_API_KEY` và triển khai [Qwen trên L4](TAU2_QWEN_L4_VI.md). Mỗi thư mục kết quả chỉ dùng một protocol. Tránh ghép checkpoint cũ có hash khác vào bản công khai.
+
+Các script phát lại và kiểm toán trace lịch sử cần dữ liệu cục bộ trong `routerlab/runs/`. Kho này chỉ công bố bảng rút gọn. Hai lệnh verify không cần thư mục đó.
+
+
 Với Python 3.10 trở lên, không cần tải simulator, cài thư viện hay cấu hình tài khoản.
 
 ```powershell

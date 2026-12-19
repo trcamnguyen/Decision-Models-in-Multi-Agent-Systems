@@ -1,0 +1,14 @@
+id,single,single_errors,single_review,single_reason,core,core_errors,core_review,core_reason,first,first_errors,first_review,first_reason,repeat,repeat_errors,repeat_review,repeat_reason,delivery,delivery_errors,delivery_review,delivery_reason,quote,quote_reason,quote_reviews,quote_revisions
+airline-012,1,2,0,user_stop,1,0,34,user_stop,1,0,2,user_stop,1,0,5,user_stop,1,0,1,user_stop,,,,
+airline-013,0,0,0,user_stop,0,0,1,agent_stop,0,0,1,user_stop,0,0,1,agent_stop,0,0,1,user_stop,1,agent_stop,2,2
+airline-021,1,2,0,user_stop,1,2,7,user_stop,1,1,1,user_stop,0,0,1,user_stop,1,0,1,user_stop,1,agent_stop,2,1
+airline-040,0,8,0,user_stop,0,0,16,agent_stop,0,1,6,user_stop,0,0,2,agent_stop,0,0,1,agent_stop,,,,
+airline-041,1,1,0,user_stop,0,0,1,user_stop,1,0,0,agent_stop,1,1,2,agent_stop,1,0,1,user_stop,,,,
+airline-044,0,0,0,user_stop,0,0,1,agent_stop,1,0,0,agent_stop,1,0,1,agent_stop,0,0,0,user_stop,,,,
+retail-030,0,0,0,user_stop,0,0,1,user_stop,0,0,2,user_stop,1,0,1,user_stop,0,0,1,user_stop,1,agent_stop,2,2
+retail-036,1,2,0,user_stop,1,3,1,user_stop,1,2,3,agent_stop,0,2,0,user_stop,0,2,0,user_stop,,,,
+retail-038,0,1,0,user_stop,0,1,46,max_steps,0,2,1,user_stop,0,1,0,agent_stop,0,1,1,user_stop,0,agent_stop,1,1
+retail-092,1,0,0,user_stop,0,1,1,agent_stop,1,0,0,agent_stop,1,0,0,agent_stop,1,1,0,user_stop,0,agent_stop,0,0
+telecom-021,1,3,0,user_stop,0,0,52,max_steps,0,1,4,agent_stop,1,0,1,agent_stop,1,0,1,agent_stop,0,agent_stop,0,0
+telecom-035,1,0,0,user_stop,1,0,23,agent_stop,1,0,6,agent_stop,1,0,2,agent_stop,1,0,4,agent_stop,,,,
+telecom-037,1,0,0,user_stop,0,1,26,max_steps,1,0,6,agent_stop,1,0,4,agent_stop,1,0,4,agent_stop,,,,
