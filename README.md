@@ -1,5 +1,7 @@
 # API-Bank · Dynamic routing
 
+**Phương pháp cải tiến của khóa luận trên API-Bank** là [Jev-LiteMAS + Progress + Structured Regeneration](routerlab/docs/APIBANK_PROGRESS_SR_VI.md). Chọn `--arm structured` trong runner riêng. Các tài liệu và bảng v1 bên dưới được giữ để đối chiếu.
+
 ## LiteMAS v1 và Progress Features
 
 [Hướng dẫn cho nhóm](routerlab/docs/LITEMAS_TEAM_VI.md) · [Ma trận và dự toán](routerlab/reports/litemas_v1/README.md) · [Thiết kế v1](routerlab/docs/LITEMAS_FRAMEWORK_V1_VI.md) · [Kiểm tra ngoại tuyến](routerlab/APIBANK_VI.md)

@@ -1,5 +1,7 @@
 # Bàn giao thí nghiệm LiteMAS v1
 
+**Phương pháp cải tiến của khóa luận trên API-Bank** là [Jev-LiteMAS + Progress + Structured Regeneration](APIBANK_PROGRESS_SR_VI.md). Chọn `--arm structured` trong runner riêng. Các tài liệu và bảng v1 bên dưới được giữ để đối chiếu.
+
 **Bắt đầu từ [bảng kết quả](../reports/litemas_v1/README.md)** · [Ma trận 51 ô](../reports/litemas_v1/matrix.csv) · [Điểm từng task](../reports/litemas_v1/paired.csv) · [Chi phí theo benchmark](../reports/litemas_v1/budget.csv) · [Biên bản đối chiếu](../reports/litemas_v1/checks.json)
 
 Đây là bản kiểm kê trước khi mở đợt chạy. [Câu hỏi nghiên cứu](LITEMAS_RESEARCH_V1_VI.md), [thiết kế](LITEMAS_FRAMEWORK_V1_VI.md) và [khóa framework](LITEMAS_VERIFICATION_V1_VI.md) giữ nguyên. Chưa có điểm mới do v1 sinh ra. Không dùng tài liệu này làm lệnh chạy hay duyệt tiền.

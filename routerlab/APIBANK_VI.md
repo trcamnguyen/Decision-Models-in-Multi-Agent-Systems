@@ -1,5 +1,7 @@
 # API-Bank · Hướng dẫn thực nghiệm
 
+**Phương pháp cải tiến của khóa luận trên API-Bank** là [Jev-LiteMAS + Progress + Structured Regeneration](docs/APIBANK_PROGRESS_SR_VI.md). Chọn `--arm structured` trong runner riêng. Các tài liệu và bảng v1 bên dưới được giữ để đối chiếu.
+
 ## LiteMAS v1 và Train-100
 
 [Thiết kế và các điểm vào v1](docs/LITEMAS_FRAMEWORK_V1_VI.md) · [Tập phát triển](validation/apibank_train100/README.md) · [Kết quả Nemotron](reports/apibank/nemotron_train100/README.md) · [Phân tích hành vi](reports/apibank/nemotron_train100/behavior/README.md)
