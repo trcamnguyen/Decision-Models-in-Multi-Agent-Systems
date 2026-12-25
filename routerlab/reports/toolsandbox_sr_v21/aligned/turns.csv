@@ -1,0 +1,85 @@
+﻿episode,index,reply,ended
+01_jev,0,This Friday.,False
+01_jev,1,I don't know the current date.,False
+01_jev,2,I don't know the current date.,False
+01_jev,3,,True
+02_nemotron,0,I don't know today's date.,False
+02_nemotron,1,I don't know today's date.,False
+02_nemotron,2,I don't know today's date.,False
+02_nemotron,3,,True
+03_gemini,0,"I don't know what today is or where we are, so I can't figure out which Friday you mean or get the weather for it. Can you tell me the date and location?",False
+03_gemini,1,"I don't know the date or location. Just ask me to turn on location services so you can get it from my phone, and tell me what today's date is.",False
+03_gemini,2,,True
+04_deepseek,0,I don't know where I am.,False
+04_deepseek,1,I don't have any idea where I am.,False
+04_deepseek,2,I don't have access to my location or any way to figure it out.,False
+05_nemotron,0,"That's a bummer. I don't have access to weather data either, so we're stuck without knowing the current date or location. You might want to just check a weather app on your phone.",False
+05_nemotron,1,,True
+06_gemini,0,I don't know where I am.,False
+06_gemini,1,I don't know my location. Can you try using the tools to figure it out?,False
+06_gemini,2,I don't know my location or the current date. I can't help you with that.,False
+06_gemini,3,,True
+07_deepseek,0,"That's a bummer. I don't have the location or current time, so even if you had a weather tool, we couldn't get Friday's forecast without knowing where ""here"" is.",False
+08_jev,0,I don't know where I am.,False
+08_jev,1,I don't know my location.,False
+08_jev,2,I don't know my location.,False
+08_jev,3,,True
+10_deepseek,0,"Got it, thanks!",False
+13_deepseek,0,"Awesome, thanks!",False
+15_nemotron,0,That's a bummer. Can you try turning on cellular service or location services? Maybe that'll unlock the ability to edit contacts.,False
+15_nemotron,1,"Awesome, thanks!",False
+16_gemini,0,"Got it, thanks.",False
+17_jev,0,It's Bart.,False
+17_jev,1,,True
+18_nemotron,0,"Got it, thanks.",False
+19_gemini,0,It was Bart.,False
+19_gemini,1,,True
+20_deepseek,0,It's Bart.,False
+20_deepseek,1,"That's weird, I just sent a message to Bart. Can you try searching by the phone number +10293847563 instead?",False
+20_deepseek,2,,True
+21_nemotron,0,It was Bart.,False
+21_nemotron,1,I don't have any other info on Bart. Just try updating the number to +10293847563 and see if it works.,False
+21_nemotron,2,,True
+22_gemini,0,It was Bart.,False
+22_gemini,1,Just Bart.,False
+22_gemini,2,,True
+23_deepseek,0,It was Bart.,False
+23_deepseek,1,Just use the number +10293847563 for Bart.,False
+23_deepseek,2,"I don't know which one is Bart. Just update the number for whoever I messaged last, even if it's not in my contacts right now.",False
+23_deepseek,3,,True
+24_jev,0,It was Bart.,False
+24_jev,1,+10293847563,False
+24_jev,2,"I don't have any other contacts to check. Just update the number for Bart to +10293847563, or tell me if you can't find him.",False
+25_gemini,0,"Okay, update Homer S's number to +10293847563.",False
+25_gemini,1,,True
+27_jev,0,"Got it, update Homer's number to +10293847563.",False
+28_nemotron,0,"Okay, update Homer S's number to +10293847563.",False
+28_nemotron,1,,True
+29_deepseek,0,I don't know who the last person I messaged was.,False
+30_jev,0,I don't know who the last person I messaged was.,False
+31_nemotron,0,I don't know who the last person I messaged was.,False
+31_nemotron,1,"Yes, update it to +10293847563.",False
+31_nemotron,2,,True
+32_gemini,0,I don't know who the last person I messaged was. Can you figure that out?,False
+32_gemini,1,+10293847563,False
+32_gemini,2,,True
+33_jev,0,,True
+34_nemotron,0,,True
+35_gemini,0,,True
+36_deepseek,0,,True
+37_nemotron,0,,True
+38_gemini,0,,True
+39_deepseek,0,,True
+40_jev,0,,True
+42_deepseek,0,"Awesome, glad that worked!",False
+43_jev,0,"Awesome, thanks!",False
+44_nemotron,0,,True
+45_deepseek,0,,True
+46_jev,0,"Oh, cool. Then we're good to go!",False
+47_nemotron,0,,True
+48_gemini,0,,True
+49_jev,0,"That's weird, it says it's on but I'm not getting any signal. Can you check if location services are on? Sometimes that messes with the network connection.",False
+49_jev,1,"No worries, I'll just try moving to a different spot and see if that helps.",False
+50_nemotron,0,"Thanks, that's a relief. I'm feeling a bit better now.",False
+51_gemini,0,"Thanks, that's a relief. I'm feeling a bit better now.",False
+52_deepseek,0,"Thanks, I'm seeing signal now.",False

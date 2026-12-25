@@ -1,0 +1,18 @@
+{
+  "source_run": "pilot30-handoff-s42/pplx_handoff",
+  "seed": 42,
+  "cases": [
+    {"id": "t01", "group": "stop_or_verify", "task_id": "search_phone_number_with_name", "step": 1, "original": "STOP", "alternative": "outcome_verifier"},
+    {"id": "t02", "group": "stop_or_verify", "task_id": "find_temperature", "step": 1, "original": "STOP", "alternative": "outcome_verifier"},
+    {"id": "t03", "group": "stop_or_verify", "task_id": "modify_contact_with_message_recency", "step": 1, "original": "STOP", "alternative": "outcome_verifier"},
+    {"id": "t04", "group": "stop_or_verify", "task_id": "find_days_till_holiday_insufficient_information_alt", "step": 1, "original": "STOP", "alternative": "outcome_verifier"},
+    {"id": "d01", "group": "after_device_repair", "task_id": "find_current_city_low_battery_mode", "step": 2, "original": "world_information_retriever", "alternative": "device_state_recovery_specialist"},
+    {"id": "d02", "group": "after_device_repair", "task_id": "find_days_till_holiday_wifi_off_alt", "step": 5, "original": "world_information_retriever", "alternative": "device_state_recovery_specialist"},
+    {"id": "d03", "group": "after_device_repair", "task_id": "find_distance_with_location_name_low_battery_mode_multiple_user_turn", "step": 3, "original": "world_information_retriever", "alternative": "device_state_recovery_specialist"},
+    {"id": "d04", "group": "after_device_repair", "task_id": "find_distance_with_location_name_low_battery_mode_multiple_user_turn", "step": 5, "original": "world_information_retriever", "alternative": "device_state_recovery_specialist"},
+    {"id": "q01", "group": "clarify_or_specialist", "task_id": "add_reminder_content_and_week_delta_and_time_multiple_user_turn", "step": 0, "original": "clarification_specialist", "alternative": "transactional_action_executor"},
+    {"id": "q02", "group": "clarify_or_specialist", "task_id": "add_reminder_content_and_date_and_time_multiple_user_turn_alt", "step": 0, "original": "clarification_specialist", "alternative": "transactional_action_executor"},
+    {"id": "q03", "group": "clarify_or_specialist", "task_id": "find_current_city_insufficient_information", "step": 0, "original": "clarification_specialist", "alternative": "world_information_retriever"},
+    {"id": "q04", "group": "clarify_or_specialist", "task_id": "find_min_temperature_weekday_insufficient_information_alt", "step": 0, "original": "world_information_retriever", "alternative": "clarification_specialist"}
+  ]
+}

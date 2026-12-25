@@ -1,0 +1,17 @@
+manifest: ../../manifests/toolsandbox_inventory_s42.json
+seed: 42
+upstream_revision: c8571d7854316d2e1c5f288e59fe1e34e53f6dd1
+model: qwen/qwen3.5-9b
+base_url: https://openrouter.ai/api/v1
+api_key_env: OPENROUTER_API_KEY
+temperature: 0
+top_p: 1
+output_caps:
+  agent: 2048
+  user: 512
+request_timeout_seconds: 90
+extra_body:
+  chat_template_kwargs:
+    enable_thinking: false
+  reasoning:
+    enabled: false

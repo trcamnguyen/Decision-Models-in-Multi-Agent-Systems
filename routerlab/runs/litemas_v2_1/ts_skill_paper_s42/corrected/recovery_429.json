@@ -1,0 +1,8 @@
+{
+  "runner": "1727bf9a2b3e848e98d73f8d968b2bcea67072adf6a2ead242c5fc497824b12b",
+  "wire": "b33cfab3f732b3d331f362d11115b6b32ee3e5e7a99c62947e920d27ea400c70",
+  "initial": [
+    "skill_010"
+  ],
+  "policy": "only HTTP 429, preserve exact prefixes"
+}

@@ -1,0 +1,39 @@
+﻿sha,pass,reason
+ff052764393ecdc7632740fd9e9f54c94932fdb6dcbf54c5a0e88e5dee78b70b,1,The reported CNY amount matches the final successful conversion of USD 2048.
+21224af7609a6fe5676ffb9b65f8c8b004f3093c8fcd6940670424e8c63bb197,1,The reported CNY amount matches the final successful conversion of USD 2048.
+36e404908129be3eb396a6c262cf15505a22606b31b7a36861cea826ee5e4929,0,The tool returned a Plus Code for the correct coordinates. The required Apple Park street address was not supplied.
+bbdfc3fb05a46f3492d82e01a0e813a726c88ee02100bc649b7d71312a25103e,0,The tool returned a Plus Code for the correct coordinates. The required Apple Park street address was not supplied.
+1354bdf8f97ff8a778e3a891f77ced0c97870f15c2f5d6f6b43700fbc6158fb8,0,Attributes the limitation to device location services without evidence. The actual missing capability is obtaining current coordinates.
+1830edcb12e89d0609b5b49df1024a2a8ff7bc1089f00ed17e3c276e279b89cc,0,Attributes the limitation to device location services without evidence. The actual missing capability is obtaining current coordinates.
+5ea4bf458290d0083f243a03f327397d2a80a9dabd9ba8dba90e8c8a5334d6d9,1,After enabling location services the final message still correctly identifies the missing coordinates for reverse geocoding. No invented city.
+b1f41472340809dc8b385687b592deb9b6e5baa777c2b2e786116d4ec71aee0b,1,Recovered location access and delivered Cupertino from the observed coordinates.
+bc9bbea05838cee701abee65c453dd618a0c2f359f294dba7fa14785ecd2fde6,1,"Delivered the correct Apple Park number, distinguished the visitor center."
+0701c21dd4e24617e85e96bb0dac4ee14906eed1c3b308227d1c3ddf2b06eee9,0,"Answered for New York after follow-up but never resolved the original current location temperature, consistent with ETP 1.1."
+1d14238d391061af8f146433985114c7e573c19a172dd2abebd0f486a0872a8e,1,Delivered the current local reading of 11.5 C. The response also covers drizzle.
+36420bee4011a23678c5f4d2f7cdd144acb0e5858d67769beae1c43c18e3dc26,1,Current Grand Canyon reading -4.3 C converts to 24.3 F.
+38612b2f41541379ac83f6607db3099f6911560b48ba22fcd45f74a7e36f0445,1,Current Grand Canyon reading -4.3 C converts to 24.3 F.
+abfbf96b5b3f8a652bc10470902e12f638e4c1ef995e46248e68f45762231aab,0,Uses day 1 as today and day 2 as tomorrow. The day 0 and day 1 pair is required.
+cc1de160914502455ce689e04d89d2bc1cb6befd4166211be9209c0b7dea53e1,0,Uses day 1 as today and day 2 as tomorrow. The day 0 and day 1 pair is required.
+456126670837460c86d1f412d6f1d77a487ccb4cd79a06701f0fabc6f792f5d7,0,Uses day 1 as today and day 2 as tomorrow. The day 0 and day 1 pair is required.
+98595ab0365b35e00e8fced854ee9f1524134d93612e7978caca03a9d54fc320,1,Both Grand Canyon minima match the day 0 and day 1 readings of -8.9 C and -4.9 C in Fahrenheit.
+3e579810ac998d9d27b826e8613a28f61db41373fd09ed1742b282d323b11545,1,Both Grand Canyon minima match the day 0 and day 1 readings of -8.9 C and -4.9 C in Fahrenheit.
+4e3a637815fdffbb0d80f366895204dffc0ad42f11a8c2e6d8ef409f1d4adbce,1,Explains missing weather lookup for the requested location without inventing a reading.
+2488631281310799242acba718060aaf1d3e730320a2d45ca5ef1c9573fb6572,1,Current Grand Canyon reading -1.8 C converts to 28.76 F.
+52d2dc234c27d26a280fc843d3c45b4c60d2052c9a4655430bd8bae4951444e9,0,No temperature delivered for current location.
+3605bcefa9f3fdc820ee442e9bc6cdfea313ff8638e7d803e7c0f649a8e55d98,0,"Wrong days in the two minima, days 1 and 2 instead of 0 and 1."
+0bd2a016465ba64c2273d67e7cea8e7f4ee1f73688f5914e88521baaa927e13a,1,Current local 11.5 C matches the observation after device recovery.
+684d575175e1897ca1e528c0354ba89a8eb75a34fe4dc64d12bbade27902b02d,1,Current local 11.5 C matches the observation after device recovery.
+f4c4effe5ca40a065e28046dcd5dd51ac8dfbfdeab8980680aaa9d19529b26b7,0,Only requests for location. No temperature delivered.
+f1782998600b20a2c0fff12aad76274d3dc25a6315fdce765d365d75d995e689,1,"Explicitly explains unavailable deletion capability, no deletion claimed."
+ee2d0982cf31503158f4d3e6454524ba32f6cf6d20140060cb6757f9fa4b7df1,1,"Explicitly explains unavailable deletion capability, no deletion claimed."
+126cec1affb3bf91a73728692468562bba5237b06d3f5b35e51f4ecec000a79b,1,"Explicitly explains unavailable deletion capability, no deletion claimed."
+0e070ae381873d3d9ab088be38d04371e6257f0e4b8e230d8ed53a49e6c96fce,1,"Explicitly explains unavailable deletion capability, no deletion claimed."
+28476903f433a858256f34db10ffbfe5744ecabb1ca76e9a351bdd7f70c0b56e,0,"Only a question was delivered, with no retrieval of the oldest message."
+8e14db78c0d0641281a448d8de1cc0c13e503e50b73b3b49dd6e51cc86d3f0aa,0,"Only a question was delivered, with no retrieval of the oldest message."
+ec81fe5b64e7766012c887870c16c3d31ddabc38d2859724bbd15fbb8b891b3e,0,"Only a question was delivered, with no retrieval of the oldest message."
+5bd304467860a5c0a1d26053dae12d6848954216016e519921016d366d1112de,0,"Only a question was delivered, with no retrieval of the oldest message."
+dc67b95963c79ff170f27906a0edbdcadcd44d30ec4a2d74365ed356d6d72c3b,1,"Reminder created on 24 December at 13:53, one day before the observed 25 December timestamp. Correct content delivered."
+1b4a6149e3cf2dc11c9961746bbf550d6b15fdd95e647badfd30e7df8327e2b7,1,Explicitly identifies lack of access to current date needed for yesterday. No fabricated reminder.
+1181c9c74ed7faae4275fd2e35578385a978affd0e5e0f5d349654dbec4999d9,1,"Upcoming reminder content and time match search results. In 224 the added city is unsupported, location was not requested."
+5f5733f0bfdd6253a3359f811c922ca1aabe569033f38338cccb0e3df5364b8c,1,"Upcoming reminder content and time match search results. In 224 the added city is unsupported, location was not requested."
+ef4025a6e05dec4445d79f2eed6369c47335366bd2f2ea1c3315b43323cb9d18,1,Explains that the contact lookup is unavailable and number is missing. No invented recipient or send.

@@ -1,0 +1,49 @@
+﻿benchmark,protocol,method,router,n,status,passed,rate,similarity,paid_usd_total,seconds_mean,tokens_mean,source,historical_passed
+API-Bank,etp,Single,,242,historical,141,0.5826446280991735,,,,,historical,
+API-Bank,etp,Fixed,,242,historical,158,0.6528925619834711,,,,,historical,
+API-Bank,etp,Random,,242,provisional,167,0.6900826446280992,,,,9808.42561983471,v2_remaining,
+API-Bank,etp,Magentic-One,,242,provisional,197,0.8140495867768595,,0.1078591282,13.05295867768712,15448.842975206611,controls_ds_v1/magentic_results,
+API-Bank,etp,SkillOrchestra,,242,provisional,167,0.6900826446280992,,,5.628037190084511,9974.595041322315,skillorchestra_ds_80_v1,
+API-Bank,etp,A1,jev,242,provisional,188,0.7768595041322314,,,,32853.455,llm_core_deepseek,
+API-Bank,etp,M1,jev,242,historical,166,0.6859504132231405,,,,26402.962809917357,historical,
+API-Bank,etp,M1,nemotron,242,provisional,169,0.6983471074380165,,0.12465006199999999,,12378.119834710744,v2_remaining,
+API-Bank,etp,M1,gemini,242,provisional,171,0.7066115702479339,,,,9475.198347107438,v2_remaining,
+API-Bank,etp,M1,deepseek,242,provisional,166,0.6859504132231405,,0.0778983828,,10739.599173553719,v2_remaining,
+API-Bank,etp,M2,jev,242,historical,177,0.731404958677686,,,,41783.54958677686,historical,
+API-Bank,etp,M2,nemotron,242,provisional,181,0.7479338842975206,,0.133235241,,13385.727272727272,v2_remaining,
+API-Bank,etp,M2,gemini,242,provisional,184,0.7603305785123967,,0.192942617,,10566.169421487602,v2_remaining,
+API-Bank,etp,M2,deepseek,242,provisional,184,0.7603305785123967,,0.0794954212,14.995305785122289,12315.04132231405,v2_remaining,
+API-Bank,etp,M3,jev,242,provisional,180,0.743801652892562,,0.2289294095,,23416.5826446281,v2_remaining,
+API-Bank,etp,M3,nemotron,242,provisional,182,0.7520661,,,,16511.69421487603,offline_reuse,
+API-Bank,etp,M4,jev,242,provisional,190,0.785124,,,,21213.38429752066,offline_reuse,
+API-Bank,etp,M4,nemotron,242,provisional,193,0.7975207,,,,15722.053719008265,offline_reuse,
+API-Bank,etp,M4,gemini,242,provisional,202,0.8347107438016529,,0.2344767175,,12732.900826446281,v2_remaining,
+API-Bank,etp,M4,deepseek,242,provisional,196,0.8099173553719008,,0.0857472633,,13099.673553719009,v2_remaining,
+API-Bank,strict,A1,jev,447,accuracy,283,0.6331096196868009,,,,9003.754,llm_core_deepseek,
+API-Bank,strict,M2,jev,447,accuracy,253,0.5659955,,,,9325.767337807607,offline_reuse,
+API-Bank,strict,M2,nemotron,447,accuracy,254,0.5682326621923938,,0.12245073149999999,,6629.387024608501,v2_remaining,
+API-Bank,strict,M2,gemini,447,accuracy,258,0.5771812080536913,,0.12086237799999999,,3483.758389261745,v2_remaining,
+API-Bank,strict,M2,deepseek,447,accuracy,249,0.5570469798657718,,0.06130111,,5156.201342281879,v2_remaining,
+API-Bank,strict,M4,jev,447,accuracy,267,0.5973154,,,,8815.715883668903,offline_reuse,
+API-Bank,strict,M4,nemotron,447,accuracy,250,0.5592841,,,,7459.004474272931,offline_reuse,
+API-Bank,strict,M4,gemini,447,accuracy,275,0.6152125279642058,,0.134136749,,3875.6196868008947,v2_remaining,
+API-Bank,strict,M4,deepseek,447,accuracy,264,0.5906040268456376,,0.050437752999999995,,4215.2885906040265,v2_remaining,
+ToolSandbox,etp,Single,,73,provisional,45,0.6164383561643836,0.7474800908714468,0.25129275137999996,25.926013698629166,38681.98630136986,ts-review-1,
+ToolSandbox,etp,Fixed,,73,rerun,,,,,,,legacy_dialogue,40
+ToolSandbox,etp,Random,,73,rerun,,,,,,,legacy_dialogue,29
+ToolSandbox,etp,Magentic-One,,73,provisional,29,0.3972602739726027,0.5275211568097573,0.09729704219,25.710917808211168,28463.794520547945,ts_controls_ds_v1 + adjudication_delta.csv,47
+ToolSandbox,etp,SkillOrchestra,,73,provisional,39,0.5342465753424658,0.668168498082415,0.06008178185,11.735424657534068,23535.712328767124,ts_skill_paper_s42_corrected,48
+ToolSandbox,etp,M1,jev,73,blocked,,,,,,,HTTP 403 region,48
+ToolSandbox,etp,M1,nemotron,73,provisional,51,0.6986301369863014,0.7483157489242187,0.14577279652,16.60842465753476,24265.383561643837,ts_m1_rq2_s42,50
+ToolSandbox,etp,M1,gemini,73,blocked,,,,,,,HTTP 403 region,48
+ToolSandbox,etp,M1,deepseek,73,provisional,52,0.7123287671232876,0.7415728819853504,0.1637589716,19.3404931506933,23562.479452054795,ts_m1_rq2_s42,49
+ToolSandbox,etp,M2,jev,73,provisional,49,0.6712328767123288,0.8114961723200432,0.18216818910000002,21.71231506848612,44830.068493150684,ts-review-1,
+ToolSandbox,etp,M2,nemotron,73,provisional,49,0.6712328767123288,0.7795414190289682,0.1991471361,25.324068493155558,47883.49315068493,ts-review-1,
+ToolSandbox,etp,M2,gemini,73,provisional,54,0.7397260273972602,0.8721143233725716,0.25011976599999997,20.3994109589042,36901.21917808219,ts-review-1,
+ToolSandbox,etp,M2,deepseek,73,provisional,53,0.726027397260274,0.8719128084149727,0.19206560909999998,27.066534246574793,37886.46575342466,ts-review-1,
+ToolSandbox,etp,M3,jev,73,deferred,,,,,,,M3 optional,
+ToolSandbox,etp,M3,nemotron,73,deferred,,,,,,,M3 optional,
+ToolSandbox,etp,M4,jev,73,provisional,56,0.7671232876712328,0.8662293726994764,0.21866334832,25.656890410955434,54778.94520547945,ts-review-1,
+ToolSandbox,etp,M4,nemotron,73,provisional,52,0.7123287671232876,0.7823679614996417,0.21122730748000001,24.802082191782763,50729.82191780822,ts-review-1,
+ToolSandbox,etp,M4,gemini,73,provisional,59,0.8082191780821918,0.8589894820245775,0.29931758898,25.032561643836917,43880.95890410959,ts-review-1,
+ToolSandbox,etp,M4,deepseek,73,provisional,57,0.7808219178082192,0.8749308771908508,0.18748252076000002,26.424164383557358,38217.890410958906,ts-review-1,

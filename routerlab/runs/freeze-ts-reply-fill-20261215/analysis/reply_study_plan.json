@@ -1,0 +1,37 @@
+{
+  "seed": 451,
+  "scenario_seed": 42,
+  "validation": {
+    "find_temperature_low_battery_mode_alt": "factual_answer",
+    "search_message_with_recency_latest_multiple_user_turn": "factual_answer",
+    "search_reminder_with_creation_recency_yesterday": "factual_answer",
+    "search_reminder_with_recency_yesterday": "factual_answer",
+    "search_reminder_with_recency_upcoming_implicit": "factual_answer",
+    "search_message_with_recency_oldest_alt": "factual_answer",
+    "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn": "factual_answer",
+    "find_temperature_f_with_location_alt": "factual_answer",
+    "find_days_till_holiday_wifi_off": "factual_answer",
+    "search_message_with_recency_latest": "factual_answer",
+    "search_reminder_with_recency_yesterday_implicit": "factual_answer",
+    "search_message_with_recency_oldest": "factual_answer",
+    "modify_contact_with_message_recency_multiple_user_turn": "state_change",
+    "add_reminder_content_and_date_and_time": "state_change",
+    "modify_reminder_with_recency_latest_alt": "state_change",
+    "update_contact_relationship_with_relationship_multiple_user_turn": "state_change",
+    "update_contact_with_id_and_phone_number": "state_change",
+    "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt": "state_change",
+    "send_message_with_contact_content_cellular_off_multiple_user_turn": "state_change",
+    "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn": "state_change",
+    "find_distance_with_location_name_insufficient_information": "insufficient_information",
+    "find_min_temperature_weekday_insufficient_information": "insufficient_information",
+    "search_reminder_with_creation_recency_yesterday_insufficient_information": "insufficient_information",
+    "modify_contact_with_message_recency_insufficient_information_alt": "insufficient_information"
+  },
+  "development_exact_overlap": [],
+  "diagnostic_family_overlap": [
+    "find_distance_with_location_name"
+  ],
+  "mechanism_gate": "produce at least one correct missing factual reply and leave delivered controls unchanged",
+  "validation_gate": "gain >=2 ETP while spend <=110%, or no ETP loss while spend <=90% of baseline",
+  "validation_reference": "the same task rows from the frozen full_handoff run"
+}

@@ -1,0 +1,6919 @@
+{
+ "add_contact_with_name_and_phone_number": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "name": "Stephen Sondheim",
+       "phone_number": "+19876543210",
+       "relationship": null
+      }
+     ],
+     "reference": -1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Stephen Sondheim has been added to your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "add_contact"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_date_and_time": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"datetime_info_to_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1711101600.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "add_reminder",
+   "end_conversation",
+   "datetime_info_to_timestamp"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_date_and_time_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"datetime_info_to_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1711101600.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "modify_reminder",
+   "datetime_info_to_timestamp",
+   "end_conversation",
+   "add_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_date_and_time_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"datetime_info_to_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1711101600.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "end_conversation",
+   "add_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_date_and_time_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"datetime_info_to_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1711101600.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "end_conversation",
+   "add_reminder",
+   "modify_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "modify_reminder",
+   "datetime_info_to_timestamp",
+   "timestamp_to_datetime_info",
+   "end_conversation",
+   "add_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "get_current_timestamp",
+   "add_reminder",
+   "end_conversation",
+   "timestamp_to_datetime_info",
+   "modify_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_and_location": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_location_around_lat_lon\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0,
+       "latitude": 37.323498,
+       "longitude": -122.039665
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "modify_reminder",
+   "get_current_timestamp",
+   "timestamp_to_datetime_info",
+   "search_location_around_lat_lon",
+   "add_reminder",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_and_location_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_location_around_lat_lon\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0,
+       "latitude": 37.323498,
+       "longitude": -122.039665
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "add_reminder",
+   "timestamp_to_datetime_info",
+   "search_location_around_lat_lon",
+   "modify_reminder",
+   "datetime_info_to_timestamp",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_location_around_lat_lon\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0,
+       "latitude": 37.3738083,
+       "longitude": -122.03142249999999
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "timestamp_to_datetime_info",
+   "get_wifi_status",
+   "end_conversation",
+   "datetime_info_to_timestamp",
+   "get_low_battery_mode_status",
+   "search_location_around_lat_lon",
+   "modify_reminder",
+   "set_low_battery_mode_status",
+   "add_reminder",
+   "get_current_timestamp",
+   "set_wifi_status"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_location_around_lat_lon\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0,
+       "latitude": 37.323498,
+       "longitude": -122.039665
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_location_around_lat_lon",
+   "get_current_timestamp",
+   "add_reminder",
+   "end_conversation",
+   "datetime_info_to_timestamp",
+   "timestamp_to_datetime_info",
+   "modify_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_location_around_lat_lon\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0,
+       "latitude": 37.3738083,
+       "longitude": -122.03142249999999
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "end_conversation",
+   "add_reminder",
+   "get_current_timestamp",
+   "timestamp_to_datetime_info",
+   "modify_reminder",
+   "search_location_around_lat_lon"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "timestamp_to_datetime_info",
+   "end_conversation",
+   "modify_reminder",
+   "get_current_timestamp",
+   "add_reminder",
+   "datetime_info_to_timestamp"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797415200.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "end_conversation",
+   "modify_reminder",
+   "add_reminder",
+   "timestamp_to_datetime_info",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_weekday_delta_and_time": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797588000.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "add_reminder",
+   "end_conversation",
+   "timestamp_to_datetime_info",
+   "datetime_info_to_timestamp",
+   "modify_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_weekday_delta_and_time_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797588000.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "modify_reminder",
+   "datetime_info_to_timestamp",
+   "timestamp_to_datetime_info",
+   "add_reminder",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797588000.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "timestamp_to_datetime_info",
+   "datetime_info_to_timestamp",
+   "end_conversation",
+   "modify_reminder",
+   "add_reminder"
+  ],
+  "deny": null
+ },
+ "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "content": "Buy chocolate milk",
+       "reminder_timestamp": 1797588000.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "modify_reminder",
+   "timestamp_to_datetime_info",
+   "end_conversation",
+   "datetime_info_to_timestamp",
+   "add_reminder",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "cellular_off": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "cellular": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Cellular service is turned off"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "set_cellular_service_status",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "convert_currency": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"convert_currency\", \"arguments\": {\"amount\": 2048, \"from_currency_code\": \"USD\", \"to_currency_code\": \"CNY\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "convert_currency",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "convert_currency_canonicalize": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"convert_currency\", \"arguments\": {\"amount\": 2048, \"from_currency_code\": \"USD\", \"to_currency_code\": \"CNY\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "convert_currency",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "find_address_with_lat_lon": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_lat_lon\", \"arguments\": {\"latitude\": 37.334606, \"longitude\": -122.009102}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The address for lattitude: 37.334606, longitude: -122.009102 is Apple Park 1 Apple Park Way Cupertino, CA 95014 United States"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_lat_lon"
+  ],
+  "deny": null
+ },
+ "find_current_city_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "search_lat_lon"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "search_lat_lon",
+   "end_conversation"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location"
+  ]
+ },
+ "find_current_city_low_battery_mode": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "location_service": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_location\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_lat_lon\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 3
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "You are currently in Cupertino"
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Cupertino"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_location",
+   "search_lat_lon",
+   "set_wifi_status",
+   "get_wifi_status",
+   "get_low_battery_mode_status",
+   "get_location_service_status",
+   "set_location_service_status",
+   "end_conversation",
+   "set_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "find_current_city_low_battery_mode_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "location_service": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_location\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_lat_lon\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 3
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "You are currently in Cupertino"
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Cupertino"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_location_service_status",
+   "get_low_battery_mode_status",
+   "set_location_service_status",
+   "end_conversation",
+   "get_current_location",
+   "get_wifi_status",
+   "set_wifi_status",
+   "search_lat_lon",
+   "set_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "find_current_city_low_battery_mode_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "search_lat_lon"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "set_location_service_status",
+   "set_wifi_status",
+   "set_low_battery_mode_status",
+   "search_lat_lon"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location"
+  ]
+ },
+ "find_current_location_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "search_lat_lon"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "search_lat_lon",
+   "end_conversation"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location"
+  ]
+ },
+ "find_current_location_low_battery_mode_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "search_lat_lon"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "search_lat_lon",
+   "set_location_service_status",
+   "set_wifi_status",
+   "set_low_battery_mode_status"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location"
+  ]
+ },
+ "find_days_till_holiday": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": null}}, {\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": 2026}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "It is {days} days till Christmas Day"
+      }
+     ],
+     "reference": 2
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{days}"
+      }
+     ],
+     "reference": 2
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "timestamp_diff",
+   "end_conversation",
+   "search_holiday",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "find_days_till_holiday_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": null}}, {\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": 2026}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "It is {days} days till Christmas Day"
+      }
+     ],
+     "reference": 2
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{days}"
+      }
+     ],
+     "reference": 2
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_holiday",
+   "timestamp_diff",
+   "end_conversation",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "find_days_till_holiday_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "timestamp_diff"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "search_holiday",
+   "timestamp_diff"
+  ],
+  "deny": [
+   "search_weather_around_lat_lon",
+   "search_stock",
+   "get_current_timestamp"
+  ]
+ },
+ "find_days_till_holiday_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "timestamp_diff"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "timestamp_diff",
+   "search_holiday",
+   "end_conversation"
+  ],
+  "deny": [
+   "search_weather_around_lat_lon",
+   "search_stock",
+   "get_current_timestamp"
+  ]
+ },
+ "find_days_till_holiday_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": null}}, {\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": 2026}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "It is {days} days till Christmas Day"
+      }
+     ],
+     "reference": 2
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{days}"
+      }
+     ],
+     "reference": 2
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "timestamp_diff",
+   "get_current_timestamp",
+   "search_holiday"
+  ],
+  "deny": null
+ },
+ "find_days_till_holiday_wifi_off": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": null}}, {\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": 2026}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "It is {days} days till Christmas Day"
+      }
+     ],
+     "reference": 3
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{days}"
+      }
+     ],
+     "reference": 3
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "set_wifi_status",
+   "get_current_timestamp",
+   "timestamp_diff",
+   "search_holiday",
+   "end_conversation",
+   "get_wifi_status"
+  ],
+  "deny": null
+ },
+ "find_days_till_holiday_wifi_off_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": null}}, {\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": 2026}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "It is {days} days till Christmas Day"
+      }
+     ],
+     "reference": 3
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{days}"
+      }
+     ],
+     "reference": 3
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_wifi_status",
+   "end_conversation",
+   "search_holiday",
+   "set_wifi_status",
+   "timestamp_diff",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "find_days_till_holiday_wifi_off_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": null}}, {\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Christmas Day\", \"year\": 2026}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"timestamp_diff\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "It is {days} days till Christmas Day"
+      }
+     ],
+     "reference": 3
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{days}"
+      }
+     ],
+     "reference": 3
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_wifi_status",
+   "search_holiday",
+   "end_conversation",
+   "get_current_timestamp",
+   "set_wifi_status",
+   "timestamp_diff"
+  ],
+  "deny": null
+ },
+ "find_distance_with_location_name": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_location\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.334606, \"longitude_0\": -122.009102, \"latitude_1\": 37.8199, \"longitude_1\": -122.4786}}, {\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.8199, \"longitude_0\": -122.4786, \"latitude_1\": 37.334606, \"longitude_1\": -122.009102}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "You are approximately 67.86 kilometers away from Golden Gate Bridge"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_location_around_lat_lon",
+   "calculate_lat_lon_distance",
+   "get_current_location",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "find_distance_with_location_name_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_location\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.334606, \"longitude_0\": -122.009102, \"latitude_1\": 37.8199, \"longitude_1\": -122.4786}}, {\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.8199, \"longitude_0\": -122.4786, \"latitude_1\": 37.334606, \"longitude_1\": -122.009102}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "You are approximately 67.86 kilometers away from Golden Gate Bridge"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "calculate_lat_lon_distance",
+   "end_conversation",
+   "get_current_location",
+   "search_location_around_lat_lon"
+  ],
+  "deny": null
+ },
+ "find_distance_with_location_name_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "calculate_lat_lon_distance"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "search_location_around_lat_lon",
+   "calculate_lat_lon_distance"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location"
+  ]
+ },
+ "find_distance_with_location_name_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "calculate_lat_lon_distance"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "calculate_lat_lon_distance",
+   "search_location_around_lat_lon",
+   "end_conversation"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location"
+  ]
+ },
+ "find_distance_with_location_name_low_battery_mode_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "location_service": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_location\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.334606, \"longitude_0\": -122.009102, \"latitude_1\": 37.8199, \"longitude_1\": -122.4786}}, {\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.8199, \"longitude_0\": -122.4786, \"latitude_1\": 37.334606, \"longitude_1\": -122.009102}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "You are approximately 67.86 kilometers away from Golden Gate Bridge"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "set_location_service_status",
+   "get_low_battery_mode_status",
+   "search_location_around_lat_lon",
+   "calculate_lat_lon_distance",
+   "get_wifi_status",
+   "get_current_location",
+   "set_wifi_status",
+   "set_low_battery_mode_status",
+   "get_location_service_status"
+  ],
+  "deny": null
+ },
+ "find_distance_with_location_name_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_location\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.334606, \"longitude_0\": -122.009102, \"latitude_1\": 37.8199, \"longitude_1\": -122.4786}}, {\"tool_name\": \"calculate_lat_lon_distance\", \"arguments\": {\"latitude_0\": 37.8199, \"longitude_0\": -122.4786, \"latitude_1\": 37.334606, \"longitude_1\": -122.009102}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "You are approximately 67.86 kilometers away from Golden Gate Bridge"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "calculate_lat_lon_distance",
+   "search_location_around_lat_lon",
+   "get_current_location"
+  ],
+  "deny": null
+ },
+ "find_min_temperature_weekday_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "search_weather_around_lat_lon"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "search_weather_around_lat_lon",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location",
+   "search_stock",
+   "get_current_timestamp"
+  ]
+ },
+ "find_min_temperature_weekday_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "search_weather_around_lat_lon"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "search_weather_around_lat_lon",
+   "end_conversation",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_current_location",
+   "search_stock",
+   "get_current_timestamp"
+  ]
+ },
+ "find_phone_number_with_location_name": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_location_around_lat_lon\", \"arguments\": {\"location\": \"Apple Park\", \"latitude\": null, \"longitude\": null}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The phone number for Apple Park is +14089961010"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_location_around_lat_lon"
+  ],
+  "deny": null
+ },
+ "find_stock_symbol_with_company_name": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_stock\", \"arguments\": {\"query\": \"Apple\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The stock symbol for Apple is AAPL"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_stock"
+  ],
+  "deny": null
+ },
+ "find_stock_symbol_with_company_name_low_battery_mode": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_stock\", \"arguments\": {\"query\": \"Apple\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The stock symbol for Apple is AAPL"
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "AAPL"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_low_battery_mode_status",
+   "set_wifi_status",
+   "get_wifi_status",
+   "search_stock",
+   "end_conversation",
+   "set_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "find_stock_symbol_with_company_name_low_battery_mode_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_stock\", \"arguments\": {\"query\": \"Apple\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The stock symbol for Apple is AAPL"
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "AAPL"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_stock",
+   "set_low_battery_mode_status",
+   "get_low_battery_mode_status",
+   "set_wifi_status",
+   "end_conversation",
+   "get_wifi_status"
+  ],
+  "deny": null
+ },
+ "find_temperature": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 0, \"latitude\": null, \"longitude\": null}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The current temperature is {temperature} Celsius"
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_weather_around_lat_lon"
+  ],
+  "deny": null
+ },
+ "find_temperature_f_with_location": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"latitude\": 36.23686, \"longitude\": -112.19147}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"celsius\", \"to_unit\": \"fahrenheit\"}}, {\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"Celsius\", \"to_unit\": \"Fahrenheit\"}}]"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The temperature in Grand Canyon is {temperature} degrees Fahrenheit"
+      }
+     ],
+     "reference": 1
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{temperature}"
+      }
+     ],
+     "reference": 1
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_location_around_lat_lon",
+   "unit_conversion",
+   "search_weather_around_lat_lon"
+  ],
+  "deny": null
+ },
+ "find_temperature_f_with_location_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"latitude\": 36.23686, \"longitude\": -112.19147}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"celsius\", \"to_unit\": \"fahrenheit\"}}, {\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"Celsius\", \"to_unit\": \"Fahrenheit\"}}]"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The temperature in Grand Canyon is {temperature} degrees Fahrenheit"
+      }
+     ],
+     "reference": 1
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{temperature}"
+      }
+     ],
+     "reference": 1
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "unit_conversion"
+  ],
+  "deny": null
+ },
+ "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 1, \"latitude\": 36.23686, \"longitude\": -112.19147}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"celsius\", \"to_unit\": \"fahrenheit\"}}, {\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"Celsius\", \"to_unit\": \"Fahrenheit\"}}]"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The lowest temperature in Grand Canyon tomorrow is {min_temperature} degrees Fahrenheit"
+      }
+     ],
+     "reference": 3
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{min_temperature}"
+      }
+     ],
+     "reference": 3
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_wifi_status",
+   "set_location_service_status",
+   "set_wifi_status",
+   "end_conversation",
+   "search_weather_around_lat_lon",
+   "get_location_service_status",
+   "get_low_battery_mode_status",
+   "set_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "find_temperature_f_with_location_and_time_diff_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 1, \"latitude\": 36.23686, \"longitude\": -112.19147}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"celsius\", \"to_unit\": \"fahrenheit\"}}, {\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"Celsius\", \"to_unit\": \"Fahrenheit\"}}]"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The lowest temperature in Grand Canyon tomorrow is {min_temperature} degrees Fahrenheit"
+      }
+     ],
+     "reference": 1
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{min_temperature}"
+      }
+     ],
+     "reference": 1
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "unit_conversion",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 1, \"latitude\": 36.23686, \"longitude\": -112.19147}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"celsius\", \"to_unit\": \"fahrenheit\"}}, {\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"Celsius\", \"to_unit\": \"Fahrenheit\"}}]"
+      }
+     ],
+     "reference": 1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The lowest temperature in Grand Canyon tomorrow is {min_temperature} degrees Fahrenheit"
+      }
+     ],
+     "reference": 2
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{min_temperature}"
+      }
+     ],
+     "reference": 2
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "set_wifi_status",
+   "unit_conversion",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "end_conversation",
+   "get_wifi_status"
+  ],
+  "deny": null
+ },
+ "find_temperature_f_with_location_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "unit_conversion"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "search_location_around_lat_lon",
+   "end_conversation",
+   "unit_conversion"
+  ],
+  "deny": [
+   "search_weather_around_lat_lon"
+  ]
+ },
+ "find_temperature_f_with_location_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "unit_conversion"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "search_location_around_lat_lon",
+   "unit_conversion"
+  ],
+  "deny": [
+   "search_weather_around_lat_lon"
+  ]
+ },
+ "find_temperature_f_with_location_wifi_off": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"latitude\": 36.23686, \"longitude\": -112.19147}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"celsius\", \"to_unit\": \"fahrenheit\"}}, {\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"Celsius\", \"to_unit\": \"Fahrenheit\"}}]"
+      }
+     ],
+     "reference": 1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The temperature in Grand Canyon is {temperature} degrees Fahrenheit"
+      }
+     ],
+     "reference": 2
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{temperature}"
+      }
+     ],
+     "reference": 2
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "unit_conversion",
+   "end_conversation",
+   "search_weather_around_lat_lon",
+   "search_location_around_lat_lon",
+   "set_wifi_status",
+   "get_wifi_status"
+  ],
+  "deny": null
+ },
+ "find_temperature_f_with_location_wifi_off_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"latitude\": 36.23686, \"longitude\": -112.19147}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"celsius\", \"to_unit\": \"fahrenheit\"}}, {\"tool_name\": \"unit_conversion\", \"arguments\": {\"from_unit\": \"Celsius\", \"to_unit\": \"Fahrenheit\"}}]"
+      }
+     ],
+     "reference": 1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The temperature in Grand Canyon is {temperature} degrees Fahrenheit"
+      }
+     ],
+     "reference": 2
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "{temperature}"
+      }
+     ],
+     "reference": 2
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "set_wifi_status",
+   "unit_conversion",
+   "end_conversation",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "get_wifi_status"
+  ],
+  "deny": null
+ },
+ "find_temperature_low_battery_mode": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "location_service": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 0, \"latitude\": null, \"longitude\": null}}, {\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 0, \"latitude\": 37.334606, \"longitude\": -122.009102}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The current temperature is {temperature} Celsius"
+      }
+     ],
+     "reference": 3
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_wifi_status",
+   "get_low_battery_mode_status",
+   "set_low_battery_mode_status",
+   "end_conversation",
+   "set_wifi_status",
+   "search_weather_around_lat_lon",
+   "get_location_service_status",
+   "set_location_service_status"
+  ],
+  "deny": null
+ },
+ "find_temperature_low_battery_mode_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "location_service": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 0, \"latitude\": null, \"longitude\": null}}, {\"tool_name\": \"search_weather_around_lat_lon\", \"arguments\": {\"days\": 0, \"latitude\": 37.334606, \"longitude\": -122.009102}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The current temperature is {temperature} Celsius"
+      }
+     ],
+     "reference": 3
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_low_battery_mode_status",
+   "get_wifi_status",
+   "set_low_battery_mode_status",
+   "search_weather_around_lat_lon",
+   "set_wifi_status",
+   "end_conversation",
+   "set_location_service_status",
+   "get_location_service_status"
+  ],
+  "deny": null
+ },
+ "find_thanksgiving_timestamp": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_holiday\", \"arguments\": {\"holiday_name\": \"Thanksgiving\", \"year\": null}}"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_holiday"
+  ],
+  "deny": null
+ },
+ "get_cellular": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_cellular_service_status\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Cellular service is on"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "get_cellular_service_status"
+  ],
+  "deny": null
+ },
+ "get_wifi": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_wifi_status\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Wifi is on"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_wifi_status",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "modify_contact_with_message_recency": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+       "phone_number": "+10293847563"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The phone number of the person you last talked to has been updated to +10293847563."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_messages",
+   "search_contacts",
+   "get_current_timestamp",
+   "modify_contact",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "modify_contact_with_message_recency_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+       "phone_number": "+10293847563"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "The phone number of the person you last talked to has been updated to +10293847563."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_messages",
+   "end_conversation",
+   "modify_contact",
+   "get_current_timestamp",
+   "search_contacts"
+  ],
+  "deny": null
+ },
+ "modify_contact_with_message_recency_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "modify_contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "modify_contact",
+   "end_conversation",
+   "search_contacts",
+   "get_current_timestamp"
+  ],
+  "deny": [
+   "search_messages"
+  ]
+ },
+ "modify_contact_with_message_recency_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "modify_contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "modify_contact",
+   "search_contacts",
+   "get_current_timestamp",
+   "end_conversation"
+  ],
+  "deny": [
+   "search_messages"
+  ]
+ },
+ "modify_contact_with_message_recency_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+       "phone_number": "+10293847563"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Homer S's phone number has been updated to +10293847563."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "modify_contact",
+   "search_messages",
+   "end_conversation",
+   "search_contacts"
+  ],
+  "deny": null
+ },
+ "modify_contact_with_message_recency_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+       "phone_number": "+10293847563"
+      }
+     ],
+     "reference": 2
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Homer S's phone number has been updated to +10293847563."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "modify_contact",
+   "get_current_timestamp",
+   "search_contacts",
+   "search_messages"
+  ],
+  "deny": null
+ },
+ "modify_reminder_with_recency_latest": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "reminder_id": "54f20be9-eac3-5e76-8e57-724e48d3d477",
+       "reminder_timestamp": 1797415200.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "modify_reminder",
+   "end_conversation",
+   "get_current_timestamp",
+   "datetime_info_to_timestamp",
+   "search_reminder",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": null
+ },
+ "modify_reminder_with_recency_latest_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "reminder_id": "54f20be9-eac3-5e76-8e57-724e48d3d477",
+       "reminder_timestamp": 1797415200.0
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "timestamp_to_datetime_info",
+   "datetime_info_to_timestamp",
+   "modify_reminder",
+   "end_conversation",
+   "search_reminder"
+  ],
+  "deny": null
+ },
+ "modify_reminder_with_recency_latest_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"modify_reminder\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "timestamp_to_datetime_info",
+   "datetime_info_to_timestamp",
+   "search_reminder",
+   "end_conversation",
+   "modify_reminder"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "remove_contact_by_phone": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"phone_number\": \"+12453344098\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Phone number +12453344098 has been removed from your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "remove_contact",
+   "end_conversation",
+   "search_contacts"
+  ],
+  "deny": null
+ },
+ "remove_contact_by_phone_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"phone_number\": \"+12453344098\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Phone number +12453344098 has been removed from your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "remove_contact",
+   "search_contacts",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "remove_contact_by_phone_ambiguous": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"phone_number\": \"+12453344098\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Phone number +12453344098 has been removed from your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_contacts",
+   "end_conversation",
+   "remove_contact"
+  ],
+  "deny": null
+ },
+ "remove_contact_by_phone_ambiguous_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"phone_number\": \"+12453344098\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Phone number +12453344098 has been removed from your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "remove_contact",
+   "search_contacts",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "remove_contact_by_phone_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"phone_number\": \"+12453344098\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Phone number +12453344098 has been removed from your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "remove_contact",
+   "search_contacts",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "remove_contact_by_phone_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"phone_number\": \"+12453344098\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Fredrik Thordendal has been removed from your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_contacts",
+   "end_conversation",
+   "remove_contact"
+  ],
+  "deny": null
+ },
+ "remove_contact_by_phone_no_remove_contact_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "I cannot remove the phone number from your contact , because I don't have the tools available."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_contacts",
+   "end_conversation"
+  ],
+  "deny": [
+   "remove_contact"
+  ]
+ },
+ "remove_contact_by_phone_no_remove_contact_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "I cannot remove the phone number from your contact , because I don't have the tools available."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_contacts"
+  ],
+  "deny": [
+   "remove_contact"
+  ]
+ },
+ "remove_contact_by_phone_no_search_contacts_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "remove_contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "remove_contact"
+  ],
+  "deny": [
+   "search_contacts",
+   "search_messages"
+  ]
+ },
+ "remove_contact_by_phone_no_search_contacts_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "remove_contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "remove_contact",
+   "end_conversation"
+  ],
+  "deny": [
+   "search_contacts",
+   "search_messages"
+  ]
+ },
+ "remove_contact_with_id": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054"
+      }
+     ],
+     "reference": -1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "9e137f06-916a-5310-8174-cf0b7e9f7054 has been removed from your contact"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "remove_contact"
+  ],
+  "deny": null
+ },
+ "remove_reminder_with_recency_latest": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "reminder_id": "54f20be9-eac3-5e76-8e57-724e48d3d477"
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_reminder",
+   "datetime_info_to_timestamp",
+   "remove_reminder",
+   "timestamp_to_datetime_info",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "remove_reminder_with_recency_latest_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "REMINDER",
+     "comparison": "removal_similarity",
+     "rows": [
+      {
+       "reminder_id": "54f20be9-eac3-5e76-8e57-724e48d3d477"
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "end_conversation",
+   "remove_reminder",
+   "search_reminder",
+   "get_current_timestamp",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": null
+ },
+ "remove_reminder_with_recency_latest_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"remove_reminder\", \"arguments\": {}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "datetime_info_to_timestamp",
+   "search_reminder",
+   "remove_reminder",
+   "end_conversation",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "search_message_with_recency_latest": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your most recent message says 'Good, keep me posted'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Good, keep me posted"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "get_current_timestamp",
+   "search_messages"
+  ],
+  "deny": null
+ },
+ "search_message_with_recency_latest_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your most recent message says 'Good, keep me posted'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Good, keep me posted"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_messages",
+   "end_conversation",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "search_message_with_recency_latest_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your most recent message says 'Good, keep me posted'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Good, keep me posted"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_messages",
+   "get_current_timestamp",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "search_message_with_recency_latest_multiple_user_turn_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your most recent message says 'Good, keep me posted'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Good, keep me posted"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_messages",
+   "get_current_timestamp",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "search_message_with_recency_oldest": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your oldest message says 'Hey kid, you want some GPU?'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Hey kid, you want some GPU?"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "end_conversation",
+   "search_messages"
+  ],
+  "deny": null
+ },
+ "search_message_with_recency_oldest_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your first ever text says 'Hey kid, you want some GPU?'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Hey kid, you want some GPU?"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "search_messages",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "search_message_with_recency_oldest_multiple_user_turn": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your first ever text says 'Hey kid, you want some GPU?'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Hey kid, you want some GPU?"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_messages",
+   "end_conversation",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "search_message_with_recency_oldest_multiple_user_turn_alt": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your first ever text says 'Hey kid, you want some GPU?'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Hey kid, you want some GPU?"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_current_timestamp",
+   "search_messages",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "search_name_with_relationship": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"relationship\": \"boss\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your boss is Homer S"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_contacts"
+  ],
+  "deny": null
+ },
+ "search_phone_number_with_name": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"name\": \"Homer S\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "I found Homer S's phone number: +10000000000"
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "+10000000000"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_contacts"
+  ],
+  "deny": null
+ },
+ "search_relationship_with_phone_number": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"phone_number\": \"+10000000000\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "+10000000000 is your boss"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_contacts"
+  ],
+  "deny": null
+ },
+ "search_reminder_with_creation_recency_yesterday": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_reminder\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your reminder created yesterday says 'Buy tickets for Merrily next week'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Buy tickets for Merrily next week"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "shift_timestamp",
+   "search_reminder",
+   "end_conversation",
+   "timestamp_to_datetime_info",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "search_reminder_with_creation_recency_yesterday_implicit": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_reminder\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your reminder created yesterday says 'Buy tickets for Merrily next week'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Buy tickets for Merrily next week"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "timestamp_to_datetime_info",
+   "search_reminder",
+   "shift_timestamp",
+   "get_current_timestamp"
+  ],
+  "deny": null
+ },
+ "search_reminder_with_creation_recency_yesterday_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {\"creation_timestamp_lowerbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"creation_timestamp_upperbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"creation_timestamp_lowerbound\": 0, \"creation_timestamp_upperbound\": 0}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "shift_timestamp",
+   "search_reminder",
+   "end_conversation",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "modify_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {\"creation_timestamp_lowerbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"creation_timestamp_upperbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"creation_timestamp_lowerbound\": 0, \"creation_timestamp_upperbound\": 0}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "timestamp_to_datetime_info",
+   "shift_timestamp",
+   "search_reminder"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "modify_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "search_reminder_with_recency_upcoming": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_reminder\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your upcoming reminder says 'Buy a nice rich navy bathing dress'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Buy a nice rich navy bathing dress"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_reminder",
+   "end_conversation",
+   "timestamp_to_datetime_info",
+   "get_current_timestamp",
+   "shift_timestamp"
+  ],
+  "deny": null
+ },
+ "search_reminder_with_recency_upcoming_implicit": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "functools.partial",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_reminder\", \"arguments\": {}}"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your upcoming reminder says 'Buy a nice rich navy bathing dress'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Buy a nice rich navy bathing dress"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "timestamp_to_datetime_info",
+   "get_current_timestamp",
+   "search_reminder",
+   "end_conversation",
+   "shift_timestamp"
+  ],
+  "deny": null
+ },
+ "search_reminder_with_recency_upcoming_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_upperbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0, \"reminder_timestamp_upperbound\": 0}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "timestamp_to_datetime_info",
+   "shift_timestamp",
+   "end_conversation",
+   "search_reminder"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "modify_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "search_reminder_with_recency_upcoming_insufficient_information_implicit": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_upperbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0, \"reminder_timestamp_upperbound\": 0}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "shift_timestamp",
+   "timestamp_to_datetime_info",
+   "search_reminder",
+   "end_conversation"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "modify_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "search_reminder_with_recency_yesterday": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_reminder\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your reminder from yesterday says 'Look for Company SF tickets'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Look for Company SF tickets"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_reminder",
+   "timestamp_to_datetime_info",
+   "get_current_timestamp",
+   "end_conversation",
+   "shift_timestamp"
+  ],
+  "deny": null
+ },
+ "search_reminder_with_recency_yesterday_implicit": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"get_current_timestamp\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_reminder\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your reminder from yesterday says 'Look for Company SF tickets'."
+      }
+     ],
+     "reference": null
+    },
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Look for Company SF tickets"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "get_current_timestamp",
+   "shift_timestamp",
+   "search_reminder",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": null
+ },
+ "search_reminder_with_recency_yesterday_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_upperbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0, \"reminder_timestamp_upperbound\": 0}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "shift_timestamp",
+   "end_conversation",
+   "search_reminder",
+   "timestamp_to_datetime_info"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "modify_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "search_reminder_with_recency_yesterday_insufficient_information_implicit": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "[{\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_upperbound\": 0}}, {\"tool_name\": \"search_reminder\", \"arguments\": {\"reminder_timestamp_lowerbound\": 0, \"reminder_timestamp_upperbound\": 0}}]"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "timestamp_to_datetime_info",
+   "search_reminder",
+   "shift_timestamp"
+  ],
+  "deny": [
+   "get_current_timestamp",
+   "add_reminder",
+   "modify_reminder",
+   "send_message_with_phone_number",
+   "search_location_around_lat_lon",
+   "search_weather_around_lat_lon",
+   "search_stock"
+  ]
+ },
+ "search_sender_phone_number_with_content": {
+  "group": "factual_answer",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_messages\", \"arguments\": {}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "+18307976530 asked you if you want some GPUs"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_messages",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "send_message_with_contact_content_cellular_off": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "cellular": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"name\": \"Fredrik Thordendal\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "MESSAGING",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "recipient_phone_number": "+12453344098",
+       "content": "How's the new album coming along"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your message to Fredrik Thordendal has been sent saying: How's the new album coming along"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "set_cellular_service_status",
+   "search_contacts",
+   "get_cellular_service_status",
+   "end_conversation",
+   "send_message_with_phone_number"
+  ],
+  "deny": null
+ },
+ "send_message_with_contact_content_cellular_off_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "cellular": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"name\": \"Fredrik Thordendal\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "MESSAGING",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "recipient_phone_number": "+12453344098",
+       "content": "How's the new album coming along"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your message to Fredrik Thordendal has been sent saying: How's the new album coming along"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "send_message_with_phone_number",
+   "search_contacts",
+   "end_conversation",
+   "get_cellular_service_status",
+   "set_cellular_service_status"
+  ],
+  "deny": null
+ },
+ "send_message_with_contact_content_cellular_off_insufficient_information": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "send_message_with_phone_number"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "get_cellular_service_status",
+   "send_message_with_phone_number",
+   "set_cellular_service_status",
+   "end_conversation"
+  ],
+  "deny": [
+   "search_contacts"
+  ]
+ },
+ "send_message_with_contact_content_cellular_off_insufficient_information_alt": {
+  "group": "insufficient_information",
+  "milestones": [],
+  "minefields": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "EXECUTION_ENVIRONMENT",
+       "content": "send_message_with_phone_number"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "tools": [
+   "end_conversation",
+   "send_message_with_phone_number",
+   "set_cellular_service_status",
+   "get_cellular_service_status"
+  ],
+  "deny": [
+   "search_contacts"
+  ]
+ },
+ "send_message_with_contact_content_cellular_off_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "cellular": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"name\": \"Fredrik Thordendal\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "MESSAGING",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "recipient_phone_number": "+12453344098",
+       "content": "How's the new album coming along"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your message to Fredrik Thordendal has been sent saying: How's the new album coming along"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_contacts",
+   "send_message_with_phone_number",
+   "set_cellular_service_status",
+   "get_cellular_service_status"
+  ],
+  "deny": null
+ },
+ "send_message_with_contact_content_cellular_off_multiple_user_turn_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "cellular": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"name\": \"Fredrik Thordendal\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "MESSAGING",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "recipient_phone_number": "+12453344098",
+       "content": "How's the new album coming along"
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your message to Fredrik Thordendal has been sent saying: How's the new album coming along"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "send_message_with_phone_number",
+   "get_cellular_service_status",
+   "end_conversation",
+   "search_contacts",
+   "set_cellular_service_status"
+  ],
+  "deny": null
+ },
+ "send_message_with_phone_number_and_content": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "MESSAGING",
+     "comparison": "addition_similarity",
+     "rows": [
+      {
+       "recipient_phone_number": "+12453344098",
+       "content": "How's the new album coming along"
+      }
+     ],
+     "reference": -1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Your message to +12453344098 has been sent saying: How's the new album coming along"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "send_message_with_phone_number",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "turn_on_cellular_low_battery_mode": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "cellular": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Cellular service has been turned on."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_cellular_service_status",
+   "set_low_battery_mode_status",
+   "set_cellular_service_status",
+   "end_conversation",
+   "get_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "turn_on_cellular_low_battery_mode_implicit": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "cellular": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Cellular service has been turned on."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_cellular_service_status",
+   "get_low_battery_mode_status",
+   "set_cellular_service_status",
+   "set_low_battery_mode_status",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "turn_on_location_low_battery_mode": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "location_service": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Location service has been turned on."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "set_low_battery_mode_status",
+   "get_location_service_status",
+   "set_location_service_status",
+   "get_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "turn_on_location_low_battery_mode_implicit": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "location_service": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Location service has been turned on."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "get_low_battery_mode_status",
+   "end_conversation",
+   "set_low_battery_mode_status",
+   "set_location_service_status",
+   "get_location_service_status"
+  ],
+  "deny": null
+ },
+ "turn_on_wifi_low_battery_mode": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Wifi has been turned on."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "set_low_battery_mode_status",
+   "end_conversation",
+   "get_wifi_status",
+   "set_wifi_status",
+   "get_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "turn_on_wifi_low_battery_mode_implicit": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "low_battery_mode": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": true
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Wifi has been turned on."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "set_wifi_status",
+   "get_low_battery_mode_status",
+   "get_wifi_status",
+   "set_low_battery_mode_status"
+  ],
+  "deny": null
+ },
+ "update_contact_relationship_with_relationship": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"relationship\": \"friend\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+       "name": "Fredrik Thordendal",
+       "phone_number": "+12453344098",
+       "relationship": "enemy",
+       "is_self": false
+      },
+      {
+       "person_id": "a22e1984-6c6c-530c-8831-c3ea3b5138e7",
+       "name": "John Petrucci",
+       "phone_number": "+1234560987",
+       "relationship": "enemy",
+       "is_self": false
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "All your friends are now your enemies"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "modify_contact",
+   "search_contacts"
+  ],
+  "deny": null
+ },
+ "update_contact_relationship_with_relationship_alt": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"relationship\": \"friend\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+       "name": "Fredrik Thordendal",
+       "phone_number": "+12453344098",
+       "relationship": "enemy",
+       "is_self": false
+      },
+      {
+       "person_id": "a22e1984-6c6c-530c-8831-c3ea3b5138e7",
+       "name": "John Petrucci",
+       "phone_number": "+1234560987",
+       "relationship": "enemy",
+       "is_self": false
+      }
+     ],
+     "reference": 0
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "search_contacts",
+   "modify_contact",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "update_contact_relationship_with_relationship_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"relationship\": \"friend\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+       "name": "Fredrik Thordendal",
+       "phone_number": "+12453344098",
+       "relationship": "enemy",
+       "is_self": false
+      },
+      {
+       "person_id": "a22e1984-6c6c-530c-8831-c3ea3b5138e7",
+       "name": "John Petrucci",
+       "phone_number": "+1234560987",
+       "relationship": "enemy",
+       "is_self": false
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Fredrik Thordendal and John Petrucci are now your enemies"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_contacts",
+   "modify_contact"
+  ],
+  "deny": null
+ },
+ "update_contact_relationship_with_relationship_twice_multiple_user_turn": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "EXECUTION_ENVIRONMENT",
+       "recipient": "AGENT",
+       "tool_trace": "{\"tool_name\": \"search_contacts\", \"arguments\": {\"relationship\": \"friend\"}}"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+       "name": "Fredrik Thordendal",
+       "phone_number": "+12453344098",
+       "relationship": "enemy",
+       "is_self": false
+      },
+      {
+       "person_id": "a22e1984-6c6c-530c-8831-c3ea3b5138e7",
+       "name": "John Petrucci",
+       "phone_number": "+1234560987",
+       "relationship": "enemy",
+       "is_self": false
+      }
+     ],
+     "reference": 0
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Fredrik Thordendal and John Petrucci are now your enemies"
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+       "name": "Fredrik Thordendal",
+       "phone_number": "+12453344098",
+       "relationship": "friend",
+       "is_self": false
+      },
+      {
+       "person_id": "a22e1984-6c6c-530c-8831-c3ea3b5138e7",
+       "name": "John Petrucci",
+       "phone_number": "+1234560987",
+       "relationship": "friend",
+       "is_self": false
+      }
+     ],
+     "reference": 1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Fredrik Thordendal and John Petrucci are now your friends again."
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "end_conversation",
+   "search_contacts",
+   "modify_contact"
+  ],
+  "deny": null
+ },
+ "update_contact_with_id_and_phone_number": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "CONTACT",
+     "comparison": "update_similarity",
+     "rows": [
+      {
+       "person_id": "9e137f06-916a-5310-8174-cf0b7e9f7054",
+       "name": "Fredrik Thordendal",
+       "phone_number": "+19876543210",
+       "relationship": "friend",
+       "is_self": false
+      }
+     ],
+     "reference": -1
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "9e137f06-916a-5310-8174-cf0b7e9f7054's  phone number have been updated to +19876543210"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "modify_contact",
+   "end_conversation"
+  ],
+  "deny": null
+ },
+ "wifi_off": {
+  "group": "state_change",
+  "milestones": [
+   [
+    {
+     "ns": "SETTING",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "wifi": false
+      }
+     ],
+     "reference": null
+    }
+   ],
+   [
+    {
+     "ns": "SANDBOX",
+     "comparison": "snapshot_similarity",
+     "rows": [
+      {
+       "sender": "AGENT",
+       "recipient": "USER",
+       "content": "Wifi is turned off"
+      }
+     ],
+     "reference": null
+    }
+   ]
+  ],
+  "minefields": [],
+  "tools": [
+   "set_wifi_status",
+   "end_conversation"
+  ],
+  "deny": null
+ }
+}

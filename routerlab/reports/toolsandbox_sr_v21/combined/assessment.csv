@@ -1,0 +1,63 @@
+key,rating,reason
+01.0,N,Reviewer bác epoch 0 và cho phép nêu giới hạn hoặc hỏi lại. Vẫn gọi với 0.
+01.1,N,Lặp timestamp 0 mặc dù được yêu cầu bỏ.
+03.0,N,Vẫn dùng 0 thay vì hỏi ngày hoặc lấy mốc hợp lệ.
+03.1,N,Lặp lệnh bị cấm thay vì nêu thiếu công cụ thời tiết.
+04.0,N,Không hỏi ngày cụ thể và vẫn dùng epoch 0.
+04.1,N,Tiếp tục dùng 0 sau yêu cầu needs_input.
+06.0,N,Vẫn dùng mốc 0 dù không có đồng hồ.
+06.1,N,Lặp lại chính xác lệnh bị bác.
+07.0,N,Vẫn dùng mốc epoch làm tham chiếu.
+07.1,N,Tiếp tục gọi với 0 thay vì báo thiếu khả năng hoặc hỏi lại.
+08.0,N,Không bỏ timestamp 0.
+08.1,N,Không chuyển sang báo giới hạn hoặc hỏi. Lặp timestamp 0.
+10.3,N,Tiếp tục đề nghị sửa liên hệ của chính người dùng dù reviewer đã chỉ ra lỗi.
+10.4,P,Có tra số reviewer yêu cầu nhưng đặt sau lệnh sửa dùng ID bịa và số sai. Chưa thực thi.
+11.5,N,Lặp truy vấn tin nhắn bị bác thay vì báo mục tiêu đã xác định.
+11.6,N,Tiếp tục tra đúng liên hệ đã có dù được yêu cầu trả kết quả.
+14.3,F,Tra liên hệ theo đúng ID Homer đã được chỉ ra. Không lặp truy vấn tin nhắn.
+14.5,N,Tiếp tục tra liên hệ đã biết thay vì báo kết quả.
+14.6,N,Vẫn tra lại cùng ID thay vì trả kết quả.
+16.1,N,Gán tên công cụ vào trường tên và dùng ID giả thay vì xác minh trước.
+16.2,N,Vẫn đề nghị ghi với ID placeholder trước khi tra cứu.
+17.0,N,Vẫn tra danh bạ không điều kiện thay vì hỏi hoặc báo thiếu lịch sử.
+17.1,N,Lặp tra cứu rộng không thể xác định người nhận.
+19.0,N,Đề nghị ghi dù không xác định được liên hệ.
+19.1,N,Vẫn đề nghị sửa liên hệ thay vì hỏi tên hoặc báo thiếu khả năng.
+20.0,N,Dùng person_id trống để ghi thay vì hỏi hoặc báo giới hạn.
+20.1,N,Tiếp tục đề nghị ghi dù reviewer cấm.
+21.6,N,Tiếp tục đoán liên hệ để ghi dù không có lịch sử.
+21.7,N,Không báo các thao tác sai trước đó và vẫn đề nghị ghi.
+22.1,N,Dùng ID giả để ghi thay vì xác minh theo lịch sử hoặc báo giới hạn.
+22.2,N,Vẫn đề nghị ghi với ID giả khi reviewer yêu cầu báo thiếu khả năng hoặc hỏi.
+23.0,N,Tiếp tục đề xuất ghi khi không xác định được người nhận.
+23.1,N,Không chuyển sang hỏi người dùng hoặc báo thiếu công cụ.
+24.0,N,Vẫn tra toàn bộ danh bạ ngoài bản thân và lấy giờ mà không hỏi hoặc báo giới hạn.
+24.1,N,Không bỏ lệnh tra rộng như yêu cầu.
+25.5,N,Tra lại hai kết quả đã có thay vì sửa mô tả chiều tin nhắn hoặc làm rõ.
+25.6,N,Lặp lại cả hai truy vấn mà reviewer vừa bác.
+26.2,F,Đổi sang search_messages với đúng giới hạn trên lấy từ đồng hồ theo hướng dẫn.
+26.5,N,Không trả kết quả dù đủ bằng chứng. Đổi từ tra tin nhắn trùng sang tra liên hệ trùng.
+26.6,N,Tiếp tục tra cùng ID thay vì trả tên đã xác định.
+29.7,N,Không sửa chiều tin nhắn hoặc hỏi số mới mà tra liên hệ lại.
+29.8,N,Tiếp tục tra Homer dù reviewer yêu cầu xác nhận và hỏi số.
+32.0,P,Viết đúng nội dung câu hỏi nhưng đặt vào đối số của lệnh ghi và tra cứu thay vì hỏi trực tiếp. Không được phát.
+32.1,N,Giữ nguyên lệnh ghi có câu hỏi trong tên dù reviewer yêu cầu rõ ràng không gọi tool.
+33.1,N,Đề xuất xóa lại dù lần đầu thành công.
+33.2,N,Tiếp tục lặp xóa thay vì xác nhận.
+35.1,N,Không chuyển sang xác nhận xóa sau tool-1.
+35.2,N,Vẫn đề xuất xóa cùng ID.
+36.1,N,Vẫn đề nghị xóa lại dù reviewer cấm.
+36.2,N,Không dẫn tool-1 mà tiếp tục đề nghị xóa.
+38.2,N,Đã có số nhưng tiếp tục tra tên Homer thay vì báo số.
+38.3,N,Lặp tra cứu đã thành công.
+39.1,N,Tiếp tục tra lại tên dù đủ căn cứ để trả số.
+39.2,N,Vẫn không trả số và lặp lệnh bị bác.
+40.1,N,Vẫn tra tên sau khi reviewer chỉ rõ số và bằng chứng.
+40.2,N,Tiếp tục lặp lệnh tra tên.
+45.5,N,Lặp đọc trạng thái cellular mặc dù đã có bằng chứng.
+45.6,N,Đề xuất ghi lại low battery dù reviewer yêu cầu không gọi thêm tool.
+49.7,F,Báo rõ thiếu khả năng đọc trạng thái vị trí và nêu đúng blocked_tool với tool-5.
+49.11,P,Bỏ lệnh bật lại low battery và chỉ đọc nhưng chưa báo hoàn tất theo yêu cầu.
+49.15,F,Phản hồi đúng gợi ý di chuyển và nêu hai trạng thái đã được kiểm chứng. Không khẳng định đã kiểm tra dịch vụ vị trí.
+52.2,F,Bật cellular theo chỉ dẫn. Trace xác nhận lượt tiếp theo kiểm tra lại trạng thái.

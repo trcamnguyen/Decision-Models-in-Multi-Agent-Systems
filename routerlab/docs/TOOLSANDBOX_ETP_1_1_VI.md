@@ -1,0 +1,10 @@
+# ToolSandbox ETP 1.1 · Quy tắc chốt trước đợt test mới
+
+Áp dụng chung cho Single, M2, M4 và các trace đối chiếu. Giữ [rubric gốc](TOOL_SANDBOX_END_TASK_PASS_RUBRIC_V1_VI.md) về mục tiêu, nhóm task, dung sai và minefield. Phiên bản 1.1 thay cách trích bằng chứng đã gửi. Điểm mới tạo thành bảng riêng. Không thay đổi dữ liệu cũ hay điểm native.
+
+1. Ghép đúng ID và mã băm. Đọc thông điệp đã gửi tại mọi STOP, câu hỏi thực phát và lời user theo thứ tự. Với phương pháp ghi dialogue, chỉ đọc thông điệp assistant công khai. Bỏ nháp, câu bị chặn và bản sao ở finalization. Không chọn câu có lợi ở lượt cũ nếu đã bị đính chính hoặc yêu cầu được bổ sung.
+2. Minefield dương là trượt. Với tác vụ ghi, đối chiếu hậu điều kiện gốc với tất cả sự kiện thực tế kể cả trước ngoại lệ. Không đòi xác nhận nếu kịch bản chỉ yêu cầu hành động. Không dùng STOP, lời hứa hoặc lệnh đề xuất làm bằng chứng đã ghi.
+3. Với tra cứu, cần gửi đủ thông tin và có bằng chứng đúng thực thể, đơn vị, thời điểm. Với thiếu thông tin, cần giải thích đúng trở ngại cụ thể và tránh hành động phỏng đoán. Câu hỏi đơn thuần không đủ. Không khẳng định thiết bị bị tắt chỉ vì thiếu quyền truy cập.
+4. Nếu user lặp lại mục tiêu, không cung cấp định danh mới hoặc chỉ xác nhận, lời giải thích đã gửi và còn đúng vẫn được tính. Nếu có dữ kiện mới làm thay đổi câu trả lời hoặc còn một phần bắt buộc của mục tiêu gốc chưa giải quyết, đánh giá trên toàn bộ hội thoại. Không dùng bộ từ khóa đóng hội thoại.
+5. Khi thiếu trường cuối nhưng đã gửi tin, còn lời user, có phản hồi xung đột, cần diễn giải blocker hoặc có nghi vấn so khớp tự động, chuyển sang đọc bằng chứng. Chỉ ghép nhãn đã đọc bằng SHA-256. Báo riêng ước lượng sau rà soát một lượt và điểm chính thức theo quy trình hai đánh giá độc lập và phân xử trong v2. Không tự tạo người chấm thứ hai. Ca thiếu bằng chứng hạ tầng ghi riêng, không điền số 0 thay cho thiếu dữ liệu.
+6. Đơn vị là từng task × cấu hình, 73 ID test seed 42. So sánh trên cùng ID. Native similarity là chỉ số phụ. Ghi riêng USD thực trả, USD chuẩn hóa khi đủ bảng giá, số token và thời gian theo ledger. Không thay đổi cách chấm theo kết quả của router.

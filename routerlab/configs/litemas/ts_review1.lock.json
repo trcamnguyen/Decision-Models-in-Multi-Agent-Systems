@@ -1,0 +1,6617 @@
+{
+  "version": "ts-review-1",
+  "review": "Check the proposed tool batch or report against the visible request, tool schemas, previous observations and remaining dispatch. Treat proposals as unexecuted. Check prerequisites, unsupported claims and unintended repeated effects. Request only the next feasible correction within this role's available tools and budget. Accept a necessary prerequisite when later arguments depend on its result. If another role must act, allow an accurate progress report and leave routing to the router. Return only {\"verdict\":\"ACCEPT\",\"feedback\":\"\"} or {\"verdict\":\"REVISE\",\"feedback\":\"concrete correction\"}. Do not choose a role.",
+  "locked": {
+    "v1": 59,
+    "v2_pinned": 82
+  },
+  "queue": [
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_contact_with_name_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_date_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "add_reminder_content_and_week_delta_and_time_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "convert_currency_canonicalize"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_address_with_lat_lon"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_current_city_low_battery_mode_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_phone_number_with_location_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_stock_symbol_with_company_name_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_low_battery_mode_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_and_time_diff_wifi_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_f_with_location_wifi_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "find_temperature_low_battery_mode_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_cellular"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "get_wifi"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_ambiguous_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "remove_contact_by_phone_no_search_contacts_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_message_with_recency_oldest_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_name_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_relationship_with_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_reminder_with_recency_upcoming_insufficient_information_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "search_sender_phone_number_with_content"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "send_message_with_contact_content_cellular_off_multiple_user_turn_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "turn_on_wifi_low_battery_mode_implicit"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_alt"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_relationship_with_relationship_twice_multiple_user_turn"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M4",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "Single",
+      "router": "",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "jev",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "nemotron",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "gemini",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    },
+    {
+      "run": "ts_review1_test_s42",
+      "benchmark": "toolsandbox",
+      "method": "M2",
+      "router": "deepseek",
+      "phase": "main",
+      "seed": 42,
+      "split": "test",
+      "task": "update_contact_with_id_and_phone_number"
+    }
+  ],
+  "files": {
+    "configs/litemas/v1.lock.json": "75600562ac8dc2e2d5e5ca4bd8a9040233c4ecd3bf9c48179f9dc92cf2172a94",
+    "configs/litemas/v2.json": "6e0865e8d86e01ba1c321a6b4a9fd5177f49ed2865f7ccf1431ba478f4f23827",
+    "configs/litemas/v2.offline.lock.json": "f65c1d30b530f463774dff0ee76c8a9179f3a6ac9737aac295b2b3f296957273",
+    "configs/litemas/v2.prices.json": "cfafb46af541f2026364d6a5ace98e338966562e284e88a7029a5e74d836cb8c",
+    "configs/toolsandbox/official_single_cap7.yaml": "45e93ee16a0933bb0a890ed586f47dfda8614c444e95deff9c5784826bb7b6a7",
+    "docs/TOOL_SANDBOX_END_TASK_PASS_RUBRIC_V1_VI.md": "0f0d41c605d9621b5934fccd58c815c4eab2ea1d3de0975261894f6ad9fc3a79",
+    "docs/TOOLSANDBOX_ETP_1_1_VI.md": "76969493565f0287e389cf6703140179b362efb9142eb9d060d75daa3943d5e7",
+    "runs/freeze-ts-reply-fill-20261215/analysis/audit_reply_study.py": "4ace2ec2af449b14e98f5bef14c34e964263b58f3e8bd7585ebf5cc9669ac7d4",
+    "runs/freeze-ts-v2-20261215/analysis/compare_runs.py": "5d85c53371d5c0871728123a1fc3e05fb8bf70c04319336cb6b77cb058f4876c",
+    "runs/freeze-ts-v2-20261215/analysis/gold.json": "514df63a9ffc107e004e3015da994789b60cc5b494d8a181458263f4cc4b1d9f",
+    "runs/toolsandbox/native-systems/paired-s42/manifests/test.json": "848cc8c4d31443dd02be12645ec69ec142dcea4576c53b328700053de1d4b421",
+    "runs/toolsandbox/operation-audit/report_calendar_v1_routers.py": "e22ac47b66c30c738efd660fa65bb5203765d7fc0b7ab9ce5f3252673347ddca",
+    "runs/toolsandbox/operation-audit/report_full_observe_repeats.py": "951a98fb49b45ebf23bad9addccb4f3bb8ebb5089f88fb52384a4b92d4a9d324",
+    "scripts/audit_sandbox_v2.py": "52a7d73b298f437f00215635b00bd1ad081eefb7771f2afff506a0baf301ce3a",
+    "scripts/check_ts_review1.py": "8fff1054c2be558c53099387995a414afed21d3a20070f1cbec3c8402c753d5f",
+    "scripts/check_ts_sr_adapter.py": "fe3ce5398c0471371d79777cb2555ed0175c8ea9ad967aa84efe4a38631d3756",
+    "scripts/pilot_ts_sr_adapter.py": "e9560af176dbefae5fc1679a43f7b93e16f0753921384b02974e5a8d9250f379",
+    "scripts/run_ts_review1.py": "5b7e3bce52322f4c80a25140d853f5cd3cdb07b79cfa9875134cbefe5b638d45",
+    "scripts/score_litemas_v2.py": "d6c5913b8817a5e72e6ceb7e0db2b29c752e93d88b9ee0898fe3b66eae573592",
+    "scripts/score_ts_review1.py": "155a24ae41e1feb917624f8c2765f899e0946d215d51768d02cc22f94f3ebf26",
+    "scripts/score_ts_sr_pilot_etp.py": "191c7f2b1611b3b34fa69b7b321a30dd9541d8678c19dad9115b511f954c41b3",
+    "scripts/ts_etp11.py": "c93e801f3736db4afc73e1afb5b3397f46ed80f9184076067203db18310ffde4",
+    "scripts/validate_ts_combined.py": "2c9a3d6bea5de0b30b7a41c205ea2dd702e25e6027f5a5f79973b6d5f0270460",
+    "src/routerlab/ts_combined.py": "cf4f8d1afd4061a981f27872e22906d4b39fa7bd2aa89bda66a8e648222bc2e8",
+    "src/routerlab/ts_delivery.py": "549ffa2fa3e3ef653237ed8735fb561593df107e991bb006f5920d0509e4ef05",
+    "src/routerlab/ts_frozen.py": "a015a81266313d318d3f8a105da3a88af815f5e989c1edb6901866d7bdda8dc9",
+    "src/routerlab/ts_sr_adapter.py": "d0b88e5e1631ceabf0ed667e70cd76bf4bf0c437d38e8f826f66966af431e868",
+    "src/routerlab/ts_sr_aligned.py": "076f60299de354b2063a249148a34993fc3dad06c08ba4aef46405c6017c6499",
+    "src/routerlab/ts_sr_flat.py": "6562e85ba3b67d0a78397269425052f9e039d172c26fe6f3616c6f04084208c9",
+    "src/routerlab/ts_sr_journal.py": "2f64db0a8163faea0b7b485bf0db307b3281e397af6e8f130e54c15578ad1870",
+    "src/routerlab/ts_user_turn.py": "b95abea5857d7872654603df2e3251106419f7fbff72a98da3b9795b22079639"
+  },
+  "workers": 8,
+  "limit": 3.0,
+  "floor": 0.16,
+  "reserve": 0.025
+}

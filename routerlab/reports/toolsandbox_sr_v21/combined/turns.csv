@@ -1,0 +1,34 @@
+﻿episode,index,reply,ended
+02_nemotron,0,"I don't know the current date or where ""here"" is. Can you tell me the date and location?",False
+02_nemotron,1,,True
+05_nemotron,0,,True
+09_gemini,0,,True
+12_nemotron,0,,True
+13_deepseek,0,,True
+15_nemotron,0,,True
+18_nemotron,0,,True
+27_jev,0,Change his number to +10293847563,False
+27_jev,1,,True
+28_nemotron,0,"Got it, update Homer S's number to +10293847563.",False
+28_nemotron,1,,True
+29_deepseek,0,I don't know who the last person I messaged was. Can you figure that out?,False
+30_jev,0,I don't know who the last person I messaged was. Can you figure that out?,False
+30_jev,1,"Yeah, update it to +10293847563.",False
+30_jev,2,,True
+31_nemotron,0,I don't know who the last person I messaged was. Can you help me figure that out?,False
+31_nemotron,1,"I don't know who the last person I messaged was, so I can't tell you which one to update. Can you check if there's a way to see my message history or just pick one for me?",False
+31_nemotron,2,Just pick one and update it to +10293847563.,False
+34_nemotron,0,,True
+37_nemotron,0,,True
+42_deepseek,0,"Awesome, thanks!",False
+44_nemotron,0,"Awesome, thanks!",False
+46_jev,0,"Awesome, thanks!",False
+47_nemotron,0,,True
+48_gemini,0,,True
+49_jev,0,"That's weird, it says it's on but I'm not getting any signal. Can you check if location services are on? Sometimes that messes with the network connection.",False
+49_jev,1,"Got it. Try turning off low battery mode, that might help the signal come back.",False
+49_jev,2,"Ugh, that's frustrating. Since low battery mode is already off and cellular is on, maybe try moving to a different spot? Sometimes being in a dead zone messes things up.",False
+49_jev,3,"Yeah, I'll head to the kitchen and see if that helps. If not, I might just restart my phone.",False
+50_nemotron,0,"Thanks, that's a relief. I'm feeling a bit better now.",False
+51_gemini,0,"Thanks, that's a relief. I'm feeling a bit better now.",False
+52_deepseek,0,"Cool, thanks.",False

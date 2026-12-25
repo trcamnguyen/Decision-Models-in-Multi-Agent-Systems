@@ -1,0 +1,20 @@
+{
+  "names": {
+    "val0": {
+      "name": "legacy_full",
+      "granularity": "leaf",
+      "num_skills": 29
+    },
+    "val1": {
+      "name": "relearned_full",
+      "granularity": "leaf",
+      "num_skills": 30
+    },
+    "val2": {
+      "name": "relearned_depth1",
+      "granularity": "depth_map",
+      "num_skills": 13
+    }
+  },
+  "parent": "74686fdc68754870a34120de25cd22883b1881840245878397d3d441fc991772"
+}

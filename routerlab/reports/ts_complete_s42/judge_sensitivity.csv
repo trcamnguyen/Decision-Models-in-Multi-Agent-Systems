@@ -1,0 +1,48 @@
+﻿rq,family,left,right,judge_a,judge_b,ai_etp
+RQ2,M1,M1 jev,M1 nemotron,-1,-1,-1
+RQ2,M1,M1 jev,M1 gemini,-1,-1,-1
+RQ2,M1,M1 jev,M1 deepseek,-3,-3,-3
+RQ2,M1,M1 nemotron,M1 gemini,0,0,0
+RQ2,M1,M1 nemotron,M1 deepseek,-2,-2,-2
+RQ2,M1,M1 gemini,M1 deepseek,-2,-2,-2
+RQ1,M1,Single,M1 jev,9,10,10
+RQ1,M1,Fixed,M1 jev,16,15,17
+RQ1,M1,Random,M1 jev,26,25,26
+RQ1,M1,Magentic-One,M1 jev,24,24,24
+RQ1,M1,SkillOrchestra,M1 jev,14,13,13
+RQ2,M2,M2 jev,M2 nemotron,-1,-1,-1
+RQ2,M2,M2 jev,M2 gemini,2,2,2
+RQ2,M2,M2 jev,M2 deepseek,3,3,3
+RQ2,M2,M2 nemotron,M2 gemini,3,3,3
+RQ2,M2,M2 nemotron,M2 deepseek,4,4,4
+RQ2,M2,M2 gemini,M2 deepseek,1,1,1
+RQ1,M2,Single,M2 jev,5,6,6
+RQ1,M2,Fixed,M2 jev,12,11,13
+RQ1,M2,Random,M2 jev,22,21,22
+RQ1,M2,Magentic-One,M2 jev,20,20,20
+RQ1,M2,SkillOrchestra,M2 jev,10,9,9
+RQ2,M3,M3 jev,M3 nemotron,-3,-3,-3
+RQ1,M3,Single,M3 jev,6,8,8
+RQ1,M3,Fixed,M3 jev,13,13,15
+RQ1,M3,Random,M3 jev,23,23,24
+RQ1,M3,Magentic-One,M3 jev,21,22,22
+RQ1,M3,SkillOrchestra,M3 jev,11,11,11
+RQ2,M4,M4 jev,M4 nemotron,-4,-4,-4
+RQ2,M4,M4 jev,M4 gemini,4,4,4
+RQ2,M4,M4 jev,M4 deepseek,1,1,1
+RQ2,M4,M4 nemotron,M4 gemini,8,8,8
+RQ2,M4,M4 nemotron,M4 deepseek,5,5,5
+RQ2,M4,M4 gemini,M4 deepseek,-3,-3,-3
+RQ1,M4,Single,M4 jev,11,12,12
+RQ1,M4,Fixed,M4 jev,18,17,19
+RQ1,M4,Random,M4 jev,28,27,28
+RQ1,M4,Magentic-One,M4 jev,26,26,26
+RQ1,M4,SkillOrchestra,M4 jev,16,15,15
+RQ3,all,M2 jev,M3 jev,1,2,2
+RQ3,all,M3 jev,M4 jev,5,4,4
+RQ3,all,M2 jev,M4 jev,6,6,6
+RQ3,all,M2 nemotron,M3 nemotron,-1,0,0
+RQ3,all,M3 nemotron,M4 nemotron,4,3,3
+RQ3,all,M2 nemotron,M4 nemotron,3,3,3
+RQ3,all,M2 gemini,M4 gemini,8,8,8
+RQ3,all,M2 deepseek,M4 deepseek,4,4,4

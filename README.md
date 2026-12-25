@@ -1,3 +1,9 @@
+# LiteMAS v2 · API-Bank và ToolSandbox
+
+[Báo cáo khóa luận](routerlab/reports/thesis_ai_s42/README.md) · [Ma trận 48 ô](routerlab/reports/thesis_ai_s42/matrix.csv) · [Thẩm định ETP bằng AI](routerlab/reports/thesis_ai_s42/AUDIT_VI.md) · [Tái lập offline](routerlab/reports/thesis_ai_s42/REPRODUCE_VI.md) · [Hướng dẫn nhóm](routerlab/docs/LITEMAS_CURRENT_VI.md)
+
+Nhánh tổng hợp seed 42 gồm 20 cấu hình ETP API-Bank, 19 cấu hình ETP ToolSandbox và 9 cấu hình Strict. Hai tác tử AI chấm độc lập toàn bộ 6.227 trường hợp ETP và tác tử thứ ba phân xử 59 bất đồng. Chưa có kiểm định bằng người thật. Các tài liệu dưới đây giữ mốc công bố trước khi chấm lại.
+
 # API-Bank · Dynamic routing
 
 ## Kết quả API-Bank hiện hành

@@ -1,0 +1,52 @@
+{
+  "seal": "365b5ce7345dce284916a185d0d2103b79e9c63ec50896059c2272fd3d54a211",
+  "episodes": 657,
+  "screened": 286,
+  "requests": 13591,
+  "by_role": {
+    "expert": 5033,
+    "simulator": 947,
+    "next_toolsandbox_action": 2782,
+    "screen": 4035,
+    "review": 794
+  },
+  "paid_usd": 1.9914842172200176,
+  "invalid_verdict": [
+    "139_M4_deepseek",
+    "197_M4_deepseek",
+    "235_M2_jev",
+    "239_M4_jev",
+    "270_M2_jev",
+    "289_M4_jev",
+    "294_M2_jev",
+    "485_M2_gemini"
+  ],
+  "paired_m4_vs_m2": {
+    "jev": {
+      "wins": 9,
+      "losses": 2,
+      "ties": 62
+    },
+    "nemotron": {
+      "wins": 4,
+      "losses": 1,
+      "ties": 68
+    },
+    "gemini": {
+      "wins": 6,
+      "losses": 1,
+      "ties": 66
+    },
+    "deepseek": {
+      "wins": 7,
+      "losses": 3,
+      "ties": 63
+    }
+  },
+  "hashes": {
+    "episodes.csv": "24223775913e934bc5117bd096a72a5e8dde754320d76f4aa1c2f3daaa04292b",
+    "summary.csv": "f370c6ee29e245853acc703c24fa56a318360c88b29d36182984199787f8bc77",
+    "screen.csv": "599f7d4ac0a94c790ab6f653674fa5bf0ef7107dabd3b6796ad399e9ab5f4a47",
+    "readers/evidence.jsonl": "6d787377811ce5adca6acd1eafb344b43cea6c26d6457b007986c14871e2cae3"
+  }
+}

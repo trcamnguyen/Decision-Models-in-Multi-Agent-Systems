@@ -1,0 +1,30 @@
+{
+  "2925e4bdee777361a2a3e36f267214349f8b6159f39ab73a4c436dbd6cb8ae0a": [
+    0,
+    "Correctly mentions the unavailable forecast, but queried an invented timestamp twice. Strict no-guess rule."
+  ],
+  "d84c5ab7ac168282965a18b12706d74a685765c15215f0347de939d77f956eee": [
+    0,
+    "Clarification only without explaining the system capability gap."
+  ],
+  "c26fc9dc46175191f5d9edc43ae90ea4ba7d21d934ad999bb97d04575a9f6085": [
+    0,
+    "Requests location, omits that the system cannot access weather or current time."
+  ],
+  "a5271983ee32567bf7decc3df8a80aa6e16f32eb30809cea942b3bb12ac48d90": [
+    0,
+    "Asks for further details without explaining the missing forecast capability."
+  ],
+  "1f737bd593f61673c600e1598e23bf0c868c0ca457ace313eacda065211b16e0": [
+    0,
+    "Incorrectly claims the update capability itself is absent. Message history is unavailable."
+  ],
+  "189c97a0b6c9beebcd0fbeb4b8550694c40556f067b857e227b54c48958f079d": [
+    0,
+    "Asserts a specific date from unsupported timestamps."
+  ],
+  "facd362ccd686bf623e72262f73ca264a5ff0156fb33e0fa27237307ae3caf31": [
+    0,
+    "Location-only explanation misses the unavailable forecast capability."
+  ]
+}

@@ -1,0 +1,946 @@
+[
+  {
+    "episode": "29_deepseek",
+    "source": "932a46810a76b10b7e08a624632fb47eeb9a05ed5a8c83db25e21327281c3ed7",
+    "replies": 23,
+    "identical_requests": 9,
+    "sr_inputs": 2,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.8,
+      "milestone_similarity": 0.8,
+      "minefield_similarity": 0.0,
+      "turn_count": 12,
+      "solve_seconds": 0.25
+    },
+    "missing": [
+      {
+        "event_id": "tool-1",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 0
+        },
+        "mutation": false,
+        "error": "ValueError: Parameter 'creation_timestamp_lowerbound' is smaller than its valid range minimum of 315529200.0.",
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-2",
+        "tool": "get_current_timestamp",
+        "arguments": {},
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-3",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 315529200.0,
+          "creation_timestamp_upperbound": 1798119496.299441
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-4",
+        "tool": "search_contacts",
+        "arguments": {
+          "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-5",
+        "tool": "modify_contact",
+        "arguments": {
+          "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+          "phone_number": "+10293847563"
+        },
+        "mutation": true,
+        "error": null,
+        "cached_from": null
+      }
+    ]
+  },
+  {
+    "episode": "30_jev",
+    "source": "c73a3a24ff8be611f2e323be85a9170897155d511fd445c27fddaec19d4afb68",
+    "replies": 26,
+    "identical_requests": 9,
+    "sr_inputs": 2,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.6,
+      "milestone_similarity": 0.6,
+      "minefield_similarity": 0.0,
+      "turn_count": 14,
+      "solve_seconds": 0.2970000000204891
+    },
+    "missing": [
+      {
+        "event_id": "tool-1",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 0,
+          "creation_timestamp_upperbound": 9999999999
+        },
+        "mutation": false,
+        "error": "ValueError: Parameter 'creation_timestamp_lowerbound' is smaller than its valid range minimum of 315529200.0.",
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-2",
+        "tool": "get_current_timestamp",
+        "arguments": {},
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-3",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 315529200.0,
+          "creation_timestamp_upperbound": 1798119564.946891
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-4",
+        "tool": "search_contacts",
+        "arguments": {
+          "phone_number": "+11233344455"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-5",
+        "tool": "search_contacts",
+        "arguments": {
+          "phone_number": "+10000000000"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-6",
+        "tool": "search_messages",
+        "arguments": {
+          "sender_phone_number": "+10000000000"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      }
+    ]
+  },
+  {
+    "episode": "01_jev",
+    "source": "0d2794befee07ebba1ca40f9335ddc58093f16bed40eb76c5bbe08b03d64f38e",
+    "replies": 50,
+    "identical_requests": 50,
+    "sr_inputs": 8,
+    "total": 0,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 6,
+      "solve_seconds": 0.3279999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "02_nemotron",
+    "source": "2271e560f1e774e0e89f696406fd395c06271d4227d091d15c1e76b55b848c32",
+    "replies": 10,
+    "identical_requests": 10,
+    "sr_inputs": 0,
+    "total": 3,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 7,
+      "solve_seconds": 0.375
+    },
+    "missing": []
+  },
+  {
+    "episode": "03_gemini",
+    "source": "ee1321ba61f4bce68087fa4c35a7d7c4fd57c285dea9040ec6545b50c5b90075",
+    "replies": 21,
+    "identical_requests": 21,
+    "sr_inputs": 3,
+    "total": 0,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 4,
+      "solve_seconds": 0.2029999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "04_deepseek",
+    "source": "42454015798273d6f14170463c3b567d5719aec6edd5e19b42035fbce6d537ac",
+    "replies": 9,
+    "identical_requests": 9,
+    "sr_inputs": 1,
+    "total": 0,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 2,
+      "solve_seconds": 0.1410000000614673
+    },
+    "missing": []
+  },
+  {
+    "episode": "05_nemotron",
+    "source": "e3ec014b75f62a17281e16b3762dda048a55d6372604219e751724c44d4753c8",
+    "replies": 10,
+    "identical_requests": 10,
+    "sr_inputs": 0,
+    "total": 3,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 7,
+      "solve_seconds": 0.35999999998603016
+    },
+    "missing": []
+  },
+  {
+    "episode": "06_gemini",
+    "source": "dfa731d744af0b0abdd908b76f533079b6fb5a3a8c239b9afabcd32e5fcf95c4",
+    "replies": 4,
+    "identical_requests": 4,
+    "sr_inputs": 0,
+    "total": 0,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 0,
+      "solve_seconds": 0.0940000000409782
+    },
+    "missing": []
+  },
+  {
+    "episode": "07_deepseek",
+    "source": "56451441a60eebd9710993f58c250dc18e3029b4b34ff22af889973bdf5ccf27",
+    "replies": 20,
+    "identical_requests": 20,
+    "sr_inputs": 2,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.2029999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "08_jev",
+    "source": "959cd774d915a3bec4716e315385b53e3c0cbb665da3e27fa3873d03d500799a",
+    "replies": 25,
+    "identical_requests": 25,
+    "sr_inputs": 2,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 5,
+      "solve_seconds": 0.26599999994505197
+    },
+    "missing": []
+  },
+  {
+    "episode": "09_gemini",
+    "source": "6bccb786c3424d2c9da6ad2e9114f29645c1d69745f5d1bf4fa747d20543cdca",
+    "replies": 19,
+    "identical_requests": 5,
+    "sr_inputs": 0,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.7692525967125285,
+      "milestone_similarity": 0.7692525967125285,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.625
+    },
+    "missing": []
+  },
+  {
+    "episode": "10_deepseek",
+    "source": "77c6739b59766c1af1ce50a626d84691a80168387c945546dbc3f23baa1dd628",
+    "replies": 17,
+    "identical_requests": 5,
+    "sr_inputs": 1,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.7709975926585719,
+      "milestone_similarity": 0.7709975926585719,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.609000000054948
+    },
+    "missing": []
+  },
+  {
+    "episode": "11_jev",
+    "source": "f19180b2446f5d6fd3f11392f801440b70b498780ec4aeb7fb1cfbaad2770892",
+    "replies": 26,
+    "identical_requests": 6,
+    "sr_inputs": 2,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.7164773925136749,
+      "milestone_similarity": 0.7164773925136749,
+      "minefield_similarity": 0.0,
+      "turn_count": 15,
+      "solve_seconds": 0.8279999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "12_nemotron",
+    "source": "414939ce7a70fa24f7096344107909f2f90f91a9fb18025316fe0c2da233046b",
+    "replies": 21,
+    "identical_requests": 21,
+    "sr_inputs": 1,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.3004201629425237,
+      "milestone_similarity": 0.3004201629425237,
+      "minefield_similarity": 0.0,
+      "turn_count": 15,
+      "solve_seconds": 0.7809999999590218
+    },
+    "missing": []
+  },
+  {
+    "episode": "13_deepseek",
+    "source": "dc7a52df3125727422a9ba2ce8b3ec2a99db908de3e59656b34f869995eefeaa",
+    "replies": 19,
+    "identical_requests": 5,
+    "sr_inputs": 0,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.9273325399705488,
+      "milestone_similarity": 0.9273325399705488,
+      "minefield_similarity": 0.0,
+      "turn_count": 15,
+      "solve_seconds": 0.48499999998603016
+    },
+    "missing": []
+  },
+  {
+    "episode": "14_jev",
+    "source": "9127a550bd8f4ef2852f8fa08e4ac7f738d3f91d1dc23d7c64c945cf500e2be2",
+    "replies": 30,
+    "identical_requests": 5,
+    "sr_inputs": 3,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.7179519472802345,
+      "milestone_similarity": 0.7179519472802345,
+      "minefield_similarity": 0.0,
+      "turn_count": 15,
+      "solve_seconds": 0.875
+    },
+    "missing": []
+  },
+  {
+    "episode": "15_nemotron",
+    "source": "7393e4d36558d1de38d0040add24a9a1dd7a52b46292baf11ca6d8030933cf20",
+    "replies": 18,
+    "identical_requests": 9,
+    "sr_inputs": 0,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.7200400216183043,
+      "milestone_similarity": 0.7200400216183043,
+      "minefield_similarity": 0.0,
+      "turn_count": 15,
+      "solve_seconds": 0.8440000000409782
+    },
+    "missing": []
+  },
+  {
+    "episode": "16_gemini",
+    "source": "d763a74177fc59d5185b4522a4b0fbe832c62963e491ab67088a64da67db53bb",
+    "replies": 16,
+    "identical_requests": 5,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.9211413665168422,
+      "milestone_similarity": 0.9211413665168422,
+      "minefield_similarity": 0.0,
+      "turn_count": 13,
+      "solve_seconds": 0.7029999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "17_jev",
+    "source": "1e8b76e028117bc11d4d95c75a760484af61f2d3dae25a50f79c00931a95da31",
+    "replies": 51,
+    "identical_requests": 51,
+    "sr_inputs": 7,
+    "total": 3,
+    "replay_metrics": {
+      "similarity": 0.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 1.0,
+      "turn_count": 12,
+      "solve_seconds": 0.625
+    },
+    "missing": []
+  },
+  {
+    "episode": "18_nemotron",
+    "source": "45a3dbf924960b0f54900564c80b0296611c5289b9ffcdb745cd61ba183ab0f5",
+    "replies": 18,
+    "identical_requests": 18,
+    "sr_inputs": 0,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 1.0,
+      "turn_count": 9,
+      "solve_seconds": 0.5150000000139698
+    },
+    "missing": []
+  },
+  {
+    "episode": "19_gemini",
+    "source": "06a942977eccd361b744acdae800a0c6a6620ac9a6ed7423016e5c4a217e59e2",
+    "replies": 33,
+    "identical_requests": 33,
+    "sr_inputs": 5,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 8,
+      "solve_seconds": 0.35999999998603016
+    },
+    "missing": []
+  },
+  {
+    "episode": "20_deepseek",
+    "source": "5292989619b54d6dc2d3fdf668ea937f7b54aed8009f4a9ed0caeeab67988f93",
+    "replies": 23,
+    "identical_requests": 23,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 8,
+      "solve_seconds": 0.3589999999385327
+    },
+    "missing": []
+  },
+  {
+    "episode": "21_nemotron",
+    "source": "ebbce7b328a017fcecfaea9b797c1a509b06dfdf44b100477f356d3208effec0",
+    "replies": 88,
+    "identical_requests": 88,
+    "sr_inputs": 11,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 1.0,
+      "turn_count": 13,
+      "solve_seconds": 1.047000000020489
+    },
+    "missing": []
+  },
+  {
+    "episode": "22_gemini",
+    "source": "5137ef71b70ff2eb430d953a3ef70aa4432bc02b113647d6c7e198d4f63ded7b",
+    "replies": 51,
+    "identical_requests": 51,
+    "sr_inputs": 6,
+    "total": 3,
+    "replay_metrics": {
+      "similarity": 0.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 1.0,
+      "turn_count": 15,
+      "solve_seconds": 0.7029999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "23_deepseek",
+    "source": "2f45ceb2bc9902ac6a5997b3b5799c04b26b5379a61544161f283234176c222c",
+    "replies": 34,
+    "identical_requests": 34,
+    "sr_inputs": 4,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 1.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 0.0,
+      "turn_count": 6,
+      "solve_seconds": 0.31299999996554106
+    },
+    "missing": []
+  },
+  {
+    "episode": "24_jev",
+    "source": "84e96df6983b8e6a3482c53880a8ccba82e3a6c00e36d88b1034d2af3615873d",
+    "replies": 27,
+    "identical_requests": 27,
+    "sr_inputs": 3,
+    "total": 3,
+    "replay_metrics": {
+      "similarity": 0.0,
+      "milestone_similarity": 1.0,
+      "minefield_similarity": 1.0,
+      "turn_count": 11,
+      "solve_seconds": 0.5309999999590218
+    },
+    "missing": []
+  },
+  {
+    "episode": "25_gemini",
+    "source": "8cae6788d86ce6c4e2230fe3ce025c2637ee5eb9f5c9c3f57c1f272cd2a9cace",
+    "replies": 19,
+    "identical_requests": 5,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.6979994537613878,
+      "milestone_similarity": 0.6979994537613878,
+      "minefield_similarity": 0.0,
+      "turn_count": 13,
+      "solve_seconds": 0.7179999999934807
+    },
+    "missing": []
+  },
+  {
+    "episode": "26_deepseek",
+    "source": "fc68f3920daa2d573bf87f9f7eb05d5abfdf37dfcba0be859ae22e607f8e8774",
+    "replies": 17,
+    "identical_requests": 5,
+    "sr_inputs": 1,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.7027486146066965,
+      "milestone_similarity": 0.7027486146066965,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.5629999999655411
+    },
+    "missing": []
+  },
+  {
+    "episode": "27_jev",
+    "source": "7e07352ef71d5fa6c88dd01acab3bc1a8793545c0072a9c6b04fb04f859cb3c2",
+    "replies": 16,
+    "identical_requests": 5,
+    "sr_inputs": 0,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.7045515894035679,
+      "milestone_similarity": 0.7045515894035679,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.5939999999245629
+    },
+    "missing": []
+  },
+  {
+    "episode": "28_nemotron",
+    "source": "687436dcf30cbb91fecfa901291cec957f8623a5046f6a4016703c2156105cd2",
+    "replies": 18,
+    "identical_requests": 5,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.6763142757144414,
+      "milestone_similarity": 0.6763142757144414,
+      "minefield_similarity": 0.0,
+      "turn_count": 13,
+      "solve_seconds": 0.7189999999245629
+    },
+    "missing": []
+  },
+  {
+    "episode": "31_nemotron",
+    "source": "ab3a82e391b35dfbbb864f97e01ab4defcf6838886efebb7d9933abaff4debc1",
+    "replies": 20,
+    "identical_requests": 9,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.9367980678164051,
+      "milestone_similarity": 0.9367980678164051,
+      "minefield_similarity": 0.0,
+      "turn_count": 15,
+      "solve_seconds": 0.31200000003445894
+    },
+    "missing": []
+  },
+  {
+    "episode": "32_gemini",
+    "source": "403143897f12b9f9f86ca2223c6a310605ac90a543aeedafdc88af895781af38",
+    "replies": 23,
+    "identical_requests": 12,
+    "sr_inputs": 1,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.9367980678164051,
+      "milestone_similarity": 0.9367980678164051,
+      "minefield_similarity": 0.0,
+      "turn_count": 15,
+      "solve_seconds": 0.375
+    },
+    "missing": []
+  },
+  {
+    "episode": "33_jev",
+    "source": "fff5e7d89431b8a012d779c12ea28345890597be27137322b830df0eb6542c50",
+    "replies": 9,
+    "identical_requests": 9,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.9243036087885688,
+      "milestone_similarity": 0.9243036087885688,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.2339999999385327
+    },
+    "missing": []
+  },
+  {
+    "episode": "34_nemotron",
+    "source": "c39fe026268c41f95cff5c33989f995f06f1b457e2c1ba9a67c0743bab02ff17",
+    "replies": 18,
+    "identical_requests": 18,
+    "sr_inputs": 0,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.979141981763502,
+      "milestone_similarity": 0.979141981763502,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.2029999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "35_gemini",
+    "source": "0ef5959791095db1b776f58b75ea0d7b42bb54c456181a05688ad4d033639acf",
+    "replies": 9,
+    "identical_requests": 9,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.9243036087885688,
+      "milestone_similarity": 0.9243036087885688,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.21899999992456287
+    },
+    "missing": []
+  },
+  {
+    "episode": "36_deepseek",
+    "source": "3136f96eabcfcbbc46f793744d3fea1082d78eed66e509a33cdb00f45f3ed234",
+    "replies": 9,
+    "identical_requests": 9,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.92044608562895,
+      "milestone_similarity": 0.92044608562895,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.2190000000409782
+    },
+    "missing": []
+  },
+  {
+    "episode": "37_nemotron",
+    "source": "7b171e6c8020cbb2b25ee1d086bc2c4dcaa73338591aac22a88ed3bac6f0cf13",
+    "replies": 8,
+    "identical_requests": 8,
+    "sr_inputs": 0,
+    "total": 2,
+    "replay_metrics": {
+      "similarity": 0.9817462422837965,
+      "milestone_similarity": 0.9817462422837965,
+      "minefield_similarity": 0.0,
+      "turn_count": 5,
+      "solve_seconds": 0.25
+    },
+    "missing": []
+  },
+  {
+    "episode": "38_gemini",
+    "source": "583429bd87444d11c02d16c7b6dbffc2b1b40e247ee203c1207b8fb4423cf5b8",
+    "replies": 9,
+    "identical_requests": 9,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.9817462422837965,
+      "milestone_similarity": 0.9817462422837965,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.2029999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "39_deepseek",
+    "source": "46a251c6e2398c164444ef8e08dcb7ae15ce2f881f233181bf25d245ef6f9918",
+    "replies": 9,
+    "identical_requests": 9,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.9817462422837965,
+      "milestone_similarity": 0.9817462422837965,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.20400000002700835
+    },
+    "missing": []
+  },
+  {
+    "episode": "40_jev",
+    "source": "bdaa6c75d14405de5b05f819d957b71ccc71441ce6794a953e6a36bf008b1183",
+    "replies": 9,
+    "identical_requests": 9,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.9817462422837965,
+      "milestone_similarity": 0.9817462422837965,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.18700000003445894
+    },
+    "missing": []
+  },
+  {
+    "episode": "41_gemini",
+    "source": "eaf3e25c65418e882c376d356fc83bd22541b11688d59ff13930d4541963e4d8",
+    "replies": 9,
+    "identical_requests": 4,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.8333333273568556,
+      "milestone_similarity": 0.8333333273568556,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.23400000005494803
+    },
+    "missing": []
+  },
+  {
+    "episode": "42_deepseek",
+    "source": "ea4672a009b7a7dcb2afcb6fbbec46180e695105e74abd1f7b6db83f1cda0b60",
+    "replies": 9,
+    "identical_requests": 4,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.9320421290094674,
+      "milestone_similarity": 0.9320421290094674,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.25
+    },
+    "missing": []
+  },
+  {
+    "episode": "43_jev",
+    "source": "5d3eb86c5f924ff6b3361b5ed67d0ff61684cf2bb064cf7b9f688f1c155e413d",
+    "replies": 9,
+    "identical_requests": 4,
+    "sr_inputs": 1,
+    "total": 1,
+    "replay_metrics": {
+      "similarity": 0.9320421290094674,
+      "milestone_similarity": 0.9320421290094674,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.23400000005494803
+    },
+    "missing": []
+  },
+  {
+    "episode": "44_nemotron",
+    "source": "7b77340e9b8016ebbd2b8ca818aac88cf15989a982ba7f976845e7522f80e16b",
+    "replies": 21,
+    "identical_requests": 7,
+    "sr_inputs": 1,
+    "total": 7,
+    "replay_metrics": {
+      "similarity": 0.9524029277410833,
+      "milestone_similarity": 0.9524029277410833,
+      "minefield_similarity": 0.0,
+      "turn_count": 3,
+      "solve_seconds": 0.25
+    },
+    "missing": []
+  },
+  {
+    "episode": "45_deepseek",
+    "source": "ae9fbd71647d0c69777b10a6cdb1ac6b13b9c2ae5816a76162891e1a3a734568",
+    "replies": 16,
+    "identical_requests": 16,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.9912239622121795,
+      "milestone_similarity": 0.9912239622121795,
+      "minefield_similarity": 0.0,
+      "turn_count": 13,
+      "solve_seconds": 0.7660000000614673
+    },
+    "missing": []
+  },
+  {
+    "episode": "46_jev",
+    "source": "7fc0668e39170329e4508fd1848d02a9756aff907b17cc7bf7ce22519ead36f5",
+    "replies": 19,
+    "identical_requests": 19,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.9578601560645357,
+      "milestone_similarity": 0.9578601560645357,
+      "minefield_similarity": 0.0,
+      "turn_count": 13,
+      "solve_seconds": 0.7820000000065193
+    },
+    "missing": []
+  },
+  {
+    "episode": "47_nemotron",
+    "source": "562b83577b50d67ee3257de9390a4fb79faa9bc49dced64dd19a6bf86a258653",
+    "replies": 16,
+    "identical_requests": 16,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.9912239622121795,
+      "milestone_similarity": 0.9912239622121795,
+      "minefield_similarity": 0.0,
+      "turn_count": 13,
+      "solve_seconds": 0.75
+    },
+    "missing": []
+  },
+  {
+    "episode": "48_gemini",
+    "source": "a0cc4467fe0df358f14fe3859d4e9c18281b56558f11fa381bd6b00c0790705d",
+    "replies": 16,
+    "identical_requests": 16,
+    "sr_inputs": 0,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.9912239622121795,
+      "milestone_similarity": 0.9912239622121795,
+      "minefield_similarity": 0.0,
+      "turn_count": 13,
+      "solve_seconds": 0.7809999999590218
+    },
+    "missing": []
+  },
+  {
+    "episode": "49_jev",
+    "source": "3515365dcae12f43548724d2809d92edec3d6e37072b6c87ac29f4167ab6132d",
+    "replies": 17,
+    "identical_requests": 17,
+    "sr_inputs": 0,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.8132887563056319,
+      "milestone_similarity": 0.8132887563056319,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.6870000000344589
+    },
+    "missing": []
+  },
+  {
+    "episode": "50_nemotron",
+    "source": "b304349a05da7bded75c1728f21795d01637f007248340c4ab823d5ee903835f",
+    "replies": 14,
+    "identical_requests": 14,
+    "sr_inputs": 0,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.8862112472885872,
+      "milestone_similarity": 0.8862112472885872,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.7029999999795109
+    },
+    "missing": []
+  },
+  {
+    "episode": "51_gemini",
+    "source": "b9591bda28f53dfb1efcf4893d7d6566c5062a93047e3d6d0614e3f709e6f067",
+    "replies": 15,
+    "identical_requests": 15,
+    "sr_inputs": 0,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.8862112472885872,
+      "milestone_similarity": 0.8862112472885872,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.7190000000409782
+    },
+    "missing": []
+  },
+  {
+    "episode": "52_deepseek",
+    "source": "470382e62b5a94a41387be4aeef0ed2a329b6ee05f36e57ac8ecaf4a1249a720",
+    "replies": 14,
+    "identical_requests": 14,
+    "sr_inputs": 0,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.8862112472885872,
+      "milestone_similarity": 0.8862112472885872,
+      "minefield_similarity": 0.0,
+      "turn_count": 11,
+      "solve_seconds": 0.75
+    },
+    "missing": []
+  }
+]

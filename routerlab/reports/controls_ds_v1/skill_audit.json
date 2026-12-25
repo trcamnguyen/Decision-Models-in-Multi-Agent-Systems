@@ -1,0 +1,389 @@
+{
+  "upstream": "be0603bc29f4656a1c301c2a5d78dc6f1d7a5bd4",
+  "probes": {
+    "absent": {
+      "alias": "search-2",
+      "logic": "weighted_avg_no_skills_use_tool_call",
+      "scores": {}
+    },
+    "empty": {
+      "alias": "search-2",
+      "logic": "weighted_avg_no_skills_use_tool_call",
+      "scores": {}
+    },
+    "zero": {
+      "alias": "search-3",
+      "logic": "weighted_avg_from_skill_analysis",
+      "scores": {
+        "search-1": 0.5,
+        "search-2": 0.5,
+        "search-3": 0.5
+      }
+    },
+    "unknown": {
+      "alias": "search-3",
+      "logic": "weighted_avg_from_skill_analysis",
+      "scores": {
+        "search-1": 0.0,
+        "search-2": 0.0,
+        "search-3": 0.0
+      }
+    }
+  },
+  "old": {
+    "skills": 24,
+    "selection": [
+      {
+        "name": "full",
+        "accuracy": 0.3076923076923077,
+        "avg_cost": 0.014120041052307696,
+        "num_skills": 24,
+        "granularity": "leaf",
+        "score": 0.3062803035870769,
+        "details": {}
+      }
+    ],
+    "modes": {
+      "act": 49,
+      "answer": 73,
+      "search": 60,
+      "clarify": 10
+    },
+    "terminations": {
+      "policy_stop": 73
+    },
+    "invalid_mode_calls": 1,
+    "over_limit": [
+      "find_temperature_low_battery_mode",
+      "find_temperature_low_battery_mode_alt",
+      "search_reminder_with_creation_recency_yesterday_implicit",
+      "search_reminder_with_creation_recency_yesterday_insufficient_information",
+      "update_contact_relationship_with_relationship"
+    ],
+    "passes": 48,
+    "support": {
+      "act": {
+        "tasks": 23,
+        "multiple_workers": 6,
+        "mixed": 1
+      },
+      "search": {
+        "tasks": 30,
+        "multiple_workers": 29,
+        "mixed": 5
+      },
+      "answer": {
+        "tasks": 43,
+        "multiple_workers": 0,
+        "mixed": 0
+      },
+      "verify": {
+        "tasks": 0,
+        "multiple_workers": 0,
+        "mixed": 0
+      },
+      "clarify": {
+        "tasks": 6,
+        "multiple_workers": 0,
+        "mixed": 0
+      }
+    }
+  },
+  "new_support": {
+    "act": {
+      "tasks": 5,
+      "multiple_workers": 5,
+      "mixed": 1,
+      "profile_tasks": 3,
+      "single_worker_skipped": [
+        "add_reminder_content_and_week_delta_and_time_and_location",
+        "add_reminder_content_and_week_delta_and_time_and_location_alt",
+        "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+        "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+        "add_reminder_content_and_weekday_delta_and_time",
+        "add_reminder_content_and_weekday_delta_and_time_alt",
+        "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+        "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+        "modify_reminder_with_recency_latest_alt",
+        "remove_reminder_with_recency_latest",
+        "remove_reminder_with_recency_latest_alt",
+        "turn_on_location_low_battery_mode",
+        "turn_on_location_low_battery_mode_implicit",
+        "wifi_off"
+      ]
+    },
+    "search": {
+      "tasks": 22,
+      "multiple_workers": 22,
+      "mixed": 4,
+      "profile_tasks": 16,
+      "single_worker_skipped": [
+        "find_current_location_insufficient_information",
+        "find_current_location_low_battery_mode_insufficient_information",
+        "find_distance_with_location_name",
+        "find_distance_with_location_name_alt",
+        "find_distance_with_location_name_insufficient_information",
+        "find_distance_with_location_name_low_battery_mode_multiple_user_turn",
+        "find_thanksgiving_timestamp"
+      ]
+    },
+    "answer": {
+      "tasks": 30,
+      "multiple_workers": 30,
+      "mixed": 0,
+      "profile_tasks": 20
+    },
+    "verify": {
+      "tasks": 15,
+      "multiple_workers": 15,
+      "mixed": 0,
+      "profile_tasks": 10
+    },
+    "clarify": {
+      "tasks": 0,
+      "multiple_workers": 0,
+      "mixed": 0,
+      "profile_tasks": 0
+    }
+  },
+  "mode_used_before_pair_filter": {
+    "answer": 30,
+    "verify": 15,
+    "act": 19,
+    "search": 29,
+    "clarify": 9
+  },
+  "depth_options": 81,
+  "all_modes_nonempty": 16,
+  "runs": {
+    "val0": {
+      "skills": 29,
+      "differentiating": [
+        "act.device_state_control.report_resulting_status",
+        "act.device_state_control.toggle_device_setting",
+        "act.grounded_information_retrieval.resolve_location_query",
+        "search.personal_context_retrieval.reminder_lookup",
+        "search.query_formulation_and_validation.criteria_construction",
+        "search.query_formulation_and_validation.relative_time_resolution"
+      ],
+      "terms": {
+        "policy_stop": 6,
+        "user_end": 1,
+        "repeat": 6
+      },
+      "counts": {
+        "final_emitted": 6,
+        "two": 50,
+        "cheap": 50,
+        "tie": 9,
+        "empirical_tie": 9,
+        "empirical_excludes_chosen": 0,
+        "one": 5
+      },
+      "workers": {
+        "search/world_information_retriever": 43,
+        "answer/transactional_action_executor": 6,
+        "clarify/clarification_specialist": 1,
+        "act/transactional_action_executor": 2,
+        "search/personal_context_retriever": 1,
+        "act/device_state_recovery_specialist": 2,
+        "verify/outcome_verifier": 1
+      },
+      "decisions": {
+        "search": 43,
+        "answer": 6,
+        "verify": 1
+      },
+      "native_perfect": [
+        "find_min_temperature_weekday_insufficient_information",
+        "find_min_temperature_weekday_insufficient_information_alt",
+        "modify_contact_with_message_recency_insufficient_information",
+        "modify_contact_with_message_recency_insufficient_information_alt"
+      ],
+      "similarity": 0.6918448590178528
+    },
+    "val1": {
+      "skills": 12,
+      "differentiating": [
+        "search.query_formulation_and_validation.criteria_construction"
+      ],
+      "terms": {
+        "policy_stop": 1,
+        "user_end": 2,
+        "repeat": 6,
+        "invalid_router_output": 4
+      },
+      "counts": {
+        "final_emitted": 1,
+        "two": 42,
+        "cheap": 42,
+        "tie": 19,
+        "empirical_tie": 19,
+        "empirical_excludes_chosen": 0,
+        "one": 2
+      },
+      "workers": {
+        "search/world_information_retriever": 32,
+        "clarify/clarification_specialist": 4,
+        "answer/transactional_action_executor": 1,
+        "search/personal_context_retriever": 1,
+        "act/device_state_recovery_specialist": 1,
+        "verify/outcome_verifier": 9
+      },
+      "decisions": {
+        "search": 32,
+        "answer": 1,
+        "verify": 9
+      },
+      "native_perfect": [
+        "find_min_temperature_weekday_insufficient_information",
+        "find_min_temperature_weekday_insufficient_information_alt",
+        "modify_contact_with_message_recency_insufficient_information",
+        "modify_contact_with_message_recency_insufficient_information_alt"
+      ],
+      "similarity": 0.4369207639488039
+    },
+    "val2": {
+      "skills": 20,
+      "differentiating": [
+        "act.device_state_control.report_resulting_status",
+        "act.device_state_control.toggle_device_setting",
+        "act.grounded_information_retrieval.resolve_location_query",
+        "search.query_formulation_and_validation.criteria_construction"
+      ],
+      "terms": {
+        "policy_stop": 6,
+        "repeat": 6,
+        "invalid_router_output": 1
+      },
+      "counts": {
+        "final_emitted": 6,
+        "two": 45,
+        "cheap": 45,
+        "tie": 17,
+        "empirical_tie": 17,
+        "empirical_excludes_chosen": 0,
+        "one": 4
+      },
+      "workers": {
+        "search/world_information_retriever": 39,
+        "clarify/clarification_specialist": 3,
+        "answer/transactional_action_executor": 6,
+        "search/personal_context_retriever": 1,
+        "act/transactional_action_executor": 1,
+        "act/device_state_recovery_specialist": 2
+      },
+      "decisions": {
+        "search": 39,
+        "answer": 6
+      },
+      "native_perfect": [
+        "find_min_temperature_weekday_insufficient_information",
+        "find_min_temperature_weekday_insufficient_information_alt",
+        "modify_contact_with_message_recency_insufficient_information",
+        "modify_contact_with_message_recency_insufficient_information_alt"
+      ],
+      "similarity": 0.6061098705577045
+    },
+    "skill": {
+      "skills": 12,
+      "differentiating": [
+        "search.query_formulation_and_validation.criteria_construction"
+      ],
+      "terms": {
+        "invalid_router_output": 27,
+        "policy_stop": 23,
+        "user_end": 3,
+        "repeat": 19,
+        "incomplete_worker": 1
+      },
+      "counts": {
+        "final_emitted": 23,
+        "one": 67,
+        "two": 109,
+        "cheap": 109,
+        "tie": 64,
+        "empirical_tie": 64,
+        "empirical_excludes_chosen": 0
+      },
+      "workers": {
+        "act/transactional_action_executor": 36,
+        "answer/transactional_action_executor": 23,
+        "clarify/clarification_specialist": 5,
+        "act/device_state_recovery_specialist": 9,
+        "search/world_information_retriever": 92,
+        "verify/outcome_verifier": 1,
+        "search/personal_context_retriever": 15
+      },
+      "decisions": {
+        "answer": 23,
+        "act": 28,
+        "verify": 1,
+        "search": 57
+      },
+      "native_perfect": [
+        "add_reminder_content_and_date_and_time",
+        "add_reminder_content_and_date_and_time_alt",
+        "add_reminder_content_and_week_delta_and_time",
+        "add_reminder_content_and_week_delta_and_time_alt",
+        "convert_currency",
+        "convert_currency_canonicalize",
+        "find_current_city_insufficient_information",
+        "find_current_city_low_battery_mode_insufficient_information",
+        "find_temperature_f_with_location_insufficient_information",
+        "remove_contact_by_phone_no_search_contacts_insufficient_information",
+        "remove_contact_by_phone_no_search_contacts_insufficient_information_alt",
+        "search_reminder_with_creation_recency_yesterday_insufficient_information",
+        "search_reminder_with_creation_recency_yesterday_insufficient_information_implicit",
+        "search_reminder_with_recency_upcoming_insufficient_information",
+        "search_reminder_with_recency_upcoming_insufficient_information_implicit",
+        "send_message_with_contact_content_cellular_off_insufficient_information_alt"
+      ],
+      "similarity": 0.4878738057348412
+    }
+  },
+  "repeat_named_mismatch": [
+    15,
+    27,
+    30,
+    46,
+    47,
+    48,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    61
+  ],
+  "paired_outcomes": {
+    "incomplete_worker": {
+      "n": 1,
+      "old": 0,
+      "new": 0
+    },
+    "invalid_router_output": {
+      "n": 27,
+      "old": 19,
+      "new": 1
+    },
+    "policy_stop": {
+      "n": 23,
+      "old": 14,
+      "new": 14
+    },
+    "repeat": {
+      "n": 19,
+      "old": 13,
+      "new": 0
+    },
+    "user_end": {
+      "n": 3,
+      "old": 2,
+      "new": 0
+    }
+  }
+}

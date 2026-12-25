@@ -1,0 +1,16 @@
+{
+  "pilot": {
+    "response": 54,
+    "native": 10,
+    "tool_calls": 7,
+    "malformed": 5
+  },
+  "combined": {
+    "tool_calls": 60,
+    "native": 2
+  },
+  "aligned": {
+    "native": 58,
+    "tool_calls": 3
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "locked": {
+    "mag": 73,
+    "exp": 43,
+    "learn": 1,
+    "val0": 13,
+    "val1": 13,
+    "val2": 13,
+    "skill": 73
+  },
+  "trajectories": {
+    "mag": 73,
+    "exp": 115,
+    "val0": 13,
+    "val1": 13,
+    "val2": 13,
+    "skill": 73
+  },
+  "paid_usd": 0.23692417373,
+  "by_stage": {
+    "mag": {
+      "paid_usd": 0.09729704219,
+      "requests": 1019,
+      "tokens": 2242124
+    },
+    "exp": {
+      "paid_usd": 0.06632213251,
+      "requests": 1034,
+      "tokens": 1746198
+    },
+    "learn": {
+      "paid_usd": 0.006607608,
+      "requests": 152,
+      "tokens": 179362
+    },
+    "val0": {
+      "paid_usd": 0.01197588947,
+      "requests": 150,
+      "tokens": 380497
+    },
+    "val1": {
+      "paid_usd": 0.00874615181,
+      "requests": 141,
+      "tokens": 279437
+    },
+    "val2": {
+      "paid_usd": 0.0107264825,
+      "requests": 137,
+      "tokens": 317500
+    },
+    "skill": {
+      "paid_usd": 0.03524886725,
+      "requests": 551,
+      "tokens": 1098537
+    }
+  },
+  "roles": {
+    "orchestrator": 1036,
+    "expert": 1785,
+    "simulator": 196,
+    "learner": 152
+  },
+  "maxima": {
+    "mag": {
+      "dispatches": 8,
+      "tools": 13,
+      "batch": 7,
+      "simulator": 4
+    },
+    "exp": {
+      "dispatches": 12,
+      "tools": 16,
+      "batch": 7,
+      "simulator": 4
+    },
+    "val0": {
+      "dispatches": 10,
+      "tools": 5,
+      "batch": 5,
+      "simulator": 4
+    },
+    "val1": {
+      "dispatches": 10,
+      "tools": 7,
+      "batch": 7,
+      "simulator": 4
+    },
+    "val2": {
+      "dispatches": 8,
+      "tools": 5,
+      "batch": 5,
+      "simulator": 4
+    },
+    "skill": {
+      "dispatches": 8,
+      "tools": 16,
+      "batch": 7,
+      "simulator": 4
+    }
+  },
+  "statuses": {
+    "200": 3169,
+    "429": 15,
+    "missing_response": 2
+  },
+  "distinct_success": 3169,
+  "cap": 1.5,
+  "missing": {
+    "val1_008": 2478,
+    "val1_012": 2477
+  },
+  "reserved_usd": 0.05
+}

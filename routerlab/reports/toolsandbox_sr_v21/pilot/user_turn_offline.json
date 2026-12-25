@@ -1,0 +1,74 @@
+[
+  {
+    "router": "gemini",
+    "followup": false,
+    "steps": 1,
+    "tools": 6,
+    "simulator_calls": 1,
+    "termination": "policy_stop",
+    "recorded_calls": 19
+  },
+  {
+    "router": "gemini",
+    "followup": true,
+    "steps": 2,
+    "tools": 7,
+    "simulator_calls": 2,
+    "termination": "policy_stop",
+    "recorded_calls": 19
+  },
+  {
+    "router": "deepseek",
+    "followup": false,
+    "steps": 1,
+    "tools": 5,
+    "simulator_calls": 1,
+    "termination": "policy_stop",
+    "recorded_calls": 17
+  },
+  {
+    "router": "deepseek",
+    "followup": true,
+    "steps": 2,
+    "tools": 6,
+    "simulator_calls": 2,
+    "termination": "policy_stop",
+    "recorded_calls": 17
+  },
+  {
+    "router": "jev",
+    "followup": false,
+    "steps": 1,
+    "tools": 5,
+    "simulator_calls": 1,
+    "termination": "policy_stop",
+    "recorded_calls": 16
+  },
+  {
+    "router": "jev",
+    "followup": true,
+    "steps": 2,
+    "tools": 6,
+    "simulator_calls": 2,
+    "termination": "policy_stop",
+    "recorded_calls": 16
+  },
+  {
+    "router": "nemotron",
+    "followup": false,
+    "steps": 1,
+    "tools": 6,
+    "simulator_calls": 1,
+    "termination": "policy_stop",
+    "recorded_calls": 18
+  },
+  {
+    "router": "nemotron",
+    "followup": true,
+    "steps": 2,
+    "tools": 7,
+    "simulator_calls": 2,
+    "termination": "policy_stop",
+    "recorded_calls": 18
+  }
+]

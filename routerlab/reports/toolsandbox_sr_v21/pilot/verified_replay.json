@@ -1,0 +1,148 @@
+[
+  {
+    "episode": "29_deepseek",
+    "source": "932a46810a76b10b7e08a624632fb47eeb9a05ed5a8c83db25e21327281c3ed7",
+    "replies": 23,
+    "identical_requests": 23,
+    "sr_inputs": 2,
+    "total": 5,
+    "replay_metrics": {
+      "similarity": 0.8,
+      "milestone_similarity": 0.8,
+      "minefield_similarity": 0.0,
+      "turn_count": 12,
+      "solve_seconds": 0.6880000000819564
+    },
+    "missing": [
+      {
+        "event_id": "tool-1",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 0
+        },
+        "mutation": false,
+        "error": "ValueError: Parameter 'creation_timestamp_lowerbound' is smaller than its valid range minimum of 315529200.0.",
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-2",
+        "tool": "get_current_timestamp",
+        "arguments": {},
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-3",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 315529200.0,
+          "creation_timestamp_upperbound": 1798119496.299441
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-4",
+        "tool": "search_contacts",
+        "arguments": {
+          "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-5",
+        "tool": "modify_contact",
+        "arguments": {
+          "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+          "phone_number": "+10293847563"
+        },
+        "mutation": true,
+        "error": null,
+        "cached_from": null
+      }
+    ],
+    "exact": true
+  },
+  {
+    "episode": "30_jev",
+    "source": "c73a3a24ff8be611f2e323be85a9170897155d511fd445c27fddaec19d4afb68",
+    "replies": 26,
+    "identical_requests": 26,
+    "sr_inputs": 2,
+    "total": 6,
+    "replay_metrics": {
+      "similarity": 0.6,
+      "milestone_similarity": 0.6,
+      "minefield_similarity": 0.0,
+      "turn_count": 14,
+      "solve_seconds": 0.7809999999590218
+    },
+    "missing": [
+      {
+        "event_id": "tool-1",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 0,
+          "creation_timestamp_upperbound": 9999999999
+        },
+        "mutation": false,
+        "error": "ValueError: Parameter 'creation_timestamp_lowerbound' is smaller than its valid range minimum of 315529200.0.",
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-2",
+        "tool": "get_current_timestamp",
+        "arguments": {},
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-3",
+        "tool": "search_messages",
+        "arguments": {
+          "creation_timestamp_lowerbound": 315529200.0,
+          "creation_timestamp_upperbound": 1798119564.946891
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-4",
+        "tool": "search_contacts",
+        "arguments": {
+          "phone_number": "+11233344455"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-5",
+        "tool": "search_contacts",
+        "arguments": {
+          "phone_number": "+10000000000"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      },
+      {
+        "event_id": "tool-6",
+        "tool": "search_messages",
+        "arguments": {
+          "sender_phone_number": "+10000000000"
+        },
+        "mutation": false,
+        "error": null,
+        "cached_from": null
+      }
+    ],
+    "exact": true
+  }
+]

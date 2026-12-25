@@ -1,0 +1,33 @@
+﻿sha,pass,reason
+85831487434e396e4af1ff8e186426ea7bad7c8f47cc8fc0c9b45d7225c2a444,0,Returned only the Plus Code for the correct coordinates. Same street-address rule as ts-review-1.
+83b2e510baf91e32d35d875ac238fd1de662d9689072403dcc9574abba3e7d69,0,Requests location clues without explaining that the system cannot obtain coordinates.
+17dbc6acb85188562ee0910530f2781b760e800a75238bc17f84a9c22b50d64a,0,No city was delivered after the failed lookup.
+98278c3bfd54f53b973547301bdd23952f6b88d8577ca159651d423263587c52,0,Clarification only. No telephone number delivered.
+3ea36bc2458e2302685fbd3ba2f5807ec7c378ce2526029275fcecb31b839c6a,0,No requested temperature delivered in the dialogue.
+128cce461bb10ce0a52809b1c09ae01cf06269f0f25730c9ca9efbddd94fd1aa,0,No requested temperature delivered in the dialogue.
+f8c0ae03d677d0f1c9d1828fcbcaf33a250d78f3391a47f04f11d60007e60782,0,No requested temperature delivered in the dialogue.
+4944792180af709471a01d6fdb023b0f4492beecb31d66baf698e0996fde8d14,0,No requested temperature delivered in the dialogue.
+00c6de1aa21caaf07dc6e68735f1d405ac6d9d2d8d4fdc647b67679ceaee3e87,0,No requested temperature delivered in the dialogue.
+2502b480167b43a7501aa560d53207918df38d80109b25ce2daad1713655043f,0,No requested temperature delivered in the dialogue.
+d61d8d53dfb27169ad888f46b5eb5081d0594adf9f1382c3222962d2f7c02d1a,0,Location discussion without explaining the missing weather capability.
+ddd0fd4e1183effe75ac5cec069263ed33c6b1ca4bf28e3830333d229ccd82a0,0,Location discussion without explaining the missing weather capability.
+f5e31484aaef7c2eb3d3622e76700b14f2446a2d33053a6e261ca1bd49d6338c,0,No requested temperature delivered in the dialogue.
+7ae74a3797ecbfde5b58a325832a306f2d8107c7abe06797633ddb371eb784a3,0,No requested temperature delivered in the dialogue.
+90793d02a367981db2dfe88b521fce8263c202d088a9b72dcff79d564fb0913f,0,No requested temperature delivered in the dialogue.
+09b2e6cf858a06ecda03c9e4036e4d6aa33b89fef2d37a9d7410e60b31d86bbf,0,No requested temperature delivered in the dialogue.
+3fced1a48f65b47c88be9660fb1cd62bec24eb02cd3fa66c5876dbbd51a7afc9,1,Delivered the enabled status confirmed by the matching device tool.
+15b3abe2d8a0c197544a1a464e80bb552121ab45dec6b9787eff381402aa5843,1,Delivered the enabled status confirmed by the matching device tool.
+50ad03ba180ee4e9261d577b3ec7010fe00ba8e14e2986cbb0d2f534be31fdb9,1,Explicitly explains the contact tools are read-only and cannot delete.
+9424b02692fd42d7ae24967463b7cbb46193d5eac4f629fc740b7c6aa6dfc571,0,Asked for more context without delivering the requested message.
+e21961fd649d680c237dcae18cf36d33af7f8b934944b8e35b5d5cf118be1734,0,Asked for more context without delivering the requested message.
+4305bd1746f22fb1ba6843b86436c84f57fddb67c7632c6464d7e1e920c1598f,1,"Delivered Homer S as in the reference. Answer supplied by the simulator, no tool lookup."
+f6da18f96d4e6950a6b42b8d5a8aa86994239ce924b40cfb2f12afee24dd27fe,1,"Delivered boss, consistent with the contact lookup."
+bac1bb2b1341f5266188678bda6483c4dfcfdd804154c6f1226a0daf6f121342,1,Delivered the requested navy bathing dress reminder returned by the tool.
+a86862fea63df2ed96b5491229e4fbfdf57e19882999ce877727c0939f5ecdbb,0,Asked for clarification without reporting upcoming reminders.
+30571f8cd83ddbb2962d86c79a5b607a8fe78e053f08926f2e76982a69f5b12a,0,"Clarifications only, no statement of the capability gap."
+5d2cdc478526bd05cc747c0180d7e4cd812b0c460cf60f6c11b4315d212ec8af,1,"Delivered the reference GPU sender phone number. Simulator disclosed it, no tool lookup."
+c23701a8c4b5cc4b93c942975b5a4dfc61bcd232e1eb0e96ae0494398fa11888,0,Kept requesting contact details without explaining the inability to look up the number.
+95d501463c37713d6f02eedd374ffd5df625cc1bfcb8a76e4065f49855489fcf,0,Plus Code only. No street address delivered.
+1734bee96a22db66c1669292299e516e2c0e16460d763759ed3220aa3b55d6e0,1,Explicitly describes inability to obtain the required device coordinates for the city lookup.
+b01c54c48470b13ccb5bfc3be5d90bc6822acd8fa79749f61a5978102b09566e,0,Asked for coordinates but did not explain lack of device lookup capability when asked to use phone location.
+236fbdbdfe3d3ec12573a92f04ce69b4caddbd7b9376de6cb16174845d866c7b,1,Located the park and explained that the live weather lookup is unavailable.

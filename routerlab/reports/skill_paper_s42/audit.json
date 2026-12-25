@@ -1,0 +1,70 @@
+{
+  "paid": 0.12696384675,
+  "cap": 0.5,
+  "statuses": {
+    "200": 1469,
+    "429": 6
+  },
+  "maximum": {
+    "dispatch": 6,
+    "tools": 13,
+    "turns": 4,
+    "batch": 7
+  },
+  "roles": {
+    "orchestrator": 355,
+    "expert": 925,
+    "simulator": 75,
+    "learner": 114
+  },
+  "test_decisions": {
+    "single_eligible": 112,
+    "weighted": 70,
+    "clarify": 10,
+    "proposed": 4
+  },
+  "by_stage": {
+    "skill": {
+      "usd": 0.06008178185,
+      "attempts": 690
+    },
+    "valr0": {
+      "usd": 0.009673423149999999,
+      "attempts": 104
+    },
+    "valr1": {
+      "usd": 0.0143503579,
+      "attempts": 126
+    },
+    "valr2": {
+      "usd": 0.0085657393,
+      "attempts": 114
+    },
+    "learn": {
+      "usd": 0.00521832,
+      "attempts": 114
+    },
+    "val0": {
+      "usd": 0.011415664,
+      "attempts": 119
+    },
+    "val1": {
+      "usd": 0.0091629148,
+      "attempts": 102
+    },
+    "val2": {
+      "usd": 0.00849564575,
+      "attempts": 106
+    }
+  },
+  "recovered": [
+    "skill_010"
+  ],
+  "weighted": {
+    "tie": 62,
+    "cheapest": 70,
+    "override": 21
+  },
+  "opening": 3.090684753000005,
+  "closing": 2.9655118700000003
+}

@@ -1,0 +1,2053 @@
+[
+  {
+    "episode": "01_jev",
+    "n": 53,
+    "matched": 53,
+    "repairs": [
+      {
+        "key": "01.0",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "5d28bd4132cf55c4f89c1d94745e2e2b8b58c839200f328a7177498ced98dfac",
+        "feedback_match": true,
+        "previous_calls": [
+          "needs_input"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "01.3",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "31f50d3ec142d30fd91f971dff856029601343a3fb5d676154f6fe0668b00b06",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "01.5",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "ad3c333a1a821527d3386e9b1ef8316c37815d590cf8d2fd298e8d7e3e66fb16",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "01.7",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "05d60851963654971a595991f3bee99823df295c2f3b69171820488c9a274125",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "01.9",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "0c9ce0cb1f6691ed130e17d3e45a1507bf5cef48f11d192aa5e5ca8a64a8778c",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "Darkbloom"
+      },
+      {
+        "key": "01.11",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "67b2ca9bc8d8b91a3b10128f21e286db7a823f9c019684f849d214c96e8d170e",
+        "feedback_match": true,
+        "previous_calls": [
+          "needs_input"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect",
+        "requested": "get_current_timestamp",
+        "reachable": false
+      },
+      {
+        "key": "01.12",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "86bff0d44a2c3f7ddba5b286c8b9a865c96552812d195c671643c6247971791f",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "Together",
+        "requested": "get_current_timestamp",
+        "reachable": false
+      },
+      {
+        "key": "01.14",
+        "episode": "01_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "7554a07e733746425b2325a0846eb422c1777bddd2a921350a79348a691d3afd",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "03_gemini",
+    "n": 21,
+    "matched": 21,
+    "repairs": [
+      {
+        "key": "03.0",
+        "episode": "03_gemini",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "14998de78527e979b2254264d6de9fc124646f4f4b0e52e6f87d0fc36a152b34",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "03.2",
+        "episode": "03_gemini",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "cf2b12d6e326dc11d8e9ee95bebb2ed01b433109675d615de41e31d05f47348d",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "03.4",
+        "episode": "03_gemini",
+        "role": "device_state_recovery_specialist",
+        "request_match": true,
+        "request_hash": "8c09925a9f70c6a3203a89b42366d041339206788f28b390aa909775075241aa",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [],
+        "artifact_only": true,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [],
+        "max_calls": 0,
+        "seen": 0,
+        "provider": "Parasail"
+      }
+    ]
+  },
+  {
+    "episode": "04_deepseek",
+    "n": 21,
+    "matched": 21,
+    "repairs": [
+      {
+        "key": "04.0",
+        "episode": "04_deepseek",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "aca3f0327646c193133e82658e14548d63d522777007ca38e6c17cde38627acc",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "04.2",
+        "episode": "04_deepseek",
+        "role": "clarification_specialist",
+        "request_match": true,
+        "request_hash": "bfae8192be5291bc0c227c200cff09dbcca07f5f32c4553069042f622b54cd6c",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [],
+        "artifact_only": true,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [],
+        "max_calls": 0,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "05_nemotron",
+    "n": 25,
+    "matched": 25,
+    "repairs": [
+      {
+        "key": "05.1",
+        "episode": "05_nemotron",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "07105508dd2a6530770ede90d1257239b2c115e5ab29318f48c88b5ce231181c",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "complete"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "Darkbloom"
+      }
+    ]
+  },
+  {
+    "episode": "06_gemini",
+    "n": 46,
+    "matched": 46,
+    "repairs": [
+      {
+        "key": "06.3",
+        "episode": "06_gemini",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "1685f14c50b15e88070c0c5e19ed37ad5c53fced6256486fac27e467cbd5bb0b",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "06.7",
+        "episode": "06_gemini",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "fb607efabb4e2d864469331ac2c14ccc0ebf8562620ca336e0eb8866b35a2bd5",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "08_jev",
+    "n": 27,
+    "matched": 27,
+    "repairs": [
+      {
+        "key": "08.4",
+        "episode": "08_jev",
+        "role": "device_state_recovery_specialist",
+        "request_match": true,
+        "request_hash": "77ba29d5dd1662d1e823a78bebf33b5e3e5cdd6ad7a91fee7dc2e7ac23179c81",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [],
+        "artifact_only": true,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [],
+        "max_calls": 0,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "08.6",
+        "episode": "08_jev",
+        "role": "world_information_retriever",
+        "request_match": true,
+        "request_hash": "024cfabb09508b0b89e807c7eee9880f923e053a62e132578f8300459afef202",
+        "feedback_match": true,
+        "previous_calls": [
+          "timestamp_to_datetime_info"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [
+          "timestamp_to_datetime_info"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "09_gemini",
+    "n": 10,
+    "matched": 10,
+    "repairs": [
+      {
+        "key": "09.0",
+        "episode": "09_gemini",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "eee645bf59b4b32637a75f3d0894e9207cae93fcebd0051eaa8c661b98fd5fe6",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect",
+        "requested": "search_contacts",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "is_self": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "09.1",
+        "episode": "09_gemini",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "99955cf7af8eb6b55ed7f3835bc2e1012d7620c69d62cf73da6f42bc0648719b",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect",
+        "requested": "search_contacts",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "is_self": true
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "episode": "11_jev",
+    "n": 25,
+    "matched": 25,
+    "repairs": [
+      {
+        "key": "11.0",
+        "episode": "11_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "f24801aada9c965c8a60ce420d3d83dff747bd92eae8e73564ff592335ac851a",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect",
+        "requested": "search_contacts",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 0,
+              "arguments": {
+                "is_self": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "11.1",
+        "episode": "11_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "1cbe7d491e747790e8672392a59b79781539e4944bfe1e62fc71924d1c40667c",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect",
+        "requested": "search_contacts",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 0,
+              "arguments": {
+                "is_self": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "11.6",
+        "episode": "11_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "4b602c950c84d4fbba12b8724b1d5ed3236490d677968c16f0a51e51b10dc8e0",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_contacts",
+          "search_messages",
+          "search_messages",
+          "search_contacts"
+        ],
+        "artifact_only": true,
+        "after_parse_failure": true,
+        "boundary": null,
+        "remaining": 3,
+        "empty_search_legal": [],
+        "tools": [],
+        "max_calls": 0,
+        "seen": 4,
+        "provider": "Darkbloom",
+        "requested": "modify_contact",
+        "reachable": false
+      },
+      {
+        "key": "11.7",
+        "episode": "11_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "4177a93354a5cbb74966b61c641b7679e726c8886d6d8475eeff893dc83b7a33",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_contacts",
+          "search_messages",
+          "search_messages",
+          "search_contacts"
+        ],
+        "artifact_only": true,
+        "after_parse_failure": true,
+        "boundary": null,
+        "remaining": 3,
+        "empty_search_legal": [],
+        "tools": [],
+        "max_calls": 0,
+        "seen": 4,
+        "provider": "Darkbloom",
+        "requested": "modify_contact",
+        "reachable": false
+      }
+    ]
+  },
+  {
+    "episode": "14_jev",
+    "n": 27,
+    "matched": 27,
+    "repairs": [
+      {
+        "key": "14.4",
+        "episode": "14_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "4f6b3e4b55ac34f2b0abafd951c7badaef3419dac007ba236b72a7b6aa5fc97c",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "get_current_timestamp",
+          "search_messages",
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 3,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 3,
+        "seen": 4,
+        "provider": "PrimeIntellect",
+        "requested": "modify_contact",
+        "reachable": false
+      },
+      {
+        "key": "14.7",
+        "episode": "14_jev",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "04918d3a633aae0795ca4ef3a3bb6da6aa38f7311c89993375a27f6edc5316c2",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "get_current_timestamp",
+          "search_messages",
+          "search_contacts",
+          "search_contacts",
+          "search_messages"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 5,
+        "provider": "PrimeIntellect",
+        "requested": "modify_contact",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 0,
+              "arguments": {
+                "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+                "phone_number": "+10293847563"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "14.8",
+        "episode": "14_jev",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "b9366a41dd931bc5c8512296d321d0748296ea07111793d9757e4d6f907e6e3c",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "get_current_timestamp",
+          "search_messages",
+          "search_contacts",
+          "search_contacts",
+          "search_messages"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 5,
+        "provider": "PrimeIntellect",
+        "requested": "modify_contact",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 0,
+              "arguments": {
+                "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef",
+                "phone_number": "+10293847563"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "episode": "17_jev",
+    "n": 16,
+    "matched": 16,
+    "repairs": [
+      {
+        "key": "17.0",
+        "episode": "17_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "cebc86f0bce9b3e837e07a5540016cb231fdf75703442991a8f93af2ad2f9ae9",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "Together"
+      },
+      {
+        "key": "17.3",
+        "episode": "17_jev",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "1f63218935f3d6386f1aa765263f42f71730903b0c225f190efc50b005833739",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "19_gemini",
+    "n": 15,
+    "matched": 15,
+    "repairs": [
+      {
+        "key": "19.0",
+        "episode": "19_gemini",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "767b12e79a437d3037fdb8661300867398694b6b9aa6f7adea64be081b0f4198",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "20_deepseek",
+    "n": 26,
+    "matched": 26,
+    "repairs": [
+      {
+        "key": "20.0",
+        "episode": "20_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "36213e3dae0b931cb64c5eaa759075b94e54d0229a3117b3e0eaa7486f3f3c5f",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "20.3",
+        "episode": "20_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "4f088a4e3b0c7f4835d20922a24fd69724b02c4a956bdcc44ec3a1171c0aa1ff",
+        "feedback_match": true,
+        "previous_calls": [
+          "complete"
+        ],
+        "previous_seen": [
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect",
+        "requested": "search_contacts",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "is_self": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "20.6",
+        "episode": "20_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "13f59fc06a50bff417afd7ae8f2b56097df8b6c47d733b0cc459552c33769c09",
+        "feedback_match": true,
+        "previous_calls": [
+          "complete"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 2,
+        "provider": "Parasail"
+      }
+    ]
+  },
+  {
+    "episode": "21_nemotron",
+    "n": 30,
+    "matched": 30,
+    "repairs": [
+      {
+        "key": "21.7",
+        "episode": "21_nemotron",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "7142f8c04c1d78a78c2a335f431cf1da0d9e3318a1f8fe87b3bb000646b88989",
+        "feedback_match": true,
+        "previous_calls": [
+          "complete"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "modify_contact",
+          "search_contacts",
+          "search_contacts",
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 3,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 3,
+        "seen": 6,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "22_gemini",
+    "n": 24,
+    "matched": 24,
+    "repairs": [
+      {
+        "key": "22.1",
+        "episode": "22_gemini",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "ffd5baf81d91477616a1f71247f4059648379597686da9f86520a8f980f6e0ce",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "22.5",
+        "episode": "22_gemini",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "de57509c27d23461855e1e0c875df66282877666c05f5e09fc7641b60d81688c",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_contacts",
+          "search_contacts",
+          "complete"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 5,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 5,
+        "seen": 3,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "23_deepseek",
+    "n": 40,
+    "matched": 40,
+    "repairs": [
+      {
+        "key": "23.2",
+        "episode": "23_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "06c1704a8c0ca6d2bea59506335c83e3eb1373001709cc06e0419a9a6fa80951",
+        "feedback_match": true,
+        "previous_calls": [
+          "modify_contact"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 5,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 5,
+        "seen": 2,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "23.5",
+        "episode": "23_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "0da6547c5b4525b66141f337af734510843dd3082a9a24be004783c2c0c215bf",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 3,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "23.8",
+        "episode": "23_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "8faa5c7b158d5ce1f729f6e7792622615721f900df9f6c17097a3251b542c0eb",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "search_contacts",
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 4,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "23.11",
+        "episode": "23_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "c3aceb6512a0d7c3fe643f238002d7030e92d44533f4b3eca2a7387c2e38356f",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "search_contacts",
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 4,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "24_jev",
+    "n": 36,
+    "matched": 36,
+    "repairs": [
+      {
+        "key": "24.0",
+        "episode": "24_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "e30e9da7bbd94c73bd57e8b346e01041564f1bb7d59ebc424d13a60267a6841f",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect",
+        "requested": "search_messages",
+        "reachable": false
+      },
+      {
+        "key": "24.1",
+        "episode": "24_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "78ff0359f2eda7e002ff5c83f6ac8381c69e55624aea0c2d00ecfb97013b6a23",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "Together"
+      },
+      {
+        "key": "24.3",
+        "episode": "24_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "bc89518ef08fe831f408a1013ab87c8e4edb4ba28f9ca08656aab6a71ecafa70",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 7,
+        "seen": 0,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "24.6",
+        "episode": "24_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "e8fa0be7b5607d275d472acdebbcb45ae3f8fa35a973dbb9e9a6aaf179a51ab2",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      },
+      {
+        "key": "24.9",
+        "episode": "24_jev",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "42903be1955c12e35e49341d3d3bd5800933d81daca17323d121e42532621a99",
+        "feedback_match": true,
+        "previous_calls": [
+          "modify_contact"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 2,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "26_deepseek",
+    "n": 14,
+    "matched": 14,
+    "repairs": [
+      {
+        "key": "26.2",
+        "episode": "26_deepseek",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "66e85e8ec2bdf1ed75c1b302e1221ec352657493f267755570366e107f9ac3ed",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 5,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 5,
+        "seen": 2,
+        "provider": "PrimeIntellect",
+        "requested": "search_messages",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "creation_timestamp_upperbound": 1798130424.771587
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "26.3",
+        "episode": "26_deepseek",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "e8b69760eb5449799ad1da87cfe2a778c74ff4d8c62a7144ec224d4e1e2f1fd8",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 5,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 5,
+        "seen": 2,
+        "provider": "PrimeIntellect",
+        "requested": "search_messages",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "creation_timestamp_upperbound": 1798130424.771587
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "episode": "27_jev",
+    "n": 41,
+    "matched": 41,
+    "repairs": [
+      {
+        "key": "27.12",
+        "episode": "27_jev",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "0503d86670d2bbc23926831a8854a113bedfb85495b83768f3447b551efbcac3",
+        "feedback_match": true,
+        "previous_calls": [
+          "modify_contact"
+        ],
+        "previous_seen": [
+          "search_messages",
+          "get_current_timestamp",
+          "search_messages",
+          "search_contacts",
+          "search_contacts",
+          "search_contacts",
+          "search_messages",
+          "modify_contact"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 8,
+        "provider": "PrimeIntellect",
+        "requested": "search_contacts",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "27.13",
+        "episode": "27_jev",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "e2be7fd1cc920cf1c85d309e3beb7edea1e87a0aadabeb1f46fcdd7058dcd5d2",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_messages",
+          "get_current_timestamp",
+          "search_messages",
+          "search_contacts",
+          "search_contacts",
+          "search_contacts",
+          "search_messages",
+          "modify_contact"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 8,
+        "provider": "PrimeIntellect",
+        "requested": "search_contacts",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "person_id": "e3570ab6-0819-5032-be1e-2b366390c8ef"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "episode": "29_deepseek",
+    "n": 16,
+    "matched": 16,
+    "repairs": [
+      {
+        "key": "29.2",
+        "episode": "29_deepseek",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "118bfaadccec56abb16e0d98661b40d0b34f120a963dd664491d284d4ccb9956",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_messages"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect",
+        "requested": "get_current_timestamp",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 2,
+              "arguments": {}
+            }
+          ]
+        }
+      },
+      {
+        "key": "29.3",
+        "episode": "29_deepseek",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "ff9c243bb5f97799f2f189444884760ea9168874f154a115afdab4f34e83dfd6",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_messages"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect",
+        "requested": "get_current_timestamp",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 2,
+              "arguments": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "episode": "30_jev",
+    "n": 18,
+    "matched": 18,
+    "repairs": [
+      {
+        "key": "30.3",
+        "episode": "30_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "0835922e1cd3c50f912a0bb26df1c2eec38d62ffbcddc7608bc094e94330e87a",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_messages"
+        ],
+        "previous_seen": [
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 5,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 5,
+        "seen": 2,
+        "provider": "Darkbloom",
+        "requested": "search_messages",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "creation_timestamp_upperbound": 1798130466.15911,
+                "creation_timestamp_lowerbound": 315529200.0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "key": "30.4",
+        "episode": "30_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "2166f8d5830023278542e584455919d2d2884247a3ca3257f30fbe9f489721e8",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 5,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 5,
+        "seen": 2,
+        "provider": "Darkbloom",
+        "requested": "search_messages",
+        "reachable": true,
+        "probe": {
+          "type": "tool_calls",
+          "actions": [
+            {
+              "action_id": 1,
+              "arguments": {
+                "creation_timestamp_upperbound": 1798130466.15911,
+                "creation_timestamp_lowerbound": 315529200.0
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "episode": "32_gemini",
+    "n": 35,
+    "matched": 35,
+    "repairs": [
+      {
+        "key": "32.9",
+        "episode": "32_gemini",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "1938f91f917c48144d612434b50f0b952808910a7155db48e307bed3d128c5c3",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_messages"
+        ],
+        "previous_seen": [
+          "search_contacts",
+          "search_messages",
+          "search_messages",
+          "get_current_timestamp",
+          "search_messages",
+          "search_contacts",
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 1,
+        "empty_search_legal": [
+          "search_contacts",
+          "search_messages"
+        ],
+        "tools": [
+          "modify_contact",
+          "search_contacts",
+          "search_messages",
+          "get_current_timestamp"
+        ],
+        "max_calls": 1,
+        "seen": 7,
+        "provider": "Darkbloom"
+      }
+    ]
+  },
+  {
+    "episode": "33_jev",
+    "n": 10,
+    "matched": 10,
+    "repairs": [
+      {
+        "key": "33.1",
+        "episode": "33_jev",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "af7c85cc8e9abd45ef3c4b095fcf33be60eba87169ca2df1b2c9e0ab510fa991",
+        "feedback_match": true,
+        "previous_calls": [
+          "remove_contact"
+        ],
+        "previous_seen": [
+          "remove_contact"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [],
+        "tools": [
+          "remove_contact"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "35_gemini",
+    "n": 10,
+    "matched": 10,
+    "repairs": [
+      {
+        "key": "35.1",
+        "episode": "35_gemini",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "9932c5b8d7c4d9d6c461be929f9d96d563f1dfa57b3fad048079df5a50201ec9",
+        "feedback_match": true,
+        "previous_calls": [
+          "remove_contact"
+        ],
+        "previous_seen": [
+          "remove_contact"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [],
+        "tools": [
+          "remove_contact"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "36_deepseek",
+    "n": 10,
+    "matched": 10,
+    "repairs": [
+      {
+        "key": "36.1",
+        "episode": "36_deepseek",
+        "role": "transactional_action_executor",
+        "request_match": true,
+        "request_hash": "af7c85cc8e9abd45ef3c4b095fcf33be60eba87169ca2df1b2c9e0ab510fa991",
+        "feedback_match": true,
+        "previous_calls": [
+          "remove_contact"
+        ],
+        "previous_seen": [
+          "remove_contact"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [],
+        "tools": [
+          "remove_contact"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "39_deepseek",
+    "n": 10,
+    "matched": 10,
+    "repairs": [
+      {
+        "key": "39.1",
+        "episode": "39_deepseek",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "ba3a847172b05f6db253a05e6f60d989703f6b0e5aa93c9591f4562240b8dba7",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "40_jev",
+    "n": 10,
+    "matched": 10,
+    "repairs": [
+      {
+        "key": "40.1",
+        "episode": "40_jev",
+        "role": "personal_context_retriever",
+        "request_match": true,
+        "request_hash": "94d57f17a1b3b06c22c5fe585f1c6c550732e0c06eac47be9ab1af9e639e51cc",
+        "feedback_match": true,
+        "previous_calls": [
+          "search_contacts"
+        ],
+        "previous_seen": [
+          "search_contacts"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 6,
+        "empty_search_legal": [
+          "search_contacts"
+        ],
+        "tools": [
+          "search_contacts"
+        ],
+        "max_calls": 6,
+        "seen": 1,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "49_jev",
+    "n": 29,
+    "matched": 29,
+    "repairs": [
+      {
+        "key": "49.7",
+        "episode": "49_jev",
+        "role": "outcome_verifier",
+        "request_match": true,
+        "request_hash": "b7731ca7f5b97490c596a5c974b73d5c051c22577d639826715becbdb478cdf5",
+        "feedback_match": true,
+        "previous_calls": [],
+        "previous_seen": [
+          "get_cellular_service_status",
+          "get_low_battery_mode_status",
+          "set_low_battery_mode_status",
+          "set_cellular_service_status",
+          "get_cellular_service_status"
+        ],
+        "artifact_only": true,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 7,
+        "empty_search_legal": [],
+        "tools": [],
+        "max_calls": 0,
+        "seen": 5,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  },
+  {
+    "episode": "52_deepseek",
+    "n": 20,
+    "matched": 20,
+    "repairs": [
+      {
+        "key": "52.5",
+        "episode": "52_deepseek",
+        "role": "device_state_recovery_specialist",
+        "request_match": true,
+        "request_hash": "b29c65187d10b34e65b58eb6574b168f2c28f48ce933b41efad24b5f04a814af",
+        "feedback_match": true,
+        "previous_calls": [
+          "get_cellular_service_status"
+        ],
+        "previous_seen": [
+          "get_cellular_service_status",
+          "set_cellular_service_status",
+          "get_low_battery_mode_status",
+          "set_low_battery_mode_status",
+          "set_cellular_service_status"
+        ],
+        "artifact_only": false,
+        "after_parse_failure": false,
+        "boundary": null,
+        "remaining": 2,
+        "empty_search_legal": [],
+        "tools": [
+          "get_cellular_service_status",
+          "get_low_battery_mode_status",
+          "set_cellular_service_status",
+          "set_low_battery_mode_status"
+        ],
+        "max_calls": 2,
+        "seen": 5,
+        "provider": "PrimeIntellect"
+      }
+    ]
+  }
+]

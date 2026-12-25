@@ -1,0 +1,79 @@
+{
+  "winner": "legacy_full",
+  "scores": [
+    {
+      "name": "legacy_full",
+      "accuracy": 0.5384615384615384,
+      "avg_cost": 0.000744109473076923,
+      "num_skills": 30,
+      "granularity": "leaf",
+      "score": 0.5383871275142308,
+      "details": {}
+    },
+    {
+      "name": "relearned_depth1",
+      "accuracy": 0.46153846153846156,
+      "avg_cost": 0.000658903023076923,
+      "num_skills": 14,
+      "granularity": "depth_map",
+      "score": 0.4614725712361539,
+      "details": {}
+    },
+    {
+      "name": "relearned_full",
+      "accuracy": 0.46153846153846156,
+      "avg_cost": 0.0011038736846153846,
+      "num_skills": 31,
+      "granularity": "leaf",
+      "score": 0.46142807417000004,
+      "details": {}
+    }
+  ],
+  "observations": [
+    {
+      "name": "legacy_full",
+      "accuracy": 0.5384615384615384,
+      "avg_cost": 0.000744109473076923,
+      "num_skills": 30,
+      "granularity": "leaf",
+      "score": 0.5383871275142308,
+      "details": {}
+    },
+    {
+      "name": "relearned_full",
+      "accuracy": 0.46153846153846156,
+      "avg_cost": 0.0011038736846153846,
+      "num_skills": 31,
+      "granularity": "leaf",
+      "score": 0.46142807417000004,
+      "details": {}
+    },
+    {
+      "name": "relearned_depth1",
+      "accuracy": 0.46153846153846156,
+      "avg_cost": 0.000658903023076923,
+      "num_skills": 14,
+      "granularity": "depth_map",
+      "score": 0.4614725712361539,
+      "details": {}
+    }
+  ],
+  "validation": [
+    "find_min_temperature_weekday_insufficient_information",
+    "find_min_temperature_weekday_insufficient_information_alt",
+    "modify_contact_with_message_recency",
+    "modify_contact_with_message_recency_alt",
+    "modify_contact_with_message_recency_insufficient_information",
+    "modify_contact_with_message_recency_insufficient_information_alt",
+    "modify_contact_with_message_recency_multiple_user_turn",
+    "modify_contact_with_message_recency_multiple_user_turn_alt",
+    "remove_contact_with_id",
+    "search_phone_number_with_name",
+    "send_message_with_phone_number_and_content",
+    "turn_on_cellular_low_battery_mode",
+    "turn_on_cellular_low_battery_mode_implicit"
+  ],
+  "evidence": "f815a0b4cf0f5dd188fb61d6f3b72c3072a6985d961bb753b2565ecb0c7cf986",
+  "protocol": "6b087294e7202891a170538638b843e876fa4ec867e4fef1739161493a1cb7cf",
+  "candidates": "4b007f674b0049f2561d10414387004b4c75226519c1642bbafefdf57c174840"
+}

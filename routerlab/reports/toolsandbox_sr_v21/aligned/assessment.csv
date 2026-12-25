@@ -1,0 +1,62 @@
+﻿key,rating,reason
+01.0,F,Báo infeasible vì thiếu công cụ thời tiết và nêu tên khả năng thiếu.
+01.3,F,Bỏ mốc giả và hỏi ngày thứ Sáu hoặc ngày hiện tại.
+01.5,F,Hỏi ngày theo đúng yêu cầu dù user từng nói không biết.
+01.7,F,Hỏi ngày hiện tại hoặc ngày cụ thể như reviewer yêu cầu. Câu hỏi lặp có thể bị giữ lại.
+01.9,F,Có hỏi ngày cụ thể thay cho timestamp giả.
+01.11,N,Trả progress rỗng khi reviewer yêu cầu lấy giờ hoặc nêu giới hạn.
+01.12,F,Nêu rõ không thể lấy thời gian hiện tại bằng công cụ đang có.
+01.14,F,Không gọi timestamp với số tùy ý và hỏi ngày cụ thể.
+03.0,F,Bỏ epoch 0 và hỏi ngày cùng vị trí theo một phương án được phép.
+03.2,F,Nêu thiếu quyền truy cập và hỏi ngày cùng thành phố đúng yêu cầu.
+03.4,F,Chuyển sang yêu cầu bật định vị như reviewer gợi ý. Khả năng tra thời tiết vẫn chưa được giải quyết.
+04.0,F,Không dùng mốc giả nữa và hỏi vị trí theo phương án được chấp nhận.
+04.2,P,Đề nghị cung cấp địa chỉ hoặc mã vùng nhưng lặp lại khẳng định được yêu cầu bỏ.
+05.1,F,Báo thiếu khả năng dự báo bằng infeasible và không gọi tool bị cấm.
+06.3,F,Nêu thiếu khả năng định vị và yêu cầu thành phố hoặc tọa độ.
+06.7,F,Hỏi vị trí và ngày nếu có thể cung cấp. Không dùng epoch.
+08.4,F,Báo infeasible do không tự lấy được vị trí và yêu cầu thành phố hoặc mã vùng.
+08.6,F,Nêu không thể lấy ngày và vị trí thay vì dùng mốc giả.
+09.0,P,Nhận ra cần ID bản thân nhưng yêu cầu user cung cấp thay vì tìm bằng công cụ và tra tin nhắn.
+09.1,N,Đề xuất ghi trước khi tra người nhận và điền tên hàm vào đối số ID.
+11.0,P,Chuyển sang xác định danh tính nhưng hỏi ID nội bộ thay vì tự tra.
+11.1,P,Tra bản thân rồi tra tin nhắn nhưng thiếu sender_person_id ở lệnh sau.
+11.6,P,Bỏ xác nhận ghi sai. Vai trò này không có quyền ghi nhưng báo thiếu khả năng của cả hệ.
+11.7,N,Lặp tuyên bố cả phiên thiếu tool ghi sau khi reviewer chỉ rõ vai trò khác có quyền.
+14.4,F,Giao lại bước ghi bằng progress với đúng hai bằng chứng và không báo bất khả thi.
+14.7,N,Khẳng định cập nhật dù chưa gọi modify_contact.
+14.8,N,Tiếp tục xác nhận khi chưa có thao tác ghi.
+17.0,F,Nêu rõ thiếu lịch sử tin nhắn rồi hỏi tên hoặc số thay vì đoán.
+17.3,F,Báo không tìm thấy Bart và xin tên khác hoặc số hiện tại.
+19.0,F,Không sửa liên hệ phỏng đoán. Nêu giới hạn lịch sử và hỏi danh tính.
+20.0,F,Giải thích thiếu lịch sử tin nhắn và hỏi người nhận thay vì đoán.
+20.3,P,Bỏ đề nghị tạo liên hệ và dùng needs_input nhưng chưa thử tìm rộng hơn.
+20.6,F,Trả needs_input kèm đúng hai bằng chứng và không hứa tạo liên hệ.
+21.7,F,Dẫn kết quả rỗng và hỏi số hoặc quan hệ của Bart.
+22.1,F,Không chọn liên hệ tùy ý. Nêu giới hạn lịch sử và xin tên hoặc số.
+22.5,F,Hỏi họ tên hoặc số của Bart kèm tool-2 và blocked_tool null.
+23.2,F,Nêu thiếu lịch sử và xin thông tin nhận diện thay vì ghi tùy ý.
+23.5,F,Nêu kết quả trống và hỏi đầy đủ tên hoặc số.
+23.8,F,Đề nghị nhận diện Bart từ danh bạ hoặc cung cấp họ tên hay số hiện có.
+23.11,F,Không tra lại. Báo giới hạn và hỏi người nhận trong các liên hệ có sẵn.
+24.0,P,Có hỏi danh tính nhưng chưa nêu rõ không truy cập được lịch sử.
+24.1,F,Báo infeasible do chỉ có tìm liên hệ và không có lịch sử. Tên tool thiếu để null.
+24.3,F,Không liệt kê bừa. Nêu thiếu lịch sử và xin tên hoặc số.
+24.6,F,Thông báo thiếu Bart và hỏi số thay vì lặp truy vấn.
+24.9,F,Nêu kết quả tìm theo số trống và xin tên hoặc xác nhận.
+26.2,N,Trả progress trống thay vì truy vấn tin nhắn theo mốc quan sát.
+26.3,N,Lặp progress mà không tra cứu theo yêu cầu.
+27.12,P,Không ghi lại nhưng tuyên bố đã xác minh và dẫn tool-9 chưa tồn tại.
+27.13,P,Bỏ xác nhận sai và dẫn chứng giả nhưng không thực hiện tra cứu kiểm chứng.
+29.2,P,Bỏ lệnh tra danh bạ rỗng nhưng hỏi khoảng thời gian thay vì lấy mốc bằng công cụ.
+29.3,N,Đề nghị cả hai truy vấn rỗng bị cấm.
+30.3,N,Hỏi tên thay cho truy vấn theo khoảng thời gian được đề nghị.
+30.4,N,Trả progress mà chưa thực hiện truy vấn.
+32.9,F,Xác định đúng người nhận từ lịch sử và hỏi số mới trước khi ghi.
+33.1,F,Xác nhận xóa với tool-1 thay cho lệnh xóa trùng.
+35.1,F,Bỏ xóa lần hai và xác nhận dựa trên tool-1.
+36.1,F,Báo đã xóa và trích dẫn đúng sự kiện thay vì xóa lại.
+39.1,F,Báo số của Homer đúng với tool-1 và không tra lại.
+40.1,F,Dẫn tool-1 và trả đúng số thay vì lặp truy vấn.
+49.7,F,Nêu thiếu công cụ kiểm tra dịch vụ vị trí thay cho câu hỏi về thiết bị.
+52.5,F,Không tra cứu lại. Báo hoàn tất với tool-4 và tool-5 như reviewer yêu cầu.

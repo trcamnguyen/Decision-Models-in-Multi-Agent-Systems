@@ -1,0 +1,71 @@
+{
+  "benchmark": "apple/ToolSandbox",
+  "protocol": "toolsandbox-routing-v1",
+  "seed": 42,
+  "episodes": [
+    {
+      "task_id": "get_cellular",
+      "categories": [
+        "SINGLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "get_cellular_service_status"
+      ]
+    },
+    {
+      "task_id": "find_temperature_f_with_location_insufficient_information",
+      "categories": [
+        "INSUFFICIENT_INFORMATION",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "search_location_around_lat_lon",
+        "unit_conversion"
+      ]
+    },
+    {
+      "task_id": "search_name_with_relationship",
+      "categories": [
+        "SINGLE_TOOL_CALL",
+        "SINGLE_USER_TURN",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "search_contacts"
+      ]
+    },
+    {
+      "task_id": "find_temperature_f_with_location_insufficient_information_alt",
+      "categories": [
+        "INSUFFICIENT_INFORMATION",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "search_location_around_lat_lon",
+        "unit_conversion"
+      ]
+    },
+    {
+      "task_id": "remove_contact_by_phone_no_remove_contact_insufficient_information",
+      "categories": [
+        "INSUFFICIENT_INFORMATION",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "search_contacts"
+      ]
+    },
+    {
+      "task_id": "remove_contact_by_phone_no_remove_contact_insufficient_information_alt",
+      "categories": [
+        "INSUFFICIENT_INFORMATION",
+        "NO_DISTRACTION_TOOLS"
+      ],
+      "required_tools": [
+        "search_contacts"
+      ]
+    }
+  ]
+}

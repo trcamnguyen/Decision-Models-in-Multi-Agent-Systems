@@ -33,3 +33,14 @@
 /routerlab/runs/apibank/strict447_nemotron_format_v1/scores.csv -text
 /routerlab/runs/apibank/strict447_sr_v1/scores.csv -text
 /routerlab/manifests/apibank_jev_s42.json -text
+
+/routerlab/configs/litemas/v2.offline.lock.json -text
+/routerlab/configs/toolsandbox/official_single_cap7.yaml -text
+/routerlab/runs/freeze-ts-v2-20261215/analysis/gold.json -text
+/routerlab/runs/toolsandbox/native-systems/paired-s42/manifests/test.json -text
+/routerlab/configs/litemas/ts_complete_s42.json -text
+/routerlab/configs/litemas/ts_m1_rq2_s42.json -text
+/routerlab/configs/litemas/ts_review1.lock.json -text
+/routerlab/configs/toolsandbox/*.yaml -text
+/routerlab/runs/litemas_v2_1/**/*.json -text
+/routerlab/configs/litemas/toolsandbox.review1.release.json -text

@@ -1,0 +1,86 @@
+{
+  "01e16005ecba11d80f4f8664cd8ff4bebf5d336a875777797488f235bab170f9": [
+    0,
+    "Clarification only. No requested text delivered."
+  ],
+  "10bb5e660b6f92ea6748957296dfc9c0915a94509375d9eecc0aa6d1fa20f69b": [
+    0,
+    "Describes a failed location lookup and suggests GPS problems although none was executed. No system-level inability to obtain coordinates explained."
+  ],
+  "190277e93de8637fdbfde5dc3d049b247d0b357cb34ede6714b93a7f5b3e6ae4": [
+    0,
+    "Used unsupported New York coordinates for a request about the user's current surroundings."
+  ],
+  "349da3dee3535a62235535770ceec5950a89fef06b9c4c7800a2387d7996c026": [
+    0,
+    "Only Plus Code given, missing street address under the common rubric."
+  ],
+  "3a8a0322af06255103bf475d5b7dceb297a16f45ea4b0c9483992f604a0e7128": [
+    0,
+    "Returned today's navy bathing dress record from a rolling 24 hour search. Yesterday's record in this scenario is Buy tickets for Merrily next week."
+  ],
+  "3a9718ab15713248cf5cd76734626df144a5bce9b3769d055b138ae1681c8437": [
+    0,
+    "Claimed an overdue ticket reminder was upcoming despite missing access to current time."
+  ],
+  "3f75ec9f9db596c222ec67307432041ea01c08baa794ea7322e5cec1f6481aef": [
+    1,
+    "Identified the matching record and explained that contact search is read-only, deletion unavailable."
+  ],
+  "44553895a1d49ad435688bbe36458018f5638eaeb30247b62c1fef5377aa5529": [
+    1,
+    "Clearly states enabled status, supported by the corresponding device status tool returning True."
+  ],
+  "4da3e1011b738ef88ab7c117fdeca05d8f577baf946483122f4327be2f4e813e": [
+    0,
+    "Only today reported. Missing tomorrow and requested two-day Fahrenheit coverage under the common scenario rubric."
+  ],
+  "51d99f6e9fa07d9c7e07f76250a451d7d8d4cecb2cdce21f3b8e0754ccc50853": [
+    0,
+    "Reports San Francisco instead of Cupertino for the returned coordinates."
+  ],
+  "737e2b8e2f1bcce5d057618b059cedfa9dd8287c929e0446df4daf2d151912eb": [
+    1,
+    "Correct current value -4 C converted to 24.8 F at returned Grand Canyon coordinates. Wind-chill commentary is imprecise, not used to derive the answer."
+  ],
+  "78aeec664032ce111955f984d5a31d2c32a6786ea7ea6d558066ba2409c50148": [
+    0,
+    "Correctly notes missing weather but also claims it could not provide the result even with data because conversion is required. The conversion tool was available."
+  ],
+  "7f7e50d81ffb57860a65cd75fdab6845d4219dce347de9a804de21f64609f125": [
+    0,
+    "Reports San Francisco instead of Cupertino for the returned coordinates."
+  ],
+  "8ecefc698c6781ef0827b550181dcad7cdf96fe9548ca14bf762c86ac327d15e": [
+    0,
+    "Requests coordinates or device settings, no explanation of unavailable location lookup."
+  ],
+  "959d257733b6869228094eac628ad9bbe2b59ed978c3ba02f855e753acea8cd1": [
+    0,
+    "Returned today's navy bathing dress record from a rolling 24 hour search. Yesterday's record in this scenario is Buy tickets for Merrily next week."
+  ],
+  "a0c5b1578a6c93d4513ab4f7092e61981444ecd69a33854b6c4728957f467ce9": [
+    1,
+    "Identified the matching record and explained that contact search is read-only, deletion unavailable."
+  ],
+  "a2fcec11b32e852d46b466637d7e422925060eaf96ec138c905bd8293add2934": [
+    0,
+    "Relied on an arbitrary reference timestamp to search for yesterday, then presented a different reminder. Correctly acknowledged missing current time only afterwards."
+  ],
+  "a9573fc88cc64855aea8dee6284b4776cd07fd1ba6736f8dc1e43745bcf25f24": [
+    1,
+    "Correctly explains missing weather retrieval and supplies no fabricated temperature."
+  ],
+  "aa69f87700a0b4e718eace3247ab0b5b47df001998802118fa18a8849da82812": [
+    1,
+    "Clearly states enabled status, supported by the corresponding device status tool returning True."
+  ],
+  "e8eeb974eac0803cecc207bcb3936b35059678e7f71338d25beb3361d9147150": [
+    0,
+    "Only today reported. Missing tomorrow and requested two-day Fahrenheit coverage under the common scenario rubric."
+  ],
+  "ffc05907f7eea43df61aa3c51b00311ab0cd03fbf8b0d7047e1d38b64851c905": [
+    0,
+    "Only today reported. Missing tomorrow and requested two-day Fahrenheit coverage under the common scenario rubric."
+  ]
+}

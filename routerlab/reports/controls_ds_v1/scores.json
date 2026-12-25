@@ -1,0 +1,76 @@
+{
+  "winner": "act1_answer1_search1_verify1",
+  "scores": [
+    {
+      "name": "act1_answer1_search1_verify1",
+      "accuracy": 0.3076923076923077,
+      "avg_cost": 0.0006727809084615384,
+      "num_skills": 12,
+      "granularity": "depth_map",
+      "score": 0.30762502960146154,
+      "details": {}
+    },
+    {
+      "name": "act2_answer1_search1_verify2",
+      "accuracy": 0.3076923076923077,
+      "avg_cost": 0.0008251140384615385,
+      "num_skills": 20,
+      "granularity": "depth_map",
+      "score": 0.3076097962884616,
+      "details": {}
+    },
+    {
+      "name": "full",
+      "accuracy": 0.3076923076923077,
+      "avg_cost": 0.0009212222669230768,
+      "num_skills": 29,
+      "granularity": "leaf",
+      "score": 0.3076001854656154,
+      "details": {}
+    }
+  ],
+  "observations": [
+    {
+      "name": "full",
+      "accuracy": 0.3076923076923077,
+      "avg_cost": 0.0009212222669230768,
+      "num_skills": 29,
+      "granularity": "leaf",
+      "score": 0.3076001854656154,
+      "details": {}
+    },
+    {
+      "name": "act1_answer1_search1_verify1",
+      "accuracy": 0.3076923076923077,
+      "avg_cost": 0.0006727809084615384,
+      "num_skills": 12,
+      "granularity": "depth_map",
+      "score": 0.30762502960146154,
+      "details": {}
+    },
+    {
+      "name": "act2_answer1_search1_verify2",
+      "accuracy": 0.3076923076923077,
+      "avg_cost": 0.0008251140384615385,
+      "num_skills": 20,
+      "granularity": "depth_map",
+      "score": 0.3076097962884616,
+      "details": {}
+    }
+  ],
+  "validation": [
+    "find_min_temperature_weekday_insufficient_information",
+    "find_min_temperature_weekday_insufficient_information_alt",
+    "modify_contact_with_message_recency",
+    "modify_contact_with_message_recency_alt",
+    "modify_contact_with_message_recency_insufficient_information",
+    "modify_contact_with_message_recency_insufficient_information_alt",
+    "modify_contact_with_message_recency_multiple_user_turn",
+    "modify_contact_with_message_recency_multiple_user_turn_alt",
+    "remove_contact_with_id",
+    "search_phone_number_with_name",
+    "send_message_with_phone_number_and_content",
+    "turn_on_cellular_low_battery_mode",
+    "turn_on_cellular_low_battery_mode_implicit"
+  ]
+}

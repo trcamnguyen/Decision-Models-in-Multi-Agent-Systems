@@ -1,0 +1,26 @@
+{
+  "version": "skillorchestra-dm-v1",
+  "handbook_sha256": "7a21f41022255c23b5f07bd042449d69e408683c3c9c22083d32c88844dbf3c6",
+  "routers": {
+    "jev": {
+      "kind": "typed", "adapter": "jev", "checkpoint": "typesafe/jev-1.14",
+      "url": "https://openrouter.ai/api/alpha/decisions", "usd_per_m_input": 0.042
+    },
+    "nemotron": {
+      "kind": "typed", "adapter": "jev", "checkpoint": "nvidia/nemotron-3.5-decision-8b",
+      "url": "https://openrouter.ai/api/alpha/decisions", "usd_per_m_input": 0.042
+    },
+    "gemini": {
+      "kind": "typed", "adapter": "gemini_decision", "checkpoint": "google/gemini-decision-1-20261111",
+      "url": "https://openrouter.ai/api/alpha/decisions", "usd_per_m_input": 0.1
+    },
+    "deepseek": {
+      "kind": "chat", "checkpoint": "deepseek/deepseek-v4.1-flash-1214",
+      "extra_body": {"reasoning": {"effort": "low", "exclude": true}},
+      "usd_per_m_input_equivalent": 0.1236628206
+    },
+    "control": {
+      "kind": "chat", "checkpoint": "google/gemini-3.8-flash"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "source": "ts_controls_ds_v1",
+  "api_magentic": {
+    "tasks": 242,
+    "calls": {
+      "orchestrator": 1539,
+      "expert": 605
+    },
+    "passed": 197,
+    "status": "Provisional until independent adjudication"
+  },
+  "controller": "deepseek/deepseek-v4.1-flash-1214",
+  "worker": "qwen/qwen3.5-9b",
+  "upstream": "be0603bc29f4656a1c301c2a5d78dc6f1d7a5bd4",
+  "auto_gen": "0.7.5",
+  "split": {
+    "train": 43,
+    "validation": 13,
+    "test": 73
+  },
+  "caps": {
+    "Magentic-One": 2048,
+    "SkillOrchestra": 1024
+  },
+  "worker_tokens": 512,
+  "budget": {
+    "dispatches": 12,
+    "tool_calls": 16,
+    "user_turns": 4,
+    "wall_seconds": 600
+  },
+  "batch": 7,
+  "test_sensitivity_only": {
+    "Magentic-One": {
+      "n": 73,
+      "historical_volume": {
+        "orchestrator": {
+          "input_tokens": 1649324,
+          "output_tokens": 499095,
+          "cost_usd": 3.0883917749999985
+        },
+        "worker": {
+          "input_tokens": 2349425,
+          "output_tokens": 110033,
+          "cost_usd": 0.1952081207
+        },
+        "user": {
+          "input_tokens": 102437,
+          "output_tokens": 1733,
+          "cost_usd": 0.017847540000000002
+        }
+      },
+      "test_only_usd_at_reference_rates": 0.230475725,
+      "stress_usd": 0.88323708
+    },
+    "SkillOrchestra": {
+      "n": 73,
+      "historical_volume": {
+        "orchestrator": {
+          "input_tokens": 986577,
+          "output_tokens": 105245,
+          "cost_usd": 1.1346014999999998
+        },
+        "worker": {
+          "input_tokens": 718533,
+          "output_tokens": 50483,
+          "cost_usd": 0.056191988139999996
+        },
+        "user": {
+          "input_tokens": 37200,
+          "output_tokens": 619,
+          "cost_usd": 0.00647875
+        }
+      },
+      "test_only_usd_at_reference_rates": 0.08805427,
+      "stress_usd": 0.29446366
+    }
+  },
+  "files": {
+    "scripts/bank_controls.py": "9bf9654c96a70ebd94f576cf5532f33b8a9f83cd04754727f658efa92c0cb206",
+    "scripts/bank_skill_control.py": "e365ed3de0dd848b92c0e7a15113bbc729fe34d64d42c01d9add3e185acac0c2",
+    "scripts/bank_skill_learning.py": "d6cef560c7f6ad0683a1fc8df1e8d3de500c93e9ce194e4081dffcdb7eb41377",
+    "scripts/run_bank_controls.py": "87655b293aa56d01dfad2c0d347bf9c488c9f27424025d734fbef246cfe177b5",
+    "scripts/control_toolsandbox.py": "1ca77093164b55225d39f9e7024fb9324f3086868ce955080d6c4e37e51b1d8d",
+    "scripts/control_ts_skill.py": "89c44f2469e7956af38119b76d3b7362fcd0e619113bb64aa5cee30fa0046494",
+    "scripts/control_ts_learning.py": "b6ce5c280c3ea52443ad59e3f12e73b4fc6fc7e99f91372dde4da151082296fc",
+    "scripts/check_control_parity.py": "4ecef58cda149c78cd7d6a5347951d317dd472e816bb00f48a465d215ea48597",
+    "tests/test_control_parity.py": "4bd8ba8bad00c3b72989f1d0c947b2158ad333c316fedd63bc6f36ae57f576d7",
+    "configs/litemas/toolsandbox.review1.release.json": "7a974d160bb85607bdf0809da3614cfa6d01d51ff44f5d183d273dcb00a7c17c",
+    "configs/toolsandbox/native_systems.yaml": "7a5009d240e2841b28bc2af0a205f6b5fa5b1e9a8285bc3db031b5622d3243fb"
+  }
+}
