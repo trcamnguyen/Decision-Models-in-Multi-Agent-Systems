@@ -4,3 +4,32 @@
 *.json text eol=lf
 *.txt text eol=lf
 *.jsonl text eol=lf
+
+# Preserve original byte hashes of audited results.
+/routerlab/reports/apibank/v2_remaining/etp_summary.csv -text
+/routerlab/reports/apibank/v2_remaining/etp_units.csv -text
+/routerlab/reports/apibank/v2_remaining/results.csv -text
+/routerlab/reports/apibank/v2_remaining/review.json -text
+/routerlab/reports/apibank/v2_remaining/strict_summary.csv -text
+/routerlab/reports/apibank/v2_remaining/strict_units.csv -text
+/routerlab/runs/apibank/controls_ds_v1/magentic_results/episodes.csv -text
+/routerlab/runs/apibank/controls_ds_v1/magentic_results/review.json -text
+/routerlab/runs/apibank/controls_ds_v1/magentic_results/summary.json -text
+/routerlab/runs/apibank/magentic_strict447_v1/native_final/results/points.csv -text
+/routerlab/runs/apibank/magentic_strict447_v1/native_final/results/summary.json -text
+/routerlab/runs/apibank/magentic_strict447_v1/results/points.csv -text
+/routerlab/runs/apibank/magentic_strict447_v1/results/summary.json -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/etp_results/episodes.csv -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/etp_results/review.json -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/etp_results/summary.json -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/select/book.json -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/select/locked.json -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/select/selection.json -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/strict_results/points.csv -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/strict_results/summary.json -text
+/routerlab/runs/apibank/skillorchestra_ds_80_v1/test_policy.json -text
+/routerlab/runs/apibank/strict447_controls_v1/scores.csv -text
+/routerlab/runs/apibank/strict447_jev_a125/scores.csv -text
+/routerlab/runs/apibank/strict447_nemotron_format_v1/scores.csv -text
+/routerlab/runs/apibank/strict447_sr_v1/scores.csv -text
+/routerlab/manifests/apibank_jev_s42.json -text

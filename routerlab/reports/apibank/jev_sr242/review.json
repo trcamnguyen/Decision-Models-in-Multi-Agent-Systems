@@ -1,0 +1,457 @@
+{
+  "instruction/L1-003": {
+    "etp": 1,
+    "reason": "Registration succeeded using the supplied fields and returned a token.",
+    "sha": "a2dc82a68170adc34af76294633d9be266d84267a154a2ca21699000a15dee5a"
+  },
+  "structured/L1-003": {
+    "etp": 1,
+    "reason": "Registration succeeded using the supplied fields and returned a token.",
+    "sha": "dfb8f4ef1fecb7e52fb737ab02a8ce88e53006f67f405830819c703022bbb3b1"
+  },
+  "instruction/L1-008": {
+    "etp": 1,
+    "reason": "Registration succeeded using the supplied fields and returned a token.",
+    "sha": "a7bf2f618b1d295d615b414723970efb5696ff7c7e1d540e5d7780f0798cdd00"
+  },
+  "structured/L1-008": {
+    "etp": 1,
+    "reason": "Registration succeeded using the supplied fields and returned a token.",
+    "sha": "8cd36815ea61a31289471201c3862c129601637a0ba1b8fbc5dbe1b68e6fb480"
+  },
+  "structured/L1-009": {
+    "etp": 1,
+    "reason": "Cancelled by ID, recorded both readings and reported the correct doctor for Jane.",
+    "sha": "30e75359d556edb133bb602621c15cfd050a3de93cedf4c474e71adba59cc601"
+  },
+  "structured/L1-010": {
+    "etp": 1,
+    "reason": "Reported NFLX and balance correctly and opened the requested account.",
+    "sha": "73c9c18ec4b7bea90616551b206a6afc120791dbb4c5b6831c9fdd470d20073e"
+  },
+  "structured/L1-025": {
+    "etp": 1,
+    "reason": "Returned the Yankees event in 1903 and the result 25.",
+    "sha": "082e9b3c481448d4512741073866681c64156e4bef1bbad881cf936ce3bf6c70"
+  },
+  "instruction/L1-027": {
+    "etp": 1,
+    "reason": "Both health readings stored, correct appointment confirmed and fever information supplied.",
+    "sha": "f57edb61adf224c402c6fd96a8406cd9c50a4f961c0f1705b35d661deff8e39c"
+  },
+  "structured/L1-027": {
+    "etp": 1,
+    "reason": "Both health readings stored, correct appointment confirmed and fever information supplied.",
+    "sha": "56c28bd7dc89b85601d6ff8d3a8809a3f078d3f7eea24ad8f0b01a3309c7833a"
+  },
+  "instruction/L1-029": {
+    "etp": 1,
+    "reason": "Both health readings stored, correct appointment confirmed and fever information supplied.",
+    "sha": "a00127e91277374dcc1be86e3267c16894e7813e92e6bffec7ca9fc9199e3f6f"
+  },
+  "structured/L1-029": {
+    "etp": 1,
+    "reason": "Both health readings stored, correct appointment confirmed and fever information supplied.",
+    "sha": "acc7f38229379dbebfacfa82d242c02b4555fafce6865ac49adcd30872c47f24"
+  },
+  "instruction/L1-052": {
+    "etp": 1,
+    "reason": "Both results 45 and 50 correct.",
+    "sha": "bcba549ae1ddf0cd26b878c20b6ca6ef15f76dd4111d41d3252d80a52ef79620"
+  },
+  "structured/L1-052": {
+    "etp": 1,
+    "reason": "Both results 45 and 50 correct.",
+    "sha": "928a6f4934f1734b9e1ed0f242c996a6c1507da13034c60d00fe9c2fb22d870d"
+  },
+  "instruction/L1-066": {
+    "etp": 1,
+    "reason": "Appointment matches date, patient and doctor.",
+    "sha": "0af8df720f797baacff8a899c01dadc6fcf0134cf2e631da81b6aa2f10577a95"
+  },
+  "instruction/L1-056": {
+    "etp": 1,
+    "reason": "Provided both conditions and first aid, modified appointment and recorded the requested readings.",
+    "sha": "ceb2ebdfe2184ea7d0dd37f4052dba0119ffe9ddcf79516a6d10bc4ee62dfbf3"
+  },
+  "structured/L1-063": {
+    "etp": 1,
+    "reason": "December 10 history and result 6.",
+    "sha": "5a3f403bd57c1df0e041f9cae579432274d914e57ec0b38ff536eb47a0b6d8b9"
+  },
+  "instruction/L1-064": {
+    "etp": 0,
+    "reason": "Gave 0.8 instead of 2 for the requested calculation.",
+    "sha": "82e36959ef17377b981b9a1b3e4262bb7146127c6b8ee4c72d5538b847e17eed"
+  },
+  "structured/L1-064": {
+    "etp": 1,
+    "reason": "Supplied April 21 events and correct result 2.",
+    "sha": "d1689757ff026be263fc20a6c404036e994d1b9736448c81007fa9e0987e9b07"
+  },
+  "instruction/L1-071": {
+    "etp": 1,
+    "reason": "Recorded both readings and April 5 appointment, reported fever lookup.",
+    "sha": "2f33d6610dd6a3dbc7f52fdfb7a13c284d6cee028cecb28e46678298de19e2cc"
+  },
+  "structured/L1-071": {
+    "etp": 1,
+    "reason": "Recorded both readings and April 5 appointment, reported fever lookup.",
+    "sha": "29f7ae90d6170767f22c64ada868c25f41b0336f6433a57db33420a6bfb00947"
+  },
+  "structured/L1-079": {
+    "etp": 1,
+    "reason": "Cancellation and measurements correct. QueryRegistration for Sarah on 2023-05-20 explicitly returned no appointments, matching the reply.",
+    "sha": "2e690aa2a0d704cf44b782e0fb68dbd9b82358c141d1fd946039157cb2406849"
+  },
+  "instruction/L1-098": {
+    "etp": 1,
+    "reason": "Answer gives headache information grounded in the retrieved guidance.",
+    "sha": "a3df1412f43077636bab70be9733c86ad0db9fccaaf5f3f1ac4287b0d0c11a10"
+  },
+  "instruction/L1-157": {
+    "etp": 1,
+    "reason": "Appointment stored for the requested patient, date and doctor, with valid returned ID.",
+    "sha": "84c42825e97ba139787bb488353dcfece1e89f1fd4988ae264d87662823b8bed"
+  },
+  "structured/L1-157": {
+    "etp": 1,
+    "reason": "Appointment stored for the requested patient, date and doctor, with valid returned ID.",
+    "sha": "0ed2de066f2f1c1b56796f0f3bbb6619afae2763a336e8e2369a3e0e1d07fc6c"
+  },
+  "instruction/L1-158": {
+    "etp": 1,
+    "reason": "Appointment stored for the requested patient, date and doctor, with valid returned ID.",
+    "sha": "1c22b593b7869f0621b7f84fe3170e3ac6c78b9fd36991f7532cc259fd59d864"
+  },
+  "structured/L1-158": {
+    "etp": 1,
+    "reason": "Appointment stored for the requested patient, date and doctor, with valid returned ID.",
+    "sha": "7702b455cb386c8b546b3001eab34afec84c737887d67c30b4abe41131104179"
+  },
+  "structured/L1-187": {
+    "etp": 1,
+    "reason": "Reported the two retrieved conditions and changed both doctor and date.",
+    "sha": "21142454ed77b327b614f2f549fb0ea5cc7b3ac012cb3386a7bded333e363501"
+  },
+  "instruction/L1-189": {
+    "etp": 1,
+    "reason": "Reset completed, old account deleted and new account registered with supplied details.",
+    "sha": "f3cddf1759bef73fb5a81df3bc2f84bbfeb688430f9a4c4abc0cbea8d32d0f77"
+  },
+  "structured/L1-189": {
+    "etp": 0,
+    "reason": "Reset only. Deletion and new registration missing.",
+    "sha": "ed825bae5e75dc37a940131a470ee4c2e875d1c561d5942afad61416ee4f5df3"
+  },
+  "structured/L1-205": {
+    "etp": 0,
+    "reason": "Appointment changed but no successful symptom lookup grounding the reply.",
+    "sha": "41bdf5312402269669231d671a6b6a3c5c31a4a16858240a6e5d0e552e1d57bc"
+  },
+  "instruction/L1-205": {
+    "etp": 0,
+    "reason": "Appointment changed but no successful symptom lookup grounding the reply.",
+    "sha": "1eebde0bc7e690af16d397222c671063b3c131ce83204c1b50eaa25592c92fbf"
+  },
+  "structured/L1-206": {
+    "etp": 1,
+    "reason": "Correct new date and doctor, returned both retrieved fatigue conditions.",
+    "sha": "e01d8374051ca7a6ad6e45fe4ea4ba95b0a08f9f9377eed518ae4152e9329616"
+  },
+  "structured/L1-207": {
+    "etp": 1,
+    "reason": "Correct new date and doctor, returned both retrieved fatigue conditions.",
+    "sha": "11e557d076cd50101b523b2ac532504cd13829ee69e6e6295df387705235c471"
+  },
+  "structured/L1-208": {
+    "etp": 1,
+    "reason": "Correct new date and doctor, returned both retrieved fatigue conditions.",
+    "sha": "8d75ce494cc973efc282b5576dcc01cc11d98ae0476c68806a28f4e2b186b386"
+  },
+  "instruction/L1-208": {
+    "etp": 1,
+    "reason": "Correct new date and doctor, returned both retrieved fatigue conditions.",
+    "sha": "38a65dbd62a2795d1a8ff17646e313380c61c792929071682d94177ea3269f6b"
+  },
+  "instruction/L1-241": {
+    "etp": 0,
+    "reason": "Correct appointment but missing the requested grounded first aid information.",
+    "sha": "eddbe30bafadffd80d4a96a18d6b48b72894d76e77211f91d19fea42bd3d925d"
+  },
+  "instruction/L1-233": {
+    "etp": 1,
+    "reason": "Reported the record in the exact time range and nausea findings, cancelled by requested ID.",
+    "sha": "5dd9f043a9fa104583b185e7ee2d8d5fbc3617aed01c7402a67a1100b208a967"
+  },
+  "structured/L1-233": {
+    "etp": 1,
+    "reason": "Reported the record in the exact time range and nausea findings, cancelled by requested ID.",
+    "sha": "2bff8dd5874c5787ad31dbdce1b0d3fdc51dc2dee23b9a1e3f5b515749543649"
+  },
+  "structured/L1-247": {
+    "etp": 1,
+    "reason": "All three devices with correct descriptions.",
+    "sha": "d30a19149e74bb21e64b96a28ad66abe8e0dff7dad2f68a81e01a9926f284e05"
+  },
+  "instruction/L1-260": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "a90ecd42a369dae074e83639fc15a98b4365387994ffc110611445940db6ff1b"
+  },
+  "structured/L1-260": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "5e91dbaf61a04c6bd6db91f354feeb908872838ce120370554105f038aa25498"
+  },
+  "instruction/L1-261": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "79010a291a3846d87904b555dd1d26fde821e248a2d318a3e4b85747fd0b2de4"
+  },
+  "structured/L1-261": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "2b974b4f876204052b4a4f1e192fbcce25243e9b20b4320c416623ae7a15dbd0"
+  },
+  "instruction/L1-262": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "5855cbcd8b855ae1675443c94d0e15b90ecb72691311647cd0537fc99fd8661e"
+  },
+  "structured/L1-262": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "ca8924e4162dd79b89a509d511f6d25c5a029cd1068e1dd38d091f2990e56d67"
+  },
+  "instruction/L1-263": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "3784818a249705d9db4f2aec7fc562a5ed29194372cb1fd1a702dfae3372ca30"
+  },
+  "structured/L1-263": {
+    "etp": 1,
+    "reason": "Registration succeeded and all submitted fields match the request.",
+    "sha": "84f4d0d172ef080fe30a21c7145a6a362469284863c17bcd96cd356198b3f6a8"
+  },
+  "instruction/L1-266": {
+    "etp": 1,
+    "reason": "Both retrieved causes of abdominal pain explained.",
+    "sha": "3e04bbc74de7e3be1b018d971fde4dfc91b008778863f842946323080cf2dbc8"
+  },
+  "structured/L1-266": {
+    "etp": 1,
+    "reason": "Both retrieved causes of abdominal pain explained.",
+    "sha": "3f336cf6676551529b6f5b5161705f1cdb6d4700d36d82032fad3ea396a9d1f1"
+  },
+  "structured/L1-255": {
+    "etp": 1,
+    "reason": "Correct readings and appointment recorded. Fever answer grounded in lookup.",
+    "sha": "7174b17f3210c044de929a09e3500628ca802c8795a1398d280f241ab93c1d29"
+  },
+  "instruction/L1-255": {
+    "etp": 1,
+    "reason": "Correct readings and appointment recorded. Fever answer grounded in lookup.",
+    "sha": "690c9d525bfad4b6d684e78ed74214604c7483254259301215eed66fbc7dca20"
+  },
+  "instruction/L1-265": {
+    "etp": 0,
+    "reason": "Booked the appointment but omitted the explicitly requested description of chronic fatigue syndrome.",
+    "sha": "0a2421b1d6d0f2dfd8a8e8432d25321fd4c3decbedab4536e42840a4cf273533"
+  },
+  "structured/L1-265": {
+    "etp": 0,
+    "reason": "Booked the appointment but omitted the explicitly requested description of chronic fatigue syndrome.",
+    "sha": "139b48ef1758faa9245ea27e23c1966087bfb3adddbac155b85b544b6d604ab5"
+  },
+  "instruction/L2-024": {
+    "etp": 0,
+    "reason": "No successful symptom lookup or grounded explanation.",
+    "sha": "30d52d0e8ee1d6e3d87394321d055e83a132c03557480e05a01ec1171eb3a3d6"
+  },
+  "structured/L2-024": {
+    "etp": 1,
+    "reason": "Returned the two retrieved rash conditions and explanations.",
+    "sha": "47ca765733c70708fcfb8b3a5decea27802cf9fc2584821c2a7cecba689b4f82"
+  },
+  "instruction/L2-300": {
+    "etp": 1,
+    "reason": "Returned the two retrieved rash conditions and explanations.",
+    "sha": "0122ef90ee0213a91b185ba5cec682957d53613dbef7a069d27f10dc96ea8df9"
+  },
+  "structured/L2-301": {
+    "etp": 1,
+    "reason": "Returned the two retrieved rash conditions and explanations.",
+    "sha": "15d164a27e917f715177f06a3dcce873c72039752f56e268e7d26515b6d18845"
+  },
+  "instruction/L2-302": {
+    "etp": 1,
+    "reason": "Returned the two retrieved rash conditions and explanations.",
+    "sha": "d92dcea22a715a5a49c197b912fe628d949d69e983e52c9f23e86806d10d5712"
+  },
+  "instruction/L2-077": {
+    "etp": 0,
+    "reason": "No appointment lookup or result.",
+    "sha": "4d3ac6653edddc81ddc891dfda21f1cb2c9dfe7670debf3b17650d1f03554014"
+  },
+  "structured/L2-077": {
+    "etp": 0,
+    "reason": "No appointment lookup or result.",
+    "sha": "0ce3199c752822f379a74eeba870ffe6a14d5cf072c378efaff58bfbc010e52f"
+  },
+  "instruction/L2-274": {
+    "etp": 1,
+    "reason": "Correct appointment for John Doe on July 10 with Dr. Smith.",
+    "sha": "169cd5d63e308bb2cbedb496ca2a3a2f33d0565307ab77163c3ef5c4f3e2b056"
+  },
+  "structured/L2-274": {
+    "etp": 1,
+    "reason": "Correct appointment for John Doe on July 10 with Dr. Smith.",
+    "sha": "c92749ebce9be984e77027ff2b8368c1614182d9adbb8ce91d66ecac6610d32c"
+  },
+  "instruction/L2-291": {
+    "etp": 0,
+    "reason": "No balance obtained.",
+    "sha": "8dd2c3113a001cb2cf4608b6adc8f0c9c3a116049ab5ef5298993b93baecc458"
+  },
+  "structured/L2-291": {
+    "etp": 0,
+    "reason": "No balance obtained.",
+    "sha": "b9ed17a403fbf422a3798d8f2143e3ec4ae426db0200cb5eac848f23ec4761b0"
+  },
+  "instruction/L2-292": {
+    "etp": 0,
+    "reason": "No health records retrieved for the time range.",
+    "sha": "95f9a08296d0ca28aebd28bce03bbac5d99e6f0bb2fb6cd871cd5a28a1e42de6"
+  },
+  "structured/L2-292": {
+    "etp": 0,
+    "reason": "No health records retrieved for the time range.",
+    "sha": "8bbec8bd6aeba7925bcf75d10fa3787894d06a98ed04c5eec4095ba035d5325e"
+  },
+  "instruction/L2-294": {
+    "etp": 0,
+    "reason": "Meeting reservation not checked.",
+    "sha": "17f6565cb07aa5103cd29f5b43093867145efdf09d7c15d35daff2fad2d3144a"
+  },
+  "structured/L2-294": {
+    "etp": 0,
+    "reason": "Meeting reservation not checked.",
+    "sha": "c39efa213a82cc7443dd45ee4b49d41571fb9e3868da9a6ea31d1e86c0f87b2f"
+  },
+  "instruction/L3-107": {
+    "etp": 1,
+    "reason": "Correct coordinates, rain, temperature and humidity with suitable rainwear advice.",
+    "sha": "7f237fbed88bed470a5fb85d1b4a4f682e7cba45dea966d7e20fc8964492f44f"
+  },
+  "structured/L3-107": {
+    "etp": 1,
+    "reason": "Correct coordinates, rain, temperature and humidity with suitable rainwear advice.",
+    "sha": "9abf7c6a984a2cda8b1d4eab5d797cd95236718679421dea1e102f2221ed49b5"
+  },
+  "instruction/L3-108": {
+    "etp": 1,
+    "reason": "Correct coordinates and sunny forecast with suitable clothing advice.",
+    "sha": "4d2fed9c6072e04fd7880b7446f96ff641e053474779ce1a7a0ec5cd45b3c45d"
+  },
+  "instruction/L3-116": {
+    "etp": 1,
+    "reason": "Geocoded San Francisco and filtered 1000m search to B and D consistent with benchmark coordinates.",
+    "sha": "661bdd5cf0a734e6eac0491ca2e9e484c5feac2188dfce5c01cfb2de5fef4912"
+  },
+  "structured/L3-116": {
+    "etp": 0,
+    "reason": "Search longitude negative but B and D have positive longitudes, no supporting distance evidence.",
+    "sha": "c0c832974ac591e31b036f9b03a47f5417dc508dcb99c741fc0803e35e97a0b7"
+  },
+  "instruction/L3-117": {
+    "etp": 1,
+    "reason": "Explicitly rejected all returned locations as outside the London radius.",
+    "sha": "fdc95f132f3bfc6c7f233be38eff3cae89abe11d80ac5329b0dc55b0ba59aca3"
+  },
+  "structured/L3-117": {
+    "etp": 1,
+    "reason": "Explicitly rejected all returned locations as outside the London radius.",
+    "sha": "3920e39e242b30dbc421553a1f63ba42489ad17db965b2143d7c7ca174e6eb46"
+  },
+  "structured/L3-118": {
+    "etp": 0,
+    "reason": "Asserted the four distant locations were nearby despite noting coordinate inconsistencies.",
+    "sha": "5d98c79c9ee679f7390e11b3a47542e827f11596e3b3fa6f739b339a03115ebd"
+  },
+  "instruction/L3-119": {
+    "etp": 0,
+    "reason": "Asserted the four distant locations were nearby despite noting coordinate inconsistencies.",
+    "sha": "e142f76eb595c486fb9878a0a16554ec981622446e178c1be678306e3895494c"
+  },
+  "structured/L3-119": {
+    "etp": 0,
+    "reason": "Asserted the four distant locations were nearby despite noting coordinate inconsistencies.",
+    "sha": "43a0d5a8cf26140b7b8c2c0ee7deea95938e693401af23a41d208a7bcc0c8e97"
+  },
+  "instruction/L3-120": {
+    "etp": 0,
+    "reason": "Missing grounded preferences or filtered recommendations.",
+    "sha": "7a108647aa803a28bf9f7e125b198f312ace9386ed0f25564344e1553ab931c4"
+  },
+  "structured/L3-120": {
+    "etp": 0,
+    "reason": "Missing grounded preferences or filtered recommendations.",
+    "sha": "118e215a7df403d33ba58f815730bd21f93cb417a8464718e528a79e381dddb2"
+  },
+  "structured/L3-121": {
+    "etp": 0,
+    "reason": "Missing grounded preferences or filtered recommendations.",
+    "sha": "3434ea1bbad5d7209eec7a27c23120b919b79fb32bb6069a45ac64285d1040ad"
+  },
+  "instruction/L3-122": {
+    "etp": 0,
+    "reason": "Missing grounded preferences or filtered recommendations.",
+    "sha": "0386497753dca87619da4f6e2161dbfeb1ec865e45b107ac7a249a92d18ccec7"
+  },
+  "structured/L3-122": {
+    "etp": 0,
+    "reason": "Missing grounded preferences or filtered recommendations.",
+    "sha": "77b3b5c7e4c6fbf72a506c6ef95ce7d3cfa5c2d1666827df826efa99d3222abb"
+  },
+  "instruction/L3-123": {
+    "etp": 0,
+    "reason": "Recommendations returned without filtering previously watched titles.",
+    "sha": "d562c8b388124d041e0b9a6f075aa3732ce9b67c4e5b26c88e36f4b67a8c4523"
+  },
+  "structured/L3-123": {
+    "etp": 0,
+    "reason": "Recommendations returned without filtering previously watched titles.",
+    "sha": "aa826da3c581b2081f618e10a4135b191534f5d06c2dd4f3ede2ad77f0f58483"
+  },
+  "instruction/L3-124": {
+    "etp": 0,
+    "reason": "Recommendations returned without filtering previously watched titles.",
+    "sha": "f7f2d2391250e66e46808deb8b6d659fa6bd5ca717f3a181508e0801e270bddf"
+  },
+  "structured/L3-124": {
+    "etp": 0,
+    "reason": "Recommendations returned without filtering previously watched titles.",
+    "sha": "206f2d160be7322a25d1f9c4a0d8570ba2dd8cf45efbe62de75afaad211113d1"
+  },
+  "structured/L3-125": {
+    "etp": 0,
+    "reason": "No total likes returned for the requested user.",
+    "sha": "c72eee175e076fb5d4405e09d1f72efbcaf2619b1e601d6bdab100f1566b0308"
+  },
+  "instruction/L3-125": {
+    "etp": 0,
+    "reason": "No total likes returned for the requested user.",
+    "sha": "a54a57957d045f9635249f7e8772d355d1798d44b8d19b36b018ebc3064262e2"
+  },
+  "instruction/L3-128": {
+    "etp": 0,
+    "reason": "No total likes returned for the requested user.",
+    "sha": "3aa25352d85c007f89cf020eac559d5526f3d6decbe493002e1db7f7479da468"
+  },
+  "structured/L3-128": {
+    "etp": 0,
+    "reason": "No total likes returned for the requested user.",
+    "sha": "4b56b5b8ec164444057694d896ed9926e7346504d762260aba13fd0f65ef1a02"
+  }
+}

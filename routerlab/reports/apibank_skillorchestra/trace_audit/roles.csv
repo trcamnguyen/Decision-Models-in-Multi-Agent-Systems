@@ -1,0 +1,13 @@
+router,role,chosen,blocked,repeat_blocked,search_draft,new_schema,finish,finish_covered,other_api,api_ok
+jev,act__binder,37,11,4,1,0,1,1,24,16
+jev,act__proposer,144,11,0,1,0,0,0,132,115
+jev,answer__verifier,105,9,1,0,0,96,83,0,0
+jev,search__binder,12,7,5,4,3,0,0,1,0
+jev,search__proposer,34,0,0,34,31,0,0,0,0
+jev,verify__verifier,11,8,3,0,0,2,0,1,0
+nemotron,act__binder,21,6,3,0,0,1,0,14,12
+nemotron,act__proposer,156,29,0,0,0,0,0,127,112
+nemotron,answer__verifier,78,2,0,0,0,76,59,0,0
+nemotron,search__binder,27,15,7,6,5,1,0,5,2
+nemotron,search__proposer,34,0,0,34,30,0,0,0,0
+nemotron,verify__verifier,29,6,1,0,0,22,21,1,0

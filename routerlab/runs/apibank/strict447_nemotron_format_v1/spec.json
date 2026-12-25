@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "progress",
+    "structured"
+  ],
+  "cap": 0.4,
+  "floor": 0.16,
+  "expert_format": " Output only one single-line API call in square brackets. Put the actual tool name directly before the opening parenthesis. Supply its arguments as named parameters. Example of syntax only for a fictional tool: [FindBook(title='Dune')]. Use a tool and values from the task. Do not add explanations or code fences.",
+  "model": "qwen/qwen3.5-9b",
+  "router": "nvidia/nemotron-3.5-decision-8b",
+  "reviewer": "deepseek/deepseek-v4.1-flash-1214",
+  "limit": 6,
+  "inputs": "452be72ed6abd2a278efc5fb5d2317608dd9821250096eec948735675672b611",
+  "sources": {
+    "experiment.py": "612898e478bca0a2b3e89ccf43cff5214bc81a41bf11d0009f55a3d59b052b6b",
+    "run.py": "1e6d7438cda64d5af5042a74e7afed37edb8c6b4c1f90d94e671bc18a6e4b757",
+    "controls.py": "fe7e47bf2aa73e9d8f7b892811916d37593ebb88da4832866689b9d7d934703f",
+    "workflow.py": "9d7cde9b7415c87e2f247cf5d877f44e84f722b45342c5cc569aa2969d3e33b8",
+    "run_apibank_nemotron.py": "3285be9283e7bf564921c1b8166f4f19b521e8455c4d14d9c9a69d2790e8930c",
+    "run_apibank_independent242.py": "945da74bd654b1065b8da25f970f38a008cec975403db9649a1015b6ab61e959",
+    "action_edit.py": "fe1f9d4293495905b49714dfa915946d7b29c25d12f1db08a0f9cf8a198cf2f8",
+    "progress.py": "9671ff871fc943ca03c38e6f93411ecacefdedcd7a3c3e92334d00fb1c9e3a88"
+  }
+}

@@ -1,5 +1,28 @@
 # API-Bank · Hướng dẫn thực nghiệm
 
+## Bản công bố API-Bank
+
+[Bảng chính và ghi chú phương pháp](reports/apibank/RESULTS_V2.md) · [CSV dùng cho khóa luận](reports/apibank/thesis/API-Bank_Results.csv) · [Đợt bổ sung 15 ô](reports/apibank/v2_remaining/README.md)
+
+Bảng chính gồm 18 cấu hình ETP và 11 cấu hình Strict. Hai hàng M3 chỉ có trong bảng mở rộng. Các bảng v1, kế hoạch chi phí và ma trận trong `reports/litemas_v2` là mốc lịch sử. Hai baseline dùng DeepSeek điều phối có kết quả ở đợt riêng, sau mốc khóa v2 ban đầu.
+
+### Kiểm tra bản công bố
+
+Từ thư mục `routerlab` trên Python 3.11, hai lệnh sau chỉ dùng thư viện chuẩn và tệp trong Git.
+
+```powershell
+python -B scripts/prepare_apibank_snapshot.py
+python -B scripts/verify_apibank_results.py
+```
+
+Lệnh đầu dựng lại tệp phân công nội bộ từ bảng đã ghép cặp và đối chiếu mã băm 59 tệp v1 cùng 82 tệp v2. Không gửi tệp phân công cho người chấm. Một số mô-đun, lịch chạy và số liệu lịch sử ToolSandbox xuất hiện vì chúng thuộc khóa dùng chung. Lệnh sau đối chiếu 9.757 điểm đã lưu với 31 ô, kiểm tra ID, mẫu số và mã băm. Việc này không thay thế chấm mù hay thực thi lại bằng mô hình.
+
+- [Hướng dẫn v2](docs/LITEMAS_V2_HANDOFF_VI.md) và [kiểm kê ngoại tuyến](docs/LITEMAS_V2_OFFLINE_VI.md) giữ nguyên theo khóa gốc. Bản kiểm tra toàn bộ môi trường `verify_litemas_v2.py` còn cần dữ liệu cục bộ của các benchmark, gồm bản phát lại tham chiếu.
+- [Bộ thu thập 15 ô](scripts/collect_bank_series.py), [kiểm tra](scripts/audit_bank_series.py) và [báo cáo](scripts/report_bank_series.py) dùng các cấu hình trong [v2.json](configs/litemas/v2.json). Bản v1 và runner SR độc lập vẫn có thể tra cứu bên dưới.
+- [Magentic-One](docs/APIBANK_MAGENTIC_CONTROL_VI.md) và [SkillOrchestra](docs/APIBANK_SKILLORCHESTRA_PLAN_VI.md) có [kiểm thử chung](tests/test_bank_controls.py). Cần AutoGen AgentChat 0.7.5 và [SkillOrchestra đúng phiên bản](https://github.com/jiayuww/SkillOrchestra/tree/be0603bc29f4656a1c301c2a5d78dc6f1d7a5bd4) trên PYTHONPATH. Mã điều phối nằm trong [bank_controls.py](scripts/bank_controls.py), [bank_skill_learning.py](scripts/bank_skill_learning.py) và [bank_skill_control.py](scripts/bank_skill_control.py).
+- [Strict Magentic-One](runs/apibank/magentic_strict447_v1/native_final.py) và [Strict SkillOrchestra](runs/apibank/skillorchestra_ds_80_v1/strict_skill.py) đi kèm kết quả. Các script thu thập trong `runs/apibank` lưu lại quy trình từng đợt. Một số dùng dịch vụ trả phí, truy cập nhật ký riêng hoặc cần checkout lịch sử `paper-apibank`. Không chạy chúng để xác minh bảng.
+- Bản công bố không chứa khóa API, số dư, nhật ký hội thoại thô hay môi trường Python. Mã băm của bản đối soát chi phí 15 ô được tính lại sau khi ẩn số dư. Các tệp điểm giữ nguyên. Nếu cần tái lập môi trường đầy đủ, xem cấu hình và yêu cầu dữ liệu của từng runner.
+
 **Phương pháp cải tiến của khóa luận trên API-Bank** là [Jev-LiteMAS + Progress + Structured Regeneration](docs/APIBANK_PROGRESS_SR_VI.md). Chọn `--arm structured` trong runner riêng. Các tài liệu và bảng v1 bên dưới được giữ để đối chiếu.
 
 ## LiteMAS v1 và Train-100

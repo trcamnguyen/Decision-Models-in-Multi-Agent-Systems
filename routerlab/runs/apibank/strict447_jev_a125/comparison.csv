@@ -1,0 +1,7 @@
+﻿ID,router,expert,workflow,ETP_pass,ETP_n,ETP_pct,Strict_correct,Strict_n,Strict_API_Accuracy_pct,Strict_USD
+A1,Jev 1.14,DeepSeek V4.1 Flash,Core,188,242,77.69,283,447,63.31,0.1466791
+A2,Jev 1.14,Qwen3.5-9B,Core,177,242,73.14,253,447,56.6,0.168942149
+A5,Jev 1.14,Qwen3.5-9B,Progress + SR,190,242,78.51,267,447,59.73,0.160083281
+B3,Nemotron 3.5 Decision 8B,Qwen3.5-9B,Progress,182,242,75.21,247,447,55.26,0.137523717
+B4,Nemotron 3.5 Decision 8B,Qwen3.5-9B,Progress + Instruction,191,242,78.93,244,447,54.59,0.138528192
+B5,Nemotron 3.5 Decision 8B,Qwen3.5-9B,Progress + SR,193,242,79.75,250,447,55.93,0.138187831

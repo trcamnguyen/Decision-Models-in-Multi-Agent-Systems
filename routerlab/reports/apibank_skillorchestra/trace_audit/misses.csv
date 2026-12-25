@@ -1,0 +1,37 @@
+task,router,missing,not_visible,rejected_arguments,stop,note
+T1-3463,jev,add_therapy_session get_therapy_progress,,add_therapy_session,delivered,Date was normalized. The failed write also blocks the progress lookup.
+T1-3463,nemotron,add_therapy_session get_therapy_progress,,add_therapy_session,delivered,Date was normalized. The failed write also blocks the progress lookup.
+T1-3635,jev,Natural_Disasters,,Natural_Disasters,delivered,Jev reused the first location. Nemotron missed the second request and denied it was asked.
+T1-3635,nemotron,Natural_Disasters,,,delivered,Jev reused the first location. Nemotron missed the second request and denied it was asked.
+T1-3682,jev,get_insurance_plans,,get_insurance_plans,delivered,Two field values were paraphrased. Both were rejected.
+T1-3682,nemotron,get_insurance_plans,,get_insurance_plans,delivered,Two field values were paraphrased. Both were rejected.
+T1-4181,jev,add_room_preference,,add_room_preference,delivered,Both shortened the bed and view descriptions.
+T1-4181,nemotron,add_room_preference,,add_room_preference,delivered,Both shortened the bed and view descriptions.
+T1-4481,jev,delete_allergy_info,,delete_allergy_info,delivered,The supplied allergy category is consistent with the schema example but differs from the fixture.
+T1-4481,nemotron,delete_allergy_info,,delete_allergy_info,delivered,The supplied allergy category is consistent with the schema example but differs from the fixture.
+T1-5727,jev,get_equipment_models,,get_equipment_models,delivered,Neither selected the exact category string. Category vocabulary is not fully specified.
+T1-5727,nemotron,get_equipment_models,,get_equipment_models,delivered,Neither selected the exact category string. Category vocabulary is not fully specified.
+T2-6434,jev,get_medication_storage,get_medication_storage,,no_release,No storage schema. Five blocked repeats in the same step per arm. Jev final syntax rejected.
+T2-6434,nemotron,get_medication_storage,get_medication_storage,,delivered,No storage schema. Five blocked repeats in the same step per arm. Jev final syntax rejected.
+T2-7085,jev,get_doctor_list,get_doctor_list,,delivered,"Same router input after empty discovery. Jev finalized, Nemotron found doctor schema."
+T2-8119,jev,get_supplement_info,get_supplement_info,,delivered,Older DM runs found the supplement API. Both new runs used entity then nutrition.
+T2-8119,nemotron,get_supplement_info,get_supplement_info,,delivered,Older DM runs found the supplement API. Both new runs used entity then nutrition.
+T2-8377,nemotron,get_benefits,get_benefits,,delivered,"Same first worker payload, different search queries. Benefits API absent for Nemotron."
+T2-8737,nemotron,get_medication_info,get_medication_info,,delivered,"Same first worker payload, different first queries. Nemotron only obtained side effects."
+T3-1006,nemotron,FoodNutritionAPI,,FoodNutritionAPI,delivered,"Same failed input. Jev retried via Binder, Nemotron finalized."
+T3-1054,jev,FitnessClassInfo,,FitnessClassInfo,delivered,User supplied New York City. Fixture requires New York.
+T3-1054,nemotron,FitnessClassInfo,,FitnessClassInfo,delivered,User supplied New York City. Fixture requires New York.
+T3-1082,jev,WheelchairRentalCost,,,delivered,User asked for provider only. Both supplied it. Fixture additionally queries price.
+T3-1082,nemotron,WheelchairRentalCost,,,delivered,User asked for provider only. Both supplied it. Fixture additionally queries price.
+T3-1115,jev,MRIScanDetails,,,delivered,Both gave the observed scan price. Fixture additionally queries scan details.
+T3-1115,nemotron,MRIScanDetails,,,delivered,Both gave the observed scan price. Fixture additionally queries scan details.
+T3-1126,nemotron,FindHealthcareProviderReviews GetHealthcareProviderDetails,,,delivered,Same worker input diverged on the third dispatch. Jev reached the review tool then over-executed.
+T3-1133,nemotron,TherapistDetails,,,delivered,Both listed or described providers. Fixture also requires details of the first provider.
+T3-1138,jev,ReminderDetails ReminderSetter,,ReminderSetter,delivered,08:00 versus 8:00 AM. No subsequent reminder identifier.
+T3-1138,nemotron,ReminderDetails ReminderSetter,,ReminderSetter,delivered,08:00 versus 8:00 AM. No subsequent reminder identifier.
+T3-1154,jev,AdditionalProcedureCosts,,,delivered,Both returned base price. Neither obtained the separate additional costs.
+T3-1154,nemotron,AdditionalProcedureCosts,,,delivered,Both returned base price. Neither obtained the separate additional costs.
+T3-1165,jev,AutoInsurancePolicyInfo,,,delivered,Both supplied the amount. Evidence for an explanation is incomplete.
+T3-1165,nemotron,AutoInsurancePolicyInfo,,,delivered,Both supplied the amount. Evidence for an explanation is incomplete.
+T3-1210,jev,ClinicSearchAPI HealthcareProviderRatingAPI,HealthcareProviderRatingAPI,,delivered,Missing rating tool. A clinic query with an unsupported rating precedes the required lookup.
+T3-1210,nemotron,ClinicSearchAPI HealthcareProviderRatingAPI,HealthcareProviderRatingAPI,,delivered,Missing rating tool. A clinic query with an unsupported rating precedes the required lookup.

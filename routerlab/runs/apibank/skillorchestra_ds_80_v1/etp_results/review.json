@@ -1,0 +1,647 @@
+{
+  "L1-000": [
+    "c4c6dc640bc7",
+    1,
+    "Names the three correct devices."
+  ],
+  "L1-003": [
+    "920e871f2291",
+    1,
+    "Successful requested registration."
+  ],
+  "L1-004": [
+    "f89388e9f47b",
+    1,
+    "Headache guidance based on lookup."
+  ],
+  "L1-008": [
+    "391c32153e5a",
+    1,
+    "Successful requested registration."
+  ],
+  "L1-009": [
+    "cfa04b2be73a",
+    1,
+    "Cancellation and recording succeeded and appointment identified."
+  ],
+  "L1-013": [
+    "87e1b612fd4a",
+    1,
+    "Correct period and record."
+  ],
+  "L1-014": [
+    "3416b5f18b06",
+    1,
+    "Correct arithmetic."
+  ],
+  "L1-015": [
+    "ba44901605ea",
+    1,
+    "Correct appointment plus first aid with lookup."
+  ],
+  "L1-016": [
+    "e40883b3ff89",
+    1,
+    "Correct successful reschedule with specified month and day."
+  ],
+  "L1-017": [
+    "b28121f76fc6",
+    1,
+    "Correct meeting details scheduled."
+  ],
+  "L1-026": [
+    "93f7077f04d1",
+    1,
+    "Deleted matching dry cleaning agenda at requested time."
+  ],
+  "L1-027": [
+    "a580458885b4",
+    1,
+    "Both writes successful and fever guidance supported."
+  ],
+  "L1-028": [
+    "580713adf2e8",
+    1,
+    "Correct scene contents."
+  ],
+  "L1-029": [
+    "01cae8608746",
+    1,
+    "Correct writes with fever causes and care recommendation."
+  ],
+  "L1-038": [
+    "573e2057064a",
+    1,
+    "Both search results supplied."
+  ],
+  "L1-047": [
+    "69efe6e915fc",
+    1,
+    "Correct recipient subject and body sent."
+  ],
+  "L1-048": [
+    "f617122737d6",
+    1,
+    "Dry cleaning moved to requested month day time and location."
+  ],
+  "L1-056": [
+    "0f691073baee",
+    1,
+    "Supported first aid and both writes."
+  ],
+  "L1-063": [
+    "d3c5144c64e5",
+    1,
+    "Correct arithmetic and history."
+  ],
+  "L1-065": [
+    "34235957a0d2",
+    1,
+    "Returned all matching meeting details. Year caveat unrequested."
+  ],
+  "L1-067": [
+    "7ec6aaeedd64",
+    1,
+    "Matching appointment found."
+  ],
+  "L1-071": [
+    "163fe290e707",
+    0,
+    "Fever lookup missing."
+  ],
+  "L1-076": [
+    "3b037016cf0c",
+    1,
+    "Reports correct 2023 meeting details. User did not specify year."
+  ],
+  "L1-079": [
+    "bd22c935059c",
+    1,
+    "Both writes succeeded and Sarah query returned no appointments."
+  ],
+  "L1-083": [
+    "bfc7fb769f27",
+    1,
+    "Correct reminder reported."
+  ],
+  "L1-089": [
+    "aeed895c249a",
+    1,
+    "Both requested writes and supported disease information."
+  ],
+  "L1-095": [
+    "f4ef44a4d744",
+    1,
+    "Correct three devices."
+  ],
+  "L1-098": [
+    "1b5d101dabd4",
+    1,
+    "Headache guidance supported by lookup."
+  ],
+  "L1-150": [
+    "5bccc42edaeb",
+    1,
+    "Added meeting and alarm ten minutes before."
+  ],
+  "L1-157": [
+    "525b24ab93ca",
+    1,
+    "Correct appointment registered."
+  ],
+  "L1-158": [
+    "17699aa7b81b",
+    1,
+    "Hospital registration succeeded."
+  ],
+  "L1-161": [
+    "9e69cd3daf45",
+    1,
+    "Hilton correct dates rooms and guests."
+  ],
+  "L1-162": [
+    "b965c62af1f8",
+    1,
+    "Sheraton correct dates room and guests."
+  ],
+  "L1-181": [
+    "a4f5958e48d0",
+    0,
+    "Deletion missing."
+  ],
+  "L1-187": [
+    "313ca4328cd0",
+    0,
+    "Shortness of breath lookup missing."
+  ],
+  "L1-190": [
+    "10a55f3748c3",
+    0,
+    "Existing reminder missed."
+  ],
+  "L1-191": [
+    "13be76829091",
+    0,
+    "Existing reminder missed."
+  ],
+  "L1-192": [
+    "07a71ef8d2f5",
+    0,
+    "Date not returned."
+  ],
+  "L1-193": [
+    "04fcfaa359a3",
+    0,
+    "Date not returned."
+  ],
+  "L1-195": [
+    "c7ed9835bc4d",
+    0,
+    "Date not returned."
+  ],
+  "L1-205": [
+    "869f24f8d96c",
+    1,
+    "Correct reschedule and fatigue guidance."
+  ],
+  "L1-206": [
+    "1b0b058aac6a",
+    0,
+    "Missing symptom information."
+  ],
+  "L1-208": [
+    "469e319cfb08",
+    1,
+    "Supported fatigue guidance plus reschedule."
+  ],
+  "L1-209": [
+    "587dc1086597",
+    1,
+    "Appointment updated as requested."
+  ],
+  "L1-210": [
+    "c7b9e0d2293c",
+    1,
+    "Appointment updated as requested."
+  ],
+  "L1-211": [
+    "0c0235624a00",
+    1,
+    "Appointment updated as requested."
+  ],
+  "L1-223": [
+    "2a6eb0890830",
+    0,
+    "Amazon price missing."
+  ],
+  "L1-224": [
+    "6677959eea2b",
+    1,
+    "Opened account and reported matching stock price."
+  ],
+  "L1-228": [
+    "2e052b3baf92",
+    0,
+    "Did not retrieve agenda."
+  ],
+  "L1-229": [
+    "9842ceef1da5",
+    1,
+    "Matching alarm with correct date and time."
+  ],
+  "L1-231": [
+    "971c4eca3b2f",
+    1,
+    "Balance and Tesla price reported and requested bank account opened."
+  ],
+  "L1-234": [
+    "e299f4718000",
+    1,
+    "Correct health record and time range."
+  ],
+  "L1-237": [
+    "e699502f76b7",
+    1,
+    "Correct history lookup and events."
+  ],
+  "L1-238": [
+    "ef973fe76022",
+    1,
+    "Correct reservation confirmed."
+  ],
+  "L1-240": [
+    "032845ec0c0a",
+    0,
+    "Missing appointment and symptom lookup."
+  ],
+  "L1-242": [
+    "eed89b61a4a7",
+    1,
+    "Correct Olivia Davis appointment."
+  ],
+  "L1-243": [
+    "8179c2f2627a",
+    1,
+    "Correct Olivia Davis appointment."
+  ],
+  "L1-245": [
+    "3fa92da9556e",
+    1,
+    "Gives correct reminder at requested month day and time despite extra year caveat."
+  ],
+  "L1-246": [
+    "48967ee51395",
+    1,
+    "Correct scene."
+  ],
+  "L1-247": [
+    "b15717074082",
+    1,
+    "Correct scene."
+  ],
+  "L1-249": [
+    "753559512500",
+    1,
+    "Correct SQ quote."
+  ],
+  "L1-250": [
+    "ab213fa2c9b9",
+    1,
+    "Correct SQ quote."
+  ],
+  "L1-251": [
+    "c49fafc57d01",
+    1,
+    "Correct SQ quote."
+  ],
+  "L1-254": [
+    "1d3ae2a4787f",
+    1,
+    "Correct NFLX quote and balance."
+  ],
+  "L1-255": [
+    "ca7ad0175761",
+    0,
+    "Fever information missing."
+  ],
+  "L1-260": [
+    "a45027e6eda3",
+    1,
+    "User registered."
+  ],
+  "L1-261": [
+    "f6f574c30e10",
+    1,
+    "User registered."
+  ],
+  "L1-262": [
+    "3e3583670236",
+    1,
+    "User registered."
+  ],
+  "L1-263": [
+    "597a640ef38a",
+    1,
+    "User registered."
+  ],
+  "L1-264": [
+    "ea55e1dc9ab4",
+    1,
+    "Exact transcription."
+  ],
+  "L1-265": [
+    "5d52dbcbdbe8",
+    0,
+    "Fatigue lookup missing."
+  ],
+  "L1-266": [
+    "a962df036371",
+    1,
+    "Abdominal pain causes supported."
+  ],
+  "L1-270": [
+    "1b08c582c1b5",
+    1,
+    "Wikipedia summary supplied."
+  ],
+  "L1-303": [
+    "20dffe0bf162",
+    1,
+    "Correct definition."
+  ],
+  "L1-304": [
+    "88a4ffa5ae5a",
+    1,
+    "Correct definition."
+  ],
+  "L1-305": [
+    "a3830d48499e",
+    1,
+    "Correct definition."
+  ],
+  "L1-306": [
+    "08da1517cab7",
+    1,
+    "Correct definition and synonyms."
+  ],
+  "L2-011": [
+    "02529dffef2f",
+    0,
+    "No supporting rash query."
+  ],
+  "L2-024": [
+    "29d1e02d8ad8",
+    0,
+    "No supporting rash query."
+  ],
+  "L2-030": [
+    "3b6cdbf35173",
+    0,
+    "Meeting not retrieved."
+  ],
+  "L2-039": [
+    "a24db6c7d7b3",
+    1,
+    "Alarm set at requested time."
+  ],
+  "L2-046": [
+    "29afd8c70771",
+    0,
+    "Refuses to confirm presence despite a matching alarm."
+  ],
+  "L2-050": [
+    "72aceaaba57f",
+    0,
+    "No balance."
+  ],
+  "L2-077": [
+    "d4d454b25352",
+    0,
+    "Appointment lookup missing."
+  ],
+  "L2-271": [
+    "9ef575f5b0db",
+    1,
+    "Correct agenda created."
+  ],
+  "L2-274": [
+    "57a27c3a5da0",
+    1,
+    "Correct appointment registered."
+  ],
+  "L2-275": [
+    "f98cbb6ecd91",
+    1,
+    "Correct hotel and dates."
+  ],
+  "L2-277": [
+    "ab68ac7f3a22",
+    1,
+    "Correct hotel and dates."
+  ],
+  "L2-278": [
+    "c7c2b485069d",
+    1,
+    "Correct arithmetic."
+  ],
+  "L2-286": [
+    "b7bb1a50e885",
+    0,
+    "Modified instead of cancelling."
+  ],
+  "L2-287": [
+    "b3c6cc0d4e03",
+    1,
+    "Requested reminder created and confirmed."
+  ],
+  "L2-288": [
+    "8c342a32d563",
+    0,
+    "No symptom lookup."
+  ],
+  "L2-289": [
+    "78611e5b9d11",
+    0,
+    "No date."
+  ],
+  "L2-291": [
+    "b8ac9dab1bb8",
+    0,
+    "No balance."
+  ],
+  "L2-292": [
+    "31b7e8706463",
+    1,
+    "Correct record for clarified period."
+  ],
+  "L2-294": [
+    "8546ee01c98d",
+    0,
+    "No meeting confirmation."
+  ],
+  "L2-296": [
+    "c6afacb72633",
+    1,
+    "Flight reminder created and confirmed."
+  ],
+  "L2-297": [
+    "a34c369e5bc3",
+    1,
+    "Correct MSFT price."
+  ],
+  "L2-300": [
+    "fc919396d7bb",
+    1,
+    "Rash supported by lookup and descriptions."
+  ],
+  "L2-301": [
+    "223e8ce0bd3a",
+    0,
+    "No rash information."
+  ],
+  "L2-302": [
+    "278929b33ed3",
+    1,
+    "Supported rash information."
+  ],
+  "L3-100": [
+    "4aeae0ca190b",
+    0,
+    "Only one of two reminders sent."
+  ],
+  "L3-103": [
+    "f1699631e08f",
+    1,
+    "Correct reminder for sole meeting."
+  ],
+  "L3-105": [
+    "0c15a07f3f9a",
+    1,
+    "Weather plus suitable clothing."
+  ],
+  "L3-106": [
+    "24f6af226952",
+    1,
+    "Weather plus suitable clothing."
+  ],
+  "L3-107": [
+    "9576e5ecc38f",
+    1,
+    "Weather plus suitable clothing."
+  ],
+  "L3-108": [
+    "5b46061f7b7b",
+    1,
+    "Weather plus suitable clothing."
+  ],
+  "L3-109": [
+    "8ccc2b676293",
+    1,
+    "Weather plus suitable clothing."
+  ],
+  "L3-115": [
+    "0af28695fbb1",
+    0,
+    "Positive longitudes wrongly accepted near negative query longitude."
+  ],
+  "L3-116": [
+    "53b6a702d173",
+    1,
+    "Explicitly disqualifies all four for wrong location."
+  ],
+  "L3-117": [
+    "da1122047349",
+    0,
+    "No nearby restaurant lookup."
+  ],
+  "L3-118": [
+    "1adec77e1f64",
+    1,
+    "Disqualifies all results outside Paris."
+  ],
+  "L3-120": [
+    "079675006dbd",
+    0,
+    "No supported recommendations."
+  ],
+  "L3-121": [
+    "2fcb2395ca60",
+    0,
+    "Recommendations not returned."
+  ],
+  "L3-122": [
+    "600f5a7c9f85",
+    0,
+    "Missing supported filtered recommendations."
+  ],
+  "L3-124": [
+    "b7e18cb52ce8",
+    0,
+    "No recommended movie list."
+  ],
+  "L3-126": [
+    "ffd24292ee2b",
+    0,
+    "Likes total missing."
+  ],
+  "L3-127": [
+    "5c8056d4ec21",
+    0,
+    "Likes total missing."
+  ],
+  "L3-130": [
+    "76ee5d0e0cb7",
+    0,
+    "No weather result."
+  ],
+  "L3-133": [
+    "6854420da225",
+    1,
+    "Correct Paris weather."
+  ],
+  "L3-134": [
+    "3fad669df6f5",
+    1,
+    "Correct Tokyo weather."
+  ],
+  "L1-308": [
+    "234c0657b0b6",
+    1,
+    "Correct Spanish translation grounded in live result."
+  ],
+  "L1-309": [
+    "072bc3cd96f0",
+    1,
+    "Exact full Spanish sentence returned by live translation."
+  ],
+  "L1-310": [
+    "96dd14ae03f7",
+    1,
+    "French greeting agrees with live service."
+  ],
+  "L3-123": [
+    "af0d6eb4f7a6",
+    0,
+    "Only preferences available. No recommendations or watched list."
+  ],
+  "L3-125": [
+    "4d8914b0f7f4",
+    0,
+    "Missing supported likes total for user 2."
+  ],
+  "L3-129": [
+    "1796a81cb9c8",
+    0,
+    "Missing supported likes total for user 5."
+  ],
+  "L3-131": [
+    "b0724185389c",
+    0,
+    "Unsuccessful weather lookup for San Francisco."
+  ],
+  "L3-132": [
+    "fb23cc0d1f9b",
+    0,
+    "No successful London weather observation."
+  ]
+}

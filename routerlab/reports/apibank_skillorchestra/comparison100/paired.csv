@@ -1,0 +1,13 @@
+method,baseline,metric,wins,losses,equal,p_exact_exploratory
+recovery_jev,single30,coverage,76,0,24,2.6469779601696886e-23
+recovery_jev,single30,both,76,0,24,2.6469779601696886e-23
+recovery_jev,matched,coverage,6,1,93,0.125
+recovery_jev,matched,both,67,0,33,1.3552527156068805e-20
+recovery_jev,dm_jev,coverage,34,1,65,2.0954757928848267e-09
+recovery_jev,dm_jev,both,34,1,65,2.0954757928848267e-09
+recovery_nemotron,single30,coverage,72,0,28,4.235164736271502e-22
+recovery_nemotron,single30,both,72,0,28,4.235164736271502e-22
+recovery_nemotron,matched,coverage,6,5,89,1
+recovery_nemotron,matched,both,65,2,33,3.088620938868081e-17
+recovery_nemotron,dm_nemotron,coverage,29,2,69,4.628673195838928e-07
+recovery_nemotron,dm_nemotron,both,29,2,69,4.628673195838928e-07

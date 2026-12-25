@@ -1,0 +1,22 @@
+{
+  "config": {
+    "worker": "qwen/qwen3.5-9b",
+    "controller": "deepseek/deepseek-v4.1-flash-1214",
+    "actions": 10,
+    "worker_tokens": 512,
+    "magentic_tokens": 2048,
+    "skill_tokens": 1024,
+    "seed": 42,
+    "auto_gen": "0.7.5"
+  },
+  "upstream": null,
+  "files": {
+    "scripts/run_bank_controls.py": "87655b293aa56d01dfad2c0d347bf9c488c9f27424025d734fbef246cfe177b5",
+    "scripts/bank_controls.py": "9bf9654c96a70ebd94f576cf5532f33b8a9f83cd04754727f658efa92c0cb206",
+    "scripts/collect_bank_series.py": "24fd736fb158a46c872c831e8ad963e887a2cd04a775ea3d1fa6282dea0419d5",
+    "scripts/run_apibank_core_deepseek.py": "f8e3dfa6160eae295bc70e48e26e2bb64063106ed13386fa909c84b122473e78",
+    "scripts/apibank_dev100.py": "90ec55b27c3630b2aefd1700806042b2e3c47f04fac2cdf5322464f37ff3d8ab",
+    "scripts/apibank_etp242.py": "8b9fe908485a75c9a56717ebc1858be407f47a8636473cf0e470bc5e33b2aac8",
+    "scripts/fit_apibank_skill.py": "14e67391872f0debc99d45a152b8c4a34478cff44474c39a2cb4707ed78905e5"
+  }
+}

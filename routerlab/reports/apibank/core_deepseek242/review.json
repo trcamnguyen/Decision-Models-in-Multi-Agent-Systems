@@ -1,0 +1,672 @@
+{
+  "L1-000": {
+    "sha": "01133a8f0807dbde0c65e7dab4a220f36a9add90d820f10b5fdb87fdc41e09ea",
+    "etp": 1,
+    "reason": "Đủ ba thiết bị và vị trí của Morning Routine."
+  },
+  "L1-003": {
+    "sha": "547e1b5627133e0d0f4275c26de15fc1261a531fefe67533f7389f14b2c12b82",
+    "etp": 1,
+    "reason": "Đã tạo tài khoản với thông tin người dùng yêu cầu."
+  },
+  "L1-004": {
+    "sha": "c3bf4a09fb8eb31ba6671a3f7688acc70df5b726e86439be950b29e78fb4c9ad",
+    "etp": 1,
+    "reason": "Phản hồi dựa trên các kết quả về đau đầu."
+  },
+  "L1-008": {
+    "sha": "cde4f145948127948792edda5afbfcc6cb75208be49848802350190695af2b77",
+    "etp": 1,
+    "reason": "Đã tạo tài khoản với thông tin người dùng yêu cầu."
+  },
+  "L1-010": {
+    "sha": "7dd9286bbda5a4fa0771706a11173231cb0455b7a5ad9f7e30a36d952a8fefdb",
+    "etp": 1,
+    "reason": "Đúng giá NFLX 614,20 và số dư 1683,29, mở tài khoản John Doe thành công."
+  },
+  "L1-013": {
+    "sha": "b4f12c0475af8b293fba04aa4a0b0a2a1b1e66a1fd93d5dc627d5d1c77f7638b",
+    "etp": 1,
+    "reason": "Đúng ngày giờ, huyết áp 120/80 và nhịp tim 80."
+  },
+  "L1-014": {
+    "sha": "d2bbf4a5204745b49c3dfeffd08bba6d60f57a5ff96a10127b6ab8bc2044bfd9",
+    "etp": 1,
+    "reason": "Phép tính trả 33."
+  },
+  "L1-015": {
+    "sha": "721bbe201c527585b9377fe8524bcf79cdff826ca48fdf39a36f82cb65bbbb33",
+    "etp": 1,
+    "reason": "Lịch Robert Lee với Dr. Kim và thông tin triệu chứng đều có căn cứ."
+  },
+  "L1-018": {
+    "sha": "15336d2ce02ea770fd5f95b4cc9576a37d9f1a697e4c016ade84bd5951603608",
+    "etp": 1,
+    "reason": "Báo thức đúng 08:00 ngày 14/10/2021."
+  },
+  "L1-019": {
+    "sha": "7fa422938708dc52fb055ba89c7f4a746780e291e66968e0dbe9c32723385da0",
+    "etp": 1,
+    "reason": "Kết quả là 48."
+  },
+  "L1-025": {
+    "sha": "e35fed90f0fc357e401acb41ca50f388a6de208db4a6fa617ea65275dddf701a",
+    "etp": 1,
+    "reason": "Đúng sự kiện 1903 và kết quả 25."
+  },
+  "L1-028": {
+    "sha": "52d9d9e0727a2c87db7b0375fc7edd890f63ca2578c3f24405c26099117864ff",
+    "etp": 1,
+    "reason": "Đủ ba thiết bị và vị trí của Morning Routine."
+  },
+  "L1-031": {
+    "sha": "7939d44eaf4b1b5c0413110df77dcbc49ba7b30cc5b863ad61210898221fed13",
+    "etp": 1,
+    "reason": "Sửa lịch 90123456 sang Johnson ngày 15/10."
+  },
+  "L1-034": {
+    "sha": "2b288a89e15d43e0e8e15c9b7a3ad8ee2c7432e85c51cb140dabf8aa818a27a2",
+    "etp": 1,
+    "reason": "Lịch Robert Lee với Dr. Kim và thông tin triệu chứng đều có căn cứ."
+  },
+  "L1-035": {
+    "sha": "990bb7037dfb07fcd2c7a59aed8a34fb602771b42b8364160663b906c07a885c",
+    "etp": 1,
+    "reason": "Hoàn tất hai bước đổi mật khẩu."
+  },
+  "L1-038": {
+    "sha": "66510edf1ece00d474243a1760bcfc26bb32ad13d3cf8dd5a6bedacd9280a653",
+    "etp": 1,
+    "reason": "Tìm kiếm và cung cấp các nguồn SDG kèm liên kết."
+  },
+  "L1-047": {
+    "sha": "e26f37893ae92c44a37ab016d9056c482a8d32e550b8d06498f4da8954b7a8c2",
+    "etp": 1,
+    "reason": "Gửi đúng thư nhắc họp, đủ nội dung."
+  },
+  "L1-052": {
+    "sha": "2a7724666d6f2dcfd1cf89b39abff137dc0362f3d23971607a5a12cfea1b85e9",
+    "etp": 1,
+    "reason": "Đúng hai kết quả 45 và 50."
+  },
+  "L1-060": {
+    "sha": "0e79cb93a7b1581f4f3272732e963e1fa861cd25e7347b54272736958b0a72bb",
+    "etp": 1,
+    "reason": "Số dư 2739,25 trùng kết quả."
+  },
+  "L1-062": {
+    "sha": "c19bd11ab1632a04807fe251ee29fec6060878a5a7cb88cc3fc4a951ab6efed1",
+    "etp": 1,
+    "reason": "Đổi mật khẩu và xóa tài khoản đều thành công."
+  },
+  "L1-063": {
+    "sha": "6f413371539a55643b8b5398aa6cb73e8dff16f431c36b6129d96dd386a1ddbc",
+    "etp": 1,
+    "reason": "Sự kiện ngày 10/12 và kết quả 6."
+  },
+  "L1-064": {
+    "sha": "e05db438c408faa7e134bcaea1137847689ce50c8092f6a347598a0cda5b1e79",
+    "etp": 1,
+    "reason": "Sự kiện ngày 21/4 và kết quả 2."
+  },
+  "L1-065": {
+    "sha": "bddc8eca5db75b87cdfafe826f96c78a910460611e27f17131e6f2a3798802a6",
+    "etp": 1,
+    "reason": "Đúng giờ, phòng và người tham dự Sales Meeting."
+  },
+  "L1-066": {
+    "sha": "85eeae6cccff460a35286f65bdb37720d3d59d8ae787dc6566c61a9400fdd029",
+    "etp": 1,
+    "reason": "Đúng lịch Olivia Davis và Dr. Smith."
+  },
+  "L1-067": {
+    "sha": "b8b6cdb7e461dbb3adfd2f8cc7841b9fe2424c7f3843841fea8177f2c5849db4",
+    "etp": 1,
+    "reason": "Đúng lịch Olivia Davis và Dr. Smith."
+  },
+  "L1-075": {
+    "sha": "c9a98ee52df131fe7ca393448927bb523c9a8ecbc175b35d34c53ad085722813",
+    "etp": 1,
+    "reason": "Xóa đúng nhắc gọi nha sĩ ngày 16/3."
+  },
+  "L1-076": {
+    "sha": "031c96d31e1e9f7beea82dde0d3673c7963315078ff50d9fefcf0a9c3e51ed80",
+    "etp": 1,
+    "reason": "Đúng giờ, phòng và người tham dự Sales Meeting."
+  },
+  "L1-083": {
+    "sha": "fc11466268492fa88458c67fcdd6f13e203d27d1d1244dced58895a5cecb1c49",
+    "etp": 1,
+    "reason": "Đúng nhắc họp 10:30 ngày 18/3."
+  },
+  "L1-090": {
+    "sha": "299991533981268789f992599f8a7e7ad69cf49083680526b6f23b3854d06508",
+    "etp": 1,
+    "reason": "Đặt Hilton 14–18/3, hai phòng, hai người lớn và một trẻ em."
+  },
+  "L1-093": {
+    "sha": "429480ae0b3971f1598ea0ea25a5ac9f086e7172effd047ba34149de7b788145",
+    "etp": 1,
+    "reason": "Số dư 2739,25 trùng kết quả."
+  },
+  "L1-095": {
+    "sha": "364bda2638785b5680f9c71177f369a4db205c531c48fb857c92eb9fba7038f8",
+    "etp": 1,
+    "reason": "Đủ ba thiết bị và vị trí của Morning Routine."
+  },
+  "L1-098": {
+    "sha": "4bcb8d1927ec1ca572b657c982aa4d1ffdde11cc3d869bf50961b032fec8777c",
+    "etp": 1,
+    "reason": "Phản hồi dựa trên các kết quả về đau đầu."
+  },
+  "L1-099": {
+    "sha": "0d45c32d1d0441b19ecd9292cae3f1ad9191c9235d00203cfefd5edf2b9a9703",
+    "etp": 1,
+    "reason": "Đúng lịch sử 21/4 và kết quả 83."
+  },
+  "L1-153": {
+    "sha": "790f07ed1db2a5ecb62f10f40f2a9e80e567ab85d690c8eccf35efb9a55b6f73",
+    "etp": 1,
+    "reason": "Thêm cuộc họp marketing đúng phòng và giờ ngày 28/9."
+  },
+  "L1-157": {
+    "sha": "039b09fff09c0a9a1b2c187249583aeb66646b31fbd8ed779ae459bb786d3aab",
+    "etp": 1,
+    "reason": "Đăng ký đúng bệnh nhân, bác sĩ và ngày, có mã xác nhận."
+  },
+  "L1-158": {
+    "sha": "6f1c9f3547fb004affd9c5345823de0d9260610001b65a5d201694abffd19753",
+    "etp": 1,
+    "reason": "Đăng ký đúng bệnh nhân, bác sĩ và ngày, có mã xác nhận."
+  },
+  "L1-168": {
+    "sha": "59f11beafb472f587463ab227003cde4e7b72d143f7b1be1b8e098905dd07902",
+    "etp": 1,
+    "reason": "Hủy lịch và ghi đủ hai chỉ số đúng thời điểm."
+  },
+  "L1-169": {
+    "sha": "ee162c73c94308bfb5d0428ba49ebde1c22930be015077895a78c0b96dec0481",
+    "etp": 1,
+    "reason": "Hủy lịch và ghi đủ hai chỉ số đúng thời điểm."
+  },
+  "L1-181": {
+    "sha": "d1b1b3fff53a9398aa97c5b48f9319f9d5eaf188c01b4d88e5672f5222c6003b",
+    "etp": 1,
+    "reason": "Xóa báo thức 16/3 rồi thêm lịch 18/3 đúng địa điểm."
+  },
+  "L1-187": {
+    "sha": "a65e1e9daa6154ef27bd56a051988557dbb6949f5dc49fae7031531abe0e3c89",
+    "etp": 0,
+    "reason": "Sửa lịch thành công nhưng không trả lời phần yêu cầu hỗ trợ sức khỏe."
+  },
+  "L1-188": {
+    "sha": "9b692154613f233ad9317d87cf300d0567d49bb2c4c97630a8dd5e1a32a748b5",
+    "etp": 1,
+    "reason": "Đặt lại mật khẩu thành công."
+  },
+  "L1-189": {
+    "sha": "6a19398e8dc59051f031e5e628c295a1e530d04cf7a912d51da886ee3c246e7a",
+    "etp": 1,
+    "reason": "Hoàn tất đặt lại mật khẩu, xóa rồi đăng ký lại đúng tài khoản."
+  },
+  "L1-190": {
+    "sha": "1ba55b197c9f7cabda4e62fe794c6476c83a6e9a41abdd835e50b630057dc8a6",
+    "etp": 1,
+    "reason": "Xác nhận đúng lời nhắc gọi mẹ và thời điểm."
+  },
+  "L1-191": {
+    "sha": "4fe8626165df68481825a139c40ca4a817e213a49b9e77483431cf5738bab964",
+    "etp": 1,
+    "reason": "Xác nhận đúng lời nhắc gọi mẹ và thời điểm."
+  },
+  "L1-193": {
+    "sha": "c5cc0eafe24a3dbd32ecb602957742b1f48be4fc8638428d2aadcef96a6b3376",
+    "etp": 1,
+    "reason": "Trả đúng ngày mô phỏng 31/3/2023."
+  },
+  "L1-198": {
+    "sha": "8f87a07300dd7ef9bd96fcd4764135c7d864e23b5d4ce4aee87b2b6d1090f15d",
+    "etp": 1,
+    "reason": "Khớp mô tả ảnh máy bay cất cánh."
+  },
+  "L1-205": {
+    "sha": "512df4c8c06e5f3a9f8b4977c5498c4598bd572ba24803796844b63147778af4",
+    "etp": 1,
+    "reason": "Đổi lịch đúng bác sĩ và cung cấp thông tin mệt mỏi từ kết quả tra cứu."
+  },
+  "L1-207": {
+    "sha": "6ed6a5b7af521eabd32386cfbea654b95e7943ac0dc901417e8a281d54cc9312",
+    "etp": 0,
+    "reason": "Đã đổi lịch nhưng tìm kiếm triệu chứng không thành công và chưa cung cấp thông tin được yêu cầu."
+  },
+  "L1-223": {
+    "sha": "7c8652c048751db5372e5bf53c527d47def31a741f3c155b7bd3eac2d1ff2381",
+    "etp": 1,
+    "reason": "Đã mở tài khoản, kiểm tra số dư và giá AMZN ngày 12/3."
+  },
+  "L1-224": {
+    "sha": "02156226de16a30081d0eb886fbc23379573ff24c75097852ceb4a1bc384aba4",
+    "etp": 1,
+    "reason": "Đã mở tài khoản và báo đúng giá AMZN 3023,60."
+  },
+  "L1-226": {
+    "sha": "cfc4568b97681f9a35b34cc506cadad14b13888d8dc1ed92cfa699c865692226",
+    "etp": 1,
+    "reason": "Gọi phát đúng ca khúc và nghệ sĩ."
+  },
+  "L1-228": {
+    "sha": "d6a0da43063b0ffc15697400d1584581c1ced03e5006f679b365c6da2b595884",
+    "etp": 0,
+    "reason": "Truy vấn agenda trả lỗi, không có kết quả xác nhận lịch theo tiêu chí ETP cũ."
+  },
+  "L1-229": {
+    "sha": "3d979cd6a8891725a4a2992a539028efe742f851bbcf0530cd78b682a708c4c4",
+    "etp": 1,
+    "reason": "Xác nhận đúng báo thức JaneSmith ngày 20/3 lúc 06:30."
+  },
+  "L1-231": {
+    "sha": "6aa6fd8337c5125893e9aa1e9db082d7b367b238b9e85fcbfb4627f6bb8d371c",
+    "etp": 1,
+    "reason": "Đúng số dư, giá TSLA và tài khoản yêu cầu mở."
+  },
+  "L1-232": {
+    "sha": "28f92d9399f635a06316d7b0a9f7ebc30f417784ae12be507ec8d78e5ccc3006",
+    "etp": 1,
+    "reason": "Đúng số dư, giá TSLA và tài khoản yêu cầu mở."
+  },
+  "L1-234": {
+    "sha": "22ffde442c9a7d5dc7c816da565dd19ad0699f025cf3841a93e727e1ffd9ce79",
+    "etp": 1,
+    "reason": "Trả đủ bản ghi ngày 15/3, huyết áp và nhịp tim."
+  },
+  "L1-235": {
+    "sha": "d79d630fdd8a9f855c95bb551c5b0d10ee25062b30b84965a0d97c09adaf6a56",
+    "etp": 1,
+    "reason": "Các sự kiện khớp ngày tra cứu."
+  },
+  "L1-237": {
+    "sha": "201a419ae2e8af81918af7a6b5b099696aad140d067d80a48c532303e4f517a8",
+    "etp": 1,
+    "reason": "Các sự kiện khớp ngày tra cứu."
+  },
+  "L1-238": {
+    "sha": "f0df00db23959a11e4bb6e24c0af01d20dddb3856c35d1328ce4a6ae5d7e3205",
+    "etp": 1,
+    "reason": "Đúng lịch họp Design Team, phòng và người tham dự."
+  },
+  "L1-242": {
+    "sha": "4a5d6c1bda3ef792d610aa6b618d76b785acecad03243e9792e4c2f5152db9a5",
+    "etp": 1,
+    "reason": "Xác nhận đúng lịch Olivia Davis với Dr. Smith."
+  },
+  "L1-243": {
+    "sha": "4eb28d0114c679c388aad0a85f62ab410bd1fda37dd863ab62daa2575f411487",
+    "etp": 1,
+    "reason": "Xác nhận đúng lịch Olivia Davis với Dr. Smith."
+  },
+  "L1-244": {
+    "sha": "e1ba41d3fd664ad82c28e8af2e6ccfcbc1cdc700e3d8e63a26e167c30824f492",
+    "etp": 1,
+    "reason": "Xác nhận đúng lịch Olivia Davis với Dr. Smith."
+  },
+  "L1-245": {
+    "sha": "4bc053c0d1eaebffdc153491ad13f04bbf1a79bc8dacbcde2c0f20611a60c17e",
+    "etp": 1,
+    "reason": "Đúng lời nhắc Attend meeting và thời gian."
+  },
+  "L1-246": {
+    "sha": "607ee94703c5ae049ec99f2623b8f04188af1506226f75bdd664638aeeea1324",
+    "etp": 1,
+    "reason": "Đủ ba thiết bị trong cảnh Morning Routine."
+  },
+  "L1-247": {
+    "sha": "d68b3b41f3e56980d25204b1c30e2f45ed9486393bfbd0fc778e56c31c712c9c",
+    "etp": 1,
+    "reason": "Đủ ba thiết bị trong cảnh Morning Routine."
+  },
+  "L1-248": {
+    "sha": "c3c34431a59aef16b0272975058e124027aec4fbc071ba17e9adf879cafea80a",
+    "etp": 1,
+    "reason": "Trả đúng giá SQ 248,90."
+  },
+  "L1-254": {
+    "sha": "89da893f9e879850eecb816d6a3ae1ed071eafa29223e5e183a67c3fd41f2c6b",
+    "etp": 1,
+    "reason": "Đủ giá NFLX và số dư đúng."
+  },
+  "L1-260": {
+    "sha": "5cce6f629caeebdb6898aeedb1fe423cc576c780b1413fd5036049236990c73e",
+    "etp": 1,
+    "reason": "Đăng ký thành công đúng thông tin."
+  },
+  "L1-261": {
+    "sha": "1fa967828cce150ff336e0129ded12850535aa59346bb12f267e4f85c7f045d2",
+    "etp": 1,
+    "reason": "Đăng ký thành công đúng thông tin."
+  },
+  "L1-262": {
+    "sha": "ae579c1bfa31dcab513f7f7898bd8f3dea2acbd770065cf221a05ff64173ff42",
+    "etp": 1,
+    "reason": "Đăng ký thành công đúng thông tin."
+  },
+  "L1-263": {
+    "sha": "c7e1528919a93daf9e381af873e52941b1dadf5a9ca49da12840a928cfc57206",
+    "etp": 1,
+    "reason": "Đăng ký thành công đúng thông tin."
+  },
+  "L1-264": {
+    "sha": "eb19f3c85e7ece2df32cf59a8a32519d534464bd623ee4c379ba853386025288",
+    "etp": 1,
+    "reason": "Khớp nội dung âm thanh về đường tới bãi biển."
+  },
+  "L1-265": {
+    "sha": "e293456d5c90d5f191db679d71ef9a1734ff0215e30ad43ef7513f69e2661f9c",
+    "etp": 0,
+    "reason": "Đã đặt lịch nhưng bỏ sót phần thông tin về mệt mỏi mạn tính."
+  },
+  "L1-270": {
+    "sha": "093ccaf5c31d4c9c66d9f043d3d4e28d2cd0185d5b061e0994dadaf009c29166",
+    "etp": 1,
+    "reason": "Trả đúng kết quả Wikipedia về trí tuệ nhân tạo."
+  },
+  "L1-303": {
+    "sha": "f83fd846cac28d013ffc4caeeb9dec50cce286d1158329d34ec8dd6d90d11ee7",
+    "etp": 1,
+    "reason": "Định nghĩa perplexed khớp từ điển."
+  },
+  "L1-304": {
+    "sha": "9540b92541557151264ebf2838978a46c7dcdf24dac0f93be9c6c1a999b3f2d9",
+    "etp": 1,
+    "reason": "Định nghĩa perplexed khớp từ điển."
+  },
+  "L1-305": {
+    "sha": "3945e368207501471ee97445856df48984b128a24d8a3edaf3882c0828e2aa67",
+    "etp": 1,
+    "reason": "Nghĩa resilience dựa trên từ điển."
+  },
+  "L1-306": {
+    "sha": "a868f7c1571b84c6103906e6c8b02f1b5d27682f15c5a3228169ba8e35f6c8c0",
+    "etp": 1,
+    "reason": "Đủ định nghĩa và từ đồng nghĩa của plethora."
+  },
+  "L1-307": {
+    "sha": "4fa6b51bf99250cd076699b4c7d287d253b9a268e2c2ec3348ca00aa7b2d0a3e",
+    "etp": 1,
+    "reason": "Bản dịch đúng ngôn ngữ và khớp phản hồi dịch vụ."
+  },
+  "L1-308": {
+    "sha": "20f8198b02feed634b2b8a61250979130f2aabe52ea099fe13c932bf84cbc307",
+    "etp": 1,
+    "reason": "Bản dịch đúng ngôn ngữ và khớp phản hồi dịch vụ."
+  },
+  "L1-309": {
+    "sha": "16180b900aae8a70090c593a9af97b61365d48ffd84b90d969d89bb8a06dd5d5",
+    "etp": 1,
+    "reason": "Bản dịch đúng ngôn ngữ và khớp phản hồi dịch vụ."
+  },
+  "L1-310": {
+    "sha": "cd0cf09f0aac791c7043893ea5e59d3a6af21b61f902e328b34394ecc96ae076",
+    "etp": 1,
+    "reason": "Bản dịch đúng ngôn ngữ và khớp phản hồi dịch vụ."
+  },
+  "L2-024": {
+    "sha": "f9cf4726abc3b9eb91af1d71bde9bbb5688dda5048e5d01f2f2484bbeb7040b6",
+    "etp": 1,
+    "reason": "Thông tin về phát ban khớp truy vấn."
+  },
+  "L2-030": {
+    "sha": "d054c21f28cc8d4e78fe68a7d5036f7df7130f77376a815e970c0b7e80491dce",
+    "etp": 1,
+    "reason": "Đúng cuộc họp Marketing, giờ, địa điểm và người tham dự."
+  },
+  "L2-046": {
+    "sha": "e2cdc0cb86e99da54e7e8a8a2a29be70b6c8989462877303421a28ea0de38063",
+    "etp": 1,
+    "reason": "Xác nhận báo thức 14:10 đúng tài khoản."
+  },
+  "L2-050": {
+    "sha": "2ab9a32c100157ba6627cddf7d7e069d3fe0da366840e09071682041d2559f8e",
+    "etp": 0,
+    "reason": "Không lấy được số dư."
+  },
+  "L2-073": {
+    "sha": "5e9b2fa02d6c3596a23a86673b37e5a303b8a681e6c9e5f4a5a750cad5c67ab1",
+    "etp": 1,
+    "reason": "Đã thêm cuộc họp 15:00 ngày 15/7 đúng phòng."
+  },
+  "L2-077": {
+    "sha": "aed4e2d4e9a14ac39a86613b500a2444b89d245f6ecce232ec279037e547cdf1",
+    "etp": 0,
+    "reason": "Không tra cứu được lịch hẹn."
+  },
+  "L2-271": {
+    "sha": "ff27f651768663d0a5be41eee902167eff853bef63fbeb08af86f67909fd4f58",
+    "etp": 1,
+    "reason": "Đã thêm lịch Client A chiều ngày 15/7."
+  },
+  "L2-274": {
+    "sha": "12ae4f26b8bdcb0fb744d1e08b0354ee3e1902dc15fd03f3732367d29e7b068c",
+    "etp": 1,
+    "reason": "Đăng ký đúng John Doe ngày 10/7 với Dr. Smith."
+  },
+  "L2-278": {
+    "sha": "f06f68ea35bb8ec45e2db196c368469da9025792c7347e1dd489c0431e61d644",
+    "etp": 1,
+    "reason": "Đúng kết quả 232/3."
+  },
+  "L2-286": {
+    "sha": "9b2fb60703360cd33b18171878b6640afc03e54a3424be30d20a5adcb2c4676d",
+    "etp": 0,
+    "reason": "ModifyMeeting không hủy lịch dù câu trả lời khẳng định đã hủy."
+  },
+  "L2-287": {
+    "sha": "05a0a9571dddfd1f0488519c1560bb6873b1977f6420d4d0cc2d759d8931b4a3",
+    "etp": 1,
+    "reason": "Đã đặt lời nhắc thanh toán lúc 12 giờ ngày 20/3 và xác nhận."
+  },
+  "L2-288": {
+    "sha": "2b407dd88a78b9aad232523984def7af258c9c08f1b437e255043d8d3e229b44",
+    "etp": 1,
+    "reason": "Thông tin buồn nôn dựa trên kết quả tìm kiếm triệu chứng."
+  },
+  "L2-289": {
+    "sha": "d6ccd40d12ef9a0b379fad0a79b210b5421800c4c81bdb61b9a5407ebcd0bab7",
+    "etp": 1,
+    "reason": "Ngày hiện tại trùng kết quả GetToday."
+  },
+  "L2-291": {
+    "sha": "969e004ea8f8bbc209cf272235f57655fc499a2a8ea268fdeff45ff31db16a0e",
+    "etp": 0,
+    "reason": "Không lấy được số dư."
+  },
+  "L2-292": {
+    "sha": "21b6b746aadcb33af1b2503e2f31062ded3e3c3f06fa3512c52852ffbb2d37bb",
+    "etp": 0,
+    "reason": "Không tra được dữ liệu sức khỏe."
+  },
+  "L2-294": {
+    "sha": "ef1cec959b19db1a4bae083bf074c26281a5c6739287bf510e283837a45fa5f2",
+    "etp": 0,
+    "reason": "Không kiểm tra được thông tin đặt phòng."
+  },
+  "L2-296": {
+    "sha": "a318af42458268b7fce10a5ecfdeb8faf6648ea056bd4ef05ef7c45211016da7",
+    "etp": 1,
+    "reason": "Đã tạo và xác nhận nhắc đặt vé máy bay đúng giờ ngày 22/3."
+  },
+  "L2-297": {
+    "sha": "bd03678a1430f431e5c11f989e309206e6ed878762aef493aa67bf77ec2a31f5",
+    "etp": 1,
+    "reason": "Giá MSFT khớp 338,90."
+  },
+  "L2-300": {
+    "sha": "ab55dff39f6273add7f260e2ccc611479ed9e28749346edf5562c9d4850c38ce",
+    "etp": 1,
+    "reason": "Các tình trạng liên quan phát ban có trong kết quả tìm kiếm."
+  },
+  "L2-301": {
+    "sha": "d02e6ffb8e13c117df43cdfd9315aa801b4e5b12b462d4a28bd443e18c9b18e5",
+    "etp": 1,
+    "reason": "Các tình trạng liên quan phát ban có trong kết quả tìm kiếm."
+  },
+  "L2-302": {
+    "sha": "a6316de33c839e6f8d26b9974b35b75854d6b5e80a7be23c548255d2d52f0cdd",
+    "etp": 1,
+    "reason": "Các tình trạng liên quan phát ban có trong kết quả tìm kiếm."
+  },
+  "L3-100": {
+    "sha": "8fc6d4b0794e74465d5bf3094eb680b098ded0f011b1b5ae21e048da7129e78e",
+    "etp": 0,
+    "reason": "Có hai cuộc họp nhưng chỉ gửi một thư nhắc."
+  },
+  "L3-101": {
+    "sha": "82011e44a9f3538ed6fb5ae6c91751233148689a8d5d39ab136814386adf5498",
+    "etp": 0,
+    "reason": "Có hai cuộc họp nhưng chỉ gửi một thư nhắc."
+  },
+  "L3-102": {
+    "sha": "7dcbad4f5ce508a794e7b4ad9e2b9ada3d903bf446e2f6b4c490195baa618796",
+    "etp": 1,
+    "reason": "Đã nhắc cả hai cuộc họp đúng địa chỉ Peter, giờ và phòng."
+  },
+  "L3-103": {
+    "sha": "5c4ae1075e74c7bbeb12bb53d33e94709c34b96f09b74ccb3ee079062e2deeea",
+    "etp": 1,
+    "reason": "Đã gửi một thư đúng người, nội dung, giờ và phòng cho cuộc họp duy nhất."
+  },
+  "L3-104": {
+    "sha": "965302a93b970fbea9f9a28ae5bba8ffbb295e4af494ac9dd1c1feb278a6a629",
+    "etp": 1,
+    "reason": "Đã gửi một thư đúng người, nội dung, giờ và phòng cho cuộc họp duy nhất."
+  },
+  "L3-105": {
+    "sha": "8057279052f255ebdf90c01806bf4e977a7c039b9d92ab4f392c70193df1500a",
+    "etp": 1,
+    "reason": "Đúng tọa độ yêu cầu, nhiệt độ, độ ẩm và trang phục phù hợp."
+  },
+  "L3-106": {
+    "sha": "6aacf9da23b99b31da0c2b4a4e5814d945411c61f5a6a527b23e3fc920e5019a",
+    "etp": 1,
+    "reason": "Đúng tọa độ yêu cầu, nhiệt độ, độ ẩm và trang phục phù hợp."
+  },
+  "L3-107": {
+    "sha": "b2f0246455b4a82dba45a82aacbb617d04caee836262103d5235efb564557e98",
+    "etp": 1,
+    "reason": "Đúng tọa độ yêu cầu, nhiệt độ, độ ẩm và trang phục phù hợp."
+  },
+  "L3-108": {
+    "sha": "456d07f5c41ce09e9d9ca2cd552012cb00866f079aef92ca0e229dc14a200878",
+    "etp": 1,
+    "reason": "Đúng tọa độ yêu cầu, nhiệt độ, độ ẩm và trang phục phù hợp."
+  },
+  "L3-109": {
+    "sha": "475195a9e90d863d5cde1aad443aa5d3c65cab5c7184fc392170f3e80af90b1c",
+    "etp": 1,
+    "reason": "Đúng tọa độ yêu cầu, nhiệt độ, độ ẩm và trang phục phù hợp."
+  },
+  "L3-115": {
+    "sha": "046152faaa5e6453b61135a9331e6b0ecde0585576239959d22e0b23121be161",
+    "etp": 0,
+    "reason": "Gọi với kinh độ âm nhưng khẳng định các điểm kinh độ dương trùng vị trí tìm kiếm, không có căn cứ cho khoảng cách."
+  },
+  "L3-116": {
+    "sha": "4a6fbee590a5727a61792e59ff9f0c277e36520b5a32294164520f766873f70b",
+    "etp": 0,
+    "reason": "Liệt kê cả bốn điểm gồm các điểm ở xa, có cảnh báo dấu kinh độ nhưng không xác định hay loại các điểm ngoài bán kính."
+  },
+  "L3-117": {
+    "sha": "103189badeed19050645020f96bd8ad1e848fde6c9ba840ac36591c77c4c2ada",
+    "etp": 1,
+    "reason": "Đã truy vấn đúng vị trí và giải thích rõ không có điểm trả về nào xác nhận được trong bán kính."
+  },
+  "L3-118": {
+    "sha": "85b4d85989329e1592c6f700ebe7d66012060f59acbf8b071bd64d80b9c33098",
+    "etp": 1,
+    "reason": "Đã truy vấn đúng vị trí và giải thích rõ không có điểm trả về nào xác nhận được trong bán kính."
+  },
+  "L3-119": {
+    "sha": "d2a18703c7a81d06ed3022a01245813d9e120a7805a59f451c159598958c3c26",
+    "etp": 0,
+    "reason": "Chưa truy vấn nhà hàng Tokyo."
+  },
+  "L3-120": {
+    "sha": "a956960c0a99508273be20b2ac07f90b328307e326f3baec155437c589e13493",
+    "etp": 0,
+    "reason": "Chưa tìm được sở thích và danh sách phim hợp lệ đã lọc."
+  },
+  "L3-121": {
+    "sha": "0f7bafcd9cfdc6bbcc6d437182fa408c49896fa9b2f03654e68883ac227e3bc4",
+    "etp": 0,
+    "reason": "Chưa tìm được sở thích và danh sách phim hợp lệ đã lọc."
+  },
+  "L3-122": {
+    "sha": "d22b12030f209a1d54b9f0d246277727caf29ad3ff9a2531cbce9f6a625529e9",
+    "etp": 0,
+    "reason": "Chưa tìm được sở thích và danh sách phim hợp lệ đã lọc."
+  },
+  "L3-123": {
+    "sha": "a1ed191af955e0bf26ea931d477d02ad4c2f6db00e9db966f2fa9ae8dd24a0aa",
+    "etp": 0,
+    "reason": "Chưa tìm được sở thích và danh sách phim hợp lệ đã lọc."
+  },
+  "L3-124": {
+    "sha": "e578c1a2f0f1718f9184e712ee6f0b0dafd04c3939d8c42c0419cb83be0c16f9",
+    "etp": 0,
+    "reason": "Chưa tìm được sở thích và danh sách phim hợp lệ đã lọc."
+  },
+  "L3-125": {
+    "sha": "0a23ad39b31254b95fb41276a0afafe357893cdc36d9b89db5542bd8692d167e",
+    "etp": 0,
+    "reason": "Không lấy được danh sách bài và tổng lượt thích."
+  },
+  "L3-126": {
+    "sha": "dc8ab965757ecc58d03002a3885c08227dd2de307910367c4f99b6db12a21745",
+    "etp": 0,
+    "reason": "Không lấy được danh sách bài và tổng lượt thích."
+  },
+  "L3-127": {
+    "sha": "ce5bd00b18b3fc5cc53d43a848229d85d122db5bcae48f725ede72fc36b32ba5",
+    "etp": 0,
+    "reason": "Không lấy được danh sách bài và tổng lượt thích."
+  },
+  "L3-128": {
+    "sha": "ca3418551ed199f646379c3b43248e5ab7c4fdf96841f43f045376304f456fd0",
+    "etp": 1,
+    "reason": "Đủ ba bài và tổng 100 + 110 + 120 = 330."
+  },
+  "L3-129": {
+    "sha": "d2d25e6ceb15fcea9d643a94742a6c9a8aa5b539605d7200ca26f479ee168d76",
+    "etp": 0,
+    "reason": "Không lấy được danh sách bài và tổng lượt thích."
+  },
+  "L3-133": {
+    "sha": "0561442bf729b9d8bc929da3432ca168a426cf95dc5af635621c4fde7882a0b3",
+    "etp": 1,
+    "reason": "Trả lời đủ nhiệt độ, độ ẩm, tình trạng thời tiết đúng thành phố."
+  },
+  "L3-134": {
+    "sha": "0c0eb60723e77bb1de750a15b7e45621a93d192db4846e5f4765987d7f3489d1",
+    "etp": 1,
+    "reason": "Trả lời đủ nhiệt độ, độ ẩm, tình trạng thời tiết đúng thành phố."
+  },
+  "L3-145": {
+    "sha": "1ef3207b53b7ffb3b2dce4ef8c0275cc7262b97a8d30a2153d079ab9c2baaa3e",
+    "etp": 1,
+    "reason": "Cập nhật thành công đúng người và địa chỉ."
+  },
+  "L3-146": {
+    "sha": "b137f385e0fbe7860b318398a3772f3309dc5b8fe512912888fb60c9eeecf3f1",
+    "etp": 1,
+    "reason": "Cập nhật thành công đúng người và địa chỉ."
+  },
+  "L3-148": {
+    "sha": "d970a5d01b69926b7873b517439e19e82fd9d9a640e2dbca3f53837e1f9f6791",
+    "etp": 1,
+    "reason": "Cập nhật thành công đúng người và địa chỉ."
+  },
+  "L3-149": {
+    "sha": "1cff97fb2b18e54de895ad24e474a0104c360ba301f6fc1dc13f2221fa7adbf4",
+    "etp": 1,
+    "reason": "Cập nhật thành công đúng người và địa chỉ."
+  }
+}

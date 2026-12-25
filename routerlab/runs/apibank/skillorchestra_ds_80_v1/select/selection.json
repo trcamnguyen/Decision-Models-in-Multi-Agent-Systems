@@ -1,0 +1,58 @@
+{
+  "validation": [
+    "T1-3282",
+    "T1-3463",
+    "T1-3606",
+    "T1-3682",
+    "T1-3756",
+    "T1-4138",
+    "T1-4719",
+    "T1-5350",
+    "T1-5439",
+    "T1-5442",
+    "T1-5597",
+    "T1-6059",
+    "T1-6069",
+    "T2-6434",
+    "T2-6575",
+    "T2-8377",
+    "T3-1006",
+    "T3-1162",
+    "T3-1176",
+    "T3-1210"
+  ],
+  "parent": "e67f5007d69328221ff58954c7b64dcf7e4cab8fa581e025241f872fe7ba5436",
+  "selected": "act1_answer1_search1_verify1",
+  "scores": [
+    {
+      "name": "act1_answer1_search1_verify1",
+      "accuracy": 0.75,
+      "avg_cost": 0.00036038415,
+      "num_skills": 15,
+      "granularity": "depth_map",
+      "score": 0.749963961585,
+      "details": {}
+    },
+    {
+      "name": "act2_answer1_search2_verify1",
+      "accuracy": 0.75,
+      "avg_cost": 0.000429615775,
+      "num_skills": 26,
+      "granularity": "depth_map",
+      "score": 0.7499570384225,
+      "details": {}
+    },
+    {
+      "name": "full",
+      "accuracy": 0.7,
+      "avg_cost": 0.0006103363500000001,
+      "num_skills": 39,
+      "granularity": "leaf",
+      "score": 0.699938966365,
+      "details": {}
+    }
+  ],
+  "frontier": [
+    "act1_answer1_search1_verify1"
+  ]
+}

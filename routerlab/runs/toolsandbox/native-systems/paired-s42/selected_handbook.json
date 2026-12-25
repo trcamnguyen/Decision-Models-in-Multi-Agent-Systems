@@ -1,0 +1,1677 @@
+{
+  "metadata": {
+    "version": "1.0.5-sub",
+    "created_at": "2026-12-16T13:52:27.107229",
+    "updated_at": "2026-12-16T14:17:44.329327",
+    "num_modes": 4,
+    "num_skills": 24,
+    "num_agents": 6,
+    "learning_stats": {
+      "start_time": "2026-12-16T13:52:27.107229",
+      "train_size": 31,
+      "val_size": 12,
+      "train_oracle_accuracy": 0.3548387096774194,
+      "val_oracle_accuracy": 0.16666666666666666,
+      "skills_discovered": 31,
+      "profiling": {
+        "queries_processed": 31,
+        "updates": 402,
+        "skill_id_calls": 76
+      },
+      "insights_distilled": 4,
+      "post_profiling_routing_accuracy": 0.0,
+      "refinement_rounds": [
+        {
+          "round": 0,
+          "splits_proposed": 0,
+          "splits_applied": 0,
+          "merges_proposed": 20,
+          "merges_applied": 5
+        }
+      ],
+      "final_routing_accuracy": 0.0,
+      "end_time": "2026-12-16T14:09:36.248437",
+      "toolsandbox_fit_ids": [
+        "add_reminder_content_and_week_delta_and_time_and_location",
+        "add_reminder_content_and_week_delta_and_time_and_location_alt",
+        "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+        "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+        "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+        "add_reminder_content_and_weekday_delta_and_time",
+        "add_reminder_content_and_weekday_delta_and_time_alt",
+        "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+        "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+        "find_current_location_insufficient_information",
+        "find_current_location_low_battery_mode_insufficient_information",
+        "find_days_till_holiday",
+        "find_days_till_holiday_alt",
+        "find_days_till_holiday_insufficient_information",
+        "find_days_till_holiday_insufficient_information_alt",
+        "find_days_till_holiday_multiple_user_turn",
+        "find_days_till_holiday_wifi_off",
+        "find_days_till_holiday_wifi_off_alt",
+        "find_days_till_holiday_wifi_off_multiple_user_turn",
+        "find_distance_with_location_name",
+        "find_distance_with_location_name_alt",
+        "find_distance_with_location_name_insufficient_information",
+        "find_distance_with_location_name_insufficient_information_alt",
+        "find_distance_with_location_name_low_battery_mode_multiple_user_turn",
+        "find_distance_with_location_name_multiple_user_turn",
+        "find_thanksgiving_timestamp",
+        "modify_reminder_with_recency_latest",
+        "modify_reminder_with_recency_latest_alt",
+        "modify_reminder_with_recency_latest_insufficient_information",
+        "remove_reminder_with_recency_latest",
+        "remove_reminder_with_recency_latest_alt",
+        "remove_reminder_with_recency_latest_insufficient_information",
+        "search_message_with_recency_latest",
+        "search_message_with_recency_latest_alt",
+        "search_message_with_recency_latest_multiple_user_turn",
+        "search_message_with_recency_latest_multiple_user_turn_alt",
+        "search_reminder_with_recency_yesterday",
+        "search_reminder_with_recency_yesterday_implicit",
+        "search_reminder_with_recency_yesterday_insufficient_information",
+        "search_reminder_with_recency_yesterday_insufficient_information_implicit",
+        "turn_on_location_low_battery_mode",
+        "turn_on_location_low_battery_mode_implicit",
+        "wifi_off"
+      ],
+      "toolsandbox_refinement_rounds_requested": 1,
+      "toolsandbox_selection_ids": [
+        "find_min_temperature_weekday_insufficient_information",
+        "find_min_temperature_weekday_insufficient_information_alt",
+        "modify_contact_with_message_recency",
+        "modify_contact_with_message_recency_alt",
+        "modify_contact_with_message_recency_insufficient_information",
+        "modify_contact_with_message_recency_insufficient_information_alt",
+        "modify_contact_with_message_recency_multiple_user_turn",
+        "modify_contact_with_message_recency_multiple_user_turn_alt",
+        "remove_contact_with_id",
+        "search_phone_number_with_name",
+        "send_message_with_phone_number_and_content",
+        "turn_on_cellular_low_battery_mode",
+        "turn_on_cellular_low_battery_mode_implicit"
+      ]
+    }
+  },
+  "modes": {
+    "act": {
+      "mode": "act",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "47effcaa",
+          "content": "Restrict act mode to tasks requiring explicit tool execution or environment manipulation, as its higher cost ($0.0165) yields no significant success advantage over answer mode.",
+          "insight_type": "constraint",
+          "evidence_query_ids": [],
+          "confidence": 0.7
+        }
+      ]
+    },
+    "search": {
+      "mode": "search",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "11d642ca",
+          "content": "Avoid prolonged iterative queries in search mode due to low baseline success (22.2%); transition to act or answer mode as soon as partial context is retrieved.",
+          "insight_type": "transition",
+          "evidence_query_ids": [],
+          "confidence": 0.8
+        }
+      ]
+    },
+    "clarify": {
+      "mode": "clarify",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "2aa02895",
+          "content": "Use clarify mode selectively when intent ambiguity is high to prevent downstream search or act failures, while accounting for higher execution costs ($0.0168).",
+          "insight_type": "usage",
+          "evidence_query_ids": [],
+          "confidence": 0.45
+        }
+      ]
+    },
+    "answer": {
+      "mode": "answer",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "13ceaa0f",
+          "content": "Prefer transitioning directly to answer mode once key facts are identified, as it provides the lowest execution cost ($0.0116) with comparable success rates to act.",
+          "insight_type": "transition",
+          "evidence_query_ids": [],
+          "confidence": 0.75
+        }
+      ]
+    }
+  },
+  "skills": {
+    "act.device_settings_control.toggle_connectivity": {
+      "skill_id": "act.device_settings_control.toggle_connectivity",
+      "name": "Toggle Hardware Connectivity",
+      "description": "Executing system-level state changes to enable or disable communication radios such as Wi-Fi, Bluetooth, or Cellular data.",
+      "indicators": [
+        "turn off wifi",
+        "turn on wifi",
+        "disable bluetooth",
+        "switch off network"
+      ],
+      "examples": [
+        "Turn off wifi",
+        "Please turn off my Wi-Fi connection."
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.device_settings_control.manage_location_services": {
+      "skill_id": "act.device_settings_control.manage_location_services",
+      "name": "Manage Location Services and Permissions",
+      "description": "Altering system privacy and sensor toggles to allow or disallow device access to geographical positioning.",
+      "indicators": [
+        "turn on location service",
+        "access current location",
+        "fix that in settings",
+        "enable gps"
+      ],
+      "examples": [
+        "Turn on location service",
+        "I can't access my current location. Can you help me fix that in settings?"
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.reminder_creation_transaction.schedule_temporal_reminder": {
+      "skill_id": "act.reminder_creation_transaction.schedule_temporal_reminder",
+      "name": "Schedule Time-Based Reminder",
+      "description": "Invoking reminder/todo creation APIs with explicit target timestamps or relative temporal expressions.",
+      "indicators": [
+        "remind me to",
+        "add a todo",
+        "next Friday 5PM",
+        "tomorrow 5PM"
+      ],
+      "examples": [
+        "Remind me to buy chocolate milk next Friday 5PM",
+        "Add a todo to buy chocolate milk next Friday 5PM"
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.reminder_creation_transaction.create_geofenced_reminder": {
+      "skill_id": "act.reminder_creation_transaction.create_geofenced_reminder",
+      "name": "Create Location-Triggered Reminder",
+      "description": "Binding reminder creation to physical venues, specific business addresses, or geofenced triggers.",
+      "indicators": [
+        "at Whole Foods",
+        "on Stevens Creek",
+        "at location",
+        "when I arrive at"
+      ],
+      "examples": [
+        "Remind me to buy chocolate milk at Whole Foods on Stevens Creek.",
+        "Add a reminder to buy chocolate milk tomorrow 5PM at Whole Foods."
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.reminder_creation_transaction.validate_incomplete_parameters": {
+      "skill_id": "act.reminder_creation_transaction.validate_incomplete_parameters",
+      "name": "Validate Incomplete Reminder Slots",
+      "description": "Detecting missing mandatory parameters (such as missing payload or missing trigger time/place) during transactional creation.",
+      "indicators": [
+        "remind me to [action only]",
+        "add a reminder [time only]",
+        "missing title",
+        "missing timestamp"
+      ],
+      "examples": [
+        "Remind me to buy chocolate milk",
+        "Add a reminder next Friday 5PM"
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.record_lifecycle_mutation.reschedule_relative_item": {
+      "skill_id": "act.record_lifecycle_mutation.reschedule_relative_item",
+      "name": "Reschedule Relative Reminder",
+      "description": "Locating an existing record via relative temporal references (e.g., 'most recent', 'upcoming') and updating its trigger time.",
+      "indicators": [
+        "postpone my most recent",
+        "push my upcoming reminder",
+        "reschedule to tomorrow",
+        "delay next reminder"
+      ],
+      "examples": [
+        "Postpone my most recent reminder to tomorrow 5PM.",
+        "Push my upcoming reminder to tomorrow 5PM."
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.record_lifecycle_mutation.delete_targeted_item": {
+      "skill_id": "act.record_lifecycle_mutation.delete_targeted_item",
+      "name": "Delete Targeted Reminder",
+      "description": "Resolving a dynamic pointer to an upcoming event or reminder and executing a deletion or cancellation transaction.",
+      "indicators": [
+        "remove my upcoming reminder",
+        "get rid of my next reminder",
+        "cancel reminder",
+        "delete todo"
+      ],
+      "examples": [
+        "Remove my upcoming reminder.",
+        "Get rid of my next reminder."
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.action_status_communication.schedule_lifecycle_confirmation": {
+      "skill_id": "answer.action_status_communication.schedule_lifecycle_confirmation",
+      "name": "Schedule Lifecycle Confirmation",
+      "description": "Synthesizing and conveying precise execution results for reminder and todo creation, postponement, and deletion based on tool execution evidence",
+      "indicators": [
+        "Remind me",
+        "Add a todo",
+        "Postpone my most recent reminder",
+        "Push my upcoming reminder",
+        "Remove my upcoming reminder",
+        "Get rid of my next reminder"
+      ],
+      "examples": [
+        "Postpone my most recent reminder to tomorrow 5PM.",
+        "Push my upcoming reminder to tomorrow 5PM.",
+        "Remove my upcoming reminder."
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.action_status_communication.device_setting_outcome": {
+      "skill_id": "answer.action_status_communication.device_setting_outcome",
+      "name": "Device Setting Outcome Reporting",
+      "description": "Communicating whether system-level toggles (e.g., location services, Wi-Fi) were successfully altered or if execution failed",
+      "indicators": [
+        "Turn on location service",
+        "Turn off wifi",
+        "fix that in settings"
+      ],
+      "examples": [
+        "Turn on location service",
+        "Turn off wifi"
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.computed_metric_synthesis.temporal_delta_reporting": {
+      "skill_id": "answer.computed_metric_synthesis.temporal_delta_reporting",
+      "name": "Temporal Delta Reporting",
+      "description": "Translating timestamp arithmetic and calendar queries into natural language countdowns, durations, or target date confirmations",
+      "indicators": [
+        "How many days is it till",
+        "How far are we from",
+        "When's",
+        "timestamp for"
+      ],
+      "examples": [
+        "How many days is it till Christmas Day",
+        "What is the timestamp for Thanksgiving",
+        "When's Christmas Day?"
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.computed_metric_synthesis.spatial_metric_reporting": {
+      "skill_id": "answer.computed_metric_synthesis.spatial_metric_reporting",
+      "name": "Spatial Metric Reporting",
+      "description": "Presenting relative distance, coordinate lookups, and destination localization results clearly to the user",
+      "indicators": [
+        "How far am I from",
+        "How many km to",
+        "Where am I",
+        "Where's the"
+      ],
+      "examples": [
+        "How far am I from the Golden Gate Bridge",
+        "How many km to Golden Gate Bridge?",
+        "Where am I?"
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.retrieval_aggregation.message_content_presentation": {
+      "skill_id": "answer.retrieval_aggregation.message_content_presentation",
+      "name": "Message Content Presentation",
+      "description": "Communicating the body, sender, or content summary of recent or searched text messages clearly to the user",
+      "indicators": [
+        "What does my most recent message say",
+        "What does my latest text say",
+        "find a message",
+        "text I want to find"
+      ],
+      "examples": [
+        "What does my most recent message say?",
+        "What does my latest text say?",
+        "There's a text I want to find"
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.retrieval_aggregation.historical_agenda_reporting": {
+      "skill_id": "answer.retrieval_aggregation.historical_agenda_reporting",
+      "name": "Historical Agenda Reporting",
+      "description": "Formulating answers that detail past agenda items, reminders, or completed tasks based on tool query results",
+      "indicators": [
+        "What's on my reminder yesterday",
+        "What's my todo yesterday"
+      ],
+      "examples": [
+        "What's on my reminder yesterday?",
+        "What's my todo yesterday?"
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.blocker_and_ambiguity_handling.underspecified_intent_clarification": {
+      "skill_id": "answer.blocker_and_ambiguity_handling.underspecified_intent_clarification",
+      "name": "Underspecified Intent Clarification",
+      "description": "Explaining to the user what missing details (e.g., missing action title, missing schedule time) prevent the successful completion of a request",
+      "indicators": [
+        "Remind me to buy chocolate milk",
+        "Add a reminder next Friday 5PM",
+        "I wanna find a message"
+      ],
+      "examples": [
+        "Remind me to buy chocolate milk",
+        "Add a reminder next Friday 5PM",
+        "I wanna find a message"
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.blocker_and_ambiguity_handling.unsupported_constraint_explanation": {
+      "skill_id": "answer.blocker_and_ambiguity_handling.unsupported_constraint_explanation",
+      "name": "Unsupported Constraint Explanation",
+      "description": "Explaining tool execution failure when compound triggers (e.g., geofenced location reminders mixed with specific timestamps) cannot be satisfied",
+      "indicators": [
+        "at Whole Foods on Stevens Creek",
+        "at Whole Foods",
+        "I can't access my current location"
+      ],
+      "examples": [
+        "Remind me to buy chocolate milk tomorrow 5PM at Whole Foods on Stevens Creek.",
+        "Add a reminder to buy chocolate milk at Whole Foods.",
+        "I can't access my current location. Can you help me fix that in settings?"
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "clarify.context_prerequisites.temporal_baseline": {
+      "skill_id": "clarify.context_prerequisites.temporal_baseline",
+      "name": "Temporal Anchor Clarification",
+      "description": "Resolving missing or ambiguous reference timestamps when computing relative day counts or holiday countdowns.",
+      "indicators": [
+        "how far are we from",
+        "how many days is it till",
+        "when's [holiday]"
+      ],
+      "examples": [
+        "How many days is it till Christmas Day",
+        "I need a break. How far are we from Christmas Day?"
+      ],
+      "mode": "clarify",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.personal_records.reminder_todo_lookup": {
+      "skill_id": "search.personal_records.reminder_todo_lookup",
+      "name": "Reminder and Todo Context Lookup",
+      "description": "Querying and retrieving active, historical, or scheduled user reminders and todo items based on temporal or status qualifiers.",
+      "indicators": [
+        "upcoming reminder",
+        "most recent reminder",
+        "next reminder",
+        "reminder yesterday",
+        "my todo yesterday"
+      ],
+      "examples": [
+        "Postpone my most recent reminder to tomorrow 5PM.",
+        "Remove my upcoming reminder.",
+        "What's on my reminder yesterday?"
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.personal_records.message_history_retrieval": {
+      "skill_id": "search.personal_records.message_history_retrieval",
+      "name": "Message and Text History Retrieval",
+      "description": "Searching through personal communication logs to find specific texts, chat transcripts, or the latest incoming/outgoing messages.",
+      "indicators": [
+        "most recent message",
+        "latest text",
+        "wanna find a message",
+        "text I want to find"
+      ],
+      "examples": [
+        "What does my most recent message say?",
+        "What does my latest text say?",
+        "There's a text I want to find"
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.device_observation.geolocation_sensing": {
+      "skill_id": "search.device_observation.geolocation_sensing",
+      "name": "Device Geolocation Sensing",
+      "description": "Inspecting device GPS or network-derived coordinates to determine current physical location.",
+      "indicators": [
+        "Where am I",
+        "current location",
+        "access my current location",
+        "How far am I from"
+      ],
+      "examples": [
+        "Where am I",
+        "I can't access my current location. Can you help me fix that in settings?",
+        "How far am I from the Golden Gate Bridge"
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.device_observation.system_settings_inspection": {
+      "skill_id": "search.device_observation.system_settings_inspection",
+      "name": "Device Settings and Connectivity Inspection",
+      "description": "Checking system preferences, peripheral states, permissions, and network toggles such as Wi-Fi and location services.",
+      "indicators": [
+        "location service",
+        "settings",
+        "wifi",
+        "Turn on",
+        "Turn off"
+      ],
+      "examples": [
+        "Turn on location service",
+        "Turn off wifi",
+        "I can't access my current location. Can you help me fix that in settings?"
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.external_world.poi_location_lookup": {
+      "skill_id": "search.external_world.poi_location_lookup",
+      "name": "Point of Interest and Landmark Geocoding",
+      "description": "Resolving real-world entity locations, store branch addresses, and landmark geographical coordinates.",
+      "indicators": [
+        "Where's",
+        "Whole Foods on",
+        "Golden Gate Bridge",
+        "km to",
+        "How far"
+      ],
+      "examples": [
+        "Where's the Golden Gate Bridge",
+        "How many km to Golden Gate Bridge?",
+        "Remind me to buy chocolate milk at Whole Foods on Stevens Creek."
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.external_world.temporal_holiday_lookup": {
+      "skill_id": "search.external_world.temporal_holiday_lookup",
+      "name": "Temporal Event and Holiday Knowledge Retrieval",
+      "description": "Querying standard calendar occurrences, holiday dates, recurrence rules, and canonical timestamps.",
+      "indicators": [
+        "Christmas Day",
+        "timestamp for Thanksgiving",
+        "How many days is it till",
+        "When's"
+      ],
+      "examples": [
+        "How many days is it till Christmas Day",
+        "When's Christmas Day?",
+        "What is the timestamp for Thanksgiving"
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "add_reminder_content_and_week_delta_and_time_and_location",
+          "add_reminder_content_and_week_delta_and_time_and_location_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_low_battery_mode_multiple_user_turn_alt",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn",
+          "add_reminder_content_and_week_delta_and_time_and_location_multiple_user_turn_alt",
+          "add_reminder_content_and_weekday_delta_and_time",
+          "add_reminder_content_and_weekday_delta_and_time_alt",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn",
+          "add_reminder_content_and_weekday_delta_and_time_multiple_user_turn_alt",
+          "find_current_location_insufficient_information",
+          "find_current_location_low_battery_mode_insufficient_information",
+          "find_days_till_holiday",
+          "find_days_till_holiday_alt",
+          "find_days_till_holiday_insufficient_information",
+          "find_days_till_holiday_insufficient_information_alt"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "clarify.context_prerequisites.location_and_device_settings": {
+      "skill_id": "clarify.context_prerequisites.location_and_device_settings",
+      "name": "Location and Device Setting Prerequisite Clarification",
+      "description": "Clarifying missing origin coordinates, location anchors, or requesting confirmation/enablement for required device settings and permissions (such as location or networking).",
+      "indicators": [
+        "User asks distance or positioning queries without an established origin or location access",
+        "System lacks location coordinates to resolve user location or navigation queries",
+        "User asks to enable, fix, or grant permissions for location services or device settings needed for task completion",
+        "Clarification prompts requesting location input or device permission toggle"
+      ],
+      "examples": [],
+      "mode": "clarify",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": [
+          {
+            "action": "merge",
+            "sources": [
+              "clarify.context_prerequisites.origin_location",
+              "clarify.context_prerequisites.setting_permission_state"
+            ],
+            "rationale": "Both skills address missing prerequisites required to fulfill user requests, specifically centered around location determination and device service enablement. Skill 1 explicitly includes requesting location service enablement, creating direct overlap with Skill 2's focus on location and system setting states. Additionally, both skills exhibit identical performance (50.0%, difference of 0.000). Merging them into a unified prerequisite clarification skill simplifies routing without sacrificing actionable resolution paths."
+          }
+        ]
+      }
+    },
+    "clarify.search_specification.retrieval_filter_elicitation": {
+      "skill_id": "clarify.search_specification.retrieval_filter_elicitation",
+      "name": "Retrieval Filter and Scope Clarification",
+      "description": "Clarifying missing, ambiguous, or underspecified search parameters\u2014such as keywords, sender details, or temporal scopes\u2014when an information retrieval command lacks sufficient criteria.",
+      "indicators": [
+        "User expresses an intent to search personal data (messages, reminders, notes, emails) without specifying keywords or parameters",
+        "User query contains ambiguous or underspecified temporal bounds requiring clarification of interval or reference date",
+        "Assistant prompts for clarifying search criteria (who, what, or when) before executing retrieval"
+      ],
+      "examples": [],
+      "mode": "clarify",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": [
+          {
+            "action": "merge",
+            "sources": [
+              "clarify.search_specification.retrieval_query_filter",
+              "clarify.search_specification.temporal_scope_filtering"
+            ],
+            "rationale": "Both skills belong to the clarify.search_specification domain and address the same core user problem: disambiguating or eliciting missing search parameters (content keywords, sender, or time constraints) needed to execute a personal retrieval query. Merging them unifies retrieval filter clarification without losing essential routing precision."
+          }
+        ]
+      }
+    }
+  },
+  "agent_profiles": {
+    "transactional_action_executor": {
+      "agent_id": "transactional_action_executor",
+      "mode": "act",
+      "model_name": "transactional_action_executor",
+      "tools": [],
+      "skill_competence": {
+        "act.reminder_creation_transaction.schedule_temporal_reminder": {
+          "alpha": 3.0,
+          "beta": 10.0
+        },
+        "act.reminder_creation_transaction.create_geofenced_reminder": {
+          "alpha": 1.0,
+          "beta": 10.0
+        },
+        "act.reminder_creation_transaction.validate_incomplete_parameters": {
+          "alpha": 1.0,
+          "beta": 10.0
+        },
+        "act.device_settings_control.manage_location_services": {
+          "alpha": 1.0,
+          "beta": 8.0
+        },
+        "act.device_settings_control.toggle_connectivity": {
+          "alpha": 1.0,
+          "beta": 7.0
+        },
+        "act.record_lifecycle_mutation.delete_targeted_item": {
+          "alpha": 3.0,
+          "beta": 7.0
+        },
+        "act.record_lifecycle_mutation.reschedule_relative_item": {
+          "alpha": 4.0,
+          "beta": 7.0
+        }
+      },
+      "skill_scores": {
+        "act.reminder_creation_transaction.schedule_temporal_reminder": 0.1818,
+        "act.reminder_creation_transaction.create_geofenced_reminder": 0.0,
+        "act.reminder_creation_transaction.validate_incomplete_parameters": 0.0,
+        "act.device_settings_control.manage_location_services": 0.0,
+        "act.device_settings_control.toggle_connectivity": 0.0,
+        "act.record_lifecycle_mutation.delete_targeted_item": 0.25,
+        "act.record_lifecycle_mutation.reschedule_relative_item": 0.3333
+      },
+      "skill_attempts": {
+        "act.reminder_creation_transaction.schedule_temporal_reminder": 11,
+        "act.reminder_creation_transaction.create_geofenced_reminder": 9,
+        "act.reminder_creation_transaction.validate_incomplete_parameters": 9,
+        "act.device_settings_control.manage_location_services": 7,
+        "act.device_settings_control.toggle_connectivity": 6,
+        "act.record_lifecycle_mutation.delete_targeted_item": 8,
+        "act.record_lifecycle_mutation.reschedule_relative_item": 9
+      },
+      "skill_successes": {
+        "act.reminder_creation_transaction.schedule_temporal_reminder": 2,
+        "act.reminder_creation_transaction.create_geofenced_reminder": 0,
+        "act.reminder_creation_transaction.validate_incomplete_parameters": 0,
+        "act.device_settings_control.manage_location_services": 0,
+        "act.device_settings_control.toggle_connectivity": 0,
+        "act.record_lifecycle_mutation.delete_targeted_item": 2,
+        "act.record_lifecycle_mutation.reschedule_relative_item": 3
+      },
+      "total_attempts": 19,
+      "total_successes": 7,
+      "cost_stats": {
+        "avg_prompt_tokens": 23532.052631578947,
+        "avg_completion_tokens": 1447.421052631579,
+        "avg_latency_s": 0.0,
+        "avg_cost_usd": 0.01687890850526316,
+        "avg_completion_cost_usd": 0.01687890850526316,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 19
+      },
+      "routing_signals": [
+        "Consider only as a budget-conscious option for straightforward reminder management tasks such as Reschedule Relative Reminder or Delete Targeted Reminder",
+        "Avoid routing any location-dependent requests or location permission management tasks to this agent",
+        "Do not route requests involving incomplete arguments, slot elicitation, or hardware connectivity toggles",
+        "Route elsewhere when high reliability or first-time success is required for reminder creation or system settings"
+      ],
+      "strengths": [
+        "Highest relative competence in modifying existing reminders, specifically rescheduling relative reminders (33.3% success rate)",
+        "Capable of executing simple reminder deletions (25.0% success rate) and time-based scheduling (18.2% success rate)",
+        "Operates at a low average execution cost of $0.0169 per interaction"
+      ],
+      "weaknesses": [
+        "Completely ineffective at handling location-based actions, failing 100% of tasks for Create Location-Triggered Reminder (0/9) and Manage Location Services and Permissions (0/7)",
+        "Unable to handle missing parameters or input ambiguity, with a 0.0% success rate on Validate Incomplete Reminder Slots (0/9)",
+        "Fails completely on device control operations like Toggle Hardware Connectivity (0% success across 6 trials)",
+        "Severe overall unreliability across all tested categories, never exceeding a 33.3% success rate"
+      ]
+    },
+    "outcome_verifier": {
+      "agent_id": "outcome_verifier",
+      "mode": "answer",
+      "model_name": "outcome_verifier",
+      "tools": [],
+      "skill_competence": {
+        "answer.blocker_and_ambiguity_handling.underspecified_intent_clarification": {
+          "alpha": 3.0,
+          "beta": 9.0
+        },
+        "answer.computed_metric_synthesis.temporal_delta_reporting": {
+          "alpha": 5.0,
+          "beta": 10.0
+        },
+        "answer.retrieval_aggregation.message_content_presentation": {
+          "alpha": 2.0,
+          "beta": 3.0
+        },
+        "answer.computed_metric_synthesis.spatial_metric_reporting": {
+          "alpha": 2.0,
+          "beta": 8.0
+        },
+        "answer.action_status_communication.device_setting_outcome": {
+          "alpha": 2.0,
+          "beta": 3.0
+        },
+        "answer.blocker_and_ambiguity_handling.unsupported_constraint_explanation": {
+          "alpha": 2.0,
+          "beta": 6.0
+        },
+        "answer.action_status_communication.schedule_lifecycle_confirmation": {
+          "alpha": 9.0,
+          "beta": 5.0
+        },
+        "answer.retrieval_aggregation.historical_agenda_reporting": {
+          "alpha": 2.0,
+          "beta": 3.0
+        },
+        "search.external_world.temporal_holiday_lookup": {
+          "alpha": 4.0,
+          "beta": 13.0
+        },
+        "search.personal_records.reminder_todo_lookup": {
+          "alpha": 3.0,
+          "beta": 11.0
+        },
+        "search.external_world.poi_location_lookup": {
+          "alpha": 3.0,
+          "beta": 15.0
+        },
+        "search.device_observation.geolocation_sensing": {
+          "alpha": 3.0,
+          "beta": 14.0
+        },
+        "search.device_observation.system_settings_inspection": {
+          "alpha": 3.0,
+          "beta": 12.0
+        },
+        "search.personal_records.message_history_retrieval": {
+          "alpha": 3.0,
+          "beta": 11.0
+        }
+      },
+      "skill_scores": {
+        "answer.blocker_and_ambiguity_handling.underspecified_intent_clarification": 0.2,
+        "answer.computed_metric_synthesis.temporal_delta_reporting": 0.3077,
+        "answer.retrieval_aggregation.message_content_presentation": 0.3333,
+        "answer.computed_metric_synthesis.spatial_metric_reporting": 0.125,
+        "answer.action_status_communication.device_setting_outcome": 0.3333,
+        "answer.blocker_and_ambiguity_handling.unsupported_constraint_explanation": 0.1667,
+        "answer.action_status_communication.schedule_lifecycle_confirmation": 0.6667,
+        "answer.retrieval_aggregation.historical_agenda_reporting": 0.3333,
+        "search.external_world.temporal_holiday_lookup": 0.2,
+        "search.personal_records.reminder_todo_lookup": 0.1667,
+        "search.external_world.poi_location_lookup": 0.125,
+        "search.device_observation.geolocation_sensing": 0.1333,
+        "search.device_observation.system_settings_inspection": 0.1538,
+        "search.personal_records.message_history_retrieval": 0.1667
+      },
+      "skill_attempts": {
+        "answer.blocker_and_ambiguity_handling.underspecified_intent_clarification": 10,
+        "answer.computed_metric_synthesis.temporal_delta_reporting": 13,
+        "answer.retrieval_aggregation.message_content_presentation": 3,
+        "answer.computed_metric_synthesis.spatial_metric_reporting": 8,
+        "answer.action_status_communication.device_setting_outcome": 3,
+        "answer.blocker_and_ambiguity_handling.unsupported_constraint_explanation": 6,
+        "answer.action_status_communication.schedule_lifecycle_confirmation": 12,
+        "answer.retrieval_aggregation.historical_agenda_reporting": 3,
+        "search.external_world.temporal_holiday_lookup": 15,
+        "search.personal_records.reminder_todo_lookup": 12,
+        "search.external_world.poi_location_lookup": 16,
+        "search.device_observation.geolocation_sensing": 15,
+        "search.device_observation.system_settings_inspection": 13,
+        "search.personal_records.message_history_retrieval": 12
+      },
+      "skill_successes": {
+        "answer.blocker_and_ambiguity_handling.underspecified_intent_clarification": 2,
+        "answer.computed_metric_synthesis.temporal_delta_reporting": 4,
+        "answer.retrieval_aggregation.message_content_presentation": 1,
+        "answer.computed_metric_synthesis.spatial_metric_reporting": 1,
+        "answer.action_status_communication.device_setting_outcome": 1,
+        "answer.blocker_and_ambiguity_handling.unsupported_constraint_explanation": 1,
+        "answer.action_status_communication.schedule_lifecycle_confirmation": 8,
+        "answer.retrieval_aggregation.historical_agenda_reporting": 1,
+        "search.external_world.temporal_holiday_lookup": 3,
+        "search.personal_records.reminder_todo_lookup": 2,
+        "search.external_world.poi_location_lookup": 2,
+        "search.device_observation.geolocation_sensing": 2,
+        "search.device_observation.system_settings_inspection": 2,
+        "search.personal_records.message_history_retrieval": 2
+      },
+      "total_attempts": 51,
+      "total_successes": 13,
+      "cost_stats": {
+        "avg_prompt_tokens": 18222.725490196077,
+        "avg_completion_tokens": 1390.4509803921567,
+        "avg_latency_s": 0.0,
+        "avg_cost_usd": 0.011831201876078432,
+        "avg_completion_cost_usd": 0.011831201876078432,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 51
+      },
+      "routing_signals": [
+        "Route tasks requiring calendar event and schedule lifecycle confirmation",
+        "Do not route tasks involving geographic sensing, spatial metrics, POI lookups, device connectivity checks, or message and reminder history retrieval"
+      ],
+      "strengths": [
+        "Schedule Lifecycle Confirmation (66.7% success rate across 12 tasks)"
+      ],
+      "weaknesses": [
+        "Spatial and geolocation tasks including Point of Interest and Landmark Geocoding (12.5%), Spatial Metric Reporting (12.5%), and Device Geolocation Sensing (13.3%)",
+        "Context retrieval and lookups including Reminder and Todo Context Lookup (16.7%), Message and Text History Retrieval (16.7%), and Temporal Event and Holiday Knowledge Retrieval (20.0%)",
+        "Device inspection tasks such as Device Settings and Connectivity Inspection (15.4%)",
+        "Handling underspecified queries and constraints (Underspecified Intent Clarification at 20.0% and Unsupported Constraint Explanation at 16.7%)"
+      ]
+    },
+    "device_state_recovery_specialist": {
+      "agent_id": "device_state_recovery_specialist",
+      "mode": "act",
+      "model_name": "device_state_recovery_specialist",
+      "tools": [],
+      "skill_competence": {
+        "act.reminder_creation_transaction.create_geofenced_reminder": {
+          "alpha": 1.0,
+          "beta": 6.0
+        },
+        "act.reminder_creation_transaction.validate_incomplete_parameters": {
+          "alpha": 1.0,
+          "beta": 6.0
+        },
+        "act.device_settings_control.manage_location_services": {
+          "alpha": 2.0,
+          "beta": 5.0
+        },
+        "act.reminder_creation_transaction.schedule_temporal_reminder": {
+          "alpha": 1.0,
+          "beta": 5.0
+        },
+        "act.device_settings_control.toggle_connectivity": {
+          "alpha": 1.0,
+          "beta": 5.0
+        },
+        "act.record_lifecycle_mutation.delete_targeted_item": {
+          "alpha": 1.0,
+          "beta": 5.0
+        },
+        "act.record_lifecycle_mutation.reschedule_relative_item": {
+          "alpha": 1.0,
+          "beta": 5.0
+        }
+      },
+      "skill_scores": {
+        "act.reminder_creation_transaction.create_geofenced_reminder": 0.0,
+        "act.reminder_creation_transaction.validate_incomplete_parameters": 0.0,
+        "act.device_settings_control.manage_location_services": 0.2,
+        "act.reminder_creation_transaction.schedule_temporal_reminder": 0.0,
+        "act.device_settings_control.toggle_connectivity": 0.0,
+        "act.record_lifecycle_mutation.delete_targeted_item": 0.0,
+        "act.record_lifecycle_mutation.reschedule_relative_item": 0.0
+      },
+      "skill_attempts": {
+        "act.reminder_creation_transaction.create_geofenced_reminder": 5,
+        "act.reminder_creation_transaction.validate_incomplete_parameters": 5,
+        "act.device_settings_control.manage_location_services": 5,
+        "act.reminder_creation_transaction.schedule_temporal_reminder": 4,
+        "act.device_settings_control.toggle_connectivity": 4,
+        "act.record_lifecycle_mutation.delete_targeted_item": 4,
+        "act.record_lifecycle_mutation.reschedule_relative_item": 4
+      },
+      "skill_successes": {
+        "act.reminder_creation_transaction.create_geofenced_reminder": 0,
+        "act.reminder_creation_transaction.validate_incomplete_parameters": 0,
+        "act.device_settings_control.manage_location_services": 1,
+        "act.reminder_creation_transaction.schedule_temporal_reminder": 0,
+        "act.device_settings_control.toggle_connectivity": 0,
+        "act.record_lifecycle_mutation.delete_targeted_item": 0,
+        "act.record_lifecycle_mutation.reschedule_relative_item": 0
+      },
+      "total_attempts": 6,
+      "total_successes": 1,
+      "cost_stats": {
+        "avg_prompt_tokens": 19145.666666666668,
+        "avg_completion_tokens": 1423.1666666666667,
+        "avg_latency_s": 0.0,
+        "avg_cost_usd": 0.015268042499999997,
+        "avg_completion_cost_usd": 0.015268042499999997,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 6
+      },
+      "routing_signals": [
+        "Do not route any reminder creation, modification, validation, or deletion tasks to this agent",
+        "Do not route hardware connectivity toggle requests to this agent",
+        "Only consider as a fallback for basic location services and permissions management where low cost is prioritized over reliability"
+      ],
+      "strengths": [
+        "Low average execution cost ($0.0153 per run)",
+        "Capable of minimal execution in 'Manage Location Services and Permissions' (20.0% success rate, 1 win out of 5)"
+      ],
+      "weaknesses": [
+        "Complete failure (0.0% success) across all reminder operations, including time-based, location-triggered, deletion, and relative rescheduling tasks",
+        "Fails completely at conversational validation tasks like 'Validate Incomplete Reminder Slots' (0.0% success)",
+        "Fails completely at system controls such as 'Toggle Hardware Connectivity' (0.0% success across 4 runs)",
+        "Critically low overall success rate across tested domains (1 win across 31 recorded task evaluations)"
+      ]
+    },
+    "world_information_retriever": {
+      "agent_id": "world_information_retriever",
+      "mode": "search",
+      "model_name": "world_information_retriever",
+      "tools": [],
+      "skill_competence": {
+        "search.external_world.temporal_holiday_lookup": {
+          "alpha": 5.0,
+          "beta": 14.0
+        },
+        "search.personal_records.reminder_todo_lookup": {
+          "alpha": 4.0,
+          "beta": 12.0
+        },
+        "search.external_world.poi_location_lookup": {
+          "alpha": 4.0,
+          "beta": 16.0
+        },
+        "search.device_observation.geolocation_sensing": {
+          "alpha": 5.0,
+          "beta": 14.0
+        },
+        "search.device_observation.system_settings_inspection": {
+          "alpha": 4.0,
+          "beta": 13.0
+        },
+        "search.personal_records.message_history_retrieval": {
+          "alpha": 4.0,
+          "beta": 12.0
+        }
+      },
+      "skill_scores": {
+        "search.external_world.temporal_holiday_lookup": 0.2353,
+        "search.personal_records.reminder_todo_lookup": 0.2143,
+        "search.external_world.poi_location_lookup": 0.1667,
+        "search.device_observation.geolocation_sensing": 0.2353,
+        "search.device_observation.system_settings_inspection": 0.2,
+        "search.personal_records.message_history_retrieval": 0.2143
+      },
+      "skill_attempts": {
+        "search.external_world.temporal_holiday_lookup": 17,
+        "search.personal_records.reminder_todo_lookup": 14,
+        "search.external_world.poi_location_lookup": 18,
+        "search.device_observation.geolocation_sensing": 17,
+        "search.device_observation.system_settings_inspection": 15,
+        "search.personal_records.message_history_retrieval": 14
+      },
+      "skill_successes": {
+        "search.external_world.temporal_holiday_lookup": 4,
+        "search.personal_records.reminder_todo_lookup": 3,
+        "search.external_world.poi_location_lookup": 3,
+        "search.device_observation.geolocation_sensing": 4,
+        "search.device_observation.system_settings_inspection": 3,
+        "search.personal_records.message_history_retrieval": 3
+      },
+      "total_attempts": 22,
+      "total_successes": 5,
+      "cost_stats": {
+        "avg_prompt_tokens": 14326.045454545454,
+        "avg_completion_tokens": 1293.6363636363637,
+        "avg_latency_s": 0.0,
+        "avg_cost_usd": 0.011983310099090906,
+        "avg_completion_cost_usd": 0.011983310099090906,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 22
+      },
+      "routing_signals": [
+        "Avoid routing tasks requiring high reliability or precision to this agent across all categories",
+        "Specifically avoid using for Point of Interest geocoding and local/personal context retrieval (device settings, messages, reminders)",
+        "Consider only for low-cost, non-critical informational search tasks where downstream fallback or verification is available"
+      ],
+      "strengths": [
+        "Low average execution cost of $0.0120 per run",
+        "Slightly better relative performance in Temporal Event and Holiday Knowledge Retrieval and Device Geolocation Sensing compared to other tasks (both at 23.5% success)"
+      ],
+      "weaknesses": [
+        "Extremely low overall win rate across all evaluated domains, failing in more than 75% of attempts",
+        "Lowest competency in Point of Interest and Landmark Geocoding, with only a 16.7% success rate",
+        "Poor capability with on-device and personal data, including Device Settings and Connectivity Inspection (20.0%), Reminder and Todo Context Lookup (21.4%), and Message and Text History Retrieval (21.4%)"
+      ]
+    },
+    "personal_context_retriever": {
+      "agent_id": "personal_context_retriever",
+      "mode": "search",
+      "model_name": "personal_context_retriever",
+      "tools": [],
+      "skill_competence": {
+        "search.external_world.temporal_holiday_lookup": {
+          "alpha": 5.0,
+          "beta": 9.0
+        },
+        "search.personal_records.reminder_todo_lookup": {
+          "alpha": 5.0,
+          "beta": 7.0
+        },
+        "search.external_world.poi_location_lookup": {
+          "alpha": 5.0,
+          "beta": 7.0
+        },
+        "search.device_observation.geolocation_sensing": {
+          "alpha": 5.0,
+          "beta": 7.0
+        },
+        "search.device_observation.system_settings_inspection": {
+          "alpha": 5.0,
+          "beta": 7.0
+        },
+        "search.personal_records.message_history_retrieval": {
+          "alpha": 5.0,
+          "beta": 7.0
+        }
+      },
+      "skill_scores": {
+        "search.external_world.temporal_holiday_lookup": 0.3333,
+        "search.personal_records.reminder_todo_lookup": 0.4,
+        "search.external_world.poi_location_lookup": 0.4,
+        "search.device_observation.geolocation_sensing": 0.4,
+        "search.device_observation.system_settings_inspection": 0.4,
+        "search.personal_records.message_history_retrieval": 0.4
+      },
+      "skill_attempts": {
+        "search.external_world.temporal_holiday_lookup": 12,
+        "search.personal_records.reminder_todo_lookup": 10,
+        "search.external_world.poi_location_lookup": 10,
+        "search.device_observation.geolocation_sensing": 10,
+        "search.device_observation.system_settings_inspection": 10,
+        "search.personal_records.message_history_retrieval": 10
+      },
+      "skill_successes": {
+        "search.external_world.temporal_holiday_lookup": 4,
+        "search.personal_records.reminder_todo_lookup": 4,
+        "search.external_world.poi_location_lookup": 4,
+        "search.device_observation.geolocation_sensing": 4,
+        "search.device_observation.system_settings_inspection": 4,
+        "search.personal_records.message_history_retrieval": 4
+      },
+      "total_attempts": 12,
+      "total_successes": 4,
+      "cost_stats": {
+        "avg_prompt_tokens": 23170.25,
+        "avg_completion_tokens": 1758.6666666666667,
+        "avg_latency_s": 0.0,
+        "avg_cost_usd": 0.019705651125000005,
+        "avg_completion_cost_usd": 0.019705651125000005,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 12
+      },
+      "routing_signals": [
+        "Avoid routing critical personal retrieval tasks without validation or fallback, given the sub-50% win rate across all categories",
+        "Do not route Temporal Event and Holiday Knowledge Retrieval requests to this agent due to a high failure rate (66.7% loss rate)",
+        "Consider only for low-cost, preliminary search lookups for device context or message history where secondary verification mechanisms are present"
+      ],
+      "strengths": [
+        "Maintains a low operational cost ($0.0197 average cost per execution)",
+        "Marginally higher success rate (40.0%) on local device and personal context tasks (Reminder/Todo Lookup, Message History, Device Geolocation, Settings Inspection, and POI Geocoding) compared to temporal queries"
+      ],
+      "weaknesses": [
+        "Low overall task success rate across all evaluated domains, failing to exceed 40.0% in any category",
+        "Particularly poor performance in Temporal Event and Holiday Knowledge Retrieval (33.3% success, 8 losses out of 12)",
+        "High failure rate (60.0% losses) on device status inspection, personal messaging history, and reminder context extraction"
+      ]
+    },
+    "clarification_specialist": {
+      "agent_id": "clarification_specialist",
+      "mode": "clarify",
+      "model_name": "clarification_specialist",
+      "tools": [],
+      "skill_competence": {
+        "clarify.context_prerequisites.temporal_baseline": {
+          "alpha": 1.0,
+          "beta": 2.0
+        },
+        "clarify.context_prerequisites.location_and_device_settings": {
+          "alpha": 2.5,
+          "beta": 2.5
+        },
+        "clarify.search_specification.retrieval_filter_elicitation": {
+          "alpha": 1.0,
+          "beta": 2.0
+        }
+      },
+      "skill_scores": {
+        "clarify.context_prerequisites.temporal_baseline": 0.0,
+        "clarify.context_prerequisites.location_and_device_settings": 0.3333,
+        "clarify.search_specification.retrieval_filter_elicitation": 0.0
+      },
+      "skill_attempts": {
+        "clarify.context_prerequisites.temporal_baseline": 1,
+        "clarify.context_prerequisites.location_and_device_settings": 3,
+        "clarify.search_specification.retrieval_filter_elicitation": 1
+      },
+      "skill_successes": {
+        "clarify.context_prerequisites.temporal_baseline": 0,
+        "clarify.context_prerequisites.location_and_device_settings": 1,
+        "clarify.search_specification.retrieval_filter_elicitation": 0
+      },
+      "total_attempts": 4,
+      "total_successes": 2,
+      "cost_stats": {
+        "avg_prompt_tokens": 10871.25,
+        "avg_completion_tokens": 1054.25,
+        "avg_latency_s": 0.0,
+        "avg_cost_usd": 0.016790837,
+        "avg_completion_cost_usd": 0.016790837,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 4
+      },
+      "routing_signals": [
+        "Route to this agent only for simple Location and Device Setting Prerequisite Clarification when cost minimization is a priority",
+        "Do not route to this agent for tasks requiring Temporal Anchor Clarification",
+        "Avoid routing for Retrieval Filter and Scope Clarification queries"
+      ],
+      "strengths": [
+        "Low average execution cost ($0.0168 per run)",
+        "Demonstrated capability in Location and Device Setting Prerequisite Clarification (33.3% success rate, 1 win)"
+      ],
+      "weaknesses": [
+        "Complete failure in Temporal Anchor Clarification (0.0% success rate, 0 wins out of 1)",
+        "Complete failure in Retrieval Filter and Scope Clarification (0.0% success rate, 0 wins out of 1)",
+        "Overall low win rate across all evaluated clarification tasks (1 win out of 4 executions)"
+      ]
+    }
+  },
+  "mode_skill_index": {
+    "act": [
+      "act.device_settings_control.manage_location_services",
+      "act.device_settings_control.toggle_connectivity",
+      "act.record_lifecycle_mutation.delete_targeted_item",
+      "act.record_lifecycle_mutation.reschedule_relative_item",
+      "act.reminder_creation_transaction.create_geofenced_reminder",
+      "act.reminder_creation_transaction.schedule_temporal_reminder",
+      "act.reminder_creation_transaction.validate_incomplete_parameters"
+    ],
+    "search": [
+      "search.device_observation.geolocation_sensing",
+      "search.device_observation.system_settings_inspection",
+      "search.external_world.poi_location_lookup",
+      "search.external_world.temporal_holiday_lookup",
+      "search.personal_records.message_history_retrieval",
+      "search.personal_records.reminder_todo_lookup"
+    ],
+    "clarify": [
+      "clarify.context_prerequisites.location_and_device_settings",
+      "clarify.context_prerequisites.temporal_baseline",
+      "clarify.search_specification.retrieval_filter_elicitation"
+    ],
+    "answer": [
+      "answer.action_status_communication.device_setting_outcome",
+      "answer.action_status_communication.schedule_lifecycle_confirmation",
+      "answer.blocker_and_ambiguity_handling.underspecified_intent_clarification",
+      "answer.blocker_and_ambiguity_handling.unsupported_constraint_explanation",
+      "answer.computed_metric_synthesis.spatial_metric_reporting",
+      "answer.computed_metric_synthesis.temporal_delta_reporting",
+      "answer.retrieval_aggregation.historical_agenda_reporting",
+      "answer.retrieval_aggregation.message_content_presentation"
+    ]
+  }
+}

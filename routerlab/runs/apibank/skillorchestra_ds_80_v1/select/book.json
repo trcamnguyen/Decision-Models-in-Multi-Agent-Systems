@@ -1,0 +1,1488 @@
+{
+  "metadata": {
+    "version": "v0-sub",
+    "created_at": "2026-12-24T12:40:05.943247",
+    "updated_at": "2026-12-24T12:44:18.258254",
+    "num_modes": 4,
+    "num_skills": 15,
+    "num_agents": 8,
+    "learning_stats": {
+      "start_time": "2026-12-24T12:40:05.943247",
+      "train_size": 56,
+      "val_size": 24,
+      "train_oracle_accuracy": 0.6785714285714286,
+      "val_oracle_accuracy": 0.8333333333333334,
+      "skills_discovered": 39,
+      "profiling": {
+        "queries_processed": 56,
+        "updates": 772,
+        "skill_id_calls": 134
+      },
+      "insights_distilled": 5,
+      "post_profiling_routing_accuracy": 0.8135593220338984,
+      "refinement_rounds": [
+        {
+          "round": 0,
+          "splits_proposed": 0,
+          "splits_applied": 0,
+          "merges_proposed": 8,
+          "merges_applied": 0
+        }
+      ],
+      "final_routing_accuracy": 0.847457627118644,
+      "end_time": "2026-12-24T12:42:36.211530",
+      "fit": [
+        "T1-3294",
+        "T1-3338",
+        "T1-3349",
+        "T1-3434",
+        "T1-3481",
+        "T1-3504",
+        "T1-3527",
+        "T1-3568",
+        "T1-3599",
+        "T1-3635",
+        "T1-3676",
+        "T1-3761",
+        "T1-3813",
+        "T1-3850",
+        "T1-3922",
+        "T1-3929",
+        "T1-3944",
+        "T1-3989",
+        "T1-4024",
+        "T1-4109",
+        "T1-4121",
+        "T1-4147",
+        "T1-4159",
+        "T1-4181",
+        "T1-4234",
+        "T1-4256",
+        "T1-4262",
+        "T1-4268",
+        "T1-4386",
+        "T1-4405",
+        "T1-4481",
+        "T1-4574",
+        "T1-4622",
+        "T1-4722",
+        "T1-4776",
+        "T1-4785",
+        "T1-4808",
+        "T1-4817",
+        "T1-4836",
+        "T1-4852",
+        "T1-4859",
+        "T1-4942",
+        "T1-5141",
+        "T1-5300",
+        "T1-5490",
+        "T1-5563",
+        "T1-5727",
+        "T1-5756",
+        "T1-5764",
+        "T1-5791",
+        "T1-5810",
+        "T1-5936",
+        "T1-6042",
+        "T2-6675",
+        "T2-6804",
+        "T2-7085",
+        "T2-7152",
+        "T2-7315",
+        "T2-7344",
+        "T2-7435",
+        "T2-8062",
+        "T2-8119",
+        "T2-8214",
+        "T2-8446",
+        "T2-8737",
+        "T2-9044",
+        "T2-9216",
+        "T3-1014",
+        "T3-1052",
+        "T3-1054",
+        "T3-1082",
+        "T3-1099",
+        "T3-1100",
+        "T3-1115",
+        "T3-1126",
+        "T3-1133",
+        "T3-1138",
+        "T3-1154",
+        "T3-1165",
+        "T3-1179"
+      ],
+      "profile_ids": [
+        "T1-5791",
+        "T2-8446",
+        "T1-4181",
+        "T1-5810",
+        "T1-4481",
+        "T2-7085",
+        "T1-3599",
+        "T1-5727",
+        "T2-7315",
+        "T1-4852",
+        "T1-3929",
+        "T3-1100",
+        "T2-7435",
+        "T1-4836",
+        "T1-5141",
+        "T2-8214",
+        "T1-4256",
+        "T2-7152",
+        "T3-1138",
+        "T1-3338",
+        "T3-1082",
+        "T2-6675",
+        "T1-4024",
+        "T3-1014",
+        "T1-4109",
+        "T1-4121",
+        "T1-5300",
+        "T1-5756",
+        "T1-4722",
+        "T2-8119",
+        "T1-4622",
+        "T1-3568",
+        "T2-9044",
+        "T1-3349",
+        "T1-3944",
+        "T1-4808",
+        "T1-4159",
+        "T1-4859",
+        "T1-4234",
+        "T1-3504",
+        "T1-3527",
+        "T2-8062",
+        "T3-1115",
+        "T1-3635",
+        "T1-6042",
+        "T1-4147",
+        "T2-9216",
+        "T2-7344",
+        "T1-3676",
+        "T1-5764",
+        "T1-3294",
+        "T1-5936",
+        "T3-1126",
+        "T1-4817",
+        "T3-1133",
+        "T3-1179"
+      ],
+      "contrasts": {
+        "search": 4,
+        "act": 7,
+        "verify": 2,
+        "answer": 1
+      },
+      "continuation": {
+        "prefix": 50,
+        "events": 155,
+        "uniform": 1,
+        "chunks": {
+          "chunk000.json": "29528d5a8fbbb94e033e395e2b3dc2907a2d18ea59c47e0c0b586a30e8661519"
+        },
+        "reason": "Use native upstream uniform identification for valid empty/no matching skills. Preserve all original responses."
+      },
+      "selected": "act1_answer1_search1_verify1"
+    }
+  },
+  "modes": {
+    "answer": {
+      "mode": "answer",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "3b29b9a0",
+          "content": "Prefer answer mode as the default terminal mode for queries that can be resolved from already-available context; it has the highest success rate (84.6%) and lowest average cost ($0.0002).",
+          "insight_type": "usage",
+          "evidence_query_ids": [],
+          "confidence": 0.9
+        },
+        {
+          "insight_id": "b84e6054",
+          "content": "After search or act produces candidate results, route to answer mode to synthesize the final response rather than chaining additional search or verify calls unless a concrete gap or risk remains.",
+          "insight_type": "transition",
+          "evidence_query_ids": [],
+          "confidence": 0.85
+        }
+      ]
+    },
+    "verify": {
+      "mode": "verify",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "82bc540d",
+          "content": "Avoid verify mode as a standalone or default step because it has the lowest success rate (42.1%) and highest cost ($0.0004); reserve it for high-stakes checks after search or act, and fall back to answer mode if verification is inconclusive.",
+          "insight_type": "constraint",
+          "evidence_query_ids": [],
+          "confidence": 0.8
+        }
+      ]
+    },
+    "act": {
+      "mode": "act",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "837cabf0",
+          "content": "Use act mode only when the query requires an external action or state change rather than information retrieval; its moderate success rate (62.5%) makes it unsuitable as a default routing choice.",
+          "insight_type": "constraint",
+          "evidence_query_ids": [],
+          "confidence": 0.75
+        }
+      ]
+    },
+    "search": {
+      "mode": "search",
+      "description": "",
+      "insights": [
+        {
+          "insight_id": "a75df258",
+          "content": "Use search mode when required facts are missing from context, but avoid relying on it as a final step; transition to answer mode once sufficient evidence has been gathered.",
+          "insight_type": "transition",
+          "evidence_query_ids": [],
+          "confidence": 0.8
+        }
+      ]
+    }
+  },
+  "skills": {
+    "act.record_retrieval.aggregate_summary": {
+      "skill_id": "act.record_retrieval.aggregate_summary",
+      "name": "Aggregate or Summary Retrieval",
+      "description": "Call an API that returns counts, summaries, histories, or aggregated statuses rather than a single entity.",
+      "indicators": [
+        "how many",
+        "claim history",
+        "retrieve my claim history",
+        "summary",
+        "list of all",
+        "pending",
+        "history of"
+      ],
+      "examples": [
+        "Can you tell me how many of my prescription orders are still pending? My patient ID is \"54321\".",
+        "I want to retrieve my claim history. My name is Li Ming.",
+        "Can you please retrieve the history of adverse reactions related to medication usage for patient ID 1234?"
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.record_mutation.create_entity": {
+      "skill_id": "act.record_mutation.create_entity",
+      "name": "Create New Record",
+      "description": "Call a creation API with all required fields (name, date, quantity, description, etc.) to add a new entity to the system.",
+      "indicators": [
+        "add a new",
+        "register a new",
+        "create",
+        "set up an alert",
+        "add a review",
+        "add a new exercise",
+        "add a new medication",
+        "add a new room preference"
+      ],
+      "examples": [
+        "I want to add a new medication to my list called \"Aspirin\" with an expiration date of 2035-06-01 and an initial stock quantity of 50.",
+        "I want to add a review for a healthcare provider named Dr. Li. I would rate her 9 out of 10, and my comment would be \"Dr. Li is very patient and knowledgeable. Highly recommended.\"",
+        "I want to add a new workout to my record, a 60-minute run that burned 800 calories. My user ID is 12345."
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.domain_information_query.medical_knowledge": {
+      "skill_id": "act.domain_information_query.medical_knowledge",
+      "name": "Medical Knowledge Lookup",
+      "description": "Call an information API to retrieve drug details, side effects, interactions, disease information, or treatment options.",
+      "indicators": [
+        "information about the medication",
+        "side effects of",
+        "drug interactions",
+        "information about diabetes",
+        "symptoms associated with",
+        "treatments available for",
+        "coverage limit for"
+      ],
+      "examples": [
+        "Can you give me some information about the medication \"Aspirin\"?",
+        "Can you check if there are any potential drug interactions between ibuprofen and aspirin?",
+        "Can you give me information about type 2 diabetes?"
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "act.multi_step_orchestration.parallel_independent": {
+      "skill_id": "act.multi_step_orchestration.parallel_independent",
+      "name": "Parallel Independent Calls",
+      "description": "Execute multiple independent API calls in a single turn to satisfy a multi-part request.",
+      "indicators": [
+        "and",
+        "also",
+        "as well as",
+        "multiple requests",
+        "two questions",
+        "list of ... and ..."
+      ],
+      "examples": [
+        "Can you please give me the information of patient number 123456? Can you please give me a list of doctors who specialize in cardiology?",
+        "Can you provide me with emergency contact information for Beijing, China? Can you provide me with information on any recent earthquakes in the Beijing area?"
+      ],
+      "mode": "act",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.grounded_final_response.evidence_grounded_synthesis": {
+      "skill_id": "answer.grounded_final_response.evidence_grounded_synthesis",
+      "name": "Evidence-Grounded Synthesis",
+      "description": "Synthesize tool outputs and prior observations into a coherent answer without inventing facts; explicitly reference retrieved data and avoid unsupported claims.",
+      "indicators": [
+        "based on the retrieved",
+        "according to the tool",
+        "the result shows",
+        "grounded",
+        "no observation available"
+      ],
+      "examples": [
+        "Summarize the interaction data returned by the check_interaction tool."
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.blocker_and_limitation_handling.missing_data_disclosure": {
+      "skill_id": "answer.blocker_and_limitation_handling.missing_data_disclosure",
+      "name": "Missing Data Disclosure",
+      "description": "State explicitly which required information or tool observation is unavailable and why the answer cannot be completed, rather than fabricating a result.",
+      "indicators": [
+        "no observation available",
+        "not found",
+        "missing",
+        "unavailable",
+        "cannot retrieve"
+      ],
+      "examples": [
+        "Explain that no observation was returned for the requested interaction check."
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "answer.structured_information_presentation.actionable_next_steps": {
+      "skill_id": "answer.structured_information_presentation.actionable_next_steps",
+      "name": "Actionable Next Steps",
+      "description": "End with clear, concrete next actions the user can take, such as consulting a provider, monitoring a value, or providing missing details.",
+      "indicators": [
+        "next step",
+        "what should I do",
+        "recommend",
+        "advise",
+        "monitor"
+      ],
+      "examples": [
+        "Advise monitoring blood pressure and kidney function while taking the medications together."
+      ],
+      "mode": "answer",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.entity_record_lookup.id_based_record_retrieval": {
+      "skill_id": "search.entity_record_lookup.id_based_record_retrieval",
+      "name": "ID-Based Record Retrieval",
+      "description": "Formulating ToolSearcher keywords to locate a schema that fetches a record using a specific identifier such as a patient ID, policy number, claim number, paper ID, or request ID.",
+      "indicators": [
+        "patient number",
+        "policy number",
+        "claim number",
+        "paper ID",
+        "request ID",
+        "application ID",
+        "bill ID",
+        "ID of the request"
+      ],
+      "examples": [
+        "Can you please give me the information of patient number 123456?",
+        "I am interested in reading more about the paper with the ID \"1234\".",
+        "Can you check the status of my insurance claim, the claim number is CL00123?"
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.catalog_directory_search.provider_directory_search": {
+      "skill_id": "search.catalog_directory_search.provider_directory_search",
+      "name": "Provider Directory Search",
+      "description": "Formulating ToolSearcher keywords to locate a schema that searches for healthcare providers (doctors, therapists, hospitals) by specialty, location, rating, or condition.",
+      "indicators": [
+        "doctors who specialize",
+        "therapist for",
+        "top-rated healthcare provider",
+        "best hospital",
+        "find a ... provider",
+        "in [city]"
+      ],
+      "examples": [
+        "Can you please give me a list of doctors who specialize in cardiology?",
+        "Can you help me find a therapist for anxiety in New York City?",
+        "Find a top-rated healthcare provider in New York City."
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.reference_knowledge_lookup.code_and_classification_lookup": {
+      "skill_id": "search.reference_knowledge_lookup.code_and_classification_lookup",
+      "name": "Code and Classification Lookup",
+      "description": "Formulating ToolSearcher keywords to locate a schema that returns standardized codes or classifications such as diagnosis codes.",
+      "indicators": [
+        "diagnosis codes",
+        "list of ... codes",
+        "classification",
+        "coding"
+      ],
+      "examples": [
+        "I am looking for a list of diagnosis codes for asthma."
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.safety_and_risk_check.drug_interaction_and_recall_check": {
+      "skill_id": "search.safety_and_risk_check.drug_interaction_and_recall_check",
+      "name": "Drug Interaction and Recall Check",
+      "description": "Formulating ToolSearcher keywords to locate a schema that checks for drug interactions or product recalls.",
+      "indicators": [
+        "drug interactions",
+        "interactions between",
+        "recalls",
+        "recalled",
+        "check if there are any"
+      ],
+      "examples": [
+        "Can you check if there are any potential drug interactions between ibuprofen and aspirin?",
+        "I've heard that some drugs have been recalled recently. Can you please check if there are any recalls for metformin?"
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "search.cost_and_availability_estimation.appointment_availability_lookup": {
+      "skill_id": "search.cost_and_availability_estimation.appointment_availability_lookup",
+      "name": "Appointment Availability Lookup",
+      "description": "Formulating ToolSearcher keywords to locate a schema that finds available appointments for a service, often by location and type.",
+      "indicators": [
+        "nearest available appointment",
+        "check availability",
+        "appointment for",
+        "in [city]"
+      ],
+      "examples": [
+        "Check the nearest available appointment for an eye exam in Los Angeles."
+      ],
+      "mode": "search",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "verify.evidence_grounding.completeness_coverage": {
+      "skill_id": "verify.evidence_grounding.completeness_coverage",
+      "name": "Request Coverage Check",
+      "description": "Verify that the draft addresses all parts of a multi-part or multi-turn request, including each requested item, follow-up, and constraint, without omitting sub-questions.",
+      "indicators": [
+        "all parts",
+        "each request",
+        "multi-turn",
+        "follow-up",
+        "complete",
+        "requested information",
+        "also asked"
+      ],
+      "examples": [
+        "Verify that the draft answers the medication information request, the calcium-form follow-up, and the interaction check."
+      ],
+      "mode": "verify",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "verify.identity_and_argument_validation.argument_completeness": {
+      "skill_id": "verify.identity_and_argument_validation.argument_completeness",
+      "name": "Argument Completeness Check",
+      "description": "Verify that all required arguments for the intended action are present and correctly typed, including IDs, names, dates, times, dosages, locations, and descriptive fields.",
+      "indicators": [
+        "required fields",
+        "missing argument",
+        "ID",
+        "dosage",
+        "time",
+        "location",
+        "description",
+        "difficulty level"
+      ],
+      "examples": [
+        "Check that the proposed prescription registration includes patient name, doctor name, medication, dosage, and delivery method."
+      ],
+      "mode": "verify",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    },
+    "verify.next_action_control.clarification_trigger": {
+      "skill_id": "verify.next_action_control.clarification_trigger",
+      "name": "Clarification Trigger",
+      "description": "Identify when the request lacks necessary identifiers or ambiguous details and draft a clarification request rather than guessing or finalizing.",
+      "indicators": [
+        "ambiguous",
+        "missing identifier",
+        "which one",
+        "please clarify",
+        "not enough information",
+        "unspecified"
+      ],
+      "examples": [
+        "If the provider identity or license number is ambiguous, draft a clarification request before proceeding."
+      ],
+      "mode": "verify",
+      "parent_skill_id": null,
+      "provenance": {
+        "discovered_from_queries": [
+          "T1-5791",
+          "T2-8446",
+          "T1-4181",
+          "T1-5810",
+          "T1-4481",
+          "T2-7085",
+          "T1-3599",
+          "T1-5727",
+          "T2-7315",
+          "T1-4852",
+          "T1-3929",
+          "T3-1100",
+          "T2-7435",
+          "T1-4836",
+          "T1-5141"
+        ],
+        "positive_trajectories": [],
+        "negative_trajectories": [],
+        "discovery_round": 0,
+        "refinement_history": []
+      }
+    }
+  },
+  "agent_profiles": {
+    "act__binder": {
+      "agent_id": "act__binder",
+      "mode": "act",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "act.multi_step_orchestration.parallel_independent": {
+          "alpha": 13.0,
+          "beta": 7.0
+        },
+        "act.record_mutation.create_entity": {
+          "alpha": 5.0,
+          "beta": 7.0
+        },
+        "act.record_retrieval.aggregate_summary": {
+          "alpha": 4.0,
+          "beta": 2.0
+        },
+        "act.domain_information_query.medical_knowledge": {
+          "alpha": 7.0,
+          "beta": 2.0
+        }
+      },
+      "skill_scores": {
+        "act.multi_step_orchestration.parallel_independent": 0.6667,
+        "act.record_mutation.create_entity": 0.4,
+        "act.record_retrieval.aggregate_summary": 0.75,
+        "act.domain_information_query.medical_knowledge": 0.8571
+      },
+      "skill_attempts": {
+        "act.multi_step_orchestration.parallel_independent": 18,
+        "act.record_mutation.create_entity": 10,
+        "act.record_retrieval.aggregate_summary": 4,
+        "act.domain_information_query.medical_knowledge": 7
+      },
+      "skill_successes": {
+        "act.multi_step_orchestration.parallel_independent": 12,
+        "act.record_mutation.create_entity": 4,
+        "act.record_retrieval.aggregate_summary": 3,
+        "act.domain_information_query.medical_knowledge": 6
+      },
+      "total_attempts": 56,
+      "total_successes": 38,
+      "cost_stats": {
+        "avg_prompt_tokens": 960.3928571428571,
+        "avg_completion_tokens": 16.96428571428571,
+        "avg_latency_s": 0.6732499999935888,
+        "avg_cost_usd": 4.159039285714285e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 56
+      },
+      "routing_signals": [
+        "Use for read-heavy lookups: identifier-based entity retrieval, medical knowledge queries, and aggregate/summary retrieval",
+        "Use for updating existing records and for independent parallel lookups where failures are tolerable",
+        "Avoid for sequential dependent call chains \u2014 0% success on the only observed case",
+        "Avoid or add verification for record creation and delete/cancel operations (40% success each)",
+        "Avoid relying on filtered attribute search without fallback, given ~53% success"
+      ],
+      "strengths": [
+        "Medical Knowledge Lookup: 85.7% success (6 wins, 1 loss) \u2014 strongest skill category",
+        "Entity Lookup by Identifier: 80.0% success (12 wins, 3 losses) with high volume",
+        "Update Existing Record: 80.0% success (4 wins, 1 loss)",
+        "Aggregate or Summary Retrieval: 75.0% success (3 wins, 1 loss)",
+        "Parallel Independent Calls: 66.7% success (12 wins, 6 losses) \u2014 handles multi-call batches reasonably well",
+        "Nutrition and Fitness Information and Insurance Policy/Coverage Lookup: 66.7% success each"
+      ],
+      "weaknesses": [
+        "Sequential Dependent Calls: 0.0% success (0 wins, 1 loss) \u2014 no evidence of reliable chained multi-step execution",
+        "Create New Record: 40.0% success (4 wins, 6 losses) \u2014 unreliable record creation",
+        "Delete or Cancel Record: 40.0% success (4 wins, 6 losses) \u2014 unreliable destructive operations",
+        "Filtered Search by Attributes: 52.9% success (9 wins, 8 losses) \u2014 near coin-flip on attribute-based filtering",
+        "Parallel Independent Calls still fail in 6 of 18 cases, so batching carries meaningful risk"
+      ]
+    },
+    "act__proposer": {
+      "agent_id": "act__proposer",
+      "mode": "act",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "act.multi_step_orchestration.parallel_independent": {
+          "alpha": 10.0,
+          "beta": 10.0
+        },
+        "act.record_mutation.create_entity": {
+          "alpha": 5.0,
+          "beta": 7.0
+        },
+        "act.record_retrieval.aggregate_summary": {
+          "alpha": 3.0,
+          "beta": 3.0
+        },
+        "act.domain_information_query.medical_knowledge": {
+          "alpha": 6.0,
+          "beta": 3.0
+        }
+      },
+      "skill_scores": {
+        "act.multi_step_orchestration.parallel_independent": 0.5,
+        "act.record_mutation.create_entity": 0.4,
+        "act.record_retrieval.aggregate_summary": 0.5,
+        "act.domain_information_query.medical_knowledge": 0.7143
+      },
+      "skill_attempts": {
+        "act.multi_step_orchestration.parallel_independent": 18,
+        "act.record_mutation.create_entity": 10,
+        "act.record_retrieval.aggregate_summary": 4,
+        "act.domain_information_query.medical_knowledge": 7
+      },
+      "skill_successes": {
+        "act.multi_step_orchestration.parallel_independent": 9,
+        "act.record_mutation.create_entity": 4,
+        "act.record_retrieval.aggregate_summary": 2,
+        "act.domain_information_query.medical_knowledge": 5
+      },
+      "total_attempts": 56,
+      "total_successes": 32,
+      "cost_stats": {
+        "avg_prompt_tokens": 953.3928571428571,
+        "avg_completion_tokens": 17.053571428571423,
+        "avg_latency_s": 0.6472499999986859,
+        "avg_cost_usd": 4.1585044642857135e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 56
+      },
+      "routing_signals": [
+        "Use for updating existing records, medical knowledge lookups, nutrition/fitness questions, and insurance policy/coverage lookups",
+        "Use for single-identifier entity lookups where the ID is already known",
+        "Avoid for filtered attribute-based searches, which fail roughly 70% of the time",
+        "Avoid for sequential dependent call chains, which have no demonstrated success",
+        "Avoid for record creation and deletion/cancellation tasks unless no alternative agent is available",
+        "Treat parallel independent call batches as unreliable; prefer sequential handling or another agent"
+      ],
+      "strengths": [
+        "Update Existing Record: 80.0% success (4 wins, 1 loss) \u2014 strongest skill category",
+        "Medical Knowledge Lookup: 71.4% success (5 wins, 2 losses)",
+        "Nutrition and Fitness Information: 66.7% success (4 wins, 2 losses)",
+        "Insurance Policy and Coverage Lookup: 66.7% success (2 wins, 1 loss)",
+        "Entity Lookup by Identifier: 60.0% success (9 wins, 6 losses) \u2014 highest absolute win count among lookup skills",
+        "Aggregate or Summary Retrieval: 50.0% success (2 wins, 2 losses) and Parallel Independent Calls: 50.0% success (9 wins, 9 losses) \u2014 moderate reliability"
+      ],
+      "weaknesses": [
+        "Sequential Dependent Calls: 0.0% success (0 wins, 1 loss) \u2014 no demonstrated capability for multi-step chained calls",
+        "Filtered Search by Attributes: 29.4% success (5 wins, 12 losses) \u2014 lowest success rate with substantial sample size",
+        "Create New Record: 40.0% success (4 wins, 6 losses)",
+        "Delete or Cancel Record: 40.0% success (4 wins, 6 losses)",
+        "Parallel Independent Calls: 50.0% success (9 wins, 9 losses) \u2014 coin-flip reliability on batched independent requests"
+      ]
+    },
+    "answer__proposer": {
+      "agent_id": "answer__proposer",
+      "mode": "answer",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": {
+          "alpha": 31.0,
+          "beta": 7.0
+        },
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": {
+          "alpha": 3.0,
+          "beta": 7.0
+        },
+        "answer.structured_information_presentation.actionable_next_steps": {
+          "alpha": 5.0,
+          "beta": 6.0
+        }
+      },
+      "skill_scores": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": 0.8333,
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": 0.25,
+        "answer.structured_information_presentation.actionable_next_steps": 0.4444
+      },
+      "skill_attempts": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": 36,
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": 8,
+        "answer.structured_information_presentation.actionable_next_steps": 9
+      },
+      "skill_successes": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": 30,
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": 2,
+        "answer.structured_information_presentation.actionable_next_steps": 4
+      },
+      "total_attempts": 39,
+      "total_successes": 33,
+      "cost_stats": {
+        "avg_prompt_tokens": 1095.2564102564102,
+        "avg_completion_tokens": 68.05128205128206,
+        "avg_latency_s": 0.7483846153795288,
+        "avg_cost_usd": 5.0801602564102574e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 39
+      },
+      "routing_signals": [
+        "Use for concise, well-structured summaries with enumerated sections and safety caveats.",
+        "Use when evidence-grounded synthesis of provided material is the primary task and cost efficiency matters.",
+        "Avoid when the task requires disclosing missing data or reporting partial completion.",
+        "Avoid when the output must include actionable next steps or resolve ambiguous task scope."
+      ],
+      "strengths": [
+        "Concise Summary: 100.0% success (32 wins, 0 losses) \u2014 reliably produces tight summaries.",
+        "Enumerated Sections: 100.0% success (13 wins, 0 losses) \u2014 consistently structures output into clear enumerated sections.",
+        "Safety Caveat Inclusion: 93.8% success (15 wins, 1 loss) \u2014 reliably includes required safety caveats.",
+        "Multi-Item Coverage: 88.2% success (15 wins, 2 losses) \u2014 covers multiple requested items well.",
+        "Finish Delivery Discipline: 86.8% success (33 wins, 5 losses) \u2014 usually completes and delivers final output.",
+        "Evidence-Grounded Synthesis: 83.3% success (30 wins, 6 losses) \u2014 generally grounds synthesis in provided evidence.",
+        "Very low cost ($0.0001 avg) across 39 executions \u2014 cost-efficient for high-volume summarization."
+      ],
+      "weaknesses": [
+        "Missing Data Disclosure: 25.0% success (2 wins, 6 losses) \u2014 frequently fails to disclose absent or missing data.",
+        "Actionable Next Steps: 44.4% success (4 wins, 5 losses) \u2014 often omits concrete, actionable follow-up steps.",
+        "Partial Completion Report: 0.0% success (0 wins, 2 losses) \u2014 does not report partial completion when work is incomplete.",
+        "Scope Ambiguity Resolution: 0.0% success (0 wins, 0 losses) \u2014 no evidence of handling ambiguous scope; untested/unproven capability.",
+        "Finish Delivery Discipline still has 5 losses (86.8%) \u2014 occasional failure to deliver a finished answer."
+      ]
+    },
+    "answer__verifier": {
+      "agent_id": "answer__verifier",
+      "mode": "answer",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": {
+          "alpha": 31.0,
+          "beta": 7.0
+        },
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": {
+          "alpha": 3.0,
+          "beta": 7.0
+        },
+        "answer.structured_information_presentation.actionable_next_steps": {
+          "alpha": 5.0,
+          "beta": 6.0
+        }
+      },
+      "skill_scores": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": 0.8333,
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": 0.25,
+        "answer.structured_information_presentation.actionable_next_steps": 0.4444
+      },
+      "skill_attempts": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": 36,
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": 8,
+        "answer.structured_information_presentation.actionable_next_steps": 9
+      },
+      "skill_successes": {
+        "answer.grounded_final_response.evidence_grounded_synthesis": 30,
+        "answer.blocker_and_limitation_handling.missing_data_disclosure": 2,
+        "answer.structured_information_presentation.actionable_next_steps": 4
+      },
+      "total_attempts": 39,
+      "total_successes": 33,
+      "cost_stats": {
+        "avg_prompt_tokens": 1105.2564102564102,
+        "avg_completion_tokens": 67.30769230769229,
+        "avg_latency_s": 0.7668461538478136,
+        "avg_cost_usd": 5.11801282051282e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 39
+      },
+      "routing_signals": [
+        "Use for concise, well-structured summaries with enumerated sections and safety caveats.",
+        "Use when multi-item coverage and evidence-grounded synthesis are primary needs.",
+        "Avoid when missing-data disclosure, partial-completion reporting, or actionable next steps are critical.",
+        "Avoid for ambiguous-scope tasks, since there is no demonstrated success in Scope Ambiguity Resolution."
+      ],
+      "strengths": [
+        "Concise Summary: 100.0% success (32 wins, 0 losses), indicating highly reliable brevity.",
+        "Enumerated Sections: 100.0% success (13 wins, 0 losses), showing strong structured formatting.",
+        "Safety Caveat Inclusion: 93.8% success (15 wins, 1 loss), with consistent caveat coverage.",
+        "Multi-Item Coverage: 88.2% success (15 wins, 2 losses), handling multiple items well.",
+        "Evidence-Grounded Synthesis: 83.3% success (30 wins, 6 losses), generally grounding outputs in evidence.",
+        "Finish Delivery Discipline: 86.8% success (33 wins, 5 losses), usually completing delivery cleanly."
+      ],
+      "weaknesses": [
+        "Missing Data Disclosure: 25.0% success (2 wins, 6 losses), weak at explicitly reporting absent data.",
+        "Actionable Next Steps: 44.4% success (4 wins, 5 losses), often fails to provide useful follow-up actions.",
+        "Partial Completion Report: 0.0% success (0 wins, 2 losses), does not reliably report partial completion.",
+        "Scope Ambiguity Resolution: 0.0% success (0 wins, 0 losses), no demonstrated success and no evidence of handling ambiguous scope.",
+        "Evidence-Grounded Synthesis still has 6 losses, so grounding can fail on harder cases."
+      ]
+    },
+    "search__proposer": {
+      "agent_id": "search__proposer",
+      "mode": "search",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "search.entity_record_lookup.id_based_record_retrieval": {
+          "alpha": 6.0,
+          "beta": 4.0
+        },
+        "search.catalog_directory_search.provider_directory_search": {
+          "alpha": 2.0,
+          "beta": 7.0
+        },
+        "search.cost_and_availability_estimation.appointment_availability_lookup": {
+          "alpha": 2.0,
+          "beta": 2.0
+        },
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": {
+          "alpha": 2.0,
+          "beta": 2.0
+        },
+        "search.reference_knowledge_lookup.code_and_classification_lookup": {
+          "alpha": 2.0,
+          "beta": 2.0
+        }
+      },
+      "skill_scores": {
+        "search.entity_record_lookup.id_based_record_retrieval": 0.625,
+        "search.catalog_directory_search.provider_directory_search": 0.1429,
+        "search.cost_and_availability_estimation.appointment_availability_lookup": 0.5,
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": 0.5,
+        "search.reference_knowledge_lookup.code_and_classification_lookup": 0.5
+      },
+      "skill_attempts": {
+        "search.entity_record_lookup.id_based_record_retrieval": 8,
+        "search.catalog_directory_search.provider_directory_search": 7,
+        "search.cost_and_availability_estimation.appointment_availability_lookup": 2,
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": 2,
+        "search.reference_knowledge_lookup.code_and_classification_lookup": 2
+      },
+      "skill_successes": {
+        "search.entity_record_lookup.id_based_record_retrieval": 5,
+        "search.catalog_directory_search.provider_directory_search": 1,
+        "search.cost_and_availability_estimation.appointment_availability_lookup": 1,
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": 1,
+        "search.reference_knowledge_lookup.code_and_classification_lookup": 1
+      },
+      "total_attempts": 20,
+      "total_successes": 11,
+      "cost_stats": {
+        "avg_prompt_tokens": 370.4,
+        "avg_completion_tokens": 14.2,
+        "avg_latency_s": 0.6484500000078697,
+        "avg_cost_usd": 1.6629499999999997e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 20
+      },
+      "routing_signals": [
+        "Use for ID-Based Record Retrieval queries (highest success at 62.5%) and, with fallback, Named Entity Detail Lookup (50.0%).",
+        "Use for Appointment Availability Lookup, Drug Interaction and Recall Check, and Code and Classification Lookup only when no stronger specialist is available, given 50.0% success on small samples.",
+        "Avoid for Provider Directory Search (14.3% success, 6 losses) and Cost Estimation Lookup (0.0% success).",
+        "Avoid or route with fallback for Service and Equipment Listing Search and General Fact and Guideline Lookup (both 33.3% success).",
+        "Low cost ($0.0000 avg) makes it acceptable as a first-pass or fallback agent, but plan a secondary route for any failed lookup."
+      ],
+      "strengths": [
+        "ID-Based Record Retrieval: 62.5% success (5 wins, 3 losses) \u2014 the agent's most reliable skill category, making it the best fit for direct record lookups by identifier.",
+        "Named Entity Detail Lookup: 50.0% success (3 wins, 3 losses) \u2014 moderate reliability for resolving and detailing named entities.",
+        "Appointment Availability Lookup, Drug Interaction and Recall Check, and Code and Classification Lookup each at 50.0% (1 win, 1 loss) \u2014 small-sample but non-zero success in these lookup types.",
+        "Cost efficiency: avg cost $0.0000 across 20 total executions, so routing to this agent carries negligible monetary cost."
+      ],
+      "weaknesses": [
+        "Provider Directory Search: 14.3% success (1 win, 6 losses) \u2014 the weakest category with the most losses; avoid for provider directory queries.",
+        "Cost Estimation Lookup: 0.0% success (0 wins, 2 losses) \u2014 no observed successes; unsuitable for cost estimation tasks.",
+        "Service and Equipment Listing Search: 33.3% success (1 win, 2 losses) and General Fact and Guideline Lookup: 33.3% success (2 wins, 4 losses) \u2014 below-average reliability for listing and general guideline/fact queries.",
+        "Overall success is roughly 50% across 20 executions (10 wins, 10 losses), indicating inconsistent performance and a need for fallback routing on failures."
+      ]
+    },
+    "search__binder": {
+      "agent_id": "search__binder",
+      "mode": "search",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "search.entity_record_lookup.id_based_record_retrieval": {
+          "alpha": 7.0,
+          "beta": 3.0
+        },
+        "search.catalog_directory_search.provider_directory_search": {
+          "alpha": 6.0,
+          "beta": 3.0
+        },
+        "search.cost_and_availability_estimation.appointment_availability_lookup": {
+          "alpha": 2.0,
+          "beta": 2.0
+        },
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": {
+          "alpha": 2.0,
+          "beta": 2.0
+        },
+        "search.reference_knowledge_lookup.code_and_classification_lookup": {
+          "alpha": 2.0,
+          "beta": 2.0
+        }
+      },
+      "skill_scores": {
+        "search.entity_record_lookup.id_based_record_retrieval": 0.75,
+        "search.catalog_directory_search.provider_directory_search": 0.7143,
+        "search.cost_and_availability_estimation.appointment_availability_lookup": 0.5,
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": 0.5,
+        "search.reference_knowledge_lookup.code_and_classification_lookup": 0.5
+      },
+      "skill_attempts": {
+        "search.entity_record_lookup.id_based_record_retrieval": 8,
+        "search.catalog_directory_search.provider_directory_search": 7,
+        "search.cost_and_availability_estimation.appointment_availability_lookup": 2,
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": 2,
+        "search.reference_knowledge_lookup.code_and_classification_lookup": 2
+      },
+      "skill_successes": {
+        "search.entity_record_lookup.id_based_record_retrieval": 6,
+        "search.catalog_directory_search.provider_directory_search": 5,
+        "search.cost_and_availability_estimation.appointment_availability_lookup": 1,
+        "search.safety_and_risk_check.drug_interaction_and_recall_check": 1,
+        "search.reference_knowledge_lookup.code_and_classification_lookup": 1
+      },
+      "total_attempts": 20,
+      "total_successes": 15,
+      "cost_stats": {
+        "avg_prompt_tokens": 377.4,
+        "avg_completion_tokens": 14.2,
+        "avg_latency_s": 0.6428999999974622,
+        "avg_cost_usd": 1.6927000000000002e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 20
+      },
+      "routing_signals": [
+        "Use for ID-Based Record Retrieval, Provider Directory Search, and Named Entity Detail Lookup, where success rates are strongest",
+        "Use when cost is a priority, given $0.0000 average cost",
+        "Avoid for Cost Estimation Lookup, which has 0% success",
+        "Avoid or treat with caution for Service and Equipment Listing Search (33.3%) and General Fact and Guideline Lookup (50.0%)",
+        "Treat Appointment Availability, Drug Interaction/Recall, and Code/Classification results as uncertain pending more evidence (1-1 records)"
+      ],
+      "strengths": [
+        "ID-Based Record Retrieval: 75.0% success (6 wins, 2 losses), the highest-volume reliable category",
+        "Provider Directory Search: 71.4% success (5 wins, 2 losses)",
+        "Named Entity Detail Lookup: 66.7% success (4 wins, 2 losses)",
+        "Zero average cost ($0.0000) across 20 total executions"
+      ],
+      "weaknesses": [
+        "Cost Estimation Lookup: 0.0% success (0 wins, 2 losses), no successful outcomes",
+        "Service and Equipment Listing Search: 33.3% success (1 win, 2 losses)",
+        "General Fact and Guideline Lookup: 50.0% success (3 wins, 3 losses), inconsistent",
+        "Appointment Availability Lookup, Drug Interaction and Recall Check, and Code and Classification Lookup each at 50.0% (1 win, 1 loss) with small sample sizes"
+      ]
+    },
+    "verify__verifier": {
+      "agent_id": "verify__verifier",
+      "mode": "verify",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "verify.identity_and_argument_validation.argument_completeness": {
+          "alpha": 9.0,
+          "beta": 12.0
+        },
+        "verify.evidence_grounding.completeness_coverage": {
+          "alpha": 3.0,
+          "beta": 4.0
+        },
+        "verify.next_action_control.clarification_trigger": {
+          "alpha": 1.0,
+          "beta": 5.0
+        }
+      },
+      "skill_scores": {
+        "verify.identity_and_argument_validation.argument_completeness": 0.4211,
+        "verify.evidence_grounding.completeness_coverage": 0.4,
+        "verify.next_action_control.clarification_trigger": 0.0
+      },
+      "skill_attempts": {
+        "verify.identity_and_argument_validation.argument_completeness": 19,
+        "verify.evidence_grounding.completeness_coverage": 5,
+        "verify.next_action_control.clarification_trigger": 4
+      },
+      "skill_successes": {
+        "verify.identity_and_argument_validation.argument_completeness": 8,
+        "verify.evidence_grounding.completeness_coverage": 2,
+        "verify.next_action_control.clarification_trigger": 0
+      },
+      "total_attempts": 19,
+      "total_successes": 8,
+      "cost_stats": {
+        "avg_prompt_tokens": 869.2105263157895,
+        "avg_completion_tokens": 16.526315789473685,
+        "avg_latency_s": 0.6898947368486246,
+        "avg_cost_usd": 3.797434210526316e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 19
+      },
+      "routing_signals": [
+        "Use for final verification closure when evidence is already verified, given 100.0% success on Finalize When Verified.",
+        "Use cautiously for entity identity matching and argument completeness checks, where performance is moderate but not reliable.",
+        "Avoid for clarification triggering, given 0.0% success across 4 attempts.",
+        "Avoid for argument consistency checking and drafting corrective next actions, where success rates are low (25.0% and 31.2%).",
+        "Do not rely on this agent for result groundedness checks until performance evidence exists (0 executions)."
+      ],
+      "strengths": [
+        "Finalize When Verified: 100.0% success (1 win, 0 losses), indicating reliable closure once verification is complete.",
+        "Entity Identity Match: 45.5% success (5 wins, 6 losses), the strongest high-volume skill and a relative strength for identity comparison.",
+        "Argument Completeness Check: 42.1% success (8 wins, 11 losses), showing moderate ability to detect missing argument components.",
+        "Missing Evidence Detection: 41.2% success (7 wins, 10 losses), with meaningful win volume for flagging unsupported claims.",
+        "Request Coverage Check: 40.0% success (2 wins, 3 losses), suggesting some capability to assess whether requests are fully addressed."
+      ],
+      "weaknesses": [
+        "Clarification Trigger: 0.0% success (0 wins, 4 losses), indicating consistent failure to request clarification when needed.",
+        "Argument Consistency Check: 25.0% success (2 wins, 6 losses), a clear weakness in detecting contradictory or inconsistent arguments.",
+        "Draft Corrective Next Action: 31.2% success (5 wins, 11 losses), showing limited reliability in proposing corrective follow-up actions.",
+        "Result Groundedness Check: 0.0% success with 0 wins and 0 losses, providing no evidence of capability and therefore unproven.",
+        "Overall verification performance is weak across most measured skills, with losses exceeding wins in every skill except Finalize When Verified."
+      ]
+    },
+    "verify__binder": {
+      "agent_id": "verify__binder",
+      "mode": "verify",
+      "model_name": "qwen/qwen3.5-9b",
+      "tools": [],
+      "skill_competence": {
+        "verify.identity_and_argument_validation.argument_completeness": {
+          "alpha": 9.0,
+          "beta": 12.0
+        },
+        "verify.evidence_grounding.completeness_coverage": {
+          "alpha": 3.0,
+          "beta": 4.0
+        },
+        "verify.next_action_control.clarification_trigger": {
+          "alpha": 1.0,
+          "beta": 5.0
+        }
+      },
+      "skill_scores": {
+        "verify.identity_and_argument_validation.argument_completeness": 0.4211,
+        "verify.evidence_grounding.completeness_coverage": 0.4,
+        "verify.next_action_control.clarification_trigger": 0.0
+      },
+      "skill_attempts": {
+        "verify.identity_and_argument_validation.argument_completeness": 19,
+        "verify.evidence_grounding.completeness_coverage": 5,
+        "verify.next_action_control.clarification_trigger": 4
+      },
+      "skill_successes": {
+        "verify.identity_and_argument_validation.argument_completeness": 8,
+        "verify.evidence_grounding.completeness_coverage": 2,
+        "verify.next_action_control.clarification_trigger": 0
+      },
+      "total_attempts": 19,
+      "total_successes": 8,
+      "cost_stats": {
+        "avg_prompt_tokens": 866.2105263157895,
+        "avg_completion_tokens": 15.210526315789474,
+        "avg_latency_s": 0.6908421052656578,
+        "avg_cost_usd": 3.776460526315789e-05,
+        "avg_completion_cost_usd": 0.0,
+        "avg_prompt_cost_usd": 0.0,
+        "total_executions": 19
+      },
+      "routing_signals": [
+        "Use when the task is to finalize an already-verified case (Finalize When Verified is 100% reliable).",
+        "Use for entity identity matching or argument completeness checks where moderate success (42\u201346%) is acceptable.",
+        "Avoid when clarification is required \u2014 Clarification Trigger has 0% success (0/4).",
+        "Avoid for argument consistency checking (25% success) and drafting corrective next actions (31% success).",
+        "Avoid relying on Result Groundedness Check \u2014 no performance data exists (0 wins, 0 losses)."
+      ],
+      "strengths": [
+        "Finalize When Verified: 100.0% success (1 win, 0 losses) \u2014 reliably closes out cases once verification is complete.",
+        "Entity Identity Match: 45.5% success (5 wins, 6 losses) \u2014 the strongest of the high-volume skills, showing moderate reliability in matching entities.",
+        "Argument Completeness Check: 42.1% success (8 wins, 11 losses) \u2014 highest absolute win count among verification skills, indicating partial competence in checking argument coverage.",
+        "Missing Evidence Detection: 41.2% success (7 wins, 10 losses) \u2014 detects gaps in evidence at a moderate rate."
+      ],
+      "weaknesses": [
+        "Clarification Trigger: 0.0% success (0 wins, 4 losses) \u2014 never successfully triggers clarification when needed.",
+        "Argument Consistency Check: 25.0% success (2 wins, 6 losses) \u2014 poor at detecting inconsistencies across arguments.",
+        "Draft Corrective Next Action: 31.2% success (5 wins, 11 losses) \u2014 weak at proposing corrective follow-up actions.",
+        "Request Coverage Check: 40.0% success (2 wins, 3 losses) \u2014 limited evidence and below-half success in verifying request coverage.",
+        "Result Groundedness Check: 0.0% success (0 wins, 0 losses) \u2014 no evaluated executions, so groundedness verification is unproven.",
+        "Overall win rate is low across most skills (19 total executions, avg cost $0.0000), with more losses than wins in every skill except Finalize When Verified."
+      ]
+    }
+  },
+  "mode_skill_index": {
+    "answer": [
+      "answer.blocker_and_limitation_handling.missing_data_disclosure",
+      "answer.grounded_final_response.evidence_grounded_synthesis",
+      "answer.structured_information_presentation.actionable_next_steps"
+    ],
+    "verify": [
+      "verify.evidence_grounding.completeness_coverage",
+      "verify.identity_and_argument_validation.argument_completeness",
+      "verify.next_action_control.clarification_trigger"
+    ],
+    "act": [
+      "act.domain_information_query.medical_knowledge",
+      "act.multi_step_orchestration.parallel_independent",
+      "act.record_mutation.create_entity",
+      "act.record_retrieval.aggregate_summary"
+    ],
+    "search": [
+      "search.catalog_directory_search.provider_directory_search",
+      "search.cost_and_availability_estimation.appointment_availability_lookup",
+      "search.entity_record_lookup.id_based_record_retrieval",
+      "search.reference_knowledge_lookup.code_and_classification_lookup",
+      "search.safety_and_risk_check.drug_interaction_and_recall_check"
+    ]
+  }
+}

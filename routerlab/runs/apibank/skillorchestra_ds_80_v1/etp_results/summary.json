@@ -1,0 +1,84 @@
+{
+  "method": "SkillOrchestra",
+  "controller": "deepseek/deepseek-v4.1-flash-1214",
+  "worker": "qwen/qwen3.5-9b",
+  "benchmark": "API-Bank ETP-242",
+  "seed": 42,
+  "n": 242,
+  "passed": 167,
+  "accuracy": 0.6900826446280992,
+  "cost_known_usd": 0.0641820895,
+  "unknown_attempts": 2,
+  "normalized_usd_n": 235,
+  "mean_tokens": 9974.595041322315,
+  "mean_seconds": 5.628037190084511,
+  "mean_actions": 3.012396694214876,
+  "total_tokens": 2413852,
+  "normalized_cost_usd": null,
+  "levels": {
+    "L1": {
+      "n": 161,
+      "passed": 128,
+      "accuracy": 0.7950310559006211,
+      "cost_known_usd": 0.036699529,
+      "unknown_attempts": 2,
+      "normalized_usd_n": 157,
+      "mean_tokens": 8342.347826086956,
+      "mean_seconds": 4.745329192545633,
+      "mean_actions": 2.7453416149068324,
+      "m4_passes": 146
+    },
+    "L2": {
+      "n": 41,
+      "passed": 24,
+      "accuracy": 0.5853658536585366,
+      "cost_known_usd": 0.0134582465,
+      "unknown_attempts": 0,
+      "normalized_usd_n": 39,
+      "mean_tokens": 12630.926829268292,
+      "mean_seconds": 6.426463414640904,
+      "mean_actions": 3.317073170731707,
+      "m4_passes": 33
+    },
+    "L3": {
+      "n": 40,
+      "passed": 15,
+      "accuracy": 0.375,
+      "cost_known_usd": 0.014024314,
+      "unknown_attempts": 0,
+      "normalized_usd_n": 39,
+      "mean_tokens": 13821.65,
+      "mean_seconds": 8.362550000008195,
+      "mean_actions": 3.775,
+      "m4_passes": 17
+    }
+  },
+  "comparison_m4_deepseek": {
+    "m4_passes": 196,
+    "skill_only": 15,
+    "m4_only": 44,
+    "exact_mcnemar_two_sided_p": 0.00020372185740785698,
+    "m4_observed_usd": 0.0857472633,
+    "m4_mean_tokens": 13099.673553719009
+  },
+  "calls": 1461,
+  "retries": 18,
+  "stops": {
+    "delivered": 227,
+    "repeat": 11,
+    "invalid_route": 3,
+    "limit": 1
+  },
+  "pending_tasks": [],
+  "coverage": 1.0,
+  "possible_passes": [
+    167,
+    167
+  ],
+  "ai_reviews": 129,
+  "status": "Provisional until independent adjudication",
+  "notes": [
+    "Prior locked ETP labels and audit_bank_series.compare plus AI review for remaining cases. Review entries bind to SHA-256 prefixes.",
+    "ETP labels are provisional. No valid response rerun. All 242 paired tasks included. Nine tasks continued by exact prior responses. Four used live Translate and five used a supplemental request after HTTP 429. Matched M4 DeepSeek from v2_remaining/etp_units.csv."
+  ]
+}

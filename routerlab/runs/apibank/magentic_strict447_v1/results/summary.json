@@ -1,0 +1,54 @@
+{
+  "method": "Magentic-One",
+  "benchmark": "API-Bank Strict-447",
+  "controller": "deepseek/deepseek-v4.1-flash-1214",
+  "worker": "qwen/qwen3.5-9b",
+  "n": 447,
+  "correct": 157,
+  "accuracy": 0.3512304250559284,
+  "m4_correct": 264,
+  "levels": {
+    "1": {
+      "n": 158,
+      "correct": 36,
+      "accuracy": 0.22784810126582278,
+      "m4_correct": 118
+    },
+    "2": {
+      "n": 44,
+      "correct": 6,
+      "accuracy": 0.13636363636363635,
+      "m4_correct": 19
+    },
+    "3": {
+      "n": 245,
+      "correct": 115,
+      "accuracy": 0.46938775510204084,
+      "m4_correct": 127
+    }
+  },
+  "reasons": {
+    "checker_rejected": 84,
+    "invalid_format": 173,
+    "pass": 157,
+    "wrong_name": 25,
+    "invalid_arguments": 8
+  },
+  "observed_usd": 0.11044830609999987,
+  "calls": 2262,
+  "retries": 2,
+  "mean_seconds": 7.9224675615212385,
+  "mean_tokens": 8312.489932885906,
+  "normalized_n": 443,
+  "generations": {
+    "1": 186,
+    "0": 163,
+    "3": 20,
+    "2": 61,
+    "5": 6,
+    "4": 7,
+    "6": 4
+  },
+  "magentic_only": 34,
+  "m4_only": 141
+}

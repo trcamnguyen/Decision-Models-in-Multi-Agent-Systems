@@ -1,0 +1,206 @@
+{
+  "models": {
+    "qwen/qwen3.5-9b": 3132,
+    "typesafe/jev-1.14-20261014": 5769,
+    "deepseek/deepseek-v4.1-flash-1214": 390
+  },
+  "unique_requests": 9291,
+  "instruction": {
+    "etp": 192,
+    "deepseek": 188,
+    "qwen_core": 177,
+    "nemotron": 191,
+    "actions": 907,
+    "generations": 1801,
+    "route": 1342,
+    "screen": 1601,
+    "review": 200,
+    "errors": 217,
+    "structural": 198,
+    "revise": 166,
+    "escalate": 210,
+    "edits": 162,
+    "rendered": 0,
+    "usd": 0.22191289730000002,
+    "edited_tasks": 95,
+    "resumed": 0,
+    "paired": {
+      "deepseek": {
+        "wins": 21,
+        "losses": 17,
+        "ties": 204,
+        "delta_pp": 1.6528925619834711,
+        "p_mcnemar": 0.6271025701571489,
+        "clusters": 73,
+        "family_ci_pp": [
+          -4.444444444444445,
+          8.046098772647547
+        ]
+      },
+      "qwen_core": {
+        "wins": 25,
+        "losses": 10,
+        "ties": 207,
+        "delta_pp": 6.198347107438017,
+        "p_mcnemar": 0.01667384780012071,
+        "clusters": 73,
+        "family_ci_pp": [
+          0.8695652173913043,
+          12.015503875968992
+        ]
+      },
+      "nemotron": {
+        "wins": 14,
+        "losses": 13,
+        "ties": 215,
+        "delta_pp": 0.4132231404958678,
+        "p_mcnemar": 1.0,
+        "clusters": 73,
+        "family_ci_pp": [
+          -4.149377593360996,
+          4.929577464788732
+        ]
+      }
+    },
+    "strata": {
+      "L1": {
+        "n": 161,
+        "etp": 138,
+        "llm": 139
+      },
+      "L2": {
+        "n": 41,
+        "etp": 34,
+        "llm": 31
+      },
+      "L3": {
+        "n": 40,
+        "etp": 20,
+        "llm": 18
+      },
+      "lookup": {
+        "n": 104,
+        "etp": 81,
+        "llm": 78
+      },
+      "state": {
+        "n": 115,
+        "etp": 97,
+        "llm": 102
+      },
+      "mixed": {
+        "n": 23,
+        "etp": 14,
+        "llm": 8
+      }
+    }
+  },
+  "structured": {
+    "etp": 190,
+    "deepseek": 188,
+    "qwen_core": 177,
+    "nemotron": 193,
+    "actions": 892,
+    "generations": 1721,
+    "route": 1295,
+    "screen": 1531,
+    "review": 190,
+    "errors": 219,
+    "structural": 196,
+    "revise": 163,
+    "escalate": 202,
+    "edits": 156,
+    "rendered": 154,
+    "usd": 0.20910850150000002,
+    "edited_tasks": 101,
+    "resumed": 0,
+    "paired": {
+      "deepseek": {
+        "wins": 22,
+        "losses": 20,
+        "ties": 200,
+        "delta_pp": 0.8264462809917356,
+        "p_mcnemar": 0.8776143287523155,
+        "clusters": 73,
+        "family_ci_pp": [
+          -6.0344827586206895,
+          8.032128514056225
+        ]
+      },
+      "qwen_core": {
+        "wins": 24,
+        "losses": 11,
+        "ties": 207,
+        "delta_pp": 5.371900826446281,
+        "p_mcnemar": 0.04095959151163697,
+        "clusters": 73,
+        "family_ci_pp": [
+          -0.851063829787234,
+          11.808118081180812
+        ]
+      },
+      "nemotron": {
+        "wins": 8,
+        "losses": 11,
+        "ties": 223,
+        "delta_pp": -1.2396694214876034,
+        "p_mcnemar": 0.6476058959960938,
+        "clusters": 73,
+        "family_ci_pp": [
+          -4.924242424242424,
+          2.1739130434782608
+        ]
+      }
+    },
+    "strata": {
+      "L1": {
+        "n": 161,
+        "etp": 138,
+        "llm": 139
+      },
+      "L2": {
+        "n": 41,
+        "etp": 33,
+        "llm": 31
+      },
+      "L3": {
+        "n": 40,
+        "etp": 19,
+        "llm": 18
+      },
+      "lookup": {
+        "n": 104,
+        "etp": 81,
+        "llm": 78
+      },
+      "state": {
+        "n": 115,
+        "etp": 93,
+        "llm": 102
+      },
+      "mixed": {
+        "n": 23,
+        "etp": 16,
+        "llm": 8
+      }
+    }
+  },
+  "structured_vs_instruction": {
+    "wins": 9,
+    "losses": 11,
+    "ties": 222,
+    "delta_pp": -0.8264462809917356,
+    "p_mcnemar": 0.8238029479980469,
+    "clusters": 73,
+    "family_ci_pp": [
+      -4.743083003952569,
+      2.9411764705882355
+    ]
+  },
+  "ledger": {
+    "cost": 0.4310213987999999,
+    "pending": 0,
+    "attempts": 9396,
+    "unknown": 0
+  }
+}

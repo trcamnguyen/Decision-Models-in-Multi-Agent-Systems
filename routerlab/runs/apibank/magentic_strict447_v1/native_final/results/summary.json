@@ -1,0 +1,67 @@
+{
+  "benchmark": "API-Bank Strict-447",
+  "method": "Magentic-One",
+  "controller": "deepseek/deepseek-v4.1-flash-1214",
+  "worker": "qwen/qwen3.5-9b",
+  "n": 447,
+  "correct": 273,
+  "accuracy": 0.610738255033557,
+  "worker_only": 157,
+  "m4": 264,
+  "levels": {
+    "1": {
+      "n": 158,
+      "correct": 117,
+      "accuracy": 0.740506329113924,
+      "worker_only": 36,
+      "m4": 118
+    },
+    "2": {
+      "n": 44,
+      "correct": 17,
+      "accuracy": 0.38636363636363635,
+      "worker_only": 6,
+      "m4": 19
+    },
+    "3": {
+      "n": 245,
+      "correct": 139,
+      "accuracy": 0.5673469387755102,
+      "worker_only": 115,
+      "m4": 127
+    }
+  },
+  "no_worker": {
+    "n": 163,
+    "correct": 111,
+    "accuracy": 0.6809815950920245,
+    "worker_only": 0,
+    "m4": 105
+  },
+  "with_worker": {
+    "n": 284,
+    "correct": 162,
+    "accuracy": 0.5704225352112676,
+    "worker_only": 157,
+    "m4": 159
+  },
+  "final_calls": 435,
+  "calls": 2697,
+  "retries": 2,
+  "observed_usd": 0.1281538888999999,
+  "added_usd": 0.017705582800000036,
+  "mean_tokens": 10193.230425055928,
+  "mean_active_seconds": 8.760639821030763,
+  "normalized_n": 443,
+  "reasons": {
+    "checker_rejected": 133,
+    "pass": 273,
+    "wrong_name": 26,
+    "invalid_arguments": 11,
+    "invalid_format": 4
+  },
+  "magentic_only": 47,
+  "m4_only": 38,
+  "protocol": "AutoGen native final answer for natural stops only. At budget stop submit last worker call. No answer extraction or fallback. Original Strict dialogue and worker cap preserved.",
+  "timing": "Sum of active phase times. Excludes time between phases and replay; not continuous end-to-end latency."
+}

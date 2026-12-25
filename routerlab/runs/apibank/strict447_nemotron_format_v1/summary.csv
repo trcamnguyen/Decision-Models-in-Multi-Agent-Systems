@@ -1,0 +1,5 @@
+﻿model,arm,n,correct,accuracy_pct,L1_correct,L1_n,L2_correct,L2_n,L3_correct,L3_n,search_correct,search_n,business_correct,business_n,points_repaired,correct_on_repaired,repairs,reviews,generations,requests,max_budget,usd,old44_correct,other403_correct,L3_first_literal,L3_final_literal,example_final,example_any,wrong_name,wrong_format
+qwen,B3,447,247,55.25727,120,158,20,44,107,245,42,129,205,318,28,13,31,50,1420,3943,186,0.137523717,2,245,44,39,0,0,57,3
+qwen,progress,447,263,58.83669,122,158,20,44,121,245,43,129,220,318,33,18,33,47,1381,3841,175,0.135756932,27,236,0,0,0,0,37,0
+qwen,B5,447,250,55.92841,120,158,20,44,110,245,45,129,205,318,24,16,25,48,1421,3956,186,0.138187831,6,244,44,35,0,0,54,1
+qwen,structured,447,266,59.50783,121,158,20,44,125,245,46,129,220,318,38,21,40,59,1404,3872,182,0.137087929,29,237,0,0,0,0,29,2

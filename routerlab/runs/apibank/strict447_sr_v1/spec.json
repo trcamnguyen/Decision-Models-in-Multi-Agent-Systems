@@ -1,0 +1,12 @@
+{
+  "inputs": "452be72ed6abd2a278efc5fb5d2317608dd9821250096eec948735675672b611",
+  "script": "1e6d7438cda64d5af5042a74e7afed37edb8c6b4c1f90d94e671bc18a6e4b757",
+  "cap": 0.5,
+  "models": {
+    "qwen": "qwen/qwen3.5-9b",
+    "ministral": "mistralai/ministral-8b-2512"
+  },
+  "reviewer": "deepseek/deepseek-v4.1-flash-1214",
+  "router": "nvidia/nemotron-3.5-decision-8b",
+  "limit": 6
+}

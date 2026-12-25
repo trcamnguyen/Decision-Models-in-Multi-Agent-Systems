@@ -1,0 +1,61 @@
+{
+  "id": "historical-reference-v2-rc1",
+  "approved_for_live": false,
+  "source": "Archived OpenRouter usage and cost_details. No live quote. USD per million tokens. Missing combinations return null.",
+  "rates": [
+    [
+      "2026-12-23",
+      "qwen/qwen3.5-9b",
+      "PrimeIntellect",
+      "flex",
+      0.0425,
+      0.0625,
+      0.03825
+    ],
+    [
+      "2026-12-23",
+      "typesafe/jev-1.14-20261014",
+      "TypeSafe",
+      "default",
+      0.042,
+      0,
+      0.042
+    ],
+    [
+      "2026-12-20",
+      "nvidia/nemotron-3.5-decision-8b-20261208",
+      "DeepInfra",
+      "default",
+      0.042,
+      0,
+      0.042
+    ],
+    [
+      "2026-12-23",
+      "deepseek/deepseek-v4.1-flash-1214",
+      "Relace",
+      "priority",
+      0.02,
+      0.1,
+      0.014
+    ],
+    [
+      "2026-12-23",
+      "deepseek/deepseek-v4.1-flash-1214",
+      "PrimaLabs",
+      "default",
+      0.04,
+      0.08,
+      0.034
+    ]
+  ],
+  "columns": [
+    "reference_date",
+    "checkpoint",
+    "provider",
+    "tier",
+    "input",
+    "output",
+    "cache"
+  ]
+}

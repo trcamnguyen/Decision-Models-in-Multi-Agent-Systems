@@ -1,0 +1,38 @@
+{
+  "input_sha256": "452be72ed6abd2a278efc5fb5d2317608dd9821250096eec948735675672b611",
+  "models": {
+    "A1": "deepseek/deepseek-v4.1-flash-1214",
+    "A2": "qwen/qwen3.5-9b",
+    "A5": "qwen/qwen3.5-9b"
+  },
+  "router": "typesafe/jev-1.14",
+  "review": "deepseek/deepseek-v4.1-flash-1214",
+  "limit": 6,
+  "cap": 0.8,
+  "reserve": 0.16,
+  "qwen": {
+    "only": [
+      "primeintellect/flex"
+    ],
+    "allow_fallbacks": false,
+    "max_price": {
+      "prompt": 0.05,
+      "completion": 0.07
+    }
+  },
+  "deepseek": {
+    "sort": "price",
+    "max_price": {
+      "prompt": 0.06,
+      "completion": 0.4
+    }
+  },
+  "sources": {
+    "experiment.py": "edf3b6dd61ef915bd92090d4abe3017383e71239fe7971e9ed418b308aad093a",
+    "run_apibank_jev_sr242.py": "7f1d7060eb76e2c4367ad889bf8bdc93c806eb31da8cb7ff8d8bf2c43225c938",
+    "run.py": "1e6d7438cda64d5af5042a74e7afed37edb8c6b4c1f90d94e671bc18a6e4b757",
+    "workflow.py": "9d7cde9b7415c87e2f247cf5d877f44e84f722b45342c5cc569aa2969d3e33b8",
+    "progress.py": "9671ff871fc943ca03c38e6f93411ecacefdedcd7a3c3e92334d00fb1c9e3a88",
+    "action_edit.py": "fe1f9d4293495905b49714dfa915946d7b29c25d12f1db08a0f9cf8a198cf2f8"
+  }
+}

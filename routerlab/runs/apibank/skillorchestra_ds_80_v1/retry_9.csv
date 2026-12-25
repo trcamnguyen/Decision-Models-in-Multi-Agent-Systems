@@ -1,0 +1,10 @@
+﻿task,quality,previous_responses,new_requests,previous_usd,increment_usd,complete_usd,reason
+L1-307,1,2,2,6.55125e-05,6.8165e-05,0.0001336775,same evidence and answer 21b66c8e2cba
+L1-308,1,2,2,6.4095e-05,6.71475e-05,0.0001312425,Correct Spanish translation grounded in live result.
+L1-309,1,2,2,6.63775e-05,7.295500000000001e-05,0.0001393325,Exact full Spanish sentence returned by live translation.
+L1-310,1,2,2,6.381e-05,6.684e-05,0.00013065,French greeting agrees with live service.
+L3-123,0,5,1,0.0002313925,2.35125e-05,0.000254905,Only preferences available. No recommendations or watched list.
+L3-125,0,5,1,0.000229555,2.42975e-05,0.0002538525,Missing supported likes total for user 2.
+L3-129,0,3,3,0.00014244000000000003,0.000116995,0.000259435,Missing supported likes total for user 5.
+L3-131,0,3,3,0.00014114,0.00011779250000000001,0.0002589325,Unsuccessful weather lookup for San Francisco.
+L3-132,0,1,7,5.9e-05,0.0002908225,0.0003498225,No successful London weather observation.

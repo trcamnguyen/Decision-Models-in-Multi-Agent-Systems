@@ -1,0 +1,85 @@
+{
+  "totals": {
+    "recovered": 84,
+    "requests": 50823,
+    "unknown": 1,
+    "retries": 463,
+    "actual_known": 1.912603238800002,
+    "batch_known": 1.9166417068000046,
+    "unknown_http": 7,
+    "account_decrease": 6.195309029999976,
+    "known_outside_final_traces": 0.004038468000002515,
+    "discarded_attempts": 141
+  },
+  "resumed_by_cause": {
+    "HTTP 429 qwen/qwen3.5-9b": 68,
+    "HTTP 400 google/gemini-decision-1-20261111": 1,
+    "HTTP 429 nvidia/nemotron-3.5-decision-8b": 8,
+    "HTTP 400 google/gemini-decision-1-20261111 invalid": 7
+  },
+  "restarted_without_prefix": [
+    {
+      "phase": "main",
+      "run": "main-v2",
+      "benchmark": "etp",
+      "method": "M4",
+      "router": "deepseek",
+      "seed": 42,
+      "task": "L1-020",
+      "split": "test"
+    },
+    {
+      "phase": "main",
+      "run": "main-v2",
+      "benchmark": "etp",
+      "method": "Random",
+      "router": "",
+      "seed": 42,
+      "task": "L1-020",
+      "split": "test"
+    },
+    {
+      "phase": "main",
+      "run": "main-v2",
+      "benchmark": "etp",
+      "method": "M1",
+      "router": "deepseek",
+      "seed": 42,
+      "task": "L1-020",
+      "split": "test"
+    },
+    {
+      "phase": "main",
+      "run": "main-v2",
+      "benchmark": "etp",
+      "method": "M2",
+      "router": "nemotron",
+      "seed": 42,
+      "task": "L1-020",
+      "split": "test"
+    },
+    {
+      "phase": "main",
+      "run": "main-v2",
+      "benchmark": "etp",
+      "method": "M2",
+      "router": "gemini",
+      "seed": 42,
+      "task": "L1-020",
+      "split": "test"
+    },
+    {
+      "phase": "main",
+      "run": "main-v2",
+      "benchmark": "etp",
+      "method": "M2",
+      "router": "deepseek",
+      "seed": 42,
+      "task": "L1-020",
+      "split": "test"
+    }
+  ],
+  "seed": 42,
+  "limit_usd": 13.2,
+  "floor_usd": 0.16
+}

@@ -1,0 +1,21 @@
+{
+  "diagnostic_only": true,
+  "official_strict": 51,
+  "n": 447,
+  "wrapped": 357,
+  "corrected_by_wrapping": 213,
+  "diagnostic_total": 264,
+  "categories": {
+    "bare_checker_rejected": 117,
+    "bare_pass": 213,
+    "pass": 51,
+    "no_call": 14,
+    "checker_rejected": 15,
+    "wrong_name": 6,
+    "bare_wrong_name": 19,
+    "bare_invalid_arguments": 8,
+    "other_format": 2,
+    "invalid_arguments": 2
+  },
+  "note": "Same native scorer on the original response or a single bare invocation enclosed in square brackets. No model rerun. No changes to the original Strict score."
+}

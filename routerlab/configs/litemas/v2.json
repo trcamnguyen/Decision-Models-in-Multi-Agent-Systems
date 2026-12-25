@@ -1,0 +1,99 @@
+{
+  "status": "offline-candidate",
+  "source": "158179b74d00037dcf0b765426b020ff66ea508a",
+  "units": {
+    "etp": 242,
+    "toolsandbox": 73,
+    "strict": 447
+  },
+  "seed": 42,
+  "random_seeds": [
+    42,
+    43,
+    44
+  ],
+  "workers": 6,
+  "order": "sorted IDs, rotate left by task index",
+  "approved_usd": 0,
+  "floor_usd": 0.16,
+  "routers": {
+    "jev": [
+      "typesafe/jev-1.14",
+      "https://openrouter.ai/api/alpha/decisions",
+      32768,
+      45,
+      "typesafe/jev-1.14-20261014"
+    ],
+    "nemotron": [
+      "nvidia/nemotron-3.5-decision-8b",
+      "https://openrouter.ai/api/v1/decisions",
+      131072,
+      60,
+      "nvidia/nemotron-3.5-decision-8b-20261208"
+    ],
+    "gemini": [
+      "google/gemini-decision-1-20261111",
+      "https://openrouter.ai/api/alpha/decisions",
+      32768,
+      45,
+      "google/gemini-decision-1-20261111"
+    ],
+    "deepseek": [
+      "deepseek/deepseek-v4.1-flash-1214",
+      "https://openrouter.ai/api/v1/chat/completions",
+      32768,
+      45,
+      "deepseek/deepseek-v4.1-flash-1214"
+    ]
+  },
+  "expert": "qwen/qwen3.5-9b",
+  "reviewer": "deepseek/deepseek-v4.1-flash-1214",
+  "orchestrator": "google/gemini-3.8-flash",
+  "apibank": {
+    "single": "matched-v1",
+    "single_actions": 30,
+    "actions": 10,
+    "per_action": 6,
+    "multi": 30,
+    "fixed": 20,
+    "cap": 512,
+    "qwen": "primeintellect/flex",
+    "review": "sort-price .06/.40",
+    "skill": "handbook-80-20",
+    "magentic": "autogen-agentchat==0.7.5",
+    "orchestrator_caps": {
+      "magentic": 2048,
+      "skill": 1024
+    }
+  },
+  "toolsandbox": {
+    "dispatch": 12,
+    "tools": 16,
+    "batch": 7,
+    "deadline": 600,
+    "worker_cap": 2048,
+    "router_cap": 256,
+    "review_cap": 512,
+    "simulator_cap": 512,
+    "native": "native_systems.yaml",
+    "native_cap": 2048,
+    "provider_policy": "official cap7 + native_systems, no implicit model changes"
+  },
+  "retry": {
+    "infrastructure_only": true,
+    "retries": 1,
+    "backoff_s": 2,
+    "episode_restarts": 0
+  },
+  "blind": {
+    "seed": 42,
+    "per_stratum": 3,
+    "important_disagreements": "all opposing outcomes, M2 vs M4 Jev or Nemotron",
+    "resolution": "two independent ratings then third adjudication, retain all ratings"
+  },
+  "pilot": {
+    "etp": 100,
+    "toolsandbox": 13,
+    "strict": 0
+  }
+}

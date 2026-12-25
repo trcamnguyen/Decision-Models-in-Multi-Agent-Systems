@@ -1,0 +1,5 @@
+﻿model,first,second,both,neither,gain,loss,net,delta_pp,gain_without_repair,loss_without_repair
+qwen,B3,progress,231,168,32,16,16,3.57942,22,6
+qwen,B5,structured,234,165,32,16,16,3.57942,22,6
+qwen,progress,structured,258,176,8,5,3,0.67114,1,1
+qwen,B3,B5,246,196,4,1,3,0.67114,0,0

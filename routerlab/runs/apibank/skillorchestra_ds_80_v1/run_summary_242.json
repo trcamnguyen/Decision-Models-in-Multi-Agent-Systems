@@ -1,0 +1,67 @@
+{
+  "benchmark": "API-Bank",
+  "method": "SkillOrchestra",
+  "orchestrator": "deepseek/deepseek-v4.1-flash-1214",
+  "worker": "qwen/qwen3.5-9b",
+  "train_fit": 80,
+  "train_validation": 20,
+  "selection": "15 skills, 15 of 20 on replay tool coverage and termination proxy, not test ETP",
+  "handbook_hash": "70a3e9c39fd610fdab239d30099e0c45190af465b0188ee0419236e1d7d78b29",
+  "costs": {
+    "explore": {
+      "calls": 1638,
+      "known_usd": 0.061775649,
+      "unknown": 0
+    },
+    "learn": {
+      "calls": 155,
+      "known_usd": 0.00639636,
+      "unknown": 0
+    },
+    "select": {
+      "calls": 384,
+      "known_usd": 0.0280067255,
+      "unknown": 0
+    },
+    "strict": {
+      "calls": 880,
+      "known_usd": 0.0362492565,
+      "unknown": 0
+    },
+    "test": {
+      "calls": 1479,
+      "known_usd": 0.0641820895,
+      "unknown": 2
+    }
+  },
+  "known_usd": 0.19661008050000006,
+  "unknown_cost_attempts": 2,
+  "training_known_usd": 0.0961787345,
+  "evaluation_known_usd": 0.100431346,
+  "etp_file": "etp_results/summary.json",
+  "etp_covered": 242,
+  "etp_passed": 167,
+  "etp_pending": [],
+  "etp_ai_reviewed": 129,
+  "strict_file": "strict_results/summary.json",
+  "strict_correct": 51,
+  "strict_points": 447,
+  "diagnostic": "format_diagnostic/summary.json",
+  "notes": [
+    "Strict only uses unedited original output. Square-bracket sensitivity analysis is not an official score.",
+    "No available cost field on two HTTP 502 attempts. All nine interrupted tasks completed by exact prefix replay. Four live Translate results and five supplemental HTTP 429 continuations. No double billing of the prefix.",
+    "ETP provisional until independent review. Infrastructure interruptions do not count as task failures.",
+    "One invalid exploration decision scored as failure. One empty skill assignment handled with original library fallback."
+  ],
+  "recovery": {
+    "previous_responses": 25.0,
+    "new_requests": 23.0,
+    "previous_usd": 0.0010633225,
+    "increment_usd": 0.0008485275,
+    "complete_usd": 0.00191185,
+    "quality": 4.0
+  },
+  "recovery_table": "retry_9.csv",
+  "test_known_usd_per_task": 0.0002652152458677686,
+  "strict_known_usd_per_point": 8.109453355704698e-05
+}

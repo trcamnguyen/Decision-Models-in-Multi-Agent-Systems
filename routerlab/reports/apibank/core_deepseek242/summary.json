@@ -1,0 +1,83 @@
+{
+  "models": {
+    "deepseek/deepseek-v4.1-flash-1214": 2388,
+    "typesafe/jev-1.14-20261014": 4432
+  },
+  "unique_requests": 6820,
+  "deepseek": {
+    "etp": 188,
+    "actions": 897,
+    "errors": 200,
+    "structural": 179,
+    "generations": 2388,
+    "screen": 2344,
+    "route": 2088,
+    "review": 44,
+    "escalate": 50,
+    "revise": 22,
+    "usd": 0.3730998476899999,
+    "structural_tasks": 52,
+    "latency_n": 240,
+    "median_s": 13.469000000011874,
+    "p95_s": 64.61685000002035
+  },
+  "qwen": {
+    "etp": 177,
+    "actions": 953,
+    "errors": 323,
+    "structural": 305,
+    "generations": 3159,
+    "screen": 3075,
+    "route": 2654,
+    "review": 84,
+    "escalate": 90,
+    "revise": 77,
+    "usd": 0.6434369360800003,
+    "structural_tasks": 116,
+    "latency_n": 242,
+    "median_s": 34.10150000000067,
+    "p95_s": 100.72555000000075
+  },
+  "wins": 26,
+  "losses": 15,
+  "p": 0.11727520595741225,
+  "family_ci_pp": [
+    -2.092050209205021,
+    11.278195488721805
+  ],
+  "families": 73,
+  "groups": {
+    "lookup": {
+      "n": 104,
+      "deepseek": 78,
+      "qwen": 83
+    },
+    "state": {
+      "n": 115,
+      "deepseek": 102,
+      "qwen": 87
+    },
+    "mixed": {
+      "n": 23,
+      "deepseek": 8,
+      "qwen": 7
+    },
+    "L1": {
+      "n": 161,
+      "deepseek": 139,
+      "qwen": 125
+    },
+    "L2": {
+      "n": 41,
+      "deepseek": 31,
+      "qwen": 30
+    },
+    "L3": {
+      "n": 40,
+      "deepseek": 18,
+      "qwen": 22
+    }
+  },
+  "attempts": 6822,
+  "unconfirmed_cost_attempts": 2
+}

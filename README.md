@@ -1,5 +1,11 @@
 # API-Bank · Dynamic routing
 
+## Kết quả API-Bank hiện hành
+
+[Bảng ETP-242, Strict-447 và chi phí](routerlab/reports/apibank/RESULTS_V2.md) · [CSV chính](routerlab/reports/apibank/thesis/API-Bank_Results.csv) · [Hướng dẫn và kiểm tra ngoại tuyến](routerlab/APIBANK_VI.md)
+
+Bảng chính gồm 18 cấu hình ETP và 11 cấu hình Strict, bao gồm Magentic-One và SkillOrchestra. Điểm ETP còn chờ chấm mù độc lập. Các tài liệu dưới đây lưu lại các mốc nghiên cứu trước đó.
+
 **Phương pháp cải tiến của khóa luận trên API-Bank** là [Jev-LiteMAS + Progress + Structured Regeneration](routerlab/docs/APIBANK_PROGRESS_SR_VI.md). Chọn `--arm structured` trong runner riêng. Các tài liệu và bảng v1 bên dưới được giữ để đối chiếu.
 
 ## LiteMAS v1 và Progress Features
